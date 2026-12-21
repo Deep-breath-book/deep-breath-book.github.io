@@ -7,7 +7,7 @@ self.addEventListener('activate', function (e) {
 self.addEventListener('fetch', function (e) {
   var r = e.request; if (r.method !== 'GET') return;
   var u = new URL(r.url); if (u.origin !== location.origin) return;
-  if (!(u.pathname.indexOf('/nafas-amigh/app/') === 0 || u.pathname.indexOf('/nafas-amigh/data/') === 0)) return;
+  if (!(u.pathname.indexOf('/Nafas-amigh/app/') === 0 || u.pathname.indexOf('/Nafas-amigh/data/') === 0)) return;
   e.respondWith(fetch(r).then(function (res) {
     if (res && res.ok) { var cp = res.clone(); caches.open(C).then(function (c) { c.put(r, cp); }); }
     return res;

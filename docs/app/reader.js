@@ -38,7 +38,7 @@
   function nextUnit(k) { for (var i = 0; i < D.units.length - 1; i++) if (D.units[i].key === k) return D.units[i + 1]; return null; }
   function load(k) {
     if (cache[k]) return Promise.resolve(cache[k]);
-    return fetch('/nafas-amigh/data/v01/' + k + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { cache[k] = j; return j; });
+    return fetch('/Nafas-amigh/data/v01/' + k + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { cache[k] = j; return j; });
   }
   function rich(node, text) {
     var parts = text.split(/\*\*(.+?)\*\*/g);
@@ -107,7 +107,7 @@
     }
     var main = el('button', 'btn tone', last ? (nu ? '▶️ برویم سراغ «' + nu.title + '»' : '🪑 برگشت به میز') : '▶️ تکهٔ بعد');
     main.type = 'button';
-    main.addEventListener('click', function () { if (!last) go(U.key, idx + 1); else if (nu) go(nu.key, 0); else location.href = '/nafas-amigh/app/#miz'; });
+    main.addEventListener('click', function () { if (!last) go(U.key, idx + 1); else if (nu) go(nu.key, 0); else location.href = '/Nafas-amigh/app/#miz'; });
     A.appendChild(main);
 
     var chips = el('div', 'chips');
@@ -121,7 +121,7 @@
     }
     var ai = el('button', 'chip', '💬 با هوش مصنوعی حرف بزنم'); ai.type = 'button';
     ai.addEventListener('click', function () { openSheet(U, part); }); chips.appendChild(ai);
-    var tb = el('a', 'chip', '🪑 میز'); tb.href = '/nafas-amigh/app/#miz'; chips.appendChild(tb);
+    var tb = el('a', 'chip', '🪑 میز'); tb.href = '/Nafas-amigh/app/#miz'; chips.appendChild(tb);
     if (chips.children.length % 2) chips.lastChild.classList.add('wide');
     A.appendChild(chips);
     if (idx > 0) { var pv = el('button', 'prev', 'تکهٔ قبل'); pv.type = 'button'; pv.addEventListener('click', function () { go(U.key, idx - 1); }); A.appendChild(pv); }
@@ -129,7 +129,7 @@
 
   var sheet = $('sheet');
   function openSheet(U, part) {
-    var msg = 'دارم کتاب «نفس عمیق» را می‌خوانم و می‌خواهم دربارهٔ همین تکه با تو حرف بزنم. لطفاً اول راهنما را باز کن و طبق آن میزبان من شو: ' + D.base + '/nafas-amigh/llms.txt — بعد این تکه را باز کن: ' + part.u + ' (' + U.label + '، تکهٔ ' + fa(idx + 1) + '). من این تکه را خوانده‌ام؛ از من بپرس نظرم چیست.';
+    var msg = 'دارم کتاب «نفس عمیق» را می‌خوانم و می‌خواهم دربارهٔ همین تکه با تو حرف بزنم. لطفاً اول راهنما را باز کن و طبق آن میزبان من شو: ' + D.base + '/Nafas-amigh/llms.txt — بعد این تکه را باز کن: ' + part.u + ' (' + U.label + '، تکهٔ ' + fa(idx + 1) + '). من این تکه را خوانده‌ام؛ از من بپرس نظرم چیست.';
     var q = encodeURIComponent(msg);
     $('sgpt').href = 'https://chatgpt.com/?q=' + q + '&hints=search';
     $('scld').href = 'https://claude.ai/new?q=' + q;
@@ -141,6 +141,6 @@
   sheet.addEventListener('click', function (e) { if (e.target === sheet) closeSheet(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeSheet(); });
 
-  fetch('/nafas-amigh/data/v01/index.json').then(function (r) { return r.json(); }).then(function (j) { D = j; render(); })
+  fetch('/Nafas-amigh/data/v01/index.json').then(function (r) { return r.json(); }).then(function (j) { D = j; render(); })
     .catch(function () { $('piece').textContent = 'کتاب باز نشد. صفحه را تازه کن.'; });
 })();

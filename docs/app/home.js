@@ -9,7 +9,7 @@
     N.toast(on ? 'اتاق نفس روشن شد 🌬️' : 'اتاق نفس خاموش شد');
   });
 
-  fetch('/nafas-amigh/data/v01/index.json').then(function (r) { return r.json(); }).then(function (D) {
+  fetch('/Nafas-amigh/data/v01/index.json').then(function (r) { return r.json(); }).then(function (D) {
     var q = encodeURIComponent;
     document.getElementById('pfa').textContent = D.p_fa;
     document.getElementById('gpt').href = 'https://chatgpt.com/?q=' + q(D.p_fa) + '&hints=search';
@@ -28,8 +28,8 @@
     if (mem.pos && byKey[mem.pos.k]) {
       var pu = byKey[mem.pos.k];
       go.textContent = '▶️ ادامه بده: ' + pu.label.split(':')[0] + '، تکهٔ ' + fa(mem.pos.i + 1);
-      go.href = '/nafas-amigh/app/r.html#' + pu.key + '/' + (mem.pos.i + 1);
-    } else { go.href = '/nafas-amigh/app/r.html#start/1'; }
+      go.href = '/Nafas-amigh/app/r.html#' + pu.key + '/' + (mem.pos.i + 1);
+    } else { go.href = '/Nafas-amigh/app/r.html#start/1'; }
 
     var table = document.getElementById('table'), card = document.getElementById('card'), seats = [];
     function show(u) {
@@ -45,7 +45,7 @@
       requestAnimationFrame(function () { bi.style.width = (d * 100 / u.n) + '%'; });
       var next = d >= u.n ? 1 : d + 1;
       var a = el('a', 'btn tone', d >= u.n ? '↺ دوباره بخوان' : d ? '▶️ ادامهٔ این فصل' : '▶️ این فصل را بخوان');
-      a.href = '/nafas-amigh/app/r.html#' + u.key + '/' + next; card.appendChild(a);
+      a.href = '/Nafas-amigh/app/r.html#' + u.key + '/' + next; card.appendChild(a);
     }
     chs.forEach(function (u, i) {
       var b = el('button', 'seat' + (doneOf(u) >= u.n ? ' done' : ''), fa(u.num));
