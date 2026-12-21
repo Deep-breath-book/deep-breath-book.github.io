@@ -1,6 +1,6 @@
 import os, re, sys, shutil
 SRC, OUT = sys.argv[1], sys.argv[2]
-OLD = "https://nafas-amigh.netlify.app"; PRE = "/Nafas-amigh"; NEW = "https://deep-breath-book.github.io" + PRE
+OLD = "https://nafas-amigh.netlify.app"; PRE = ""; NEW = "https://deep-breath-book.github.io" + PRE
 TEXT = (".html", ".js", ".css", ".json", ".md", ".txt", ".xml", ".webmanifest")
 PAT = re.compile(r"""(["'(=])/(?=(?:app|data|text|read)/|(?:llms\.txt|catalog\.json|favicon\.ico|sitemap\.xml|robots\.txt)|sw\.js)""")
 ROOT = re.compile(r"""(href=["'])/(?=["'#?])""")

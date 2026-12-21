@@ -11,15 +11,15 @@
 
   function vd(v) { return 'v' + (v < 10 ? '0' : '') + v; }
   /* نشانی خواننده: جلد ۱ همان شکل قدیم (#c01/2)، بقیه با جلد (#v02/c01/2) */
-  function rlink(v, k, i) { return '/Nafas-amigh/app/r.html#' + (v > 1 ? vd(v) + '/' : '') + k + '/' + i; }
+  function rlink(v, k, i) { return '/app/r.html#' + (v > 1 ? vd(v) + '/' : '') + k + '/' + i; }
   function dkey(v, k) { return v > 1 ? vd(v) + '/' + k : k; }
   var cache = {};
   function loadVol(v) {
     if (cache[v]) return Promise.resolve(cache[v]);
-    return fetch('/Nafas-amigh/data/' + vd(v) + '/index.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { cache[v] = j; return j; });
+    return fetch('/data/' + vd(v) + '/index.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { cache[v] = j; return j; });
   }
 
-  fetch('/Nafas-amigh/data/book.json').then(function (r) { return r.json(); }).then(function (B) {
+  fetch('/data/book.json').then(function (r) { return r.json(); }).then(function (B) {
     var q = encodeURIComponent;
     document.getElementById('pfa').textContent = B.p_fa;
     document.getElementById('gpt').href = 'https://chatgpt.com/?q=' + q(B.p_fa) + '&hints=search';

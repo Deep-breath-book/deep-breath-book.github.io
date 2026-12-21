@@ -1,9 +1,9 @@
 # نفس عمیق (Deep Breath)
 
-نسخهٔ گیت‌هاب سایت کتاب «نفس عمیق»، جلد ۱ (نسخهٔ آزمایشی).
+نسخهٔ گیت‌هاب سایت کتاب «نفس عمیق»، هر ده جلد (نسخهٔ آزمایشی).
 
-- سایت: https://deep-breath-book.github.io/Nafas-amigh/
-- راهنمای هوش مصنوعی: https://deep-breath-book.github.io/Nafas-amigh/llms.txt
+- سایت: https://deep-breath-book.github.io/
+- راهنمای هوش مصنوعی: https://deep-breath-book.github.io/llms.txt
 
 پوشه‌ها:
 - `docs/` — سایتی که GitHub Pages نشان می‌دهد.

@@ -45,5 +45,5 @@
     on = want; return on;
   }
   window.Nafas = { mem: mem, save: save, fa: fa, el: el, toast: toast, copy: copy, sound: sound, soundOn: function () { return on; } };
-  if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('/Nafas-amigh/app/sw.js', { scope: '/Nafas-amigh/app/' }).catch(function () {}); }); }
+  if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('/app/sw.js', { scope: '/app/' }).catch(function () {}); }); }
 })();

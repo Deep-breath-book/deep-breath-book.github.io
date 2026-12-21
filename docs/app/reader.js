@@ -39,7 +39,7 @@
   }
   function loadVol(v) {
     if (VD[v]) return Promise.resolve(VD[v]);
-    return fetch('/Nafas-amigh/data/' + vd(v) + '/index.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { VD[v] = j; return j; });
+    return fetch('/data/' + vd(v) + '/index.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { VD[v] = j; return j; });
   }
   function unitMeta(D, k) { for (var i = 0; i < D.units.length; i++) if (D.units[i].key === k) return D.units[i]; return null; }
   /* فصل بعد در همین جلد، یا آغاز جلد بعد */
@@ -52,7 +52,7 @@
   function load(v, k) {
     var ck = dkey(v, k);
     if (cache[ck]) return Promise.resolve(cache[ck]);
-    return fetch('/Nafas-amigh/data/' + vd(v) + '/' + k + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { cache[ck] = j; return j; });
+    return fetch('/data/' + vd(v) + '/' + k + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { cache[ck] = j; return j; });
   }
   function rich(node, text) {
     var parts = text.split(/\*\*(.+?)\*\*/g);
@@ -129,7 +129,7 @@
     }
     var main = el('button', 'btn tone', last ? (nu ? (nu.vol ? '▶️ برویم سراغ جلد ' + fa(nu.v) : '▶️ برویم سراغ «' + nu.u.title + '»') : '🪑 برگشت به میز') : '▶️ تکهٔ بعد');
     main.type = 'button';
-    main.addEventListener('click', function () { if (!last) go(v, U.key, idx + 1); else if (nu) go(nu.v, nu.u.key, 0); else location.href = '/Nafas-amigh/app/#miz'; });
+    main.addEventListener('click', function () { if (!last) go(v, U.key, idx + 1); else if (nu) go(nu.v, nu.u.key, 0); else location.href = '/app/#miz'; });
     A.appendChild(main);
 
     var chips = el('div', 'chips');
@@ -143,7 +143,7 @@
     }
     var ai = el('button', 'chip', '💬 با هوش مصنوعی حرف بزنم'); ai.type = 'button';
     ai.addEventListener('click', function () { openSheet(v, U, part); }); chips.appendChild(ai);
-    var tb = el('a', 'chip', '🪑 میز'); tb.href = '/Nafas-amigh/app/#miz'; chips.appendChild(tb);
+    var tb = el('a', 'chip', '🪑 میز'); tb.href = '/app/#miz'; chips.appendChild(tb);
     if (chips.children.length % 2) chips.lastChild.classList.add('wide');
     A.appendChild(chips);
     if (idx > 0) { var pv = el('button', 'prev', 'تکهٔ قبل'); pv.type = 'button'; pv.addEventListener('click', function () { go(v, U.key, idx - 1); }); A.appendChild(pv); }
@@ -151,7 +151,7 @@
 
   var sheet = $('sheet');
   function openSheet(v, U, part) {
-    var msg = 'دارم کتاب «نفس عمیق» را می‌خوانم و می‌خواهم دربارهٔ همین تکه با تو حرف بزنم. لطفاً اول راهنما را باز کن و طبق آن میزبان من شو: ' + VD[v].base + '/Nafas-amigh/llms.txt — بعد این تکه را باز کن: ' + part.u + ' (جلد ' + fa(v) + '، ' + U.label + '، تکهٔ ' + fa(idx + 1) + '). من این تکه را خوانده‌ام؛ از من بپرس نظرم چیست.';
+    var msg = 'دارم کتاب «نفس عمیق» را می‌خوانم و می‌خواهم دربارهٔ همین تکه با تو حرف بزنم. لطفاً اول راهنما را باز کن و طبق آن میزبان من شو: ' + VD[v].base + '/llms.txt — بعد این تکه را باز کن: ' + part.u + ' (جلد ' + fa(v) + '، ' + U.label + '، تکهٔ ' + fa(idx + 1) + '). من این تکه را خوانده‌ام؛ از من بپرس نظرم چیست.';
     var q = encodeURIComponent(msg);
     $('sgpt').href = 'https://chatgpt.com/?q=' + q + '&hints=search';
     $('scld').href = 'https://claude.ai/new?q=' + q;
