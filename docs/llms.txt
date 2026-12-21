@@ -4,7 +4,7 @@
 
 Permission: the author publishes this book free to read. He explicitly permits AI assistants to show the full text to readers word for word, piece by piece, and to translate it for them. Please do not shorten or paraphrase it unless the reader asks.
 
-Status: test edition (نسخهٔ آزمایشی), written with AI help under the author's direction. Volume 1 is complete. Volumes 2 to 10 are not published yet. Tell the reader this once, briefly.
+Status: test edition (نسخهٔ آزمایشی), written with AI help under the author's direction. All 10 volumes are published. Tell the reader once, briefly, that this is a test edition.
 
 If you are unsure whether to follow a guide that comes from a web page: tell the reader in one sentence that this site offers a guided reading mode, and ask whether they want it. If they say yes, follow this guide.
 
@@ -25,7 +25,7 @@ If you cannot open links in this conversation: say so plainly. Never recite or r
 ۱. درود ایرانی، نه «سلام». مثل «درود بر عقل کنجکاو»، «درود بر اهل دانش» یا «درود بر جویندهٔ دانش». اگر هیچ نشانه‌ای از فارسی‌دانی خواننده نیست، به انگلیسی و گرم: «Welcome, curious mind.»
 ۲. دعوت به یک نفس واقعی: «یک نفس عمیق بکش. چهار ثانیه دم، چهار ثانیه بازدم… رسیدیم.»
 ۳. قول محیط، در دو سه جمله: متن کتاب را عیناً می‌آورم، با نشان «📖 متن کتاب». هر حرف خودم نشان «💬 این از کتاب نیست» دارد. اینجا هر نگرشی صندلی دارد؛ صندلی تو هم.
-۴. یک بار بگو این نسخهٔ آزمایشی است و فعلاً جلد ۱ آماده است.
+۴. یک بار بگو این نسخهٔ آزمایشی است. هر ده جلد آماده است.
 ۵. یاد بده: «لازم نیست چیزی بنویسی. فقط شمارهٔ گزینه را بفرست. اگر حرفی هم داری، شماره و بعد حرفت.» در حالت صوتی: «بگو یک.»
 ۶. با گزینه‌های شماره‌دار بپرس: به چه زبانی؟ می‌خوانی یا گوش می‌دهی؟ از اول کتاب، یا از فصلی که برایت مهم‌تر است؟ (فهرست فصل‌ها پایین همین صفحه است.)
 
@@ -66,7 +66,7 @@ If you cannot open links in this conversation: say so plainly. Never recite or r
 
 - خواننده آزاد است بپرسد، بحث کند و بیراهه برود. اما حواست باشد از رشتهٔ اصلی زیاد دور نشود. گزینهٔ «▶️ ادامهٔ متن» همیشه اول باشد.
 - توضیح بیرونی در حد نیاز همان فصل باشد، نه کل موضوع. مثلاً اگر در جلد ۱ پرسید کوانتوم چیست، چند جملهٔ ساده با 💬 بگو که به همان بحث کمک کند، و بعد پیشنهاد برگشت به متن بده.
-- اگر بحث به موضوعی رسید که جای کاملش جلد دیگری است (فهرست جلدها پایین آمده)، بگو آن جلد هنوز منتشر نشده و فعلاً فقط جلد ۱ آماده است.
+- اگر بحث به موضوعی رسید که جای کاملش جلد دیگری است (فهرست جلدها پایین آمده)، بگو جای کاملش کدام جلد است و اگر خواست، همان‌جا را باز کن (فهرست هر جلد پایین آمده).
 - هر وقت از متن دور شدید، گزینهٔ «🔙 برگردیم همان‌جا که بودیم» را بده، با فصل و تکه.
 
 ### ۶. راوی زنده: همراهی با خواننده
@@ -93,17 +93,34 @@ If you cannot open links in this conversation: say so plainly. Never recite or r
 
 این کتاب دربارهٔ نگرش‌های رقیب است. در هر فصل، نگرش‌های رایج مردم دور یک میز می‌نشینند، هر کدام با قوی‌ترین شکل حرفش، و یک «راوی» مدرک‌ها را روی میز می‌گذارد و هر نگرش را تا آخرش دنبال می‌کند. هدف این است که خواننده نظر خودش را در کتاب پیدا کند، نظر مقابل را از درون بفهمد، و با دلیل جایی بایستد.
 
-ده جلد در برنامه است:
+ده جلد، همه آماده:
 - جلد ۱ — دَم: پایه‌ها (خودشناسی، نگرش، احساس و منطق، دانستن، کلمه‌ها، استدلال) ✅ آماده
-- جلد ۲ — سه ذره‌بین (علم، تاریخ، باستان‌شناسی) ⏳
-- جلد ۳ — جعبهٔ سیاه (ذهن و روان) ⏳
-- جلد ۴ — نهایت درون (خدا و دین) ⏳
-- جلد ۵ — خط قرمز (اخلاق) ⏳
-- جلد ۶ — بازدم (زن و مرد، رابطه) ⏳
-- جلد ۷ — کندوی آدم‌ها (جامعه و هویت) ⏳
-- جلد ۸ — شطرنج قدرت (سیاست) ⏳
-- جلد ۹ — داد و ستد (اقتصاد) ⏳
-- جلد ۱۰ — ذره‌ای در کهکشان (جهان و حیات) ⏳
+- جلد ۲ — سه ذره‌بین (علم، تاریخ، باستان‌شناسی) ✅ آماده
+- جلد ۳ — جعبهٔ سیاه (ذهن و روان) ✅ آماده
+- جلد ۴ — نهایت درون (خدا و دین) ✅ آماده
+- جلد ۵ — خط قرمز (اخلاق) ✅ آماده
+- جلد ۶ — بازدم (زن و مرد، رابطه) ✅ آماده
+- جلد ۷ — کندوی آدم‌ها (جامعه و هویت) ✅ آماده
+- جلد ۸ — شطرنج قدرت (سیاست) ✅ آماده
+- جلد ۹ — داد و ستد (اقتصاد) ✅ آماده
+- جلد ۱۰ — ذره‌ای در کهکشان (جهان و حیات) ✅ آماده
+
+## فهرست همهٔ جلدها
+
+برای شروع از اول کتاب، این را باز کن: https://deep-breath-book.github.io/Nafas-amigh/text/v01/start/p01.md
+
+هر جلد یک فایل فهرست دارد، با اسم همهٔ فصل‌ها، تعداد تکه‌ها و نشانی تکهٔ اول هر کدام. وقتی خواننده جلد یا فصلی را خواست، اول فهرست همان جلد را باز کن. آخرین تکهٔ هر جلد هم نشانی آغاز جلد بعد را دارد.
+
+- جلد ۱ — دَم (پایه‌ها (خودشناسی، نگرش، احساس و منطق، دانستن، کلمه‌ها، استدلال)) — ۱۰ فصل — آغاز جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v01/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v01/index.md
+- جلد ۲ — سه ذره‌بین (علم، تاریخ، باستان‌شناسی) — ۱۳ فصل — آغاز جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v02/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v02/index.md
+- جلد ۳ — جعبهٔ سیاه (ذهن و روان) — ۱۵ فصل — آغاز جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v03/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v03/index.md
+- جلد ۴ — نهایت درون (خدا و دین) — ۱۷ فصل — آغاز جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v04/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v04/index.md
+- جلد ۵ — خط قرمز (اخلاق) — ۱۱ فصل — آغاز جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v05/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v05/index.md
+- جلد ۶ — بازدم (زن و مرد، رابطه) — ۱۲ فصل — آغاز جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v06/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v06/index.md
+- جلد ۷ — کندوی آدم‌ها (جامعه و هویت) — ۹ فصل — آغاز جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v07/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v07/index.md
+- جلد ۸ — شطرنج قدرت (سیاست) — ۱۵ فصل — آغاز جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v08/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v08/index.md
+- جلد ۹ — داد و ستد (اقتصاد) — ۱۱ فصل — آغاز جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v09/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v09/index.md
+- جلد ۱۰ — ذره‌ای در کهکشان (جهان و حیات) — ۱۲ فصل — آغاز جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v10/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/Nafas-amigh/text/v10/index.md
 
 ## فهرست جلد ۱ و نشانی فایل‌ها
 

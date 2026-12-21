@@ -133,3 +133,9 @@ article.piece{font-size:var(--fs);line-height:2.05;padding:1.3rem 0 .4rem;animat
 .sheet p{margin:.1rem 0 .8rem}
 .toast{position:fixed;bottom:1.4rem;left:50%;translate:-50% 0;background:var(--ink);color:var(--bg);padding:.5em 1.1em;border-radius:99px;font-size:.88rem;z-index:30;opacity:0;transition:opacity .3s;pointer-events:none}
 .toast.on{opacity:1}
+
+.vols{display:flex;gap:.45rem;overflow-x:auto;padding:.2rem .1rem .6rem;margin:.4rem -.2rem 0;scrollbar-width:none}
+.vols::-webkit-scrollbar{display:none}
+.vols .chip{flex:0 0 auto;min-height:44px;padding:.35em .85em;font-size:.9rem;white-space:nowrap}
+.vols .chip[aria-pressed=true]{background:var(--acc);color:var(--accink);border-color:var(--acc)}
+.table.many .seat{width:42px;height:42px;margin:-21px;font-size:.9rem}

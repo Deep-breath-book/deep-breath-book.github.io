@@ -259,52 +259,2333 @@
      ]
     }
    ],
-   "about_author": "https://deep-breath-book.github.io/Nafas-amigh/text/v01/about.md"
+   "about_author": "https://deep-breath-book.github.io/Nafas-amigh/text/v01/about.md",
+   "index": "https://deep-breath-book.github.io/Nafas-amigh/text/v01/index.md"
   },
   {
    "volume": 2,
    "name": "سه ذره‌بین",
-   "ready": false
+   "ready": true,
+   "index": "https://deep-breath-book.github.io/Nafas-amigh/text/v02/index.md",
+   "units": [
+    {
+     "key": "start",
+     "label": "آغاز جلد",
+     "title": "آغاز جلد",
+     "words": 779,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v02/start.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v02/start.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/start/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/start/p02.md"
+     ]
+    },
+    {
+     "key": "c01",
+     "label": "فصل ۱: آزمون و خطا؟",
+     "title": "آزمون و خطا؟",
+     "words": 4381,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c01.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v02/c01.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c01/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c01/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c01/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c01/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c01/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c01/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c01/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c01/p08.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c01/p09.md"
+     ]
+    },
+    {
+     "key": "c02",
+     "label": "فصل ۲: حقیقت تاریخ‌دار؟",
+     "title": "حقیقت تاریخ‌دار؟",
+     "words": 3520,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c02.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v02/c02.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c02/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c02/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c02/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c02/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c02/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c02/p06.md"
+     ]
+    },
+    {
+     "key": "c03",
+     "label": "فصل ۳: خدای علم؟",
+     "title": "خدای علم؟",
+     "words": 4254,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c03.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v02/c03.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c03/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c03/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c03/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c03/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c03/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c03/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c03/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c03/p08.md"
+     ]
+    },
+    {
+     "key": "c04",
+     "label": "فصل ۴: علمی ثابت شده؟",
+     "title": "علمی ثابت شده؟",
+     "words": 3932,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c04.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v02/c04.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c04/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c04/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c04/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c04/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c04/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c04/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c04/p07.md"
+     ]
+    },
+    {
+     "key": "c05",
+     "label": "فصل ۵: خاک دروغ نمی‌گوید؟",
+     "title": "خاک دروغ نمی‌گوید؟",
+     "words": 3614,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c05.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v02/c05.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c05/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c05/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c05/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c05/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c05/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c05/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c05/p07.md"
+     ]
+    },
+    {
+     "key": "c06",
+     "label": "فصل ۶: قلم در دست کیست؟",
+     "title": "قلم در دست کیست؟",
+     "words": 3766,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c06.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v02/c06.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c06/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c06/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c06/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c06/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c06/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c06/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c06/p07.md"
+     ]
+    },
+    {
+     "key": "c07",
+     "label": "فصل ۷: حلقهٔ گم‌شده؟",
+     "title": "حلقهٔ گم‌شده؟",
+     "words": 4103,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c07.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v02/c07.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c07/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c07/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c07/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c07/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c07/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c07/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c07/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c07/p08.md"
+     ]
+    },
+    {
+     "key": "c08",
+     "label": "فصل ۸: دانشمند هم آدم است؟",
+     "title": "دانشمند هم آدم است؟",
+     "words": 3663,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c08.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v02/c08.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c08/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c08/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c08/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c08/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c08/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c08/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c08/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c08/p08.md"
+     ]
+    },
+    {
+     "key": "c09",
+     "label": "فصل ۹: حرف مفت؟",
+     "title": "حرف مفت؟",
+     "words": 3383,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c09.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v02/c09.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c09/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c09/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c09/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c09/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c09/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c09/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c09/p07.md"
+     ]
+    },
+    {
+     "key": "c10",
+     "label": "فصل ۱۰: خوابم یا بیدارم؟",
+     "title": "خوابم یا بیدارم؟",
+     "words": 3906,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c10.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v02/c10.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c10/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c10/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c10/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c10/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c10/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c10/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c10/p07.md"
+     ]
+    },
+    {
+     "key": "c11",
+     "label": "فصل ۱۱: حقیقت مرده؟",
+     "title": "حقیقت مرده؟",
+     "words": 3361,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c11.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v02/c11.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c11/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c11/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c11/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c11/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c11/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c11/p06.md"
+     ]
+    },
+    {
+     "key": "c12",
+     "label": "فصل ۱۲: ذره‌بین چهارم؟",
+     "title": "ذره‌بین چهارم؟",
+     "words": 3343,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c12.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v02/c12.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c12/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c12/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c12/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c12/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c12/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c12/p06.md"
+     ]
+    },
+    {
+     "key": "c13",
+     "label": "فصل ۱۳: ذره‌بین‌ها روی هم؟",
+     "title": "ذره‌بین‌ها روی هم؟",
+     "words": 3666,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c13.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v02/c13.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c13/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c13/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c13/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c13/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c13/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c13/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c13/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/c13/p08.md"
+     ]
+    },
+    {
+     "key": "end",
+     "label": "پایان جلد",
+     "title": "پایان جلد",
+     "words": 1357,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v02/end.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v02/end.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/end/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/end/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v02/end/p03.md"
+     ]
+    }
+   ]
   },
   {
    "volume": 3,
    "name": "جعبهٔ سیاه",
-   "ready": false
+   "ready": true,
+   "index": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/index.md",
+   "units": [
+    {
+     "key": "start",
+     "label": "آغاز جلد",
+     "title": "آغاز جلد",
+     "words": 789,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/start.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/start.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/start/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/start/p02.md"
+     ]
+    },
+    {
+     "key": "c01",
+     "label": "فصل ۱: خلبان خودکار؟",
+     "title": "خلبان خودکار؟",
+     "words": 3524,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c01.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/c01.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c01/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c01/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c01/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c01/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c01/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c01/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c01/p07.md"
+     ]
+    },
+    {
+     "key": "c02",
+     "label": "فصل ۲: خطای دید ذهن؟",
+     "title": "خطای دید ذهن؟",
+     "words": 3956,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c02.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/c02.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c02/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c02/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c02/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c02/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c02/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c02/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c02/p07.md"
+     ]
+    },
+    {
+     "key": "c03",
+     "label": "فصل ۳: خاطره یا خیال؟",
+     "title": "خاطره یا خیال؟",
+     "words": 3746,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c03.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/c03.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c03/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c03/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c03/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c03/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c03/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c03/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c03/p07.md"
+     ]
+    },
+    {
+     "key": "c04",
+     "label": "فصل ۴: دست خودم نبود؟",
+     "title": "دست خودم نبود؟",
+     "words": 3542,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c04.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/c04.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c04/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c04/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c04/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c04/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c04/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c04/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c04/p07.md"
+     ]
+    },
+    {
+     "key": "c05",
+     "label": "فصل ۵: من چند نفرم؟",
+     "title": "من چند نفرم؟",
+     "words": 3606,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c05.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/c05.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c05/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c05/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c05/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c05/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c05/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c05/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c05/p07.md"
+     ]
+    },
+    {
+     "key": "c06",
+     "label": "فصل ۶: روانشناسی هم شد علم؟",
+     "title": "روانشناسی هم شد علم؟",
+     "words": 3583,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c06.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/c06.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c06/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c06/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c06/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c06/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c06/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c06/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c06/p07.md"
+     ]
+    },
+    {
+     "key": "c07",
+     "label": "فصل ۷: یک مشت مغز؟",
+     "title": "یک مشت مغز؟",
+     "words": 3720,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c07.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/c07.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c07/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c07/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c07/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c07/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c07/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c07/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c07/p07.md"
+     ]
+    },
+    {
+     "key": "c08",
+     "label": "فصل ۸: کسی آن داخل هست؟",
+     "title": "کسی آن داخل هست؟",
+     "words": 3496,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c08.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/c08.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c08/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c08/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c08/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c08/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c08/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c08/p06.md"
+     ]
+    },
+    {
+     "key": "c09",
+     "label": "فصل ۹: انتخاب کردم یا انتخاب شدم؟",
+     "title": "انتخاب کردم یا انتخاب شدم؟",
+     "words": 3595,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c09.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/c09.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c09/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c09/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c09/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c09/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c09/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c09/p06.md"
+     ]
+    },
+    {
+     "key": "c10",
+     "label": "فصل ۱۰: ذهن سوار بر بدن؟",
+     "title": "ذهن سوار بر بدن؟",
+     "words": 3615,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c10.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/c10.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c10/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c10/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c10/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c10/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c10/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c10/p06.md"
+     ]
+    },
+    {
+     "key": "c11",
+     "label": "فصل ۱۱: ما همان چیزی هستیم که می‌خوریم؟",
+     "title": "ما همان چیزی هستیم که می‌خوریم؟",
+     "words": 3338,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c11.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/c11.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c11/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c11/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c11/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c11/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c11/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c11/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c11/p07.md"
+     ]
+    },
+    {
+     "key": "c12",
+     "label": "فصل ۱۲: از فردا ترک می‌کنم؟",
+     "title": "از فردا ترک می‌کنم؟",
+     "words": 3219,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c12.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/c12.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c12/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c12/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c12/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c12/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c12/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c12/p06.md"
+     ]
+    },
+    {
+     "key": "c13",
+     "label": "فصل ۱۳: دیوانه که نیستم؟",
+     "title": "دیوانه که نیستم؟",
+     "words": 3641,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c13.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/c13.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c13/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c13/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c13/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c13/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c13/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c13/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c13/p07.md"
+     ]
+    },
+    {
+     "key": "c14",
+     "label": "فصل ۱۴: پشت پرده؟",
+     "title": "پشت پرده؟",
+     "words": 3561,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c14.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/c14.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c14/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c14/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c14/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c14/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c14/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c14/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c14/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c14/p08.md"
+     ]
+    },
+    {
+     "key": "c15",
+     "label": "فصل ۱۵: تهش چه می‌شود؟",
+     "title": "تهش چه می‌شود؟",
+     "words": 3560,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c15.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/c15.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c15/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c15/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c15/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c15/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c15/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c15/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c15/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/c15/p08.md"
+     ]
+    },
+    {
+     "key": "end",
+     "label": "پایان جلد",
+     "title": "پایان جلد",
+     "words": 1336,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v03/end.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v03/end.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/end/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/end/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v03/end/p03.md"
+     ]
+    }
+   ]
   },
   {
    "volume": 4,
    "name": "نهایت درون",
-   "ready": false
+   "ready": true,
+   "index": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/index.md",
+   "units": [
+    {
+     "key": "start",
+     "label": "آغاز جلد",
+     "title": "آغاز جلد",
+     "words": 963,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/start.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/start.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/start/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/start/p02.md"
+     ]
+    },
+    {
+     "key": "c01",
+     "label": "فصل ۱: از خاک یا از میمون؟",
+     "title": "از خاک یا از میمون؟",
+     "words": 4564,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c01.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c01.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c01/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c01/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c01/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c01/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c01/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c01/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c01/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c01/p08.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c01/p09.md"
+     ]
+    },
+    {
+     "key": "c02",
+     "label": "فصل ۲: کدام خدا؟",
+     "title": "کدام خدا؟",
+     "words": 4141,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c02.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c02.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c02/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c02/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c02/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c02/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c02/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c02/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c02/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c02/p08.md"
+     ]
+    },
+    {
+     "key": "c03",
+     "label": "فصل ۳: مؤمن؟",
+     "title": "مؤمن؟",
+     "words": 4017,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c03.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c03.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c03/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c03/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c03/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c03/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c03/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c03/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c03/p07.md"
+     ]
+    },
+    {
+     "key": "c04",
+     "label": "فصل ۴: کافر؟",
+     "title": "کافر؟",
+     "words": 4218,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c04.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c04.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c04/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c04/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c04/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c04/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c04/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c04/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c04/p07.md"
+     ]
+    },
+    {
+     "key": "c05",
+     "label": "فصل ۵: بالاخره هست یا نه؟",
+     "title": "بالاخره هست یا نه؟",
+     "words": 3643,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c05.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c05.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c05/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c05/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c05/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c05/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c05/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c05/p06.md"
+     ]
+    },
+    {
+     "key": "c06",
+     "label": "فصل ۶: خدا کجا بود؟",
+     "title": "خدا کجا بود؟",
+     "words": 3843,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c06.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c06.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c06/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c06/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c06/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c06/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c06/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c06/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c06/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c06/p08.md"
+     ]
+    },
+    {
+     "key": "c07",
+     "label": "فصل ۷: صدای خدا؟",
+     "title": "صدای خدا؟",
+     "words": 3865,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c07.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c07.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c07/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c07/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c07/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c07/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c07/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c07/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c07/p07.md"
+     ]
+    },
+    {
+     "key": "c08",
+     "label": "فصل ۸: معجزه یا تصادف؟",
+     "title": "معجزه یا تصادف؟",
+     "words": 4259,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c08.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c08.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c08/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c08/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c08/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c08/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c08/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c08/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c08/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c08/p08.md"
+     ]
+    },
+    {
+     "key": "c09",
+     "label": "فصل ۹: علم در آیه‌ها؟",
+     "title": "علم در آیه‌ها؟",
+     "words": 3799,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c09.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c09.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c09/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c09/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c09/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c09/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c09/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c09/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c09/p07.md"
+     ]
+    },
+    {
+     "key": "c10",
+     "label": "فصل ۱۰: دین چطور قد کشید؟",
+     "title": "دین چطور قد کشید؟",
+     "words": 4184,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c10.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c10.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c10/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c10/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c10/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c10/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c10/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c10/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c10/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c10/p08.md"
+     ]
+    },
+    {
+     "key": "c11",
+     "label": "فصل ۱۱: یک ریشه، سه شاخه؟",
+     "title": "یک ریشه، سه شاخه؟",
+     "words": 4750,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c11.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c11.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c11/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c11/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c11/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c11/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c11/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c11/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c11/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c11/p08.md"
+     ]
+    },
+    {
+     "key": "c12",
+     "label": "فصل ۱۲: آتش و خورشید؟",
+     "title": "آتش و خورشید؟",
+     "words": 3889,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c12.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c12.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c12/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c12/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c12/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c12/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c12/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c12/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c12/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c12/p08.md"
+     ]
+    },
+    {
+     "key": "c13",
+     "label": "فصل ۱۳: چرخ زمان؟",
+     "title": "چرخ زمان؟",
+     "words": 3770,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c13.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c13.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c13/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c13/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c13/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c13/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c13/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c13/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c13/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c13/p08.md"
+     ]
+    },
+    {
+     "key": "c14",
+     "label": "فصل ۱۴: عقل یا وحی؟",
+     "title": "عقل یا وحی؟",
+     "words": 4142,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c14.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c14.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c14/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c14/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c14/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c14/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c14/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c14/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c14/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c14/p08.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c14/p09.md"
+     ]
+    },
+    {
+     "key": "c15",
+     "label": "فصل ۱۵: بی‌خدایی هم دین است؟",
+     "title": "بی‌خدایی هم دین است؟",
+     "words": 4047,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c15.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c15.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c15/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c15/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c15/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c15/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c15/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c15/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c15/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c15/p08.md"
+     ]
+    },
+    {
+     "key": "c16",
+     "label": "فصل ۱۶: معنویت بی‌دین؟",
+     "title": "معنویت بی‌دین؟",
+     "words": 4005,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c16.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c16.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c16/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c16/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c16/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c16/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c16/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c16/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c16/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c16/p08.md"
+     ]
+    },
+    {
+     "key": "c17",
+     "label": "فصل ۱۷: به کجا می‌روم؟",
+     "title": "به کجا می‌روم؟",
+     "words": 4276,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c17.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/c17.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c17/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c17/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c17/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c17/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c17/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c17/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c17/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/c17/p08.md"
+     ]
+    },
+    {
+     "key": "end",
+     "label": "پایان جلد",
+     "title": "پایان جلد",
+     "words": 1875,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v04/end.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v04/end.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/end/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/end/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/end/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v04/end/p04.md"
+     ]
+    }
+   ]
   },
   {
    "volume": 5,
    "name": "خط قرمز",
-   "ready": false
+   "ready": true,
+   "index": "https://deep-breath-book.github.io/Nafas-amigh/text/v05/index.md",
+   "units": [
+    {
+     "key": "start",
+     "label": "آغاز جلد",
+     "title": "آغاز جلد",
+     "words": 873,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v05/start.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v05/start.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/start/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/start/p02.md"
+     ]
+    },
+    {
+     "key": "c01",
+     "label": "فصل ۱: نطفهٔ وجدان؟",
+     "title": "نطفهٔ وجدان؟",
+     "words": 4147,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c01.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v05/c01.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c01/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c01/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c01/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c01/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c01/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c01/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c01/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c01/p08.md"
+     ]
+    },
+    {
+     "key": "c02",
+     "label": "فصل ۲: سر دوراهی؟",
+     "title": "سر دوراهی؟",
+     "words": 3835,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c02.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v05/c02.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c02/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c02/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c02/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c02/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c02/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c02/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c02/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c02/p08.md"
+     ]
+    },
+    {
+     "key": "c03",
+     "label": "فصل ۳: راستی یا مهربانی؟",
+     "title": "راستی یا مهربانی؟",
+     "words": 3627,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c03.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v05/c03.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c03/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c03/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c03/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c03/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c03/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c03/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c03/p07.md"
+     ]
+    },
+    {
+     "key": "c04",
+     "label": "فصل ۴: دنیای نسبی؟",
+     "title": "دنیای نسبی؟",
+     "words": 3754,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c04.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v05/c04.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c04/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c04/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c04/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c04/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c04/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c04/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c04/p07.md"
+     ]
+    },
+    {
+     "key": "c05",
+     "label": "فصل ۵: اخلاق بی‌خدا؟",
+     "title": "اخلاق بی‌خدا؟",
+     "words": 3964,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c05.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v05/c05.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c05/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c05/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c05/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c05/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c05/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c05/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c05/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c05/p08.md"
+     ]
+    },
+    {
+     "key": "c06",
+     "label": "فصل ۶: حیوان‌ها هم حساب‌اند؟",
+     "title": "حیوان‌ها هم حساب‌اند؟",
+     "words": 3838,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c06.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v05/c06.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c06/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c06/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c06/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c06/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c06/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c06/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c06/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c06/p08.md"
+     ]
+    },
+    {
+     "key": "c07",
+     "label": "فصل ۷: زنده یا زندگی؟",
+     "title": "زنده یا زندگی؟",
+     "words": 3780,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c07.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v05/c07.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c07/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c07/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c07/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c07/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c07/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c07/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c07/p07.md"
+     ]
+    },
+    {
+     "key": "c08",
+     "label": "فصل ۸: قاتل خدا؟",
+     "title": "قاتل خدا؟",
+     "words": 4053,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c08.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v05/c08.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c08/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c08/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c08/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c08/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c08/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c08/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c08/p07.md"
+     ]
+    },
+    {
+     "key": "c09",
+     "label": "فصل ۹: تک‌کتابی؟",
+     "title": "تک‌کتابی؟",
+     "words": 3564,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c09.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v05/c09.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c09/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c09/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c09/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c09/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c09/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c09/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c09/p07.md"
+     ]
+    },
+    {
+     "key": "c10",
+     "label": "فصل ۱۰: بخشیدن یا فراموش کردن؟",
+     "title": "بخشیدن یا فراموش کردن؟",
+     "words": 3679,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c10.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v05/c10.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c10/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c10/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c10/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c10/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c10/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c10/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c10/p07.md"
+     ]
+    },
+    {
+     "key": "c11",
+     "label": "فصل ۱۱: چه کسی بهشت را می‌سازد؟",
+     "title": "چه کسی بهشت را می‌سازد؟",
+     "words": 3798,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c11.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v05/c11.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c11/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c11/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c11/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c11/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c11/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c11/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/c11/p07.md"
+     ]
+    },
+    {
+     "key": "end",
+     "label": "پایان جلد",
+     "title": "پایان جلد",
+     "words": 1819,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v05/end.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v05/end.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/end/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/end/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/end/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v05/end/p04.md"
+     ]
+    }
+   ]
   },
   {
    "volume": 6,
    "name": "بازدم",
-   "ready": false
+   "ready": true,
+   "index": "https://deep-breath-book.github.io/Nafas-amigh/text/v06/index.md",
+   "units": [
+    {
+     "key": "start",
+     "label": "آغاز جلد",
+     "title": "آغاز جلد",
+     "words": 800,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v06/start.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v06/start.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/start/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/start/p02.md"
+     ]
+    },
+    {
+     "key": "c01",
+     "label": "فصل ۱: زن کیست، مرد کیست؟",
+     "title": "زن کیست، مرد کیست؟",
+     "words": 3702,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c01.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v06/c01.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c01/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c01/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c01/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c01/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c01/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c01/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c01/p07.md"
+     ]
+    },
+    {
+     "key": "c02",
+     "label": "فصل ۲: غارنشین درون؟",
+     "title": "غارنشین درون؟",
+     "words": 3612,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c02.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v06/c02.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c02/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c02/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c02/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c02/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c02/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c02/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c02/p07.md"
+     ]
+    },
+    {
+     "key": "c03",
+     "label": "فصل ۳: مردان مریخی یا زنان ونوسی؟",
+     "title": "مردان مریخی یا زنان ونوسی؟",
+     "words": 3731,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c03.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v06/c03.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c03/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c03/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c03/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c03/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c03/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c03/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c03/p07.md"
+     ]
+    },
+    {
+     "key": "c04",
+     "label": "فصل ۴: آشپزخانه یا صندوق رأی؟",
+     "title": "آشپزخانه یا صندوق رأی؟",
+     "words": 3787,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c04.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v06/c04.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c04/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c04/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c04/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c04/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c04/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c04/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c04/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c04/p08.md"
+     ]
+    },
+    {
+     "key": "c05",
+     "label": "فصل ۵: فمینیسم برنده شده؟",
+     "title": "فمینیسم برنده شده؟",
+     "words": 3823,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c05.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v06/c05.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c05/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c05/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c05/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c05/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c05/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c05/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c05/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c05/p08.md"
+     ]
+    },
+    {
+     "key": "c06",
+     "label": "فصل ۶: پدرسالاری یا مردسالاری؟",
+     "title": "پدرسالاری یا مردسالاری؟",
+     "words": 4340,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c06.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v06/c06.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c06/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c06/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c06/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c06/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c06/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c06/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c06/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c06/p08.md"
+     ]
+    },
+    {
+     "key": "c07",
+     "label": "فصل ۷: نان‌آور و کدبانو کجایند؟",
+     "title": "نان‌آور و کدبانو کجایند؟",
+     "words": 3745,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c07.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v06/c07.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c07/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c07/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c07/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c07/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c07/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c07/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c07/p07.md"
+     ]
+    },
+    {
+     "key": "c08",
+     "label": "فصل ۸: مرد گریه نمی‌کند؟",
+     "title": "مرد گریه نمی‌کند؟",
+     "words": 3745,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c08.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v06/c08.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c08/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c08/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c08/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c08/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c08/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c08/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c08/p07.md"
+     ]
+    },
+    {
+     "key": "c09",
+     "label": "فصل ۹: عروس یا عروسک؟",
+     "title": "عروس یا عروسک؟",
+     "words": 3781,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c09.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v06/c09.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c09/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c09/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c09/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c09/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c09/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c09/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c09/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c09/p08.md"
+     ]
+    },
+    {
+     "key": "c10",
+     "label": "فصل ۱۰: عشق یا قرارداد؟",
+     "title": "عشق یا قرارداد؟",
+     "words": 4046,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c10.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v06/c10.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c10/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c10/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c10/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c10/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c10/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c10/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c10/p07.md"
+     ]
+    },
+    {
+     "key": "c11",
+     "label": "فصل ۱۱: دو قلب، یک بدن؟",
+     "title": "دو قلب، یک بدن؟",
+     "words": 3912,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c11.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v06/c11.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c11/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c11/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c11/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c11/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c11/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c11/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c11/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c11/p08.md"
+     ]
+    },
+    {
+     "key": "c12",
+     "label": "فصل ۱۲: رنگین‌کمان؟",
+     "title": "رنگین‌کمان؟",
+     "words": 4187,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c12.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v06/c12.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c12/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c12/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c12/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c12/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c12/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c12/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c12/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c12/p08.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/c12/p09.md"
+     ]
+    },
+    {
+     "key": "end",
+     "label": "پایان جلد",
+     "title": "پایان جلد",
+     "words": 1817,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v06/end.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v06/end.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/end/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/end/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/end/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v06/end/p04.md"
+     ]
+    }
+   ]
   },
   {
    "volume": 7,
    "name": "کندوی آدم‌ها",
-   "ready": false
+   "ready": true,
+   "index": "https://deep-breath-book.github.io/Nafas-amigh/text/v07/index.md",
+   "units": [
+    {
+     "key": "start",
+     "label": "آغاز جلد",
+     "title": "آغاز جلد",
+     "words": 857,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v07/start.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v07/start.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/start/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/start/p02.md"
+     ]
+    },
+    {
+     "key": "c01",
+     "label": "فصل ۱: همرنگ جماعت؟",
+     "title": "همرنگ جماعت؟",
+     "words": 3721,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c01.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v07/c01.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c01/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c01/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c01/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c01/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c01/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c01/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c01/p07.md"
+     ]
+    },
+    {
+     "key": "c02",
+     "label": "فصل ۲: از قبیله تا شهر؟",
+     "title": "از قبیله تا شهر؟",
+     "words": 3796,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c02.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v07/c02.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c02/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c02/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c02/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c02/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c02/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c02/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c02/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c02/p08.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c02/p09.md"
+     ]
+    },
+    {
+     "key": "c03",
+     "label": "فصل ۳: سنت یا مدرنیته؟",
+     "title": "سنت یا مدرنیته؟",
+     "words": 3576,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c03.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v07/c03.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c03/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c03/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c03/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c03/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c03/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c03/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c03/p07.md"
+     ]
+    },
+    {
+     "key": "c04",
+     "label": "فصل ۴: عصای دست یا بار دوش؟",
+     "title": "عصای دست یا بار دوش؟",
+     "words": 4101,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c04.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v07/c04.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c04/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c04/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c04/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c04/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c04/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c04/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c04/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c04/p08.md"
+     ]
+    },
+    {
+     "key": "c05",
+     "label": "فصل ۵: هویت یا شناسنامه؟",
+     "title": "هویت یا شناسنامه؟",
+     "words": 4197,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c05.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v07/c05.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c05/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c05/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c05/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c05/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c05/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c05/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c05/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c05/p08.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c05/p09.md"
+     ]
+    },
+    {
+     "key": "c06",
+     "label": "فصل ۶: آریایی یا ایرانی؟",
+     "title": "آریایی یا ایرانی؟",
+     "words": 3727,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c06.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v07/c06.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c06/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c06/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c06/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c06/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c06/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c06/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c06/p07.md"
+     ]
+    },
+    {
+     "key": "c07",
+     "label": "فصل ۷: فرزند بیشتر، زندگی بهتر؟",
+     "title": "فرزند بیشتر، زندگی بهتر؟",
+     "words": 3782,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c07.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v07/c07.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c07/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c07/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c07/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c07/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c07/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c07/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c07/p07.md"
+     ]
+    },
+    {
+     "key": "c08",
+     "label": "فصل ۸: جامعهٔ درمانده؟",
+     "title": "جامعهٔ درمانده؟",
+     "words": 3748,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c08.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v07/c08.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c08/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c08/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c08/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c08/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c08/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c08/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c08/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c08/p08.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c08/p09.md"
+     ]
+    },
+    {
+     "key": "c09",
+     "label": "فصل ۹: شعار یا شعور؟",
+     "title": "شعار یا شعور؟",
+     "words": 4980,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c09.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v07/c09.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c09/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c09/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c09/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c09/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c09/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c09/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c09/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/c09/p08.md"
+     ]
+    },
+    {
+     "key": "end",
+     "label": "پایان جلد",
+     "title": "پایان جلد",
+     "words": 1460,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v07/end.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v07/end.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/end/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/end/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v07/end/p03.md"
+     ]
+    }
+   ]
   },
   {
    "volume": 8,
    "name": "شطرنج قدرت",
-   "ready": false
+   "ready": true,
+   "index": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/index.md",
+   "units": [
+    {
+     "key": "start",
+     "label": "آغاز جلد",
+     "title": "آغاز جلد",
+     "words": 1055,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/start.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/start.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/start/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/start/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/start/p03.md"
+     ]
+    },
+    {
+     "key": "c01",
+     "label": "فصل ۱: چپِ چپ، راستِ راست؟",
+     "title": "چپِ چپ، راستِ راست؟",
+     "words": 4563,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c01.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/c01.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c01/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c01/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c01/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c01/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c01/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c01/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c01/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c01/p08.md"
+     ]
+    },
+    {
+     "key": "c02",
+     "label": "فصل ۲: حکومت مردم؟",
+     "title": "حکومت مردم؟",
+     "words": 4193,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c02.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/c02.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c02/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c02/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c02/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c02/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c02/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c02/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c02/p07.md"
+     ]
+    },
+    {
+     "key": "c03",
+     "label": "فصل ۳: من آزادم؟",
+     "title": "من آزادم؟",
+     "words": 4390,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c03.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/c03.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c03/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c03/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c03/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c03/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c03/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c03/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c03/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c03/p08.md"
+     ]
+    },
+    {
+     "key": "c04",
+     "label": "فصل ۴: ترمز سنت؟",
+     "title": "ترمز سنت؟",
+     "words": 3799,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c04.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/c04.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c04/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c04/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c04/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c04/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c04/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c04/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c04/p07.md"
+     ]
+    },
+    {
+     "key": "c05",
+     "label": "فصل ۵: مشت آهنین؟",
+     "title": "مشت آهنین؟",
+     "words": 4237,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c05.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/c05.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c05/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c05/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c05/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c05/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c05/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c05/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c05/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c05/p08.md"
+     ]
+    },
+    {
+     "key": "c06",
+     "label": "فصل ۶: عمامه یا تاج؟",
+     "title": "عمامه یا تاج؟",
+     "words": 4304,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c06.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/c06.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c06/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c06/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c06/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c06/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c06/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c06/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c06/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c06/p08.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c06/p09.md"
+     ]
+    },
+    {
+     "key": "c07",
+     "label": "فصل ۷: ملت یا امت؟",
+     "title": "ملت یا امت؟",
+     "words": 4159,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c07.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/c07.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c07/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c07/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c07/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c07/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c07/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c07/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c07/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c07/p08.md"
+     ]
+    },
+    {
+     "key": "c08",
+     "label": "فصل ۸: نقد یا تخریب؟",
+     "title": "نقد یا تخریب؟",
+     "words": 4229,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c08.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/c08.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c08/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c08/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c08/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c08/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c08/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c08/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c08/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c08/p08.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c08/p09.md"
+     ]
+    },
+    {
+     "key": "c09",
+     "label": "فصل ۹: شست‌وشوی مغزی؟",
+     "title": "شست‌وشوی مغزی؟",
+     "words": 4038,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c09.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/c09.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c09/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c09/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c09/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c09/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c09/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c09/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c09/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c09/p08.md"
+     ]
+    },
+    {
+     "key": "c10",
+     "label": "فصل ۱۰: نه غربی، نه شرقی؟",
+     "title": "نه غربی، نه شرقی؟",
+     "words": 4206,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c10.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/c10.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c10/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c10/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c10/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c10/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c10/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c10/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c10/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c10/p08.md"
+     ]
+    },
+    {
+     "key": "c11",
+     "label": "فصل ۱۱: قرن انقلاب‌ها؟",
+     "title": "قرن انقلاب‌ها؟",
+     "words": 4582,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c11.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/c11.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c11/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c11/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c11/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c11/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c11/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c11/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c11/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c11/p08.md"
+     ]
+    },
+    {
+     "key": "c12",
+     "label": "فصل ۱۲: تفرقه بینداز، حکومت کن؟",
+     "title": "تفرقه بینداز، حکومت کن؟",
+     "words": 4155,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c12.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/c12.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c12/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c12/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c12/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c12/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c12/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c12/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c12/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c12/p08.md"
+     ]
+    },
+    {
+     "key": "c13",
+     "label": "فصل ۱۳: مردم، شاه یا ملا؟",
+     "title": "مردم، شاه یا ملا؟",
+     "words": 4645,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c13.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/c13.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c13/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c13/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c13/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c13/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c13/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c13/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c13/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c13/p08.md"
+     ]
+    },
+    {
+     "key": "c14",
+     "label": "فصل ۱۴: اصلاحات یا گذار؟",
+     "title": "اصلاحات یا گذار؟",
+     "words": 4422,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c14.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/c14.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c14/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c14/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c14/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c14/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c14/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c14/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c14/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c14/p08.md"
+     ]
+    },
+    {
+     "key": "c15",
+     "label": "فصل ۱۵: نظمی نوین؟",
+     "title": "نظمی نوین؟",
+     "words": 4584,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c15.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/c15.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c15/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c15/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c15/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c15/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c15/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c15/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c15/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/c15/p08.md"
+     ]
+    },
+    {
+     "key": "end",
+     "label": "پایان جلد",
+     "title": "پایان جلد",
+     "words": 2198,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v08/end.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v08/end.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/end/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/end/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/end/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/end/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v08/end/p05.md"
+     ]
+    }
+   ]
   },
   {
    "volume": 9,
    "name": "داد و ستد",
-   "ready": false
+   "ready": true,
+   "index": "https://deep-breath-book.github.io/Nafas-amigh/text/v09/index.md",
+   "units": [
+    {
+     "key": "start",
+     "label": "آغاز جلد",
+     "title": "آغاز جلد",
+     "words": 1156,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v09/start.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v09/start.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/start/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/start/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/start/p03.md"
+     ]
+    },
+    {
+     "key": "c01",
+     "label": "فصل ۱: نان یا سکه؟",
+     "title": "نان یا سکه؟",
+     "words": 4080,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c01.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v09/c01.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c01/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c01/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c01/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c01/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c01/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c01/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c01/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c01/p08.md"
+     ]
+    },
+    {
+     "key": "c02",
+     "label": "فصل ۲: دست نامرئی؟",
+     "title": "دست نامرئی؟",
+     "words": 4070,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c02.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v09/c02.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c02/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c02/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c02/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c02/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c02/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c02/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c02/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c02/p08.md"
+     ]
+    },
+    {
+     "key": "c03",
+     "label": "فصل ۳: رقابت یا رفاقت؟",
+     "title": "رقابت یا رفاقت؟",
+     "words": 4744,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c03.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v09/c03.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c03/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c03/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c03/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c03/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c03/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c03/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c03/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c03/p08.md"
+     ]
+    },
+    {
+     "key": "c04",
+     "label": "فصل ۴: طرح یا کارنامه؟",
+     "title": "طرح یا کارنامه؟",
+     "words": 4186,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c04.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v09/c04.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c04/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c04/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c04/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c04/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c04/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c04/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c04/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c04/p08.md"
+     ]
+    },
+    {
+     "key": "c05",
+     "label": "فصل ۵: بانک یا چاپخانه؟",
+     "title": "بانک یا چاپخانه؟",
+     "words": 4188,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c05.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v09/c05.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c05/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c05/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c05/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c05/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c05/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c05/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c05/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c05/p08.md"
+     ]
+    },
+    {
+     "key": "c06",
+     "label": "فصل ۶: برابر یا منصفانه؟",
+     "title": "برابر یا منصفانه؟",
+     "words": 4240,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c06.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v09/c06.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c06/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c06/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c06/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c06/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c06/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c06/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c06/p07.md"
+     ]
+    },
+    {
+     "key": "c07",
+     "label": "فصل ۷: پول یا چرک کف دست؟",
+     "title": "پول یا چرک کف دست؟",
+     "words": 4128,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c07.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v09/c07.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c07/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c07/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c07/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c07/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c07/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c07/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c07/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c07/p08.md"
+     ]
+    },
+    {
+     "key": "c08",
+     "label": "فصل ۸: پول خوشبختی می‌آورد؟",
+     "title": "پول خوشبختی می‌آورد؟",
+     "words": 4642,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c08.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v09/c08.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c08/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c08/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c08/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c08/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c08/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c08/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c08/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c08/p08.md"
+     ]
+    },
+    {
+     "key": "c09",
+     "label": "فصل ۹: ثروت بنیادین؟",
+     "title": "ثروت بنیادین؟",
+     "words": 4361,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c09.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v09/c09.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c09/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c09/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c09/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c09/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c09/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c09/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c09/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c09/p08.md"
+     ]
+    },
+    {
+     "key": "c10",
+     "label": "فصل ۱۰: گنج یا نفرین؟",
+     "title": "گنج یا نفرین؟",
+     "words": 4189,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c10.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v09/c10.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c10/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c10/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c10/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c10/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c10/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c10/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c10/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c10/p08.md"
+     ]
+    },
+    {
+     "key": "c11",
+     "label": "فصل ۱۱: کشور ثروتمند، مردم فقیر؟",
+     "title": "کشور ثروتمند، مردم فقیر؟",
+     "words": 4315,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c11.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v09/c11.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c11/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c11/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c11/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c11/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c11/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c11/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c11/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/c11/p08.md"
+     ]
+    },
+    {
+     "key": "end",
+     "label": "پایان جلد",
+     "title": "پایان جلد",
+     "words": 2276,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v09/end.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v09/end.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/end/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/end/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/end/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/end/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v09/end/p05.md"
+     ]
+    }
+   ]
   },
   {
    "volume": 10,
    "name": "ذره‌ای در کهکشان",
-   "ready": false
+   "ready": true,
+   "index": "https://deep-breath-book.github.io/Nafas-amigh/text/v10/index.md",
+   "units": [
+    {
+     "key": "start",
+     "label": "آغاز جلد",
+     "title": "آغاز جلد",
+     "words": 889,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v10/start.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v10/start.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/start/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/start/p02.md"
+     ]
+    },
+    {
+     "key": "c01",
+     "label": "فصل ۱: انفجار آغاز؟",
+     "title": "انفجار آغاز؟",
+     "words": 3837,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c01.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v10/c01.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c01/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c01/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c01/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c01/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c01/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c01/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c01/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c01/p08.md"
+     ]
+    },
+    {
+     "key": "c02",
+     "label": "فصل ۲: زمان کش می‌آید؟",
+     "title": "زمان کش می‌آید؟",
+     "words": 3707,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c02.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v10/c02.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c02/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c02/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c02/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c02/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c02/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c02/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c02/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c02/p08.md"
+     ]
+    },
+    {
+     "key": "c03",
+     "label": "فصل ۳: دنیای ریزتر؟",
+     "title": "دنیای ریزتر؟",
+     "words": 3704,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c03.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v10/c03.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c03/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c03/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c03/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c03/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c03/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c03/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c03/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c03/p08.md"
+     ]
+    },
+    {
+     "key": "c04",
+     "label": "فصل ۴: زمین حرف می‌زند؟",
+     "title": "زمین حرف می‌زند؟",
+     "words": 3615,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c04.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v10/c04.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c04/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c04/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c04/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c04/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c04/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c04/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c04/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c04/p08.md"
+     ]
+    },
+    {
+     "key": "c05",
+     "label": "فصل ۵: آب مایهٔ حیات؟",
+     "title": "آب مایهٔ حیات؟",
+     "words": 3660,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c05.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v10/c05.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c05/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c05/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c05/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c05/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c05/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c05/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c05/p07.md"
+     ]
+    },
+    {
+     "key": "c06",
+     "label": "فصل ۶: درخت یا جنگل زندگی؟",
+     "title": "درخت یا جنگل زندگی؟",
+     "words": 3358,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c06.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v10/c06.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c06/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c06/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c06/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c06/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c06/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c06/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c06/p07.md"
+     ]
+    },
+    {
+     "key": "c07",
+     "label": "فصل ۷: فرمانروایان گم‌شده؟",
+     "title": "فرمانروایان گم‌شده؟",
+     "words": 3142,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c07.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v10/c07.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c07/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c07/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c07/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c07/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c07/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c07/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c07/p07.md"
+     ]
+    },
+    {
+     "key": "c08",
+     "label": "فصل ۸: به ارث برده؟",
+     "title": "به ارث برده؟",
+     "words": 3318,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c08.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v10/c08.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c08/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c08/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c08/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c08/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c08/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c08/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c08/p07.md"
+     ]
+    },
+    {
+     "key": "c09",
+     "label": "فصل ۹: همه آفریقایی هستیم؟",
+     "title": "همه آفریقایی هستیم؟",
+     "words": 3454,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c09.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v10/c09.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c09/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c09/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c09/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c09/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c09/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c09/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c09/p07.md"
+     ]
+    },
+    {
+     "key": "c10",
+     "label": "فصل ۱۰: سرزمین، سرشت می‌سازد؟",
+     "title": "سرزمین، سرشت می‌سازد؟",
+     "words": 3398,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c10.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v10/c10.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c10/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c10/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c10/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c10/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c10/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c10/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c10/p07.md"
+     ]
+    },
+    {
+     "key": "c11",
+     "label": "فصل ۱۱: ما هم منقرض می‌شویم؟",
+     "title": "ما هم منقرض می‌شویم؟",
+     "words": 3941,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c11.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v10/c11.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c11/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c11/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c11/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c11/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c11/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c11/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c11/p07.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c11/p08.md"
+     ]
+    },
+    {
+     "key": "c12",
+     "label": "فصل ۱۲: آخر جهان کجاست؟",
+     "title": "آخر جهان کجاست؟",
+     "words": 3766,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c12.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v10/c12.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c12/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c12/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c12/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c12/p04.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c12/p05.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c12/p06.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/c12/p07.md"
+     ]
+    },
+    {
+     "key": "end",
+     "label": "پایان جلد",
+     "title": "پایان جلد",
+     "words": 1507,
+     "full": "https://deep-breath-book.github.io/Nafas-amigh/text/v10/end.md",
+     "html": "https://deep-breath-book.github.io/Nafas-amigh/read/v10/end.html",
+     "parts": [
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/end/p01.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/end/p02.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/end/p03.md",
+      "https://deep-breath-book.github.io/Nafas-amigh/text/v10/end/p04.md"
+     ]
+    }
+   ]
   }
  ]
 }

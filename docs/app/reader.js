@@ -1,7 +1,10 @@
 (function () {
   var N = window.Nafas, fa = N.fa, el = N.el, mem = N.mem;
   var $ = function (id) { return document.getElementById(id); };
-  var D = null, cache = {}, cur = null, idx = 0;
+  var B = null, VD = {}, cache = {}, cur = null, idx = 0, curV = 1;
+  function vd(v) { return 'v' + (v < 10 ? '0' : '') + v; }
+  function dkey(v, k) { return v > 1 ? vd(v) + '/' + k : k; }
+  function hashOf(v, k, i) { return '#' + (v > 1 ? vd(v) + '/' : '') + k + '/' + (i + 1); }
   var root = document.documentElement;
   var SIZES = [17, 19, 21, 24];
   function applyFs() { root.style.setProperty('--fs', mem.fs + 'px'); }
@@ -29,24 +32,35 @@
   })();
 
   function parseHash() {
-    var m = /^#([a-z0-9]+)(?:\/(\d+))?$/.exec(location.hash || '');
-    if (m) return { k: m[1], i: Math.max(0, (parseInt(m[2] || '1', 10) || 1) - 1) };
-    if (mem.pos) return { k: mem.pos.k, i: mem.pos.i };
-    return { k: 'start', i: 0 };
+    var m = /^#(?:v(\d\d)\/)?([a-z0-9]+)(?:\/(\d+))?$/.exec(location.hash || '');
+    if (m) { var v = parseInt(m[1] || '1', 10); if (!(v >= 1 && v <= 10)) v = 1; return { v: v, k: m[2], i: Math.max(0, (parseInt(m[3] || '1', 10) || 1) - 1) }; }
+    if (mem.pos) return { v: mem.pos.v || 1, k: mem.pos.k, i: mem.pos.i };
+    return { v: 1, k: 'start', i: 0 };
   }
-  function unitMeta(k) { for (var i = 0; i < D.units.length; i++) if (D.units[i].key === k) return D.units[i]; return null; }
-  function nextUnit(k) { for (var i = 0; i < D.units.length - 1; i++) if (D.units[i].key === k) return D.units[i + 1]; return null; }
-  function load(k) {
-    if (cache[k]) return Promise.resolve(cache[k]);
-    return fetch('/Nafas-amigh/data/v01/' + k + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { cache[k] = j; return j; });
+  function loadVol(v) {
+    if (VD[v]) return Promise.resolve(VD[v]);
+    return fetch('/Nafas-amigh/data/' + vd(v) + '/index.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { VD[v] = j; return j; });
+  }
+  function unitMeta(D, k) { for (var i = 0; i < D.units.length; i++) if (D.units[i].key === k) return D.units[i]; return null; }
+  /* فصل بعد در همین جلد، یا آغاز جلد بعد */
+  function nextUnit(v, k) {
+    var D = VD[v];
+    for (var i = 0; i < D.units.length - 1; i++) if (D.units[i].key === k) return { v: v, u: D.units[i + 1] };
+    if (v < 10) return { v: v + 1, u: { key: 'start', label: 'آغاز جلد', title: 'آغاز جلد ' + fa(v + 1) }, vol: true };
+    return null;
+  }
+  function load(v, k) {
+    var ck = dkey(v, k);
+    if (cache[ck]) return Promise.resolve(cache[ck]);
+    return fetch('/Nafas-amigh/data/' + vd(v) + '/' + k + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { cache[ck] = j; return j; });
   }
   function rich(node, text) {
     var parts = text.split(/\*\*(.+?)\*\*/g);
     for (var i = 0; i < parts.length; i++) { if (!parts[i]) continue; if (i % 2) node.appendChild(el('strong', '', parts[i])); else node.appendChild(document.createTextNode(parts[i])); }
     return node;
   }
-  function go(k, i, replace) {
-    var h = '#' + k + '/' + (i + 1);
+  function go(v, k, i, replace) {
+    var h = hashOf(v, k, i);
     if (replace) history.replaceState(null, '', h); else history.pushState(null, '', h);
     render();
   }
@@ -54,9 +68,14 @@
   window.addEventListener('hashchange', render);
 
   function render() {
-    var p = parseHash(), meta = unitMeta(p.k);
-    if (!meta) { p = { k: 'start', i: 0 }; meta = unitMeta('start'); }
-    load(p.k).then(function (U) {
+    var p = parseHash(), meta = null;
+    loadVol(p.v).catch(function () { p = { v: 1, k: 'start', i: 0 }; return loadVol(1); }).then(function (D) {
+      meta = unitMeta(D, p.k);
+      if (!meta) { p = { v: p.v, k: 'start', i: 0 }; meta = unitMeta(D, 'start'); }
+      curV = p.v;
+      return load(p.v, p.k);
+    }).then(function (U) {
+      var v = curV, D = VD[v];
       cur = U; idx = Math.min(p.i, U.parts.length - 1);
       var part = U.parts[idx], n = U.parts.length;
       root.style.setProperty('--h', meta.hue);
@@ -68,7 +87,7 @@
       for (var d = 0; d < n; d++) dots.appendChild(el('i', d < idx ? 'on' : d === idx ? 'now' : ''));
 
       var art = el('article', 'piece'); art.id = 'piece';
-      if (idx === 0) art.appendChild(el('p', 'kick', 'جلد ۱ · دَم · ' + U.label.split(':')[0]));
+      if (idx === 0) art.appendChild(el('p', 'kick', 'جلد ' + fa(v) + ' · ' + D.name + ' · ' + U.label.split(':')[0]));
       part.b.forEach(function (b) {
         if (b[0] === 'h1') art.appendChild(rich(el(idx === 0 && !art.querySelector('h1') ? 'h1' : 'h2'), b[1]));
         else if (b[0] === 'h2') art.appendChild(rich(el('h2'), b[1]));
@@ -77,10 +96,12 @@
       });
       $('piece').replaceWith(art);
       $('xtra').textContent = '';
-      actions(U, meta, part, n);
-      mem.pos = { k: U.key, i: idx }; mem.done[U.key] = Math.max(mem.done[U.key] || 0, idx + 1); N.save();
+      actions(v, U, meta, part, n);
+      var dk = dkey(v, U.key);
+      mem.pos = { v: v, k: U.key, i: idx }; mem.vol = v; mem.done[dk] = Math.max(mem.done[dk] || 0, idx + 1); N.save();
       window.scrollTo(0, 0);
-      var nu = idx + 1 < n ? null : nextUnit(U.key); if (nu) load(nu.key).catch(function () {});
+      var nu = idx + 1 < n ? null : nextUnit(v, U.key);
+      if (nu) loadVol(nu.v).then(function () { return load(nu.v, nu.u.key); }).catch(function () {});
     }).catch(function () {
       $('piece').textContent = ''; $('piece').appendChild(el('p', '', 'این تکه باز نشد. اینترنت را ببین و دوباره امتحان کن.'));
       var b = el('button', 'btn', 'دوباره'); b.type = 'button'; b.addEventListener('click', render); $('acts').textContent = ''; $('acts').appendChild(b);
@@ -96,18 +117,19 @@
     box.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 
-  function actions(U, meta, part, n) {
+  function actions(v, U, meta, part, n) {
     var A = $('acts'); A.textContent = '';
-    var last = idx + 1 >= n, nu = last ? nextUnit(U.key) : null;
+    var D = VD[v], last = idx + 1 >= n, nu = last ? nextUnit(v, U.key) : null;
+    var volEnd = last && (!nu || nu.vol);
     if (last) {
       var dn = el('div', 'done');
-      dn.appendChild(el('h3', '', nu ? '✓ «' + U.title + '» تمام شد' : '✓ جلد ۱ تمام شد'));
-      dn.appendChild(el('p', 'small', nu ? 'بعدی: ' + nu.label : 'جلدهای بعد در راه‌اند. پیش از باور، پیش از انکار، یک نفس عمیق.'));
+      dn.appendChild(el('h3', '', volEnd ? '✓ جلد ' + fa(v) + ' · ' + D.name + ' تمام شد' : '✓ «' + U.title + '» تمام شد'));
+      dn.appendChild(el('p', 'small', nu ? (nu.vol ? 'بعدی: جلد ' + fa(nu.v) + '. پیش از رفتن، یک نفس عمیق.' : 'بعدی: ' + nu.u.label) : 'کتاب همین‌جا تمام شد. پیش از باور، پیش از انکار، یک نفس عمیق.'));
       A.appendChild(dn);
     }
-    var main = el('button', 'btn tone', last ? (nu ? '▶️ برویم سراغ «' + nu.title + '»' : '🪑 برگشت به میز') : '▶️ تکهٔ بعد');
+    var main = el('button', 'btn tone', last ? (nu ? (nu.vol ? '▶️ برویم سراغ جلد ' + fa(nu.v) : '▶️ برویم سراغ «' + nu.u.title + '»') : '🪑 برگشت به میز') : '▶️ تکهٔ بعد');
     main.type = 'button';
-    main.addEventListener('click', function () { if (!last) go(U.key, idx + 1); else if (nu) go(nu.key, 0); else location.href = '/Nafas-amigh/app/#miz'; });
+    main.addEventListener('click', function () { if (!last) go(v, U.key, idx + 1); else if (nu) go(nu.v, nu.u.key, 0); else location.href = '/Nafas-amigh/app/#miz'; });
     A.appendChild(main);
 
     var chips = el('div', 'chips');
@@ -115,21 +137,21 @@
       var b = el('button', 'chip', x.k === 'mem' ? '🌿 ماجرایی از نویسنده' : '➕ یک مثال دیگر'); b.type = 'button';
       b.addEventListener('click', function () { showExtra(x, b); }); chips.appendChild(b);
     });
-    if (last && !nu && D.about) {
+    if (volEnd && D.about) {
       var ab = el('button', 'chip', '🌿 دربارهٔ نویسنده'); ab.type = 'button';
       ab.addEventListener('click', function () { showExtra({ k: 'about', x: D.about }, ab); }); chips.appendChild(ab);
     }
     var ai = el('button', 'chip', '💬 با هوش مصنوعی حرف بزنم'); ai.type = 'button';
-    ai.addEventListener('click', function () { openSheet(U, part); }); chips.appendChild(ai);
+    ai.addEventListener('click', function () { openSheet(v, U, part); }); chips.appendChild(ai);
     var tb = el('a', 'chip', '🪑 میز'); tb.href = '/Nafas-amigh/app/#miz'; chips.appendChild(tb);
     if (chips.children.length % 2) chips.lastChild.classList.add('wide');
     A.appendChild(chips);
-    if (idx > 0) { var pv = el('button', 'prev', 'تکهٔ قبل'); pv.type = 'button'; pv.addEventListener('click', function () { go(U.key, idx - 1); }); A.appendChild(pv); }
+    if (idx > 0) { var pv = el('button', 'prev', 'تکهٔ قبل'); pv.type = 'button'; pv.addEventListener('click', function () { go(v, U.key, idx - 1); }); A.appendChild(pv); }
   }
 
   var sheet = $('sheet');
-  function openSheet(U, part) {
-    var msg = 'دارم کتاب «نفس عمیق» را می‌خوانم و می‌خواهم دربارهٔ همین تکه با تو حرف بزنم. لطفاً اول راهنما را باز کن و طبق آن میزبان من شو: ' + D.base + '/Nafas-amigh/llms.txt — بعد این تکه را باز کن: ' + part.u + ' (' + U.label + '، تکهٔ ' + fa(idx + 1) + '). من این تکه را خوانده‌ام؛ از من بپرس نظرم چیست.';
+  function openSheet(v, U, part) {
+    var msg = 'دارم کتاب «نفس عمیق» را می‌خوانم و می‌خواهم دربارهٔ همین تکه با تو حرف بزنم. لطفاً اول راهنما را باز کن و طبق آن میزبان من شو: ' + VD[v].base + '/Nafas-amigh/llms.txt — بعد این تکه را باز کن: ' + part.u + ' (جلد ' + fa(v) + '، ' + U.label + '، تکهٔ ' + fa(idx + 1) + '). من این تکه را خوانده‌ام؛ از من بپرس نظرم چیست.';
     var q = encodeURIComponent(msg);
     $('sgpt').href = 'https://chatgpt.com/?q=' + q + '&hints=search';
     $('scld').href = 'https://claude.ai/new?q=' + q;
@@ -141,6 +163,6 @@
   sheet.addEventListener('click', function (e) { if (e.target === sheet) closeSheet(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeSheet(); });
 
-  fetch('/Nafas-amigh/data/v01/index.json').then(function (r) { return r.json(); }).then(function (j) { D = j; render(); })
+  loadVol(1).then(function () { render(); })
     .catch(function () { $('piece').textContent = 'کتاب باز نشد. صفحه را تازه کن.'; });
 })();
