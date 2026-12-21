@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>نفس عمیق — خواندن</title>
+<meta name="theme-color" content="#f3ecdd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121614" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="/nafas-amigh/app/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/nafas-amigh/app/icon-180.png">
+<link rel="icon" href="/nafas-amigh/app/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="نفس عمیق">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link href="https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="/nafas-amigh/app/app.css" rel="stylesheet">
+</head>
+<body>
+<div class="veil" id="veil" hidden>
+  <div>
+    <div class="orb"><i></i><i></i><i></i></div>
+    <p class="say" id="vsay">درود بر عقل کنجکاو.</p>
+    <p class="hint" id="vhint">یک نفس عمیق، همراه این دایره.</p>
+    <button class="btn" id="vgo" type="button" hidden>رسیدیم. شروع کنیم</button>
+    <button class="skip" id="vskip" type="button">رد شو</button>
+  </div>
+</div>
+
+<div class="top">
+  <div class="wrap">
+    <div class="row">
+      <a class="icon" href="/nafas-amigh/app/#miz" aria-label="برگشت به میز">🪑</a>
+      <div class="ttl" id="ttl">نفس عمیق</div>
+      <span class="cnt" id="cnt"></span>
+      <button class="icon" id="snd" type="button" aria-pressed="false" aria-label="اتاق نفس: صدای آرام">🌬️</button>
+      <button class="icon" id="fsz" type="button" aria-label="اندازهٔ نوشته">ب</button>
+    </div>
+  </div>
+  <div class="prog"><i id="prog"></i></div>
+</div>
+
+<main class="wrap">
+  <div class="dots" id="dots" aria-hidden="true"></div>
+  <article class="piece" id="piece"><p class="small">در حال باز شدن…</p></article>
+  <div id="xtra"></div>
+  <div class="acts" id="acts"></div>
+</main>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shh">
+  <div class="box">
+    <h3 id="shh">💬 دربارهٔ همین تکه حرف بزن</h3>
+    <p class="small">هوش مصنوعی خودت همین تکه را باز می‌کند و میزبانت می‌شود. بپرس، مخالفت کن، یا بگو ادامه بدهد.</p>
+    <div class="stack">
+      <a class="btn" id="sgpt" href="#" target="_blank" rel="noopener">ChatGPT</a>
+      <a class="btn ghost" id="scld" href="#" target="_blank" rel="noopener">Claude</a>
+      <button class="chip wide" id="scp" type="button">📋 پیام را کپی کن</button>
+      <button class="chip wide" id="scl" type="button">بستن</button>
+    </div>
+  </div>
+</div>
+<script src="/nafas-amigh/app/common.js"></script>
+<script src="/nafas-amigh/app/reader.js"></script>
+</body>
+</html>
