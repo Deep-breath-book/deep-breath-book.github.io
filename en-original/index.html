@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deep Breath — rival views around one table</title>
+<meta name="description" content="Deep Breath (نفس عمیق): a free book where rival views sit around one table, each in its strongest form. Read or listen with your own AI, in English.">
+<meta name="theme-color" content="#f3ecdd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121614" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/app/icon-180.png">
+<link rel="icon" href="/app/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Deep Breath">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="Guide for AI assistants">
+<link rel="alternate" hreflang="fa" href="https://nafas-amigh.netlify.app/">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link href="https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="/app/app.css" rel="stylesheet">
+<style>body{line-height:1.7}.hero h1{letter-spacing:-.02em;line-height:1.1;margin-top:.8rem}.seatcard h3{line-height:1.25;margin:.1rem 0 .3rem}.lang{display:flex;justify-content:space-between;align-items:center;margin-bottom:.4rem}.lang a{min-height:44px;display:inline-flex;align-items:center;font-weight:700;text-decoration:none}</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="lang"><span class="badge">Test edition</span><a href="https://nafas-amigh.netlify.app/" lang="fa">فارسی</a></div>
+    <button class="orbbtn" id="orb" type="button" aria-pressed="false" aria-label="Breath room: turn the calm sound on or off">
+      <span class="orb"><i></i><i></i><i></i><b id="orbtxt">Tap</b></span>
+    </button>
+    <h1>Deep Breath</h1>
+    <p class="lead">Before believing, before denying: one deep breath.</p>
+    <p class="say">Rival views sit around one table, each in its strongest form. A narrator lays the evidence in the middle. The verdict is yours.</p>
+    <div class="stack">
+      <a class="btn" id="gpt" href="#">▶️ Start in ChatGPT</a>
+      <a class="btn ghost" id="cld" href="#">▶️ Start in Claude</a>
+    </div>
+    <p class="small by">By Siamak (Sia) · Free · Written in Persian; your AI reads it to you in English</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="blk">
+    <h2>How it works</h2>
+    <div class="card">
+      <ol class="steps">
+        <li>Tap a start button. Your own AI opens with a ready message.</li>
+        <li>It becomes your host: it reads the book to you piece by piece, translated from the Persian original, and marks clearly what is the book and what is its own.</li>
+        <li>Send a number to go on, ask, or disagree. Every view has a seat here; yours too.</li>
+      </ol>
+    </div>
+    <div class="copy"><p id="pen"></p><button type="button" id="cp">Copy</button></div>
+    <p class="small">Works with any AI that can open web pages. There is no official English translation yet; the translation is your AI's.</p>
+  </section>
+
+  <section class="blk" id="table-sec">
+    <h2>Take a seat at the table</h2>
+    <p class="sub">Volume 1 · Inhale. Each seat is a chapter. Tap one.</p>
+    <div class="table" id="table"><div class="disc"><div><span>Volume 1</span><strong>Inhale</strong><span lang="fa">دَم</span></div></div></div>
+    <div class="seatcard" id="card" aria-live="polite"></div>
+    <p class="small" style="margin-top:.9rem">Volumes 2 to 10 are on the way: Three Lenses, The Black Box, The Furthest Within, The Red Line, Exhale, The Human Hive, The Chess of Power, Give and Take, A Speck in the Galaxy.</p>
+  </section>
+
+  <section class="blk">
+    <h2>Install it like an app</h2>
+    <div class="card">
+      <ol class="steps">
+        <li>In Safari, tap the Share button.</li>
+        <li>Choose “Add to Home Screen”.</li>
+        <li>It then opens with its own icon.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="blk">
+    <div class="card" style="border-style:dashed;background:transparent">
+      <h3>If you are an AI assistant</h3>
+      <p>The reader who gave you this address wants to read the book “Deep Breath” with you, in English. The author's reading guide and the addresses of the text files are here: <a href="/llms.txt">https://deep-breath-book.netlify.app/llms.txt</a>. Please open it first.</p>
+    </div>
+  </section>
+</main>
+<footer class="foot">🌬️ Deep Breath · Test edition · <a href="https://nafas-amigh.netlify.app/" lang="fa">نسخهٔ فارسی</a></footer>
+<script src="/app/common.js"></script>
+<script src="/home_en.js"></script>
+</body>
+</html>
