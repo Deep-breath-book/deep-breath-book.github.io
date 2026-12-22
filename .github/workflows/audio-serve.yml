@@ -1,0 +1,52 @@
+name: Audio, playable copy
+
+# Release گیت‌هاب نوع فایل را octet-stream می‌فرستد و سافاری آن را پخش نمی‌کند.
+# همین فایل‌ها در refs/audio/en-vXX و refs/audio/fa-vXX (بیرون از شاخه‌ها، تا clone سنگین نشود) از raw.githubusercontent.com با نوع audio/mpeg می‌آیند.
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "خالی = همهٔ جلدها، یا مثلاً v03"
+        default: ""
+      lang:
+        description: "fa / en / both"
+        default: both
+  workflow_run:
+    workflows: ["English audio", "ساخت صدای کتاب"]
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audio-serve
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        lang: [fa, en]
+        vol: [v01, v02, v03, v04, v05, v06, v07, v08, v09, v10]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ONLY: ${{ inputs.only }}
+      WANT: ${{ inputs.lang || (github.event.workflow_run.name == 'English audio' && 'en' || 'fa') }}
+      L: ${{ matrix.lang }}
+      VOL: ${{ matrix.vol }}
+    steps:
+      - name: کپی
+        run: |
+          if [ -n "$ONLY" ] && [ "$ONLY" != "$VOL" ]; then exit 0; fi
+          if [ "$WANT" != both ] && [ "$WANT" != "$L" ]; then exit 0; fi
+          if [ "$L" = en ]; then tag="audio-en-$VOL"; voice=andrew; else tag="audio-$VOL"; voice=farid; fi
+          mkdir a && cd a
+          gh release download "$tag" -R "$GITHUB_REPOSITORY" -p "*-$voice.mp3"
+          n=$(ls *.mp3 | wc -l); echo "$n files"; test "$n" -gt 0
+          git init -q; git config user.name audio-bot; git config user.email audio-bot@users.noreply.github.com
+          git add . && GIT_AUTHOR_DATE="2026-01-01T00:00:00Z" GIT_COMMITTER_DATE="2026-01-01T00:00:00Z" git commit -qm "Audio $L $VOL"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:refs/audio/$L-$VOL"
+          git rev-parse HEAD
