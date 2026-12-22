@@ -580,8 +580,8 @@ V.forEach((v,i)=>{const b=document.createElement('a');b.href='#v'+(i+1);b.classN
 
 
 const home=document.getElementById('homeView'),bookV=document.getElementById('bookView'),readV=document.getElementById('readView');
-let TOC=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):fetch('/en/data/book2/toc.json?v=8a35d2b4').then(r=>r.json()).then(j=>TOC=j);
-const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/en/data/book2/v'+String(n).padStart(2,'0')+'.json?v=8a35d2b4').then(r=>r.json()).then(j=>TEXT[n]=j);
+let TOC=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):fetch('/en/data/book2/toc.json?v=eb5012d3').then(r=>r.json()).then(j=>TOC=j);
+const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/en/data/book2/v'+String(n).padStart(2,'0')+'.json?v=eb5012d3').then(r=>r.json()).then(j=>TEXT[n]=j);
 let curV=0;
 function setView(x){home.hidden=x!=='home';bookV.hidden=x!=='book';readV.hidden=x!=='read';document.body.dataset.view=x;scrollTo(0,0)}
 function route(){const h=location.hash.slice(1);let m;
@@ -742,7 +742,7 @@ function askAI(which){const q=qIn.value.trim();if(!q){qIn.focus();return}
 document.getElementById('askG').onclick=()=>askAI('g');document.getElementById('askC').onclick=()=>askAI('c');
 function search(){const q=norm(qIn.value.trim());if(q.length<2){res.innerHTML='';return}
   res.innerHTML='<p class="small">Searching ten volumes…</p>';
-  (IDX?Promise.resolve(IDX):fetch('/en/data/book2/search.json?v=8a35d2b4').then(r=>r.json()).then(j=>IDX=j.map(x=>x.concat([norm(x[3])])))).then(()=>getToc()).then(()=>{
+  (IDX?Promise.resolve(IDX):fetch('/en/data/book2/search.json?v=eb5012d3').then(r=>r.json()).then(j=>IDX=j.map(x=>x.concat([norm(x[3])])))).then(()=>getToc()).then(()=>{
     const words=q.split(/\s+/).filter(Boolean),hits=[];
     for(const x of IDX){if(words.every(w=>x[4].includes(w))){hits.push(x);if(hits.length>=30)break}}
     res.innerHTML='';if(!hits.length){res.innerHTML='<p class="small">Nothing found. Try asking your AI.</p>';return}
@@ -777,7 +777,7 @@ document.getElementById('tourBtn').onclick=()=>{ti=0;tourShow()};
 let seen=null;try{seen=localStorage.getItem('dben-tour')}catch(e){}
 if(!seen&&!location.hash)setTimeout(()=>{ti=0;tourShow()},1200);
 
-let GL=null;fetch('/en/data/book2/gloss.json?v=8a35d2b4').then(r=>r.json()).then(j=>{GL=j.sort((a,b)=>b[0].length-a[0].length)}).catch(()=>{});
+let GL=null;fetch('/en/data/book2/gloss.json?v=eb5012d3').then(r=>r.json()).then(j=>{GL=j.sort((a,b)=>b[0].length-a[0].length)}).catch(()=>{});
 function glossMark(body){if(!GL)return;const seen=new Set();const tw=document.createTreeWalker(body,NodeFilter.SHOW_TEXT);const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
   for(const n of nodes){let t=n.nodeValue;for(const g of GL){if(seen.has(g[0]))continue;const i=t.indexOf(g[0]);if(i<0)continue;seen.add(g[0]);
       const r=document.createRange();r.setStart(n,i);r.setEnd(n,i+g[0].length);const sp=document.createElement('span');sp.className='gl';sp.dataset.g=GL.indexOf(g);r.surroundContents(sp);break}}}
@@ -796,7 +796,7 @@ ntD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const
 ntD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>ntD.close());
 
 let SRC=null;const srD=document.getElementById('srD');
-document.getElementById('srB').onclick=()=>{(SRC?Promise.resolve(SRC):fetch('/en/data/book2/sources.json?v=8a35d2b4').then(r=>r.json()).then(j=>SRC=j)).then(S=>{const L=(S[String(curV+1)]||{})[String(ch)]||[];const ul=srD.querySelector('.srl');ul.innerHTML='';
+document.getElementById('srB').onclick=()=>{(SRC?Promise.resolve(SRC):fetch('/en/data/book2/sources.json?v=eb5012d3').then(r=>r.json()).then(j=>SRC=j)).then(S=>{const L=(S[String(curV+1)]||{})[String(ch)]||[];const ul=srD.querySelector('.srl');ul.innerHTML='';
   srD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;
   if(!L.length){const p=document.createElement('p');p.className='small';p.textContent=ch===0||ch===VOL.length-1?'The opening and ending of a volume have no separate sources.':'The sources for this chapter are not ready yet.';ul.appendChild(p)}
   L.forEach(([l,u])=>{const a=document.createElement(u?'a':'p');if(u){a.href=u;a.target='_blank';a.rel='noopener'}else a.className='sn';a.textContent=l;ul.appendChild(a)});srD.showModal()})};
@@ -821,7 +821,7 @@ const exB=document.getElementById('exB'),exD=document.getElementById('exD'),abD=
 function exUI(){const x=VOL&&VOL[ch].x;exB.hidden=!(x&&x.length)}
 function para(el,txt){txt.split(/\n\s*\n/).forEach(s=>{const p=document.createElement('p');p.textContent=plain(s);el.appendChild(p)})}
 exB.onclick=()=>{const w=exD.querySelector('.exl');w.innerHTML='';exD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;VOL[ch].x.forEach(x=>{const h=document.createElement('h4');h.textContent=x.k==='mem'?'From the author’s memories: '+x.t:x.t;w.appendChild(h);para(w,x.x);if(x.s){const s=document.createElement('small');s.textContent='Source: '+x.s;w.appendChild(s)}});exD.showModal()};
-document.getElementById('abB').onclick=()=>{const w=document.getElementById('abT');if(!w.firstChild)getToc().then(()=>{});fetch('/en/data/book2/about.json?v=8a35d2b4').then(r=>r.json()).then(j=>{w.innerHTML='';para(w,j.about);abD.showModal()}).catch(()=>{})};
+document.getElementById('abB').onclick=()=>{const w=document.getElementById('abT');if(!w.firstChild)getToc().then(()=>{});fetch('/en/data/book2/about.json?v=eb5012d3').then(r=>r.json()).then(j=>{w.innerHTML='';para(w,j.about);abD.showModal()}).catch(()=>{})};
 [exD,abD].forEach(d=>d.querySelector('[data-close]').onclick=()=>d.close());
 {const P0='I want to read the book “Deep Breath” with you, in English. Please open this guide and be my host as it describes: https://deep-breath-book.github.io/en/llms.txt',q=encodeURIComponent(P0);document.getElementById('gpt').href='https://chatgpt.com/?q='+q+'&hints=search';document.getElementById('cld').href='https://claude.ai/new?q='+q}
 
