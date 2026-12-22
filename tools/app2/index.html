@@ -155,7 +155,7 @@ dialog .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:
 .books{position:absolute;inset:26px 10px 14px;display:flex;align-items:flex-end;justify-content:center;gap:3px}
 .plank{position:absolute;left:-12px;right:-12px;bottom:0;height:14px;background:linear-gradient(#7a4a24,#4e2d14 60%,#2e190b);box-shadow:0 6px 10px rgba(0,0,0,.6)}
 .shelfimg{position:relative;width:calc(100% + 2.6rem);margin:0 -1.3rem}.shelfimg img{width:100%;height:auto;display:block}
-.hot{position:absolute;translate:-50% -50%;width:10.6%;height:25.3%;border-radius:4px;container-type:size;transition:transform .35s cubic-bezier(.3,.6,.3,1),box-shadow .3s}
+.hot{position:absolute;translate:-50% -50%;width:12.3%;height:24.9%;border-radius:4px;container-type:size;transition:transform .35s cubic-bezier(.3,.6,.3,1),box-shadow .3s}
 .hot:focus-visible,.hot:hover{box-shadow:0 0 0 2px #e3c587,0 0 24px rgba(227,197,135,.45)}
 .hot.pull{transform:translateY(-6%) scale(1.04);box-shadow:0 0 0 2px #e3c587,0 0 30px rgba(227,197,135,.6)}
 .hot i{position:absolute;left:50%;top:48.5%;translate:-50% -50%;width:58%;height:38%;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;text-align:center;font:700 min(24cqw,7.5cqh)/1.75 "Noto Nastaliq Urdu","Noto Naskh Arabic",serif;color:transparent;background:linear-gradient(90deg,#fbe7ad,#d6a54c 55%,#f3d58f);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 1px 1px rgba(0,0,0,.9));font-style:normal;overflow:hidden}
@@ -212,7 +212,7 @@ ol{margin:0;padding-inline-start:1.3rem}
     <h2 class="sh">کتابخانه</h2>
     <div class="stats"><span><b>۱۰</b>جلد</span><span><b>۱۲۵</b>فصل</span><span><b>حدود ۶۸</b>ساعت شنیدن</span></div>
     <p class="sub">هر کتاب را لمس کن تا بازش کنی.</p>
-    <div class="shelfimg"><img src="/app/img/shelf-04.webp" alt="قفسهٔ چوبی منبت با ده کتاب چرمی تذهیب‌شده، پنج در هر طبقه" width="941" height="1671"><div id="shelfHot"></div></div>
+    <div class="shelfimg"><img src="/app/img/shelf-06.webp" alt="قفسهٔ چوبی منبت «نفس عمیق» با ده کتاب چرمی تذهیب‌شده، پنج در هر طبقه" width="941" height="1672"><div id="shelfHot"></div></div>
   </section>
   <section class="blk" id="miz">
     <h2 class="sh">دور میز</h2>
@@ -559,8 +559,8 @@ const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.par
 /* قفسه */
 const shelfHot=document.getElementById('shelfHot');
 V.forEach((v,i)=>{const b=document.createElement('a');b.href='#v'+(i+1);b.className='hot';const col=4-i%5,top=i<5;
- b.style.left=(27.2+11.4*col)+'%';b.style.top=(top?39.85:70.85)+'%';b.setAttribute('aria-label','جلد '+ORD[i]+': '+v[0]);
- b.innerHTML='<i></i><em></em>';b.firstChild.textContent=v[0];b.lastChild.textContent='جلد '+ORD[i];
+ b.style.left=(23.4+13.15*col)+'%';b.style.top=(top?44.3:73.2)+'%';b.setAttribute('aria-label','جلد '+ORD[i]+': '+v[0]);
+ 
  b.addEventListener('click',e=>{e.preventDefault();b.classList.add('pull');setTimeout(()=>{location.hash='v'+(i+1);b.classList.remove('pull')},420)});
  shelfHot.appendChild(b)});
 
