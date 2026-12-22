@@ -27,7 +27,7 @@
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html{background:var(--bg)}
 body{margin:0;color:var(--ink);font:300 17px/2 Vazirmatn,Tahoma,sans-serif;overflow-x:clip;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .4 0 0 0 0 .25 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-60 -60 120 120' fill='none' stroke='%23c9a45c' stroke-width='.7'%3E%3Cpath d='M0.00 -44.00L41.85 13.60L-25.86 35.60L-25.86 -35.60L41.85 -13.60L0.00 44.00L-41.85 -13.60L25.86 -35.60L25.86 35.60L-41.85 13.60L0.00 -44.00Z'/%3E%3Ccircle r='50'/%3E%3Cpath d='M-60 -60 L-35 -35 M60 -60 L35 -35 M-60 60 L-35 35 M60 60 L35 35'/%3E%3C/svg%3E") 0 0/120px;opacity:.09}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(/app/img/bg-01.webp) center/cover no-repeat;opacity:.95}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:1.5px solid var(--gold);outline-offset:4px;border-radius:4px}
 .wrap{max-width:38rem;margin:0 auto;padding:0 1.3rem}
@@ -42,6 +42,8 @@ b,strong,h2,h3{font-weight:800}
 .note{border-bottom:1px solid var(--line);color:var(--soft);text-align:center;font-size:.78rem;padding:.4rem 1rem;letter-spacing:0}
 .hero{min-height:min(100svh,860px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2.2rem 0 2.6rem;background:radial-gradient(70% 50% at 50% 30%,var(--bg2),transparent 75%)}
 .emb{position:relative;display:block;margin:0 auto;padding:0;border:0;background:none;width:min(64vw,260px);aspect-ratio:1}
+.emb .bimg{width:100%;height:100%;display:block;transform:scale(.86);transition:transform 5s cubic-bezier(.37,0,.63,1),filter 5s;filter:brightness(.85)}
+.emb.in .bimg{transform:scale(1.06);filter:brightness(1.15) drop-shadow(0 0 18px rgba(227,197,135,.35))}
 .emb svg{width:100%;height:100%;display:block;overflow:visible}
 .emb g g{transform-origin:0 0;transition:transform 5s cubic-bezier(.37,0,.63,1),opacity 5s}
 .emb .l1{animation:spin 300s linear infinite}
@@ -71,18 +73,7 @@ h1{font-family:"Noto Nastaliq Urdu",serif;font-weight:700;font-size:clamp(3rem,1
   <div class="wrap">
     <p class="invite">با هم نفس عمیق را تجربه کنیم</p>
     <button class="emb" id="emb" type="button" aria-pressed="false" aria-label="نفس عمیق: لمس کن تا دم و بازدم را با هم برویم">
-      <svg viewBox="-150 -150 300 300" aria-hidden="true">
-<defs><radialGradient id="gl"><stop offset="0" stop-color="#e8c983" stop-opacity=".28"/><stop offset="1" stop-color="#e8c983" stop-opacity="0"/></radialGradient></defs>
-<circle r="150" fill="url(#gl)" class="halo"/>
-<g fill="none" stroke="var(--gold)" stroke-linejoin="round">
-<g class="l1"><circle r="142" stroke-width=".6" opacity=".55"/><circle r="136" stroke-width="1.1"/>
-<path d="M0 -136 L0 -142" transform="rotate(0)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(6)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(12)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(18)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(24)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(30)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(36)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(42)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(48)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(54)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(60)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(66)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(72)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(78)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(84)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(90)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(96)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(102)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(108)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(114)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(120)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(126)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(132)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(138)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(144)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(150)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(156)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(162)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(168)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(174)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(180)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(186)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(192)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(198)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(204)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(210)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(216)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(222)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(228)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(234)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(240)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(246)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(252)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(258)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(264)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(270)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(276)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(282)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(288)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(294)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(300)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(306)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(312)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(318)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(324)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(330)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(336)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(342)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(348)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(354)" stroke-width=".7" opacity=".7"/></g>
-<g class="l2"><path d="M0.00 -128.00L121.74 39.55L-75.24 103.55L-75.24 -103.55L121.74 -39.55L0.00 128.00L-121.74 -39.55L75.24 -103.55L75.24 103.55L-121.74 39.55L0.00 -128.00Z" stroke-width="1.3"/><path d="M0.00 -128.00L75.24 103.55L-121.74 -39.55L121.74 -39.55L-75.24 103.55L0.00 -128.00ZM75.24 -103.55L0.00 128.00L-75.24 -103.55L121.74 39.55L-121.74 39.55L75.24 -103.55Z" stroke-width=".6" opacity=".55"/></g>
-<g class="l3"><path d="M24.10 -74.18L63.10 45.85L-63.10 45.85L-24.10 -74.18L78.00 -0.00L-24.10 74.18L-63.10 -45.85L63.10 -45.85L24.10 74.18L-78.00 0.00L24.10 -74.18Z" stroke-width="1.1"/><circle r="82" stroke-width=".5" opacity=".6"/></g>
-<g class="l4"><path d="M0.00 -46.00L43.75 -14.21L27.04 37.21L-27.04 37.21L-43.75 -14.21L0.00 -46.00ZM27.04 -37.21L43.75 14.21L0.00 46.00L-43.75 14.21L-27.04 -37.21L27.04 -37.21Z" stroke-width=".9"/></g>
-</g>
-<circle r="40" fill="var(--bg)" stroke="var(--gold)" stroke-width="1"/>
-</svg>
+      <img class="bimg" src="/app/img/breath-02.webp" alt="" width="720" height="720">
       <b id="embtxt">نفس عمیق</b>
     </button>
     <p class="ehint" id="embhint">لمس کن · یک دقیقه، شش نفس آرام</p><div class="bdots" id="bdots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -106,11 +97,11 @@ section.blk{padding:2.6rem 0 .8rem}
 .pick label{display:flex;flex-direction:column;font-size:.78rem;color:var(--soft)}
 .pick select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:8px;min-height:46px;padding:0 .6rem;margin-top:.2rem}
 .seats{position:absolute;inset:0}
-.seat{position:absolute;translate:-50% -50%;max-width:30%;padding:.25rem .55rem;border-radius:8px;border:1px solid #c9a45c;background:rgba(243,234,211,.92);color:#2a1f14;font:700 clamp(.58rem,2.4vw,.74rem)/1.5 "Noto Naskh Arabic",Vazirmatn,serif;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,.6);transition:scale .25s,background .25s}
+.seat{position:absolute;translate:-50% -50%;max-width:34%;min-width:84px;padding:.45rem 1.25rem;border-radius:0;border:0;background:url(/app/img/plate-01.webp) center/100% 100% no-repeat;color:#f6dea0;text-shadow:0 1px 2px #000;font:700 clamp(.58rem,2.4vw,.74rem)/1.5 "Noto Naskh Arabic",Vazirmatn,serif;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,.6);transition:scale .25s,background .25s}
 .seat::before{content:"";position:absolute;inset:-8px}
 .seat span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.seat[aria-pressed=true]{scale:1.1;background:#c9a45c;color:#0c111c}
-.seat.you{background:rgba(12,17,28,.8);color:#e3c587;border-style:dashed}
+.seat[aria-pressed=true]{scale:1.12;filter:brightness(1.3) drop-shadow(0 0 8px rgba(227,197,135,.7))}
+.seat.you{opacity:.9;color:#e3c587}
 .med{position:absolute;left:50%;top:47.7%;width:52%;height:17.4%;translate:-50% -50%;border-radius:50%;background:radial-gradient(ellipse at 50% 45%,rgba(14,18,30,.72),rgba(8,11,19,.5) 72%,rgba(8,11,19,.25));border:1px solid rgba(227,197,135,.85);box-shadow:0 0 0 3px rgba(8,11,19,.35),0 0 0 4px rgba(201,164,92,.45);display:grid;place-items:center;text-align:center;color:#f1e8d4;transition:opacity .3s}
 .med.swap{opacity:0}
 .mi{width:80%;font-size:clamp(.56rem,2.3vw,.8rem);line-height:1.6;text-shadow:0 1px 3px #000;display:flex;flex-direction:column;align-items:center;gap:.1rem}
@@ -161,6 +152,12 @@ dialog .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:
 .lab{position:absolute;top:6px;right:8px;font:400 .72rem Vazirmatn;color:#c9a45c;opacity:.75;z-index:1}
 .books{position:absolute;inset:26px 10px 14px;display:flex;align-items:flex-end;justify-content:center;gap:3px}
 .plank{position:absolute;left:-12px;right:-12px;bottom:0;height:14px;background:linear-gradient(#7a4a24,#4e2d14 60%,#2e190b);box-shadow:0 6px 10px rgba(0,0,0,.6)}
+.shelfimg{position:relative;width:calc(100% + 2.6rem);margin:0 -1.3rem}.shelfimg img{width:100%;height:auto;display:block}
+.hot{position:absolute;translate:-50% -50%;width:13%;height:21.5%;border-radius:4px;transition:transform .35s cubic-bezier(.3,.6,.3,1),box-shadow .3s}
+.hot:focus-visible,.hot:hover{box-shadow:0 0 0 2px #e3c587,0 0 24px rgba(227,197,135,.45)}
+.hot.pull{transform:translateY(-8%) scale(1.04);box-shadow:0 0 0 2px #e3c587,0 0 30px rgba(227,197,135,.6)}
+.hot i{position:absolute;left:50%;top:31%;translate:-50% -50%;font:700 clamp(.6rem,2.6vw,.8rem)/1 Vazirmatn;color:#f3d590;text-shadow:0 1px 2px #000;font-style:normal}
+.hot b{position:absolute;left:50%;bottom:-11%;translate:-50% 0;white-space:nowrap;font:700 clamp(.55rem,2.2vw,.72rem)/1.4 Vazirmatn;color:#e3c587;opacity:0;transition:opacity .3s}.hot:hover b,.hot:focus-visible b,.hot.pull b{opacity:1}
 .spine{position:relative;display:block;border-radius:3px 3px 1px 1px;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(255,255,255,.12) 30%,rgba(255,255,255,.05) 55%,rgba(0,0,0,.5)),var(--lc);box-shadow:inset 0 0 0 1px rgba(0,0,0,.4),2px 0 3px rgba(0,0,0,.5);text-decoration:none;transition:transform .35s cubic-bezier(.3,.6,.3,1)}
 .spine::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 2px,transparent 2px 4px);pointer-events:none}
 .spine:hover,.spine:focus-visible{transform:translateY(-6px)}
@@ -232,10 +229,7 @@ ol{margin:0;padding-inline-start:1.3rem}
     <h2 class="sh">کتابخانه</h2>
     <div class="stats"><span><b>۱۰</b>جلد</span><span><b>۱۲۵</b>فصل</span><span><b>حدود ۶۸</b>ساعت شنیدن</span></div>
     <p class="sub">هر کتاب را لمس کن تا بازش کنی.</p>
-    <div class="case">
-      <div class="row"><span class="lab">دم</span><div class="books" id="shelfA"></div><i class="plank"></i></div>
-      <div class="row"><span class="lab">بازدم</span><div class="books" id="shelfB"></div><i class="plank"></i></div>
-    </div>
+    <div class="shelfimg"><img src="/app/img/shelf-03.webp" alt="قفسهٔ چوبی منبت با ده کتاب چرمی تذهیب‌شده، پنج در هر طبقه" width="941" height="1672"><div id="shelfHot"></div></div>
   </section>
   <section class="blk" id="miz">
     <h2 class="sh">دور میز</h2>
@@ -266,10 +260,15 @@ ol{margin:0;padding-inline-start:1.3rem}
 <style>
 #bookView,#readView{min-height:100svh}
 .stage{padding:2rem 0 .6rem;perspective:1400px;background:radial-gradient(60% 45% at 50% 30%,rgba(201,164,92,.13),transparent 70%)}
-.book{position:relative;width:min(64vw,280px);aspect-ratio:300/420;margin:0 auto;transform-style:preserve-3d;transform:rotateY(-14deg) rotateX(4deg);transition:transform .8s}
+.book{position:relative;width:min(64vw,280px);aspect-ratio:3/4;margin:0 auto;transform-style:preserve-3d;transform:rotateY(-14deg) rotateX(4deg);transition:transform .8s}
 .book .pages{position:absolute;inset:6px 0 6px 6px;left:-12px;background:repeating-linear-gradient(90deg,#efe5cc 0 1px,#d9cba8 1px 2px);border-radius:3px 0 0 3px;transform:translateZ(-14px);box-shadow:0 30px 50px -20px rgba(0,0,0,.8)}
 .book .front{position:absolute;inset:0;transform-origin:100% 50%;transition:transform .85s cubic-bezier(.6,0,.3,1);border-radius:2px 5px 5px 2px;overflow:hidden;box-shadow:inset -10px 0 14px -6px rgba(0,0,0,.55),0 22px 40px -14px rgba(0,0,0,.85);backface-visibility:hidden}
 .book .front svg{width:100%;height:100%;display:block}
+.cvimg{position:relative;width:100%;height:100%}.cvimg img{width:100%;height:100%;object-fit:cover;display:block}
+.cvimg span{position:absolute;left:50%;translate:-50% -50%;white-space:nowrap;color:transparent;background:linear-gradient(180deg,#fbe7ad,#d1a14a 55%,#f0cf86);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 1px 1px rgba(0,0,0,.8))}
+.ct1{top:11.6%;font:700 clamp(.85rem,4.2cqw,1.25rem)/1 "Noto Nastaliq Urdu",serif;padding-top:.3em}
+.ct2{top:83%;font:700 clamp(.55rem,2.6cqw,.8rem)/1 Vazirmatn}
+.book .front{container-type:inline-size}
 .book .front::after{content:"";position:absolute;inset:0 0 0 auto;width:14px;background:linear-gradient(90deg,rgba(0,0,0,0),rgba(0,0,0,.45) 60%,rgba(255,255,255,.08));pointer-events:none}
 .book .rib{position:absolute;bottom:-26px;left:30%;width:12px;height:40px;background:linear-gradient(90deg,#6e1418,#a32a27,#6e1418);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%);transform:translateZ(-8px)}
 .book.open{transform:rotateY(0) rotateX(0)}.book.open .front{transform:rotateY(165deg)}
@@ -293,8 +292,9 @@ ol{margin:0;padding-inline-start:1.3rem}
 .wait{color:#9a7630;text-align:center}
 /* صفحهٔ کتاب */
 .rwrap{padding:.8rem .7rem 0;display:flex;flex-direction:column;align-items:center}
+#sheet:not(.night){background:url(/app/img/page-01.webp) center/100% 100% no-repeat}#sheet:not(.night)::before{display:none}
 #sheet{width:min(100%,34rem);height:calc(100svh - 240px);min-height:440px;overflow:hidden}
-#pg{position:absolute;inset:36px 26px 40px}
+#pg{position:absolute;inset:48px 32px 44px}
 #pg.l{animation:pl .45s ease}#pg.r{animation:pr .45s ease}
 @keyframes pl{from{opacity:0;transform:translateX(-26px)}}@keyframes pr{from{opacity:0;transform:translateX(26px)}}
 #run{position:absolute;top:-13px;left:0;right:0;text-align:center;font:600 .72rem "Noto Naskh Arabic",serif;color:#9a7630}
@@ -309,7 +309,7 @@ ol{margin:0;padding-inline-start:1.3rem}
 .pbody blockquote{margin:.3em 0 .6em;padding-inline-start:.8em;border-inline-start:2px solid #9a7630;color:#4a3a28}
 .pbody b{font-weight:700;color:#3a1f10}
 .pbody .wait{text-indent:0;margin-top:40%}
-#meas{position:absolute;visibility:hidden;inset:36px 26px 44px;overflow:hidden}
+#meas{position:absolute;visibility:hidden;inset:48px 32px 48px;overflow:hidden}
 #meas.first{top:calc(36px + var(--sar,118px))}
 #pbody{height:100%;overflow:hidden}#pbody.first{height:calc(100% - var(--sar,118px))}
 #pfoot{position:absolute;bottom:16px;left:0;right:0;text-align:center;font:600 .78rem "Noto Naskh Arabic",serif;color:#7a5a1e}
@@ -506,7 +506,8 @@ const corner=()=>`<path d="M0 0 H70 Q52 8 46 22 Q34 18 26 26 Q18 34 22 46 Q8 52 
 const flour=()=>`<path d="M0 0 C 14 2 22 10 24 24 M0 0 C 2 14 10 22 24 24"/><path d="M8 4 q10 -2 14 8 M4 8 q-2 10 8 14"/><circle cx="24" cy="24" r="3" fill="currentColor"/><path d="M28 6 q6 4 2 10 M6 28 q4 6 10 2"/>`;
 const rosette=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="9" fill="currentColor" fill-opacity=".2"/>${[0,45,90,135,180,225,270,315].map(a=>`<ellipse cy="-6" rx="2.4" ry="5" transform="rotate(${a})" fill="currentColor" fill-opacity=".55" stroke="none"/>`).join('')}<circle r="2.4" fill="currentColor"/></g>`;
 const four=f=>`<g transform="translate(27 27)">${f()}</g><g transform="translate(273 27) scale(-1 1)">${f()}</g><g transform="translate(27 393) scale(1 -1)">${f()}</g><g transform="translate(273 393) scale(-1 -1)">${f()}</g>`;
-function coverSVG(i){const c=LEATHER[i],id='c'+i,st=i%3,t=V[i][0],big=t.length>10;
+function coverSVG(i){const t=V[i][0];return `<div class="cvimg" role="img" aria-label="جلد ${ORD[i]}: ${t}"><img src="/app/img/cover-${String(i+1).padStart(2,'0')}.webp" alt=""><span class="ct1">${t}</span><span class="ct2">جلد ${ORD[i]}</span></div>`}
+function coverSVG_old(i){const c=LEATHER[i],id='c'+i,st=i%3,t=V[i][0],big=t.length>10;
  let inner='',title='';
  if(st===0){ /* ترنج و لچک */
   inner=`<g stroke-width="1.1">${four(corner)}</g><path d="${toranj(150,232,74,108,18)}" stroke-width="1.6" fill="currentColor" fill-opacity=".06"/><path d="${toranj(150,232,64,96,18)}" stroke-width=".7"/>
@@ -542,13 +543,12 @@ function coverSVG(i){const c=LEATHER[i],id='c'+i,st=i%3,t=V[i][0],big=t.length>1
 /* حافظهٔ خواننده، فقط روی همین گوشی */
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 /* قفسه */
-const shelves=[document.getElementById('shelfA'),document.getElementById('shelfB')];
-const HT=[94,88,96,90,86,92,97,89,93,87],WD=[52,48,54,50,46,52,47,55,49,53];
-V.forEach((v,i)=>{const b=document.createElement('a');b.href='#v'+(i+1);b.className='spine s'+(i%3);
- b.style.cssText=`--lc:${LEATHER[i]};height:${HT[i]}%;width:${WD[i]}px`;b.setAttribute('aria-label','جلد '+ORD[i]+': '+v[0]);
- b.innerHTML=`<i class="band t"></i><span class="st">${v[0]}</span><i class="band b"></i><span class="sn">${fa(i+1)}</span>`;
- b.addEventListener('click',e=>{e.preventDefault();b.classList.add('pull');setTimeout(()=>{location.hash='v'+(i+1);b.classList.remove('pull')},380)});
- shelves[i<5?0:1].appendChild(b)});
+const shelfHot=document.getElementById('shelfHot');
+V.forEach((v,i)=>{const b=document.createElement('a');b.href='#v'+(i+1);b.className='hot';const col=4-i%5,top=i<5;
+ b.style.left=(21.1+14.6*col)+'%';b.style.top=(top?40.6:66.6)+'%';b.setAttribute('aria-label','جلد '+ORD[i]+': '+v[0]);
+ b.innerHTML='<i>'+fa(i+1)+'</i><b></b>';b.lastChild.textContent=v[0];
+ b.addEventListener('click',e=>{e.preventDefault();b.classList.add('pull');setTimeout(()=>{location.hash='v'+(i+1);b.classList.remove('pull')},420)});
+ shelfHot.appendChild(b)});
 
 /* نمایش‌ها */
 const home=document.getElementById('homeView'),bookV=document.getElementById('bookView'),readV=document.getElementById('readView');
