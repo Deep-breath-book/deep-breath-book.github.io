@@ -1,0 +1,44 @@
+/* LTR: English typography and mirrored layout */
+body{font-size:16px;line-height:1.65;font-weight:400}
+.sh{font:700 1.75rem/1.25 Cormorant,Georgia,serif;margin-bottom:.4rem}
+.invite{font:600 1.45rem/1.35 Cormorant,Georgia,serif}
+.emb b{font:600 1.25rem/1.2 Cormorant,Georgia,serif}.emb b.ph{font-size:1.35rem}
+h1,.mintro h1{line-height:1.1;margin:.4rem 0 .5rem;font-family:Cormorant,Georgia,serif}.mintro h1{font-size:3rem}
+.mhd b{font:700 1.3rem Cormorant,Georgia,serif}
+.stats span{line-height:1.4}.stats b{font:700 1.7rem/1.1 Cormorant,Georgia,serif}
+.moreB{right:10px;left:auto;font-weight:600}
+.seat{font:600 clamp(.6rem,2.45vw,.76rem)/1.2 "EB Garamond",Georgia,serif;padding:.55rem 1.05rem}
+.mi{line-height:1.35}.mi b{font:700 1.2em/1.25 "EB Garamond",Georgia,serif}.mi .k{letter-spacing:.01em}.mi a{margin-top:.4em}.mi p{font-family:"EB Garamond",Georgia,serif;font-size:1.06em;-webkit-line-clamp:4}
+.vw button{white-space:nowrap}
+.hit{line-height:1.5}.hit small{margin-bottom:.2rem}
+/* book opens from the right, spine on the left */
+.book{transform:rotateY(14deg) rotateX(4deg)}
+.book .pages{left:6px;right:-12px;border-radius:0 3px 3px 0}
+.book .front{transform-origin:0 50%;border-radius:5px 2px 2px 5px;box-shadow:inset 10px 0 14px -6px rgba(0,0,0,.55),0 22px 40px -14px rgba(0,0,0,.85)}
+.book .front::after{inset:0 auto 0 0;background:linear-gradient(270deg,rgba(0,0,0,0),rgba(0,0,0,.45) 60%,rgba(255,255,255,.08))}
+.book .rib{left:auto;right:30%}
+.book.open{transform:rotateY(0) rotateX(0)}.book.open .front{transform:rotateY(-165deg)}
+#tocpage h2{font:700 2.5rem/1.15 Cormorant,Georgia,serif;margin:.2rem 0 .3rem}
+#tocpage .tk{letter-spacing:.04em}#tocpage .ts{font-size:1.08rem;line-height:1.45}
+.tr b{font:700 1.12rem/1.35 "EB Garamond",Georgia,serif}.tr small{font:400 .98rem/1.45 "EB Garamond",Georgia,serif;margin-top:.15rem}
+.tr .no{min-width:2.5rem;font-size:.74rem;font-weight:600}
+#sart{font:700 clamp(.95rem,4.1vw,1.25rem)/1.05 Cormorant,Georgia,serif;padding:0 30%;text-align:center}
+.pbody,#meas{font-size:calc(var(--fz,18px)*1.05);text-align:start;hyphens:auto;-webkit-hyphens:auto}
+.pbody p{text-indent:0;margin:0 0 .7em}.pbody p.cont{margin-bottom:0}
+.pbody p.li::before{right:auto;left:.25em;top:.7em}
+.pbody h2,#meas h2{font:700 1.35em/1.25 Cormorant,Georgia,serif;margin:.6em 0 .5em}.pbody h3,#meas h3{font:700 1.15em/1.3 Cormorant,Georgia,serif;margin:.6em 0 .3em}
+.pbody b{font-weight:700}
+#sheet.vz .pbody,#sheet.vz #meas{font-family:Inter,sans-serif;font-size:calc(var(--fz,18px)*.92)}
+#run{font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gll small{direction:rtl}
+.rvt,.exl{line-height:1.6}.exl{font-size:1.1rem}.rvt{font-size:1.2rem}
+dialog h3{font:700 1.6rem/1.2 Cormorant,Georgia,serif}dialog p{line-height:1.5}#glD .ctx{font-size:1.12rem;line-height:1.5!important}
+#tour h3{font:700 1.5rem/1.2 Cormorant,Georgia,serif}
+.snd{left:auto;right:14px}#sndPanel{left:auto;right:0}.vhint{line-height:1.4}
+.srl .sn,.srl a{line-height:1.45}.drow a{line-height:1.45}
+.dtools .btn{line-height:1.25;text-align:center}
+.askf .btn{min-width:6rem}.chips a{white-space:nowrap}
+#plC{min-width:6.4rem}
+@media (orientation:landscape) and (max-height:560px){body[data-view=read] .pbody,body[data-view=read] #meas{line-height:1.6!important}}
+.hot{width:11%;height:25.6%}
+.stats b,.no,.tn{font-variant-numeric:lining-nums}.sh,h2,h1,#sart,#tocpage h2{font-variant-numeric:lining-nums}

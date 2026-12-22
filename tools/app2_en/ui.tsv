@@ -1,0 +1,229 @@
+آرام‌تر شدی؟ هر وقت خواستی، دوباره لمس کن.	Feeling calmer? Tap again whenever you like.
+(cur?'دَم':'بازدم')	(cur?'Inhale':'Exhale')
+<label>نوعش<	<label>Type<
+<option>اشتباه<	<option>Mistake<
+<option>سؤال<	<option>Question<
+<option>خلاصهٔ گفتگو با هوش مصنوعی<	<option>Summary of an AI chat<
+نفس عمیق — نگرش‌های رقیب دور یک میز	Deep Breath: rival views at one table
+کتاب «نفس عمیق»: نگرش‌های رقیب دور یک میز، هر کدام با قوی‌ترین حرفش. ده جلد، رایگان. بخوان، گوش کن، یا با هوش مصنوعی خودت دربارهٔ آن حرف بزن.	Deep Breath: rival views at one table, each in its strongest form. Ten volumes, free. Read it, listen to it, or talk it over with your own AI.
+نگرش‌های رقیب دور یک میز. داوری با خود توست.	Rival views at one table. The verdict is yours.
+راهنمای هوش مصنوعی	Guide for AI
+این صفحه جاوااسکریپت می‌خواهد. متن ساده:	This page needs JavaScript. Plain text:
+از اینجا بخوان	read it here
+با هم نفس عمیق را تجربه کنیم	Let’s take a deep breath together
+نفس عمیق: لمس کن تا دم و بازدم را با هم برویم	Deep breath: tap to breathe in and out together
+لمس کن · یک دقیقه، شش نفس آرام	Tap · one minute, six calm breaths
+<b>۱۰</b>جلد	<b>10</b>volumes
+<b>۱۲۵</b>فصل	<b>125</b>chapters
+<b>حدود ۶۸</b>ساعت شنیدن	<b>about __HOURS__</b>hours to listen
+هر کتاب را لمس کن تا بازش کنی.	Tap any book to open it.
+قفسهٔ چوبی منبت «نفس عمیق» با ده کتاب چرمی تذهیب‌شده، پنج در هر طبقه	Carved wooden bookcase with the ten gilded leather volumes of Deep Breath, five on each shelf
+نگرش‌های هر فصل سر میز می‌نشینند. راوی وسط میز است، و صندلی جلو جای خود توست.	The views of each chapter take their seats at the table. The narrator is in the middle, and the front seat is yours.
+<label>جلد<	<label>Volume<
+<label>فصل<	<label>Chapter<
+میز گرد منبت با ده صندلی کنده‌کاری‌شده، زیر نور یک چراغ مسی	Round inlaid table with ten carved chairs under a copper lamp
+پیش از باور، پیش از انکار، یک نفس عمیق.	Before you believe, before you deny, take a deep breath.
+نگرش‌های رقیب دور یک میز می‌نشینند، هر کدام با قوی‌ترین حرفش. یک راوی مدرک‌ها را وسط می‌گذارد. داوری با خود توست.	Rival views sit down at one table, each with its strongest argument. A narrator puts the evidence in the middle. The verdict is yours.
+<p class="small by">نوشتهٔ <button type="button" id="abB" class="lnk">سیامک (سیا)</button> · رایگان</p>	<p class="small by">By <button type="button" id="abB" class="lnk">Siamak (Sia)</button> · free</p>
+همه چیز فقط روی همین گوشی می‌ماند، بی‌نام و بی‌رمز.	Everything stays on this device only. No name, no password.
+پیشرفت ده جلد	Progress through the ten volumes
+نقشهٔ نگرش تو	Your map of views
+>نشانک‌ها<	>Bookmarks<
+>یادداشت‌ها<	>Notes<
+>واژه‌نامه<	>Glossary<
+ساختن کد انتقال	Create transfer code
+وارد کردن کد	Enter code
+کد انتقال	Transfer code
+یک کلمه یا یک سؤال بنویس. در متن ده جلد می‌گردیم، یا هوش مصنوعی خودت از روی کتاب خلاصه می‌دهد.	Type a word or a question. We search all ten volumes, or your own AI sums up what the book says.
+مثلاً: آزادی اراده، کوروش، چرا باور می‌کنیم؟	For example: free will, Cyrus, why do we believe?
+>بگرد<	>Search<
+بپرس از ChatGPT	Ask ChatGPT
+بپرس از Claude	Ask Claude
+با هوش مصنوعی خودت	With your own AI
+کتاب را می‌شود همین‌جا شنید: زیر هر صفحه «گوش کن» را بزن.	You can listen to the book right here: tap “Listen” under any page.
+هوش مصنوعی خودت هم میزبانت می‌شود و کتاب را تکه‌تکه می‌خواند، به هر زبانی. دربارهٔ کتاب با او حرف بزن: بپرس، بحث کن، یا بخواه جایی را ساده‌تر بگوید.	Your own AI can also be your host and read you the book piece by piece, in any language. Talk with it about the book: ask, argue, or have it put something more simply.
+شروع در ChatGPT	Start in ChatGPT
+شروع در Claude	Start in Claude
+مثل یک اپ نصبش کن	Install it like an app
+در Safari دکمهٔ «اشتراک‌گذاری» را بزن.	In Safari, tap the Share button.
+«Add to Home Screen» را انتخاب کن.	Choose “Add to Home Screen.”
+از آن به بعد با آیکون خودش باز می‌شود، و جایت را یادش می‌ماند.	From then on it opens from its own icon and remembers your place.
+این جلد را گوش کن	Listen to this volume
+کتاب را باز کن	Open the book
+>فهرست<	>Contents<
+>گوش کن<	>Listen<
+'مکث صدا':'گوش کن'	'Pause':'Listen'
+>نشانک<	>Bookmark<
+'نشانک‌شده':'نشانک'	'Bookmarked':'Bookmark'
+>یادداشت<	>Note<
+>منبع<	>Sources<
+>مثال بیشتر<	>More examples<
+>مرور فصل<	>Review<
+>موسیقی<	>Music<
+>نظر<	>Feedback<
+>تنظیمات<	>Settings<
+از هوش مصنوعی بخواه:	Ask your AI to:
+صفحهٔ قبل	Back
+اندازهٔ متن	Text size
+aria-label="ریزتر">آ-	aria-label="Smaller">A−
+aria-label="درشت‌تر">آ+	aria-label="Larger">A+
+فاصلهٔ خط‌ها	Line spacing
+data-v="1.8">کم	data-v="1.45">Tight
+data-v="2.05">معمولی	data-v="1.62">Normal
+data-v="2.35">زیاد	data-v="1.85">Loose
+<span>خط</span>	<span>Font</span>
+>نسخ<	>Book<
+>وزیر<	>Plain<
+<span>کاغذ</span>	<span>Paper</span>
+>روز<	>Day<
+>شب<	>Night<
+سرعت پخش صدا	Playback speed
+>۰٫۸<	>0.8<
+>۱٫۲۵<	>1.25<
+>۱٫۵<	>1.5<
+>۱<	>1<
+زمان‌سنج خواب: صدا خاموش شد.	Sleep timer: sound is off.
+زمان‌سنج خواب	Sleep timer
+>خاموش<	>Off<
+>۱۰<	>10<
+>۲۰<	>20<
+>۳۰ دقیقه<	>30 min<
+هوش مصنوعی من	My AI
+واژه‌نامهٔ کتاب	Glossary of the book
+اصطلاح‌هایی که کتاب با معادل انگلیسی‌شان آورده.	Key terms from the book, with their Persian names.
+هر چه به ذهنت رسید. فقط روی همین گوشی می‌ماند.	Whatever came to mind. It stays on this device only.
+>نگه دار<	>Save<
+منبع‌های این فصل هنوز برای انتشار آماده نشده‌اند.	The sources for this chapter are not ready yet.
+منبع‌های این فصل	Sources for this chapter
+<h3>دربارهٔ نویسنده</h3>	<h3>About the author</h3>
+aria-label="پخش صدای کتاب"	aria-label="Book audio player"
+بستن پخش صدا	Close player
+۱۰ ثانیه عقب	10 seconds back
+۱۰ ثانیه جلو	10 seconds forward
+>−۱۰<	>−10<
+>+۱۰<	>+10<
+جای پخش	Position
+<h3>نظرت را بگو</h3>	<h3>Tell us what you think</h3>
+>نظرت را بگو<	>Give feedback<
+پیامت مستقیم به نویسنده می‌رسد. هر خانه جز متن، اختیاری است. پیام در سرویس Netlify نگه داشته می‌شود و حدود یک سال بعد پاک می‌شود.	Your message goes to the author. Every field except the message is optional. Messages are stored with Netlify, the service that handles this form.
+کجای کتاب<	Where in the book<
+مثلاً جلد ۴، فصل ۲	For example: Volume 4, Chapter 2
+<label>متن<	<label>Message<
+هر چه می‌خواهی بگو. اگر خلاصهٔ گفتگو با هوش مصنوعی داری، اینجا بچسبان.	Say anything you like. If you have a summary of an AI chat, paste it here.
+لینک گفتگو با هوش مصنوعی (اختیاری)	Link to an AI chat (optional)
+در ChatGPT یا Claude دکمهٔ Share را بزن و لینک را اینجا بچسبان	In ChatGPT or Claude tap Share and paste the link here
+ایمیل، اگر جواب می‌خواهی (اختیاری)	Email, if you’d like a reply (optional)
+>بفرست<	>Send<
+پیام نرفت. اینترنت را ببین و دوباره بزن. متنت سر جایش است.	The message didn’t go through. Check your connection and try again. Your text is still here.
+<h3>ممنون</h3><p>پیامت فرستاده شد. نویسنده آن را می‌خواند.</p>	<h3>Thank you</h3><p>Your message was sent. The author will read it.</p>
+aria-label="راهنمای سایت"	aria-label="Site tour"
+>راهنمای سایت<	>Site tour<
+>رد شو<	>Skip<
+data-fb="نظر"	data-fb="Comment"
+kind||'نظر'	kind||'Comment'
+openFb('نظر'	openFb('Comment'
+نفس عمیق · نسخهٔ آزمایشی<br>صدای کتاب با ماشین ساخته شده است (Azure، صدای فرید).	Deep Breath · test edition<br>Translated from Persian with AI help. The narration is a computer voice (Azure).
+>متن ساده<	>Plain text<
+موسیقی پس‌زمینه	Background music
+ارکستر · ایران	Orchestra · Iran
+نی · طلوع	Ney flute · Sunrise
+فلوت · مهتاب	Flute · Moonlight
+data-m="off">بی‌صدا	data-m="off">Silent
+بلندی موسیقی	Music volume
+جدا از صدای گوینده. صدای گوینده با دکمه‌های گوشی.	Separate from the narrator, whose volume follows your phone buttons.
+وقتی گوینده می‌خواند	While the narrator is reading
+موسیقی آرام زیر صدا	Keep music soft underneath
+موسیقی قطع شود	Turn music off
+ارکستر	Orchestra
+فلوت	Flute
+'بی‌صدا':(started?'موسیقی · '	'Silent':(started?'Music · '
+موسیقی با اولین لمس	Music on first tap
+off:'بی‌صدا'	off:'Silent'
+ney:'نی'	ney:'Ney'
+'سمت دم':'سمت بازدم'	'the Inhale side':'the Exhale side'
+'نفس عمیق · جلد '+ORD[i]	'Deep Breath · Volume '+ORD[i]
+fa(t.length-2)+' فصل · '	fa(t.length-2)+' chapters · '
+k===0?'آغاز':k===t.length-1?'پایان':fa(k)	k===0?'Start':k===t.length-1?'End':fa(k)
+' · صفحهٔ '+fa(pi+1)+' از '+fa(pages.length)	' · page '+fa(pi+1)+' of '+fa(pages.length)
+'در این صفحه حدود '+fa(wc)+' کلمه هست.'	'About '+fa(wc)+' words on this page.'
+(ch<VOL.length-1?'فصل بعد':'پایان'):'صفحهٔ بعد'	(ch<VOL.length-1?'Next chapter':'End'):'Next'
+صفحهٔ بعد	Next
+در حال باز کردن کتاب…	Opening the book…
+متن باز نشد. صفحه را تازه کن.	The text didn’t open. Refresh the page.
+'ساده‌تر بگو','این تکه را ساده‌تر و کوتاه‌تر برایم توضیح بده.'	'Make it simpler','Explain this passage to me in simpler, shorter words.'
+'یک مثال بزن','برای این تکه یک مثال از زندگی روزمره بزن.'	'Give an example','Give me an example from everyday life for this passage.'
+'نگرش مخالف','نگرش مقابل این تکه چه می‌گوید؟ منصفانه و در قوی‌ترین شکلش.'	'The opposite view','What does the view opposite this passage say? Fairly, and in its strongest form.'
+'از من بپرس','دربارهٔ این تکه یک سؤال کوتاه از من بپرس تا ببینم فهمیده‌ام.'	'Quiz me','Ask me one short question about this passage so I can see whether I understood it.'
+'بلند برایم بخوان','این تکه را عیناً و آرام برایم بخوان، بعد بپرس ادامه بدهیم یا نه.'	'Read it aloud','Read this passage to me word for word, calmly, then ask whether we should go on.'
+'کتاب «نفس عمیق»، جلد '+ORD[curV]+' «'+V[curV][0]+'»، فصل «'+VOL[ch].t+'». راهنمای میزبانی کتاب: 	'The book “Deep Breath,” Volume '+ORD[curV]+' (“'+V[curV][0]+'”), “'+VOL[ch].t+'”. Guide for hosting the book: 
+این تکه از متن کتاب است:\n«'+cut+'»	This is a passage from the book:\n“'+cut+'”
+'راوی · فصل '+fa(tc)+' از جلد '+ORD[tv]	'Narrator · Volume '+ORD[tv]+', Chapter '+fa(tc)
+این فصل را بخوان	Read this chapter
+'نگرش '+fa(k+1)+' از '+fa(S.length)	'View '+fa(k+1)+' of '+fa(S.length)
+'نگرش '+fa(k+1)+': '	'View '+fa(k+1)+': '
+حرفش را کامل بخوان	Read the full case
+داوری با خود توست	The verdict is yours
+حرف همه را بشنو، مدرک‌ها را ببین، و با دلیل جایی بایست.	Hear everyone out, look at the evidence, and take a place you can give reasons for.
+جای تو	Your seat
+'درود. کتاب «نفس عمیق» را می‌خوانم. راهنمای کتاب و نشانی همهٔ متن‌ها اینجاست: 	'Hello. I am reading the book “Deep Breath.” The guide and the addresses of all the texts are here: 
+سؤال من: '	My question: '
+لطفاً فقط از متن خود کتاب جواب بده: اول یک خلاصهٔ کوتاه، بعد بگو در کدام جلد و فصل آمده و نشانی همان تکه را بده، و آخر با یک نکته یا سؤال جذاب از همان فصل مرا کنجکاو کن که اصل متن را بخوانم. هر جا حرف خودت است و از کتاب نیست، روشن بگو.	Please answer only from the text of the book itself: first a short summary, then say which volume and chapter it is in and give the address of that piece, and finish with an interesting point or question from the same chapter that makes me want to read the original. Say clearly whenever something is your own and not from the book.
+در حال گشتن در ده جلد…	Searching ten volumes…
+چیزی پیدا نشد. سؤالت را از هوش مصنوعی بپرس.	Nothing found. Try asking your AI.
+' نتیجهٔ اول':' نتیجه'	' first results':' results'
+' · صفحهٔ '+fa(pi+1)):''	' · page '+fa(pi+1)):''
+'با هم نفس عمیق','پیش از شروع، این نشان را لمس کن: یک دقیقه با هم آرام نفس می‌کشیم.'	'A deep breath together','Before you start, tap this emblem: one minute of calm breathing together.'
+'کتابخانه','ده جلد کتاب. هر کدام را لمس کن تا جلدش، فهرستش و متنش باز شود.'	'The library','Ten volumes. Tap any one to open its cover, contents and text.'
+'دور میز','جلد و فصل را انتخاب کن تا ببینی کدام نگرش‌ها سر میز نشسته‌اند. صندلی جلو جای خود توست.'	'At the table','Pick a volume and a chapter to see which views are sitting at the table. The front seat is yours.'
+'از کتاب بپرس','هر سؤالی داری بنویس: در متن کتاب می‌گردیم، یا هوش مصنوعی خودت از روی کتاب جواب می‌دهد.'	'Ask the book','Type any question: we search the text, or your own AI answers from the book.'
+'موسیقی و صدا','موسیقی را از این دکمه عوض یا خاموش کن. در صفحهٔ کتاب، متن را می‌شود شنید.'	'Music and sound','Change the music or turn it off here. On a book page you can listen to the text.'
+fa(ti+1)+' از '+fa(TOUR.length)	fa(ti+1)+' of '+fa(TOUR.length)
+'شروع کنیم':'بعدی'	'Let’s begin':'Next'
+جای این اصطلاح در کتاب: 	Where this term appears: 
+برای آغاز و پایان جلد منبع جدایی نیست.	The opening and ending of a volume have no separate sources.
+includes('آنچه با خودت')	includes('What You Take With You')
+fa(rvI+1)+' از '+fa(rvL.length)	fa(rvI+1)+' of '+fa(rvL.length)
+'بعدی':'تمام'	'Next':'Done'
+'مرور «'+VOL[ch].t+'»'	'Review: '+VOL[ch].t
+'قانع شدم'	'Convinced me'
+'نشدم'	'Didn’t'
+'نمی‌دانم'	'Not sure'
+از خاطرات نویسنده: 	From the author’s memories: 
+'منبع: '	'Source: '
+'می‌خواهم کتاب «نفس عمیق» را با تو بخوانم. لطفاً این راهنما را باز کن و طبق آن میزبان من شو: 	'I want to read the book “Deep Breath” with you, in English. Please open this guide and be my host as it describes: 
+'ادامهٔ شنیدن: '	'Keep listening: '
+'ادامه بده: '	'Continue: '
+'ادامه بده'	'Continue'
+fa(p)+'٪'	fa(p)+'%'
+fa(p)+' درصد خوانده شده'	fa(p)+' percent read'
+هنوز چیزی نیست.	Nothing here yet.
+'پاک کن'	'Delete'
+دور میز، زیر هر نگرش بزن «قانع شدم» یا «نشدم». اینجا می‌بینی به کدام نگرش‌ها نزدیک‌تری. فقط روی همین گوشی می‌ماند.	At the table, tap “Convinced me” or “Didn’t” under any view. Here you will see which views you are closer to. It stays on this device only.
+'قانعم کردند'	'These convinced me'
+'قانعم نکردند'	'These did not'
+Transfer code ساخته و کپی شد. در گوشی دیگر، «Enter code» را بزن و بچسبان.	Transfer code created and copied. On the other device, tap “Enter code” and paste it.
+کد را اینجا بچسبان و دوباره «Enter code» را بزن	Paste the code here and tap “Enter code” again
+همه چیز منتقل شد.	Everything has been moved.
+این کد درست نیست.	This code isn’t right.
+'مکث'	'Pause'
+'پخش'	'Play'
+"پخش"	"Play"
+در حال آوردن صدا…	Loading audio…
+صدا باز نشد. اینترنت را ببین و دوباره بزن.	The audio didn’t open. Check your connection and tap again.
+mmss(au.currentTime)+' از '+mmss(au.duration)	mmss(au.currentTime)+' / '+mmss(au.duration)
+'آرام از بینی، تا پایین شکم':'آهسته رها کن، شانه‌ها پایین'	'Softly through the nose, down to the belly':'Let it go slowly, shoulders down'
+بستن ✕	Close ✕
+"بستن"	"Close"
+>بستن<	>Close<
+>بعدی<	>Next<
+>شروع کن<	>Start<
+'شروع کن'	'Start'
+> بیشتر<	> More<
+"بیشتر"	"More"
+کتابخانه	Library
+دور میز	At the Table
+میز من	My Desk
+از کتاب بپرس	Ask the Book
+'جلد '+ORD	'Volume '+ORD
+"جلد ${ORD[i]}	"Volume ${ORD[i]}
+نفس عمیق	Deep Breath
