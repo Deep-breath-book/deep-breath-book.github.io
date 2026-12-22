@@ -18,4 +18,5 @@ for d, _, fs in os.walk(SRC):
             open(t, "w", encoding="utf-8").write(x)
         else: shutil.copyfile(s, t)
 open(os.path.join(OUT, ".nojekyll"), "w").close()
+open(os.path.join(OUT, "CNAME"), "w").write("deepbreathbook.com\n")  # custom domain; without it the site leaves its domain
 print("path rewrites:", n)
