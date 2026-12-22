@@ -157,6 +157,7 @@ for v in range(2, 11):
              full=f"{BASE}/text/{vdir(v)}/{u['key']}.md", html=f"{BASE}/read/{vdir(v)}/{u['key']}.html",
              parts=[purl(v, u["key"], i) for i in range(u["n"])]) for u in V["units"]]))
 v1["index"] = f"{BASE}/text/v01/index.md"
+cat["status"] = "منتشر شده"
 json.dump(cat, open(f"{OUT}/catalog.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 # ---------- llms.txt ----------
@@ -166,8 +167,9 @@ def rep(a, b):
     assert a in ll, a[:60]
     ll = ll.replace(a, b)
 rep("Volume 1 is complete. Volumes 2 to 10 are not published yet. Tell the reader this once, briefly.",
-    "All 10 volumes are published. Tell the reader once, briefly, that this is a test edition.")
-rep("۴. یک بار بگو این نسخهٔ آزمایشی است و فعلاً جلد ۱ آماده است.", "۴. یک بار بگو این نسخهٔ آزمایشی است. هر ده جلد آماده است.")
+    "All 10 volumes are published.")
+rep("۴. یک بار بگو این نسخهٔ آزمایشی است و فعلاً جلد ۱ آماده است.", "۴. هر ده جلد آماده است.")
+rep("Status: test edition (نسخهٔ آزمایشی), written", "Status: written")
 rep("بگو آن جلد هنوز منتشر نشده و فعلاً فقط جلد ۱ آماده است.", "بگو جای کاملش کدام جلد است و اگر خواست، همان‌جا را باز کن (فهرست هر جلد پایین آمده).")
 for v in range(2, 11):
     ll = re.sub(r"(- جلد %s — [^\n]*?) ⏳" % re.escape(fa(v)), r"\1 ✅ آماده", ll)
@@ -211,6 +213,8 @@ for k, (v, u) in enumerate(seq):
     if v == 1:  # only refresh the nav of volume 1's last page
         p = f"{OUT}/read/v01/end.html"; t = open(p, encoding="utf-8").read()
         t = re.sub(r'<nav class="pn">.*?</nav>', nav, t, flags=re.S); open(p, "w", encoding="utf-8").write(t)
+        p = f"{OUT}/read/v01/{u['key']}.html"; t = open(p, encoding="utf-8").read()  # برچسب قدیم در netlify-original مانده
+        open(p, "w", encoding="utf-8").write(t.replace('<footer class="foot">نسخهٔ آزمایشی · ', '<footer class="foot">'))
         continue
     body = f"""<header class="top"><a href="/">🌬️ نفس عمیق</a><span>جلد {fa(v)} · {html.escape(vols[v]['name'])}</span></header>
 <main class="book">
@@ -218,7 +222,7 @@ for k, (v, u) in enumerate(seq):
 {md2html(u['blocks'])}
 {nav}
 </main>
-<footer class="foot">نسخهٔ آزمایشی · <a href="/">فهرست</a></footer>
+<footer class="foot"><a href="/">فهرست</a></footer>
 </body>
 </html>
 """
