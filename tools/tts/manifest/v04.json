@@ -42,10 +42,10 @@
 "vol": "v04"
 },
 "v04-c01-p07-farid": {
-"bytes": 1271808,
-"chars": 2289,
+"bytes": 1271520,
+"chars": 2290,
 "file": "v04-c01-p07-farid.mp3",
-"h": "ed3f925a5c6b6c8e",
+"h": "77807d633343b79a",
 "vol": "v04"
 },
 "v04-c01-p08-farid": {
@@ -63,10 +63,10 @@
 "vol": "v04"
 },
 "v04-c02-p01-farid": {
-"bytes": 975456,
-"chars": 1848,
+"bytes": 975888,
+"chars": 1849,
 "file": "v04-c02-p01-farid.mp3",
-"h": "113ef5ff0c4492ab",
+"h": "8c833d1838530ded",
 "vol": "v04"
 },
 "v04-c02-p02-farid": {
@@ -84,10 +84,10 @@
 "vol": "v04"
 },
 "v04-c02-p04-farid": {
-"bytes": 1827072,
-"chars": 3542,
+"bytes": 1827648,
+"chars": 3543,
 "file": "v04-c02-p04-farid.mp3",
-"h": "dade76aab6156bb9",
+"h": "63d86b7c5da3ce77",
 "vol": "v04"
 },
 "v04-c02-p05-farid": {
@@ -197,9 +197,9 @@
 },
 "v04-c04-p05-farid": {
 "bytes": 1897056,
-"chars": 3703,
+"chars": 3704,
 "file": "v04-c04-p05-farid.mp3",
-"h": "6ba747cf8936cf4f",
+"h": "e2ab3fddcf5fc761",
 "vol": "v04"
 },
 "v04-c04-p06-farid": {
@@ -245,10 +245,10 @@
 "vol": "v04"
 },
 "v04-c05-p05-farid": {
-"bytes": 1783872,
-"chars": 3305,
+"bytes": 1783728,
+"chars": 3306,
 "file": "v04-c05-p05-farid.mp3",
-"h": "13670da8b1885dd2",
+"h": "69b3627b03d0d47b",
 "vol": "v04"
 },
 "v04-c05-p06-farid": {
@@ -294,10 +294,10 @@
 "vol": "v04"
 },
 "v04-c06-p06-farid": {
-"bytes": 1084176,
-"chars": 1959,
+"bytes": 1083600,
+"chars": 1960,
 "file": "v04-c06-p06-farid.mp3",
-"h": "526b3c2b33828396",
+"h": "c1de718d7c72ea23",
 "vol": "v04"
 },
 "v04-c06-p07-farid": {
@@ -700,10 +700,10 @@
 "vol": "v04"
 },
 "v04-c14-p02-farid": {
-"bytes": 924912,
-"chars": 1786,
+"bytes": 925200,
+"chars": 1787,
 "file": "v04-c14-p02-farid.mp3",
-"h": "50336758942b6391",
+"h": "a6bf761d64cbc3ab",
 "vol": "v04"
 },
 "v04-c14-p03-farid": {
@@ -742,10 +742,10 @@
 "vol": "v04"
 },
 "v04-c14-p08-farid": {
-"bytes": 964800,
-"chars": 1886,
+"bytes": 965088,
+"chars": 1887,
 "file": "v04-c14-p08-farid.mp3",
-"h": "f90bbed99701287f",
+"h": "651cf845c62c850e",
 "vol": "v04"
 },
 "v04-c14-p09-farid": {
