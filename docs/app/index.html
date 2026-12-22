@@ -49,6 +49,11 @@ b,strong,h2,h3{font-weight:800}
  body[data-view=read] .pbody,body[data-view=read] #meas{font-size:calc(var(--fz,18px)*1.3)!important;line-height:1.95}
  body[data-view=read] .pbody h2,body[data-view=read] .pbody h3,body[data-view=read] .pbody b,body[data-view=read] .pbody strong{color:#e3c587}
 }
+
+/* نشان «Powered by Netlify» پایین راست: روی Netlify همه‌چیز از آن بالاتر بنشیند */
+body.nb:not(.pl) #tour,body.nb:not(.pl) .snd{bottom:calc(78px + env(safe-area-inset-bottom))}
+body.nb #homeView{padding-bottom:70px}body.nb .more{padding-bottom:90px}
+@media (orientation:landscape) and (max-height:560px){body.nb[data-view=read] #pg,body.nb[data-view=read] #meas{bottom:64px!important}}
 </style>
 </head>
 <body>
@@ -960,6 +965,7 @@ function startGuide(){emb.setAttribute('aria-pressed','true');let n=0,sec=5,cur=
     eh.textContent=d?'آرام از بینی، تا پایین شکم':'آهسته رها کن، شانه‌ها پایین';if(!d)bd.children[Math.floor(n/2)].classList.add('f');n++};
   say();guide=setInterval(say,5000);tick1=setInterval(()=>{sec=Math.max(1,sec-1);show()},1000);windOn();if(mus)fade(mus,.55,1)}
 emb.addEventListener('click',()=>guide?stopGuide():startGuide());
+if(/netlify\.app$/.test(location.hostname))document.body.classList.add('nb');
 route();sndUI();plP.innerHTML=ICO.play;
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/app/sw.js',{scope:'/app/'}).catch(()=>{}));
 
