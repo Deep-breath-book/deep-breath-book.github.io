@@ -10,7 +10,7 @@ const sameCh=()=>AP&&VOL&&!readV.hidden&&AP.v===curV&&AP.c===ch;
 const auName=(v,key,k)=>{const vv='v'+String(v+1).padStart(2,'0');return[vv,vv+'-'+key+'-p'+String(k+1).padStart(2,'0')+'-farid.mp3']};
 function auLoad(v,c,k,frac,t){getVol(v+1).then(vol=>{const C=vol[c];if(!C||!C.a||k>=C.a.length)return;AP={v,c,k,pg:null,C,n:vol.length};auTry=0;seekTo=t!=null?{t}:frac?{f:frac}:null;
     const [vv,f]=auName(v,C.k,k);au.src=AUB+'audio-'+vv+'/'+f;au.defaultPlaybackRate=au.playbackRate=+ST.sp||1;const p=au.play();if(p)p.catch(()=>{});
-    if(plB.hidden){plB.hidden=false;document.body.classList.add('pl');repag()}
+    document.body.classList.toggle('nb',!!document.querySelector('body>iframe,iframe[title*=etlify]'));if(plB.hidden){plB.hidden=false;document.body.classList.add('pl');repag()}
     plT.textContent=V[v][0]+' · '+C.t;auMeta();auSave()})}
 function auMeta(){if(!('mediaSession' in navigator)||!AP)return;const M=navigator.mediaSession;
   try{M.metadata=new MediaMetadata({title:AP.C.t,artist:'نفس عمیق',album:'جلد '+ORD[AP.v]+': '+V[AP.v][0],artwork:[{src:'/app/icon-512.png',sizes:'512x512',type:'image/png'}]});

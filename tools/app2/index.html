@@ -409,6 +409,8 @@ body[data-view=read] .foot,body[data-view=book] .foot{display:none}
 #pl .p2 #plP{background:var(--gold);color:var(--bg);border-color:var(--gold)}
 #plS{flex:1;accent-color:#c9a45c;height:32px}#plC{font-size:.72rem;color:var(--soft);min-width:5.6rem;text-align:center;line-height:1.4}
 .ctl{display:flex;flex-direction:column}.ctl .r2{order:1;padding-bottom:.2rem}.ctl .r2 #say{order:-1;background:var(--gold);color:var(--bg);font-weight:800;padding:0 1.3rem}.ctl .sets{order:2}.ctl .aiask{order:3;padding-bottom:1.4rem}
+/* جای نشان Netlify پایین صفحه، تا روی دکمه‌های صدا ننشیند */
+body.nb #pl{padding-bottom:calc(60px + env(safe-area-inset-bottom))}body.nb.pl .ctl{padding-bottom:158px!important}body.nb.pl .snd,body.nb.pl #tour{bottom:calc(176px + env(safe-area-inset-bottom))!important}body.nb.pl[data-view=read] #sheet{height:calc(100svh - 380px)!important}
 body.pl .snd{bottom:calc(118px + env(safe-area-inset-bottom))}
 body.pl[data-view=read] #sheet{height:calc(100svh - 330px)}
 body.pl .ctl{padding-bottom:100px}body.pl .foot,body.pl #tocpage{margin-bottom:110px}body.pl #tour{bottom:calc(118px + env(safe-area-inset-bottom))}
