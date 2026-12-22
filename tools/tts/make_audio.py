@@ -17,14 +17,17 @@ LEXICON = ROOT / "tools" / "tts" / "lexicon.tsv"
 REGION = os.environ.get("AZURE_SPEECH_REGION", "eastus")
 VOICES = {"farid": "fa-IR-FaridNeural", "dilara": "fa-IR-DilaraNeural"}
 FORMAT = "audio-24khz-48kbitrate-mono-mp3"
-MAX_CHARS = 2500  # هر درخواست؛ تکه‌های بلندتر چند تکه می‌شوند و پشت هم چسبانده می‌شوند
+MAX_CHARS = 2500
+PARA_BREAK = "750ms"   # مکث میان بندها
+SENT_BREAK = "350ms"   # مکث میان جمله‌ها
+STYLE = "v2-pauses"  # با هر تغییر شیوهٔ خواندن عوض شود تا همه دوباره ساخته شوند  # هر درخواست؛ تکه‌های بلندتر چند تکه می‌شوند و پشت هم چسبانده می‌شوند
 
 def book_text(md):
     """فقط متن کتاب، بی راهنمای میزبان و بی نشانه‌های مارک‌داون."""
     m = re.search(r"📖[^\n]*\n(.*?)\n─{5,}", md, re.S)
     body = m.group(1) if m else md
     body = re.sub(r"^\[راهنمای میزبان[^\n]*\n?", "", body, flags=re.M)
-    body = re.sub(r"^#+\s*", "", body, flags=re.M)
+    body = re.sub(r"^#+\s*(.+)$", r"\n§\1\n", body, flags=re.M)
     body = re.sub(r"\*\*|__|\*", "", body)
     body = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", body)
     body = re.sub(r"^[-•]\s+", "", body, flags=re.M)
@@ -59,9 +62,15 @@ def chunks(text):
 
 def synth(text, voice, rate):
     key = os.environ["AZURE_SPEECH_KEY"]
-    paras = "".join(f"<p>{escape(x)}</p>" for x in text.split("\n\n") if x.strip())
-    ssml = (f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="fa-IR">'
-            f'<voice name="{VOICES[voice]}"><prosody rate="{rate}">{paras}</prosody></voice></speak>')
+    parts = []
+    for x in [y.strip() for y in text.split("\n\n") if y.strip()]:
+        if x.startswith("§"):  # عنوان: مکث بلند پیش و پس از آن
+            parts.append(f'<break time="900ms"/><p>{escape(x[1:].strip())}</p><break time="1300ms"/>')
+        else:
+            parts.append(f'<p>{escape(x)}</p><break time="{PARA_BREAK}"/>')
+    ssml = (f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="fa-IR">'
+            f'<voice name="{VOICES[voice]}"><mstts:silence type="Sentenceboundary" value="{SENT_BREAK}"/>'
+            f'<prosody rate="{rate}">{"".join(parts)}</prosody></voice></speak>')
     req = urllib.request.Request(f"https://{REGION}.tts.speech.microsoft.com/cognitiveservices/v1",
         data=ssml.encode("utf-8"), method="POST", headers={
             "Ocp-Apim-Subscription-Key": key, "Content-Type": "application/ssml+xml",
@@ -102,7 +111,7 @@ def main():
         text = apply_lex(book_text(f.read_text(encoding="utf-8")), rules)
         for v in voices:
             k = f"{pid}-{v}"
-            h = hashlib.sha256(f"{text}|{v}|{a.rate}|{FORMAT}".encode()).hexdigest()[:16]
+            h = hashlib.sha256(f"{text}|{v}|{a.rate}|{FORMAT}|{STYLE}|{PARA_BREAK}|{SENT_BREAK}".encode()).hexdigest()[:16]
             if man.get(k, {}).get("h") == h:
                 skipped += 1; continue
             if spent + len(text) > a.max_chars:

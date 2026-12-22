@@ -4,12 +4,12 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "sample = یک تکه با هر دو صدا · build = ساخت و به‌روزرسانی کتاب"
+        description: "sample = چند تکهٔ آزمایشی · build = ساخت و به‌روزرسانی کتاب"
         default: sample
         type: choice
         options: [sample, build]
       voice:
-        description: "صدا برای build: farid یا dilara"
+        description: "صدا: farid یا dilara (یا هر دو با ویرگول)"
         default: farid
       only:
         description: "خالی = همهٔ کتاب؛ یا مثلاً v01"
@@ -39,7 +39,7 @@ jobs:
         run: test -n "$AZURE_SPEECH_KEY" || { echo "کلید AZURE_SPEECH_KEY در Secrets نیست."; exit 1; }
       - name: نمونه
         if: inputs.mode == 'sample'
-        run: python3 tools/tts/make_audio.py --voices farid,dilara --only v01-c01-p01
+        run: python3 tools/tts/make_audio.py --voices "${{ inputs.voice }}" --only "${{ inputs.only || 'v01-c01-p01' }}"
       - name: ساخت
         if: inputs.mode == 'build'
         run: python3 tools/tts/make_audio.py --voices "${{ inputs.voice }}" --only "${{ inputs.only }}" --max-chars "${{ inputs.max_chars }}"
