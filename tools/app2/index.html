@@ -65,6 +65,14 @@ h1{font-family:"Noto Nastaliq Urdu",serif;font-weight:700;font-size:clamp(3rem,1
 .btn:active{transform:scale(.98)}
 .btn.line{background:transparent;color:var(--gold2);box-shadow:inset 0 0 0 1px var(--gold)}
 .by{margin-top:1rem}
+.aiic{width:1.4em;height:1.4em;border-radius:.32em;vertical-align:-.35em;margin-inline-end:.45em;flex:none;object-fit:cover}
+.moreB{position:fixed;top:calc(8px + env(safe-area-inset-top));right:10px;z-index:60;min-height:40px;padding:0 .8rem;border-radius:20px;border:1px solid var(--line);background:rgba(10,14,24,.85);color:var(--gold2);font:700 .85rem Vazirmatn,sans-serif;backdrop-filter:blur(4px)}
+body:not([data-view=home]) .moreB{display:none}
+.more{position:fixed;inset:0;z-index:70;overflow:auto;background:rgba(8,11,19,.97);padding:0 1.3rem 3rem;overscroll-behavior:contain}
+.mhd{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:.9rem 0;background:rgba(8,11,19,.97);color:var(--gold2);z-index:1}
+.mintro{text-align:center;padding-top:.5rem}.mintro h1{font-size:2.2rem;margin:.2rem 0}
+body.mopen{overflow:hidden}
+
 </style>
 <div class="note">نسخهٔ آزمایشی · <a href="https://deep-breath-book.netlify.app/" lang="en" style="color:var(--gold2)">English</a></div>
 <noscript><p class="wrap">این صفحه جاوااسکریپت می‌خواهد. متن ساده: <a href="/read/v01/start.html" style="color:#e3c587">از اینجا بخوان</a></p></noscript>
@@ -77,12 +85,6 @@ h1{font-family:"Noto Nastaliq Urdu",serif;font-weight:700;font-size:clamp(3rem,1
       <b id="embtxt">نفس عمیق</b>
     </button>
     <p class="ehint" id="embhint">لمس کن · یک دقیقه، شش نفس آرام</p><div class="bdots" id="bdots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-    <h1>نفس عمیق</h1>
-    <span class="div"></span>
-    <p class="lead">پیش از باور، پیش از انکار، یک نفس عمیق.</p>
-    <p class="say">نگرش‌های رقیب دور یک میز می‌نشینند، هر کدام با قوی‌ترین حرفش. یک راوی مدرک‌ها را وسط می‌گذارد. داوری با خود توست.</p>
-    <a class="btn" id="goB" href="#v1-r0">شروع کن</a>
-    <p class="small by">نوشتهٔ <button type="button" id="abB" class="lnk">سیامک (سیا)</button> · رایگان</p>
   </div>
 </header>
 
@@ -97,7 +99,7 @@ section.blk{padding:2.6rem 0 .8rem}
 .pick label{display:flex;flex-direction:column;font-size:.78rem;color:var(--soft)}
 .pick select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:8px;min-height:46px;padding:0 .6rem;margin-top:.2rem}
 .seats{position:absolute;inset:0}
-.seat{position:absolute;translate:-50% -50%;max-width:34%;min-width:84px;padding:.45rem 1.25rem;border-radius:0;border:0;background:url(/app/img/plate-01.webp) center/100% 100% no-repeat;color:#f6dea0;text-shadow:0 1px 2px #000;font:700 clamp(.58rem,2.4vw,.74rem)/1.5 "Noto Naskh Arabic",Vazirmatn,serif;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,.6);transition:scale .25s,background .25s}
+.seat{position:absolute;translate:-50% -50%;max-width:30%;min-width:0;padding:.5rem 1.15rem;border-radius:0;border:0;background:url(/app/img/plate-01.webp) center/100% 100% no-repeat;color:#f6dea0;text-shadow:0 1px 2px #000;font:700 clamp(.58rem,2.4vw,.74rem)/1.5 "Noto Naskh Arabic",Vazirmatn,serif;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,.6);transition:scale .25s,background .25s}
 .seat::before{content:"";position:absolute;inset:-8px}
 .seat span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .seat[aria-pressed=true]{scale:1.12;filter:brightness(1.3) drop-shadow(0 0 8px rgba(227,197,135,.7))}
@@ -156,8 +158,8 @@ dialog .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:
 .hot{position:absolute;translate:-50% -50%;width:13%;height:21.5%;border-radius:4px;transition:transform .35s cubic-bezier(.3,.6,.3,1),box-shadow .3s}
 .hot:focus-visible,.hot:hover{box-shadow:0 0 0 2px #e3c587,0 0 24px rgba(227,197,135,.45)}
 .hot.pull{transform:translateY(-8%) scale(1.04);box-shadow:0 0 0 2px #e3c587,0 0 30px rgba(227,197,135,.6)}
-.hot i{position:absolute;left:50%;top:31%;translate:-50% -50%;font:700 clamp(.6rem,2.6vw,.8rem)/1 Vazirmatn;color:#f3d590;text-shadow:0 1px 2px #000;font-style:normal}
-.hot b{position:absolute;left:50%;bottom:-11%;translate:-50% 0;white-space:nowrap;font:700 clamp(.55rem,2.2vw,.72rem)/1.4 Vazirmatn;color:#e3c587;opacity:0;transition:opacity .3s}.hot:hover b,.hot:focus-visible b,.hot.pull b{opacity:1}
+.hot i{position:absolute;left:50%;top:31%;translate:-50% -50%;width:72%;text-align:center;font:700 clamp(.5rem,2.3vw,.74rem)/1.35 "Noto Naskh Arabic",Vazirmatn,serif;color:#f6dc98;text-shadow:0 1px 2px #000,0 0 4px #000;font-style:normal}
+.hot em{position:absolute;left:50%;top:84%;translate:-50% -50%;font:700 clamp(.5rem,2vw,.66rem)/1 Vazirmatn;color:#e3c587;font-style:normal;text-shadow:0 1px 2px #000}
 .spine{position:relative;display:block;border-radius:3px 3px 1px 1px;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(255,255,255,.12) 30%,rgba(255,255,255,.05) 55%,rgba(0,0,0,.5)),var(--lc);box-shadow:inset 0 0 0 1px rgba(0,0,0,.4),2px 0 3px rgba(0,0,0,.5);text-decoration:none;transition:transform .35s cubic-bezier(.3,.6,.3,1)}
 .spine::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 2px,transparent 2px 4px);pointer-events:none}
 .spine:hover,.spine:focus-visible{transform:translateY(-6px)}
@@ -206,6 +208,32 @@ ol{margin:0;padding-inline-start:1.3rem}
 <main class="wrap">
 
 
+  <section class="blk" id="shelf">
+    <h2 class="sh">کتابخانه</h2>
+    <div class="stats"><span><b>۱۰</b>جلد</span><span><b>۱۲۵</b>فصل</span><span><b>حدود ۶۸</b>ساعت شنیدن</span></div>
+    <p class="sub">هر کتاب را لمس کن تا بازش کنی.</p>
+    <div class="shelfimg"><img src="/app/img/shelf-03.webp" alt="قفسهٔ چوبی منبت با ده کتاب چرمی تذهیب‌شده، پنج در هر طبقه" width="941" height="1672"><div id="shelfHot"></div></div>
+  </section>
+  <section class="blk" id="miz">
+    <h2 class="sh">دور میز</h2>
+    <p class="sub">نگرش‌های هر فصل سر میز می‌نشینند. راوی وسط میز است، و صندلی جلو جای خود توست.</p>
+    <div class="pick"><label>جلد<select id="selV"></select></label><label>فصل<select id="selC"></select></label></div>
+    <div class="table" id="t3"><img src="/app/table.jpg" alt="میز گرد منبت با ده صندلی کنده‌کاری‌شده، زیر نور یک چراغ مسی" width="941" height="1672"><i class="lamp"></i><div class="seats" id="seats"></div><div class="med" id="med" aria-live="polite"><div class="mi" id="mi"></div></div></div>
+  </section>
+
+
+</main>
+<button type="button" id="moreB" class="moreB" aria-expanded="false" aria-controls="more"><span aria-hidden="true">☰</span> بیشتر</button>
+<aside id="more" class="more" hidden aria-label="بیشتر">
+ <div class="mhd"><b>نفس عمیق</b><button type="button" id="moreX" class="lnk" aria-label="بستن">بستن ✕</button></div>
+ <div class="mintro">
+    <h1>نفس عمیق</h1>
+    <span class="div"></span>
+    <p class="lead">پیش از باور، پیش از انکار، یک نفس عمیق.</p>
+    <p class="say">نگرش‌های رقیب دور یک میز می‌نشینند، هر کدام با قوی‌ترین حرفش. یک راوی مدرک‌ها را وسط می‌گذارد. داوری با خود توست.</p>
+    <a class="btn" id="goB" href="#v1-r0">شروع کن</a>
+    <p class="small by">نوشتهٔ <button type="button" id="abB" class="lnk">سیامک (سیا)</button> · رایگان</p>
+ </div>
   <section class="blk" id="desk">
     <h2 class="sh">میز من</h2>
     <p class="sub">همه چیز فقط روی همین گوشی می‌ماند، بی‌نام و بی‌رمز.</p>
@@ -222,29 +250,15 @@ ol{margin:0;padding-inline-start:1.3rem}
     <h2 class="sh">از کتاب بپرس</h2>
     <p class="sub">یک کلمه یا یک سؤال بنویس. در متن ده جلد می‌گردیم، یا هوش مصنوعی خودت از روی کتاب خلاصه می‌دهد.</p>
     <form id="askF" class="askf"><input id="askQ" type="search" placeholder="مثلاً: آزادی اراده، کوروش، چرا باور می‌کنیم؟" autocomplete="off"><button type="submit" class="btn" style="max-width:none">بگرد</button></form>
-    <div class="askai"><button type="button" class="btn line" id="askG">بپرس از ChatGPT</button><button type="button" class="btn line" id="askC">بپرس از Claude</button></div>
+    <div class="askai"><button type="button" class="btn line" id="askG"><img class="aiic" src="/app/img/ai-chatgpt.webp" alt="" width="96" height="96">بپرس از ChatGPT</button><button type="button" class="btn line" id="askC"><img class="aiic" src="/app/img/ai-claude.webp" alt="" width="96" height="96">بپرس از Claude</button></div>
     <div id="askRes"></div>
   </section>
-  <section class="blk" id="shelf">
-    <h2 class="sh">کتابخانه</h2>
-    <div class="stats"><span><b>۱۰</b>جلد</span><span><b>۱۲۵</b>فصل</span><span><b>حدود ۶۸</b>ساعت شنیدن</span></div>
-    <p class="sub">هر کتاب را لمس کن تا بازش کنی.</p>
-    <div class="shelfimg"><img src="/app/img/shelf-03.webp" alt="قفسهٔ چوبی منبت با ده کتاب چرمی تذهیب‌شده، پنج در هر طبقه" width="941" height="1672"><div id="shelfHot"></div></div>
-  </section>
-  <section class="blk" id="miz">
-    <h2 class="sh">دور میز</h2>
-    <p class="sub">نگرش‌های هر فصل سر میز می‌نشینند. راوی وسط میز است، و صندلی جلو جای خود توست.</p>
-    <div class="pick"><label>جلد<select id="selV"></select></label><label>فصل<select id="selC"></select></label></div>
-    <div class="table" id="t3"><img src="/app/table.jpg" alt="میز گرد منبت با ده صندلی کنده‌کاری‌شده، زیر نور یک چراغ مسی" width="941" height="1672"><i class="lamp"></i><div class="seats" id="seats"></div><div class="med" id="med" aria-live="polite"><div class="mi" id="mi"></div></div></div>
-  </section>
-
-
   <section class="blk">
     <h2 class="sh">با هوش مصنوعی خودت</h2>
     <div class="panel">
       <p class="aih"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>کتاب را می‌شود همین‌جا شنید: زیر هر صفحه «گوش کن» را بزن.</span></p>
       <p style="margin:.3rem 0 0">هوش مصنوعی خودت هم میزبانت می‌شود و کتاب را تکه‌تکه می‌خواند، به هر زبانی. دربارهٔ کتاب با او حرف بزن: بپرس، بحث کن، یا بخواه جایی را ساده‌تر بگوید.</p>
-      <div class="stack"><a class="btn ai" id="gpt" target="_blank" rel="noopener" href="#" style="max-width:none"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span>شروع در ChatGPT</span></a><a class="btn line ai" id="cld" target="_blank" rel="noopener" href="#" style="max-width:none"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span>شروع در Claude</span></a></div>
+      <div class="stack"><a class="btn ai" id="gpt" target="_blank" rel="noopener" href="#" style="max-width:none"><img class="aiic" src="/app/img/ai-chatgpt.webp" alt="" width="96" height="96"><span>شروع در ChatGPT</span></a><a class="btn line ai" id="cld" target="_blank" rel="noopener" href="#" style="max-width:none"><img class="aiic" src="/app/img/ai-claude.webp" alt="" width="96" height="96"><span>شروع در Claude</span></a></div>
     </div>
   </section>
 
@@ -255,7 +269,7 @@ ol{margin:0;padding-inline-start:1.3rem}
       <li>«Add to Home Screen» را انتخاب کن.</li>
       <li>از آن به بعد با آیکون خودش باز می‌شود، و جایت را یادش می‌ماند.</li></ol></div>
   </section>
-</main>
+</aside>
 </div>
 <style>
 #bookView,#readView{min-height:100svh}
@@ -375,7 +389,7 @@ body[data-view=read] .foot,body[data-view=book] .foot{display:none}
         <div class="srow"><span>کاغذ</span><div class="seg" data-k="pp"><button type="button" data-v="d">روز</button><button type="button" data-v="n">شب</button></div></div>
         <div class="srow"><span>سرعت پخش صدا</span><div class="seg" data-k="sp"><button type="button" data-v="0.8">۰٫۸</button><button type="button" data-v="1">۱</button><button type="button" data-v="1.25">۱٫۲۵</button><button type="button" data-v="1.5">۱٫۵</button></div></div>
         <div class="srow"><span>زمان‌سنج خواب</span><div class="seg" data-k="sl"><button type="button" data-v="0" aria-pressed="true">خاموش</button><button type="button" data-v="10">۱۰</button><button type="button" data-v="20">۲۰</button><button type="button" data-v="30">۳۰ دقیقه</button></div></div>
-        <div class="srow"><span>هوش مصنوعی من</span><div class="seg" data-k="ai"><button type="button" data-v="g">ChatGPT</button><button type="button" data-v="c">Claude</button></div></div>
+        <div class="srow"><span>هوش مصنوعی من</span><div class="seg" data-k="ai"><button type="button" data-v="g"><img class="aiic" src="/app/img/ai-chatgpt.webp" alt="" width="96" height="96">ChatGPT</button><button type="button" data-v="c"><img class="aiic" src="/app/img/ai-claude.webp" alt="" width="96" height="96">Claude</button></div></div>
       </div>
 </div>
   </div>
@@ -546,7 +560,7 @@ const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.par
 const shelfHot=document.getElementById('shelfHot');
 V.forEach((v,i)=>{const b=document.createElement('a');b.href='#v'+(i+1);b.className='hot';const col=4-i%5,top=i<5;
  b.style.left=(21.1+14.6*col)+'%';b.style.top=(top?40.6:66.6)+'%';b.setAttribute('aria-label','جلد '+ORD[i]+': '+v[0]);
- b.innerHTML='<i>'+fa(i+1)+'</i><b></b>';b.lastChild.textContent=v[0];
+ b.innerHTML='<i></i><em>'+fa(i+1)+'</em>';b.firstChild.textContent=v[0];
  b.addEventListener('click',e=>{e.preventDefault();b.classList.add('pull');setTimeout(()=>{location.hash='v'+(i+1);b.classList.remove('pull')},420)});
  shelfHot.appendChild(b)});
 
@@ -638,7 +652,7 @@ function alertMsg(t){const w=document.getElementById('where');const o=w.textCont
 if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',()=>repag());
 let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(repag,250)});
 /* دور میز: نگرش‌های هر فصل روی صندلی‌ها */
-const P=[[50,32.6],[72.3,35],[89.6,39.8],[92.6,50.8],[80.8,61.6],[50,66.4],[20.2,61.6],[6.6,50.8],[10.6,39.8],[28.2,35]];
+const P=[[50,33.5],[72,34.5],[87,41],[87,52.5],[81,62.5],[50,66.5],[19,62.5],[13,52.5],[13,41],[28,34.5]];
 const MAP={1:[0],2:[3,7],3:[0,3,7],4:[1,9,3,7],5:[0,2,8,4,6],6:[1,9,3,7,4,6],7:[0,1,9,3,7,4,6],8:[0,1,9,2,8,3,7,4]};
 const selV=document.getElementById('selV'),selC=document.getElementById('selC'),seatsEl=document.getElementById('seats'),tmed=document.getElementById('med'),tmi=document.getElementById('mi');
 V.forEach((v,i)=>{const o=document.createElement('option');o.value=i;o.textContent=fa(i+1)+' · '+v[0];selV.appendChild(o)});
@@ -870,6 +884,11 @@ route();sndUI();plP.innerHTML=ICO.play;
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/app/sw.js',{scope:'/app/'}).catch(()=>{}));
 
 }
+(()=>{const b=document.getElementById('moreB'),m=document.getElementById('more'),x=document.getElementById('moreX');
+const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o);document.body.classList.toggle('mopen',o);if(o)x.focus();else b.focus()};
+b.addEventListener('click',()=>set(true));x.addEventListener('click',()=>set(false));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden)set(false)});
+m.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a)set(false)});})();
 </script>
 </body>
 </html>
