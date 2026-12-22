@@ -1,5 +1,5 @@
 /* نفس عمیق: اول شبکه، اگر نبود از حافظه (برای خواندن بی‌اینترنتِ تکه‌های دیده‌شده) */
-var C = 'nafas-851aab1c';
+var C = 'nafas-3aa4f6e8';
 self.addEventListener('install', function (e) { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return k !== C; }).map(function (k) { return caches.delete(k); })); }).then(function () { return self.clients.claim(); }));
