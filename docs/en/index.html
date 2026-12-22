@@ -505,6 +505,7 @@ dialog h3{font:700 1.6rem/1.2 Cormorant,Georgia,serif}dialog p{line-height:1.5}#
 .hot{width:11%;height:25.6%}
 .stats b,.no,.tn{font-variant-numeric:lining-nums}.sh,h2,h1,#sart,#tocpage h2{font-variant-numeric:lining-nums}
 .seat{width:max-content;max-width:31%;padding:.55rem .95rem}.seat span{-webkit-line-clamp:3}
+#plC{direction:ltr}
 </style>
 <audio id="au" preload="metadata"></audio>
 <div id="pl" hidden role="region" aria-label="Book audio player">
@@ -670,7 +671,7 @@ function chipsUp(){const c=document.getElementById('chips');if(!c||!VOL)return;c
 
 const AUB='https://github.com/Deep-breath-book/deep-breath-book.github.io/releases/download/';
 const au=document.getElementById('au'),plB=document.getElementById('pl'),plT=document.getElementById('plT'),plP=document.getElementById('plP'),plS=document.getElementById('plS'),plC=document.getElementById('plC');
-const sayB=document.getElementById('say');let AP=null,seekTo=null,auTry=0;
+const sayB=document.getElementById('say');const APL=/iP(hone|ad|od)/.test(navigator.userAgent)||/^((?!chrome|chromium|android|crios|fxios).)*safari/i.test(navigator.userAgent),auU=(two,vv,f)=>two!==APL?'https://raw.githubusercontent.com/Deep-breath-book/deep-breath-book.github.io/refs/audio/en-'+vv+'/'+f:AUB+'audio-en-'+vv+'/'+f;let AP=null,seekTo=null,auTry=0;
 const ICO={play:'<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',pause:'<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>'};
 const plain=s=>s.replace(/\*\*/g,'').replace(/\*(.+?)\*/g,'$1');
 function offs(C){if(C._o)return C._o;let s=0;C._o=C.b.map(b=>{const x=s;s+=plain(b[1]).length;return x});C._o.push(s);return C._o}
@@ -678,7 +679,7 @@ function crange(C,k){const o=offs(C);return[o[C.a[k]],k+1<C.a.length?o[C.a[k+1]]
 const sameCh=()=>AP&&VOL&&!readV.hidden&&AP.v===curV&&AP.c===ch;
 const auName=(v,key,k)=>{const vv='v'+String(v+1).padStart(2,'0');return[vv,vv+'-'+key+'-p'+String(k+1).padStart(2,'0')+'-andrew.mp3']};
 function auLoad(v,c,k,frac,t){getVol(v+1).then(vol=>{const C=vol[c];if(!C||!C.a||k>=C.a.length)return;AP={v,c,k,pg:null,C,n:vol.length};auTry=0;seekTo=t!=null?{t}:frac?{f:frac}:null;
-    const [vv,f]=auName(v,C.k,k);au.src=AUB+'audio-en-'+vv+'/'+f;au.defaultPlaybackRate=au.playbackRate=+ST.sp||1;const p=au.play();if(p)p.catch(()=>{});
+    const [vv,f]=auName(v,C.k,k);au.src=auU(false,vv,f);au.defaultPlaybackRate=au.playbackRate=+ST.sp||1;const p=au.play();if(p)p.catch(()=>{});
     document.body.classList.toggle('nb',!!document.querySelector('body>iframe,iframe[title*=etlify]'));if(plB.hidden){plB.hidden=false;document.body.classList.add('pl');repag()}
     plT.textContent=V[v][0]+' · '+C.t;auMeta();auSave()})}
 function auMeta(){if(!('mediaSession' in navigator)||!AP)return;const M=navigator.mediaSession;
@@ -704,7 +705,7 @@ au.addEventListener('waiting',()=>{plC.textContent='Loading audio…'});
 
 au.addEventListener('error',()=>{if(!AP||!au.getAttribute('src'))return;if(auTry++){plC.textContent='The audio didn’t open. Check your connection and tap again.';return}
   const [vv,f]=auName(AP.v,AP.C.k,AP.k);plC.textContent='Loading audio…';
-  const keep=au.currentTime;if(!seekTo&&keep)seekTo={t:keep};au.src=AUB+'audio-en-'+vv+'/'+f;auRate();au.play().catch(()=>{})});
+  const keep=au.currentTime;if(!seekTo&&keep)seekTo={t:keep};au.src=auU(true,vv,f);auRate();au.play().catch(()=>{})});
 function sayUI(){const on=sameCh()&&!au.paused;sayB.setAttribute('aria-pressed',on?'true':'false');sayB.textContent=on?'Pause':'Listen'}
 function auFromPage(){const C=VOL[ch],o=PO[pi]||0;let k=0;C.a.forEach((_,i)=>{if(crange(C,i)[0]<=o+1)k=i});const [a,b]=crange(C,k),f=(o-a)/(b-a);auLoad(curV,ch,k,f>.02?f:0)}
 sayB.onclick=()=>{if(!VOL)return;if(sameCh()&&!au.paused){au.pause();return}if(sameCh()&&AP.pg===pi){au.play();return}auFromPage()};
