@@ -1,0 +1,77 @@
+name: English audio
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "sample = چند تکهٔ آزمایشی · build = ساخت و به‌روزرسانی (همهٔ جلدها یا یکی)"
+        default: sample
+        type: choice
+        options: [sample, build]
+      voice:
+        description: "andrew / brian / ava"
+        default: andrew
+      only:
+        description: "sample: نام تکه‌ها، مثلاً v01-c01-p01 · build: خالی = همهٔ جلدها، یا مثلاً v03"
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  sample:
+    if: inputs.mode == 'sample'
+    runs-on: ubuntu-latest
+    env:
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: test -n "$AZURE_SPEECH_KEY" || { echo "کلید AZURE_SPEECH_KEY در Secrets نیست."; exit 1; }
+      - run: python3 tools/tts/make_audio.py --lang en --voices "${{ inputs.voice }}" --only "${{ inputs.only || 'v01-c01-p01' }}"
+      - name: گذاشتن در Release
+        run: |
+          gh release view audio-en-sample >/dev/null 2>&1 || gh release create audio-en-sample --title "Deep Breath audio · samples" --notes "نمونه‌های آزمایشی" --latest=false
+          gh release upload audio-en-sample audio_out/*/*.mp3 --clobber
+
+  build:
+    if: inputs.mode == 'build'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        vol: [v01, v02, v03, v04, v05, v06, v07, v08, v09, v10]
+    env:
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: این جلد خواسته شده؟
+        id: want
+        run: |
+          o="${{ inputs.only }}"
+          if [ -z "$o" ] || [ "$o" = "${{ matrix.vol }}" ]; then echo go=1 >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v4
+        if: steps.want.outputs.go
+      - if: steps.want.outputs.go
+        run: test -n "$AZURE_SPEECH_KEY" || { echo "کلید AZURE_SPEECH_KEY در Secrets نیست."; exit 1; }
+      - name: ساخت
+        if: steps.want.outputs.go
+        run: python3 tools/tts/make_audio.py --lang en --voices "${{ inputs.voice }}" --only "${{ matrix.vol }}" --max-chars 9999999
+      - name: گذاشتن در Release
+        if: steps.want.outputs.go
+        run: |
+          tag="audio-en-${{ matrix.vol }}"
+          ls audio_out/${{ matrix.vol }}/*.mp3 >/dev/null 2>&1 || { echo "چیز تازه‌ای ساخته نشد"; exit 0; }
+          gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "Deep Breath audio (English) · ${{ matrix.vol }}" --notes "فایل‌های صوتی ساخته‌شده با Azure Speech" --latest=false
+          gh release upload "$tag" audio_out/${{ matrix.vol }}/*.mp3 --clobber
+      - name: ثبت اثر انگشت‌ها
+        if: steps.want.outputs.go
+        run: |
+          git config user.name "audio-bot"; git config user.email "audio-bot@users.noreply.github.com"
+          git add tools/tts/manifest_en
+          git diff --cached --quiet && exit 0
+          git commit -m "English audio: manifest ${{ matrix.vol }}"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((RANDOM % 10 + 5)); done
+          exit 1

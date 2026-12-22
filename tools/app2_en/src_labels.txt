@@ -1,0 +1,286 @@
+1.1.0|A shameless enemy shows me the fault my friends hide: Saadi, Gulistan
+1.1.1|"I learned manners from the ill-mannered" (Luqman): Saadi, Gulistan, book 2
+1.2.1|Dozens burned their feet: Tony Robbins event, Dallas, June 2016; about 30 to 40 people, five taken to hospital
+1.2.2|"The Secret" on the victims of disasters: quoted from the book itself, through secondhand reports
+1.3.1|An iron nail won't go into stone: Saadi, Gulistan (manuscripts differ slightly)
+1.5.0|Pluto and the new definition of "planet": International Astronomical Union, Prague, August 24, 2006
+1.5.2|Diogenes and the plucked chicken: Diogenes Laertius, "Lives of the Philosophers", 6.40; an anecdote, not a record
+1.5.3|Family resemblance: Wittgenstein, "Philosophical Investigations", 1953, sections 66 and 67
+1.5.4|The grocer and the parrot: Rumi, Masnavi, book 1
+1.5.6|Genocide: a word coined by Raphael Lemkin, 1944; UN Convention, 1948
+1.5.11|"Newspeak": George Orwell, "Nineteen Eighty-Four", 1949
+1.7.6|"The well-traveled tell many lies": Saadi, Gulistan, book 1
+1.8.0|The Turkish astronomer: Saint-Exupéry, "The Little Prince", chapter 4
+1.8.3|Semmelweis, Vienna, May 1847
+1.8.4|Aristotle and the teeth: "History of Animals", book 2, part 3
+1.8.5|Stomach ulcers: Marshall and Warren, Nobel Prize 2005
+1.8.6|Galton's ox
+2.13.0|George Smith, 1872, a self-taught banknote engraver
+2.13.1|Older versions of the flood story (Atrahasis, Ziusudra) and their relation to Genesis
+2.13.2|No trace of a worldwide flood
+2.13.4|Sedgwick, priest and geologist, takes back his view from the president's chair of the Geological Society of London, 1831
+2.13.5|The noise of people and the sleep of the god (Atrahasis)
+2.13.6|Quran commentators disagree on whether the flood was worldwide (Ibn Kathir, al-Baghawi) or local (Ibn Atiyya)
+2.13.7|Size of the tablet: 15 by 13 centimeters
+2.13.8|Fragment DT.42, found by Smith at Kuyunjik, a version of Atrahasis
+2.1.0|Particles faster than light (OPERA, 2011; about 60 nanoseconds; a fiber-optic cable and a clock; ICARUS, 2012)
+2.1.1|Razi and the group he deliberately did not bleed ("al-Hawi")
+2.1.2|James Lind, 1747; 12 sailors; lemon juice ordered in 1795
+2.1.6|Newton wrote more on religion than on science (over a million words)
+2.1.7|Fisher was a consultant to the tobacco manufacturers' committee
+2.1.8|Aristotle and the round shadow of the Earth on the Moon ("On the Heavens", 2.14)
+2.11.0|"Drapetomania": Samuel Cartwright, 1851; whipping; mockery in the American North
+2.11.1|Foucault in Iran, September and November 1978; the letter of "Atoussa H." and his answer; open letter to Bazargan, April 1979
+2.11.2|Sokal, 1996; "grievance studies", 2018: 20 papers, 7 accepted (4 published), 6 rejected, 7 under review
+2.11.3|Latour, "Why Has Critique Run out of Steam?", 2004
+2.6.0|Alexander in the Zoroastrian tradition ("the accursed"; the Avesta in gold on oxhide at Estakhr)
+2.6.1|Alexander in the Shahnameh, son of Darab and half-brother of Dara
+2.6.2|Biruni, "The Remaining Signs of Past Centuries", on Qutayba and Khwarazm (year 712)
+2.6.3|"If there is no Iran, let there be no me" is not in the Shahnameh in this form; similar half-lines appear in two of its stories
+2.5.0|The Cyrus Cylinder and the fake translation in circulation
+2.5.1|Assyrian kings boasting of severed heads: inscriptions of Ashurnasirpal II (883 to 859 BCE)
+2.5.2|"Lizard-eaters" and "Cyrus abolished slavery" are said by two people in the argument, not the narrator. The abolition claim is false and comes from the same fake text
+2.5.3|The Persepolis tablets (found 1933, Herzfeld; about 15,000 to 18,000 original documents; rations for workers, travelers and animals)
+2.5.4|Titanic: 13 witnesses said it broke, 4 said it sank whole; official report: whole; the wreck was found in 1985
+2.8.0|The Royal Society's 1712 report was written by Newton himself
+2.8.1|Fleming, Florey, Chain and Heatley; hospital bedpans; a policeman named Albert Alexander; Nobel Prize 1945
+2.8.2|Darwin and Wallace, 1858
+2.8.4|Newton's letter to Hooke, February 5, 1675/76
+2.8.5|Curie and the Academy of Sciences, by two votes, 1911
+2.8.6|Radium was never patented
+2.8.7|Haber, Ypres, Clara, the Nobel Prize
+2.8.9|Rotblat
+2.8.10|The Szilard petition, 70 signatures, July 1945
+2.8.11|Oppenheimer and the Gita
+2.10.1|Ghazali, "Deliverance from Error": the shadow, the star and the coin, the dream, nearly two months, a light from God
+2.10.2|Molyneux's question (1688) and the test by Held and Sinha, 2011, five people aged 8 to 17
+2.10.3|Musk, 2016, and Kipping, 2020
+2.10.4|The Wason test: fewer than 10 percent
+2.10.5|The debate of Sirafi and Matta, Baghdad, 932, as told by Tawhidi
+2.7.0|Railway tracks, Roman chariots and the space shuttle
+2.7.2|Biruni divides the hour into minutes and seconds, around the year 1000
+2.7.3|The week, the Sabbath, the planets
+2.7.4|The official Sasanian calendar had no week; each day of the month had a name
+2.7.5|The Persian word for Saturday, "shanbeh", comes from "Sabbath"
+2.7.7|Paper money (chao), Gaykhatu, Tabriz, 1294
+2.7.9|Göbekli Tepe (Schmidt; revised by Clare and others)
+2.7.10|France's ten-day week and the Soviet color-coded week
+2.7.12|The lesson of Munich and Suez (Eden)
+2.7.13|Kennedy and Tuchman's "The Guns of August"
+2.2.1|Neptune (1846) and Vulcan (1859 to 1915): a medal for a man who said he had seen it
+2.2.2|Semmelweis, 1847; 98 against 36 in a thousand; 12.7 in 1848
+2.3.2|Kary Mullis, Nobel Prize in Chemistry 1993 for PCR, and his denial that HIV causes AIDS
+2.3.4|Moniz's first twenty patients
+2.9.0|Philosophy for Children: first trial 2015, about two months' progress
+2.9.1|Hawking and Mlodinow, "The Grand Design", 2010
+2.9.3|Ghazali: twenty questions, three of them unbelief; "The Standard of Knowledge" and the introduction to "al-Mustasfa"
+3.1.0|Inattentive driving and how it differs from drowsiness: European Road Safety Observatory
+3.1.7|The dispute over "one-word" priming studies, and Kahneman's reply
+3.1.8|Majnun and the she-camel: Rumi, Masnavi, book 4
+3.2.4|How solid is the anchoring effect: a review of replications
+3.2.9|Dunning's answer to his critics
+3.2.11|Idols of the mind: Francis Bacon, "Novum Organum", 1620
+3.2.12|"Rigidity and zeal are rawness": Rumi, Masnavi, book 3
+3.3.8|Mistaken identification in overturned convictions
+3.4.6|Swallowing anger: Quran 3:134
+3.5.6|"No one can reach the depth of another": Saadi, Bustan, book 1
+3.8.6|"The spirit is of my Lord's command": Quran 17:85
+3.9.3|The thief and God's garden: Rumi, Masnavi, book 5
+3.10.5|Stomach ulcers and bacteria: Marshall and Warren, Nobel Prize 2005
+3.11.4|The cell that eats itself: Yoshinori Ohsumi, Nobel Prize 2016
+3.11.5|Fasting: Quran 2:184 and 185
+3.12.0|Most people quit in the end: a review of recovery over a lifetime
+3.14.0|The emissions cheat: Volkswagen, 2015
+3.14.1|The secret agreement of the light-bulb makers
+3.14.2|Flat-Earth believers in Antarctica, 2024
+3.15.0|The four great worries: Irvin Yalom, "Existential Psychotherapy", 1980
+3.15.1|A man facing death: Leo Tolstoy, "The Death of Ivan Ilyich", 1886
+3.15.2|The meaning of life: Viktor Frankl, "Man's Search for Meaning", 1946
+3.15.3|The old man of a hundred and fifty: Saadi, Gulistan, book 6, first tale
+4.1.0|A human made of clay: Genesis 2:7; Quran 15:26 and 55:14
+4.1.1|The making of humankind in verse: Ferdowsi, prologue of the Shahnameh
+4.1.4|What Americans think about human origins: Gallup, 2024
+4.1.5|A scientist who believes: Francis Collins, "The Language of God", 2006
+4.1.7|Clipped quotes from biologists: the Quote Mine Project
+4.2.0|A god in our own shape: Xenophanes, fragments 11 to 16
+4.2.1|A god who walks and wrestles: Genesis 3:8 and 32:24-30
+4.2.2|"God's hand is over their hands" and "nothing is like Him": Quran 48:10 and 42:11
+4.2.3|Moses and the shepherd: Rumi, Masnavi, book 2
+4.2.5|God or Nature: Baruch Spinoza, "Ethics", 1677
+4.3.0|Abraham and the raising of the dead: Quran 2:260
+4.3.1|The ontological argument: Anselm, "Proslogion"; the critique: Kant, "Critique of Pure Reason"
+4.3.4|Good because God says so, or said because it is good?: Plato, "Euthyphro"
+4.3.5|A bet on God: Pascal, "Pensées"; Ghazali, "The Alchemy of Happiness"
+4.3.6|The right to believe: William James, "The Will to Believe", 1896
+4.4.0|"Kafir" in the sense of a farmer: Quran 57:20
+4.4.1|The teapot around the Sun: Bertrand Russell, 1952
+4.4.3|A Zoroastrian scholar's critiques: Mardan-Farrukh, "Shkand Gumanig Vizar", 9th century
+4.4.4|The road seen from the mountaintop: Boethius, "The Consolation of Philosophy"
+4.4.6|God to Job's friends: Job 42:7
+4.5.4|The road of doubt: Ghazali, "Deliverance from Error"
+4.6.0|The Lisbon earthquake, 1755: Voltaire, "Candide"
+4.6.3|The boy on the gallows: Elie Wiesel, "Night"
+4.6.4|"Closer than the vein of the neck": Quran 50:16
+4.6.7|The woman and the mustard seed: the story of Kisa Gotami, Buddhist tradition
+4.7.3|Thirty birds: Attar, "The Conference of the Birds"
+4.7.5|Religious experience up close: William James, "The Varieties of Religious Experience", 1902
+4.8.0|Abraham in the fire: Quran 21:69
+4.8.1|"Virgin" or "young woman": Isaiah 7:14 and Matthew 1:23
+4.8.3|Of Miracles: David Hume, 1748
+4.8.5|"I am only a human being like you": Quran 18:110
+4.9.0|The stages of the embryo: Quran 23:12-14
+4.9.1|The same stages, four centuries earlier: Galen, "On Semen"
+4.9.2|The egg and the chick: Aristotle, "History of Animals", book 6
+4.9.3|The sending down of iron and livestock: Quran 57:25 and 39:6
+4.9.4|The muddy spring: Quran 18:86
+4.9.5|Scripture and the sky: Galileo, letter to Christina, 1615
+4.9.6|The orphan: Quran 93
+4.10.0|The flood on a clay tablet: "Gilgamesh", tablet 11; and Genesis 8
+4.10.5|Religion and being together: Émile Durkheim, "The Elementary Forms of Religious Life", 1912
+4.11.0|The woman and the first stone: John 7:53 to 8:11
+4.11.1|Two accounts of creation: Genesis 1 and 2
+4.11.2|The collecting of the Quran: Sahih al-Bukhari, Virtues of the Quran
+4.11.4|Adam and Eve: Genesis 3; Quran 7:20-23
+4.11.5|A woman's share and a man's: Numbers 27:8; Quran 4:11
+4.11.6|The sacrifice of the son: Genesis 22; Quran 37:101-113
+4.11.7|Saving one life: Mishnah, Sanhedrin 4:5; Quran 5:32
+4.12.0|Did God say it, or Satan?: 2 Samuel 24:1 and 1 Chronicles 21:1
+4.12.1|Cyrus in the Bible: Isaiah 45:1
+4.12.2|Kartir's inscription: the Ka'ba of Zoroaster, 3rd century CE
+4.12.4|The laws of purity: the "Vendidad"
+4.13.0|The poisoned arrow: Majjhima Nikaya 63
+4.13.1|A king who was sorry: Ashoka, Rock Edict 13
+4.13.3|Power and the bond of the group: Ibn Khaldun, "Muqaddimah"
+4.14.0|A philosopher who criticized the philosophers: Ghazali, "The Incoherence of the Philosophers" and "Deliverance from Error"
+4.14.1|Razi and prophethood, as reported by his opponent: Abu Hatim al-Razi, "The Proofs of Prophecy"
+4.14.2|Religion and philosophy: Ibn Rushd, "The Decisive Treatise"
+4.14.4|The life of Avicenna in his own words
+4.15.0|The Goddess of Reason in Notre-Dame, 1793
+4.16.0|Spiritual but not religious: Pew, 2023
+4.17.1|"While we are, death is not": Epicurus, Letter to Menoeceus
+4.17.2|The man who went looking for immortality: "Gilgamesh"
+4.17.3|Rostam and Sohrab, the opening: Ferdowsi, Shahnameh
+5.2.4|We become brave by brave acts: Aristotle, "Nicomachean Ethics"
+5.2.5|Two laws, one sister: Sophocles, "Antigone"
+5.3.4|The truth even to a murderer: Immanuel Kant, "On a Supposed Right to Lie from Philanthropy", 1797
+5.3.5|The lie that serves peace: Saadi, Gulistan, book 1, first tale
+5.4.2|A bishop's sermon against the killing of patients, 1941: United States Holocaust Memorial Museum
+5.4.3|Darius and the customs of two peoples: Herodotus, book 3
+5.4.4|Peoples and tribes: Quran 49:13
+5.5.3|"We want no reward from you, and no thanks": Quran 76:9
+5.5.4|If there is no God: Fyodor Dostoevsky, "The Brothers Karamazov"
+5.6.0|The New York Declaration on Animal Consciousness, 2024
+5.6.4|"Can they suffer?": Jeremy Bentham, 1789
+5.6.5|Creatures are communities like you: Quran 6:38
+5.6.6|Ashoka and the animals: Rock Edicts 1 and 2
+5.7.4|"One must imagine Sisyphus happy": Albert Camus, "The Myth of Sisyphus", 1942
+5.7.6|The wolf and the bowstring: "Kalila and Dimna"
+5.8.0|The man with a lantern in the market: Friedrich Nietzsche, "The Gay Science", section 125
+5.8.1|Why people leave religion: Pew, 2025
+5.8.2|Faith in Iran today: GAMAAN, 2020
+5.9.0|"Fear the man of one book": the history of a sentence
+5.10.1|Forgiveness and retribution in Iran: annual reports of Iran Human Rights, 2024 and 2025
+5.10.2|South Africa's Truth and Reconciliation Commission: final report
+5.11.5|Whoever believes in God and the Last Day: Quran 2:62
+6.1.3|"One is not born a woman": Simone de Beauvoir, "The Second Sex", 1949
+6.1.5|The creation of woman and man: Genesis 1 and 2; Quran 4:1
+6.4.0|Women's vote, country by country: Pew
+6.5.0|Schooling for girls in Afghanistan: UNESCO and UNICEF, 2026
+6.6.3|Men's authority and the meaning of "qawwam": Quran 4:34
+6.7.0|Stay-at-home mothers and fathers in the US: Pew, December 2026
+6.8.0|Women, men and college degrees in the US: Pew, 2024
+6.8.1|The loneliness of young men: Gallup, 2025
+6.8.5|The father who went blind from weeping: Quran 12:84
+6.9.0|Child marriage in the world: UNICEF
+6.9.1|Figures and law in Iran
+6.9.2|"A Doll's House": Henrik Ibsen, 1879
+6.10.1|How much does age matter when people actually meet?
+6.11.0|Abortion worldwide: World Health Organization
+7.1.8|The greengrocer and the slogan in his window: Václav Havel, "The Power of the Powerless", 1978
+7.1.9|The parrot and the crow: Saadi, Gulistan, book 5
+7.2.6|The house that fell and its builder: Code of Hammurabi, law 229
+7.3.3|"Dare to know": Immanuel Kant, 1784
+7.3.7|"We found our fathers on this path": Quran 2:170
+7.4.0|Religion and happiness in 25 countries: Pew, 2019
+7.4.1|Collective effervescence: Émile Durkheim, "The Elementary Forms of Religious Life", 1912
+7.4.3|Faith in Iran today: GAMAAN, 2020; World Values Survey
+7.4.5|The sigh and the opium: Karl Marx, 1844
+7.4.6|"There is no compulsion in religion": Quran 2:256
+7.5.4|Ethnic languages in law: Constitution of Iran, Article 15
+7.5.5|The Baluch and executions: annual reports of Iran Human Rights
+7.5.6|Nations and tribes: Quran 49:13
+7.6.0|The word "Aryan": Encyclopaedia Iranica
+7.7.0|Fertility in Iran, 1404 (2025-26): Ministry of Health report
+7.7.1|South Korea, the lowest birth rate in the world: official Korean statistics, 2023 to 2025
+7.7.3|Immigrants and work in Germany: Federal Statistical Office, 2026
+7.8.4|Poverty in Iran: United Nations Development Programme, 2026
+7.8.6|The fate of a people: Quran 13:11
+8.1.0|Where left and right came from
+8.1.3|Bismarck's health insurance, 1883: Smithsonian magazine, 2017
+8.2.0|Democracy in the world today: V-Dem, 2026
+8.2.4|The ship and its captain: Plato, "Republic", book 6
+8.2.5|"The worst form of government, except for all the others": Churchill, House of Commons, 1947
+8.2.6|The people and the king: Saadi, Bustan, book 1
+8.3.1|How far does freedom go: John Stuart Mill, "On Liberty", 1859
+8.3.2|Romania and Decree 770
+8.3.3|Is justice the advantage of the stronger?: Plato, "Republic", book 1
+8.3.4|The weakest can kill the strongest: Thomas Hobbes, "Leviathan", chapter 13
+8.3.6|Rostam and Esfandiyar: Ferdowsi, Shahnameh
+8.4.2|Japan's tsunami stones: Smithsonian magazine
+8.5.1|El Salvador: reports by Human Rights Watch and Amnesty International, 2026
+8.5.2|"Why am I against an Islamic Republic?": Mostafa Rahimi, Ayandegan newspaper, January 15, 1979
+8.5.3|The greengrocer: Václav Havel, "The Power of the Powerless", 1978
+8.6.0|Rule of the jurist in law: Constitution of Iran, Article 5
+8.6.1|The state comes before prayer and fasting: letter of January 6, 1988, Sahifeh-ye Imam, vol. 20
+8.6.2|Separating religion and state, what people think: Ministry of Culture survey, 1402 (2023-24), reported by BBC Persian
+8.6.4|"Render unto Caesar": Matthew 22
+8.7.2|Iranians and war: GAMAAN, June 2026
+8.7.4|"So that you may know one another": Quran 49:13
+8.8.0|The paradox of tolerance: Karl Popper, "The Open Society and Its Enemies", 1945
+8.8.1|Why wrong opinions should be heard too: John Stuart Mill, "On Liberty", chapter 2
+8.10.0|Universal Declaration of Human Rights, 1948
+8.11.0|The Constitutional Revolution: Encyclopaedia Iranica
+8.11.2|A jurist's defense of the constitution: Mohammad Hossein Naini, "Tanbih al-Umma", 1909
+8.13.0|Monarchy, republic or Islamic Republic, what people think: GAMAAN, June 2026
+8.13.1|A people that wanted a king: 1 Samuel 8
+8.14.0|Iranians before and after the war: GAMAAN, June 2026
+8.14.1|When a bad government softens: Alexis de Tocqueville, "The Old Regime and the Revolution", 1856
+8.15.0|The Melian Dialogue: Thucydides, "History of the Peloponnesian War"
+8.15.1|The quiet pact of two countries and the map of a region: Sykes-Picot Agreement, 1916
+8.15.2|A guarantee that did not work: Budapest Memorandum, 1994
+8.15.3|Coal and steel: European Union, history 1945 to 1959
+9.1.5|The mouse and the hoard of coins: "Kalila and Dimna"
+9.2.2|The invisible hand: Adam Smith, "The Wealth of Nations", 1776
+9.2.3|Price controls: Concise Encyclopedia of Economics
+9.2.5|Joseph and the grain stores: Genesis 47
+9.2.6|The merchant of Kish: Saadi, Gulistan, book 3
+9.3.0|The pin factory: Adam Smith, "The Wealth of Nations", book 1
+9.3.5|The workers in the vineyard: Matthew 20
+9.4.0|Eighteen families and a secret contract: NPR report from the village of Xiaogang
+9.5.0|How money is made: Bank of England, 2014
+9.5.1|Inflation in Iran: Statistical Center of Iran and the Central Bank, autumn 1405 (2026)
+9.5.5|"Woe to those who give short measure": Quran 83
+9.6.0|Who owns how much: World Inequality Report, 2026
+9.6.4|Saadi's quarrel with the pretender: Gulistan, book 7
+9.6.5|Solomon and the two mothers: 1 Kings 3
+9.7.3|The miser: Saadi, Gulistan, book 3
+9.8.5|Eighty years of following people: Harvard Study of Adult Development
+9.9.2|Two Koreas: Bank of Korea figures, 2024 and 2025
+9.11.0|Iran's oil since the D'Arcy concession: Encyclopaedia Iranica
+10.1.1|The age of the universe: Planck Collaboration, 2018
+10.1.5|What was there before the beginning?: Augustine, "Confessions", book 11
+10.2.5|A day like a thousand years: Quran 22:47; Psalm 90
+10.3.3|The bond between two particles: Nobel Prize in Physics 2022
+10.3.4|The cat in the box: Erwin Schrödinger, 1935
+10.4.1|The Bam earthquake: Encyclopaedia Iranica
+10.4.2|Animals and earthquake prediction: US Geological Survey
+10.4.3|Can earthquakes be predicted?: US Geological Survey
+10.4.4|The Tabriz earthquake: a poem by Qatran of Tabriz
+10.5.0|A rock from asteroid Bennu: NASA, 2025
+10.5.5|"Every living thing from water": Quran 21:30
+10.6.0|The tree of life: Charles Darwin, "On the Origin of Species", 1859
+10.9.3|Cheddar Man: Natural History Museum, London
+10.10.5|The land and the temper of its people: Ibn Khaldun, "Muqaddimah"
+10.11.2|The path of a warming Earth: UN Emissions Gap Report, 2026
+10.11.5|The Iranian cheetah: Iran's Department of Environment, late 2026
+10.12.0|Voyager, the farthest thing we have made: NASA

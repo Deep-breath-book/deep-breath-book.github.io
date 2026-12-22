@@ -15,7 +15,9 @@ OUT = ROOT / "audio_out"
 MANDIR = ROOT / "tools" / "tts" / "manifest"
 LEXICON = ROOT / "tools" / "tts" / "lexicon.tsv"
 REGION = os.environ.get("AZURE_SPEECH_REGION", "eastus")
-VOICES = {"farid": "fa-IR-FaridNeural", "dilara": "fa-IR-DilaraNeural"}
+VOICES = {"farid": "fa-IR-FaridNeural", "dilara": "fa-IR-DilaraNeural",
+          "andrew": "en-US-AndrewMultilingualNeural", "brian": "en-US-BrianMultilingualNeural", "ava": "en-US-AvaMultilingualNeural"}
+LANG = "fa"  # با --lang en متن از docs/en/text و فهرست از tools/tts/manifest_en می‌آید
 FORMAT = "audio-24khz-48kbitrate-mono-mp3"
 MAX_CHARS = 2500
 PARA_BREAK = "750ms"   # مکث میان بندها
@@ -26,7 +28,7 @@ def book_text(md):
     """فقط متن کتاب، بی راهنمای میزبان و بی نشانه‌های مارک‌داون."""
     m = re.search(r"📖[^\n]*\n(.*?)\n─{5,}", md, re.S)
     body = m.group(1) if m else md
-    body = re.sub(r"^\[راهنمای میزبان[^\n]*\n?", "", body, flags=re.M)
+    body = re.sub(r"^\[(?:راهنمای میزبان|Host guide)[^\n]*\n?", "", body, flags=re.M)
     body = re.sub(r"^#+\s*(.+)$", r"\n§\1\n", body, flags=re.M)
     body = re.sub(r"\*\*|__|\*", "", body)
     body = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", body)
@@ -59,8 +61,17 @@ def speakable(text):
     text = re.sub(r"\s/\s", " یا ", text)
     return text
 
+def speakable_en(text):
+    """متن انگلیسی برای گوش: سال تنها داخل پرانتز حذف، / به or."""
+    text = re.sub(r"\s*\((?:\d{3,4}(?:[–-]\d{2,4})?)\)", "", text)
+    return re.sub(r"\s/\s", " or ", text)
+
 def ssml_marks(x):
     """مکث‌های داخل بند، بعد از escape: پایان نقل‌قول، دونقطه، سه‌نقطه، خط فاصله."""
+    if LANG == "en":
+        x = re.sub(r"(\.\.\.|…)", r'<break time="400ms"/>', x)
+        x = re.sub(r":\s", r':<break time="250ms"/> ', x)
+        return re.sub(r"\s?[—–]\s", r'<break time="250ms"/> ', x)
     x = re.sub(r"([؟?!.])»(?=\s*\S)", r'\1»<break time="550ms"/>', x)
     x = re.sub(r"»([:،])", r'»\1<break time="300ms"/>', x)
     x = re.sub(r":\s", r':<break time="350ms"/> ', x)
@@ -68,13 +79,15 @@ def ssml_marks(x):
     x = re.sub(r"\s[—–]\s", r'<break time="300ms"/> ', x)
     return x
 
+def XL(): return "en-US" if LANG == "en" else "fa-IR"
+
 def chunks(text):
     paras, cur, out = text.split("\n\n"), "", []
     for p in paras:
         if len(cur) + len(p) + 2 > MAX_CHARS and cur:
             out.append(cur); cur = ""
         while len(p) > MAX_CHARS:
-            cut = p.rfind("، ", 0, MAX_CHARS)
+            cut = p.rfind(". " if LANG == "en" else "، ", 0, MAX_CHARS)
             cut = cut if cut > 500 else MAX_CHARS
             out.append(p[:cut]); p = p[cut:]
         cur = (cur + "\n\n" + p) if cur else p
@@ -89,7 +102,7 @@ def synth(text, voice, rate):
             parts.append(f'<break time="900ms"/><p>{ssml_marks(escape(x[1:].strip()))}</p><break time="1300ms"/>')
         else:
             parts.append(f'<p>{ssml_marks(escape(x))}</p><break time="{PARA_BREAK}"/>')
-    ssml = (f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="fa-IR">'
+    ssml = (f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="{XL()}">'
             f'<voice name="{VOICES[voice]}"><mstts:silence type="Sentenceboundary" value="{SENT_BREAK}"/>'
             f'<prosody rate="{rate}">{"".join(parts)}</prosody></voice></speak>')
     req = urllib.request.Request(f"https://{REGION}.tts.speech.microsoft.com/cognitiveservices/v1",
@@ -115,13 +128,17 @@ def pieces(only):
         yield vol, pid, f
 
 def main():
+    global LANG, TEXT, MANDIR
     ap = argparse.ArgumentParser()
     ap.add_argument("--voices", default="farid")
     ap.add_argument("--rate", default="-5%")
     ap.add_argument("--only", default="", help="مثلاً v01-c01-p01 یا v01")
     ap.add_argument("--max-chars", type=int, default=600000, help="سقف حرف در این اجرا")
     ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--lang", default="fa", choices=["fa", "en"])
     a = ap.parse_args()
+    if a.lang == "en":
+        LANG, TEXT, MANDIR = "en", ROOT / "docs" / "en" / "text", ROOT / "tools" / "tts" / "manifest_en"
     voices = [v.strip() for v in a.voices.split(",") if v.strip()]
     only = [o.strip() for o in a.only.split(",") if o.strip()]
     rules = lexicon()
@@ -131,7 +148,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     spent = made = skipped = 0
     for vol, pid, f in pieces(only):
-        text = speakable(apply_lex(book_text(f.read_text(encoding="utf-8")), rules))
+        text = book_text(f.read_text(encoding="utf-8")); text = speakable_en(text) if LANG == "en" else speakable(apply_lex(text, rules))
         for v in voices:
             k = f"{pid}-{v}"
             h = hashlib.sha256(f"{text}|{v}|{a.rate}|{FORMAT}|{STYLE}|{PARA_BREAK}|{SENT_BREAK}".encode()).hexdigest()[:16]
