@@ -472,9 +472,9 @@ body.pl .ctl{padding-bottom:100px}body.pl .foot,body.pl #tocpage{margin-bottom:1
   <div id="sndPanel" hidden>
     <p>موسیقی پس‌زمینه</p>
     <div class="opts">
-      <button type="button" data-m="shur">سنتور · دستگاه شور</button>
-      <button type="button" data-m="homayoun">سنتور · دستگاه همایون</button>
-      <button type="button" data-m="mahour">تار · دستگاه ماهور</button>
+      <button type="button" data-m="atlas">ارکستر · ایران</button>
+      <button type="button" data-m="ney">نی · طلوع</button>
+      <button type="button" data-m="flute">فلوت · مهتاب</button>
       <button type="button" data-m="off">بی‌صدا</button>
     </div>
     <label for="vol">بلندی صدا</label>
@@ -868,7 +868,13 @@ function windOn(){const c=ac();if(!c)return;if(!windG){const len=c.sampleRate*4,
   sched();clearInterval(wTimer);wTimer=setInterval(sched,2000)}
 function windOff(){clearInterval(wTimer);if(windG){windG.gain.cancelScheduledValues(ctx.currentTime);windF.frequency.cancelScheduledValues(ctx.currentTime);fade(windG,0,.5)}}
 /* کنترل */
-const sb=document.getElementById('sndBtn'),sp=document.getElementById('sndPanel'),vol=document.getElementById('vol'),NAMES={shur:'شور',homayoun:'همایون',mahour:'ماهور',off:'بی‌صدا'};
+const sb=document.getElementById('sndBtn'),sp=document.getElementById('sndPanel'),vol=document.getElementById('vol'),NAMES={atlas:'ارکستر',ney:'نی',flute:'فلوت',off:'بی‌صدا'};
+if(!NAMES[PREF.mode])PREF.mode='atlas';
+/* موسیقی: سه آهنگ آماده (Pixabay، مجوز رایگان)؛ از راه همان گره صدا تا بلندی و آرام شدن هنگام نفس کار کند */
+const MUS={atlas:'/app/img/music/atlas.mp3',ney:'/app/img/music/ney.mp3',flute:'/app/img/music/flute.mp3'};let musEl=null,musSrc=null;
+startMusic=function(mode){const c=ac();if(!c||!MUS[mode])return;if(!musEl){musEl=new Audio();musEl.loop=true;musEl.preload='none';musSrc=c.createMediaElementSource(musEl);mus=c.createGain();mus.gain.value=1;musSrc.connect(mus);mus.connect(out)}
+  if(!musEl.src.endsWith(MUS[mode]))musEl.src=MUS[mode];mus.gain.cancelScheduledValues(c.currentTime);mus.gain.setValueAtTime(0,c.currentTime);musEl.play().then(()=>fade(mus,guide?.55:1,2)).catch(()=>{})};
+stopMusic=function(){if(musEl){musEl.pause()}};
 let started=false,guide=null;
 function sndUI(){document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===PREF.mode?'true':'false'));
   const on=started&&PREF.mode!=='off';sb.setAttribute('aria-pressed',on?'true':'false');
