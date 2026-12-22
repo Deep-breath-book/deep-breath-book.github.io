@@ -13,7 +13,7 @@
 - Chapter 8: Is Anyone in There?: 6 pieces. First piece: https://deep-breath-book.github.io/en/text/v03/c08/p01.md . Full file: https://deep-breath-book.github.io/en/text/v03/c08.md
 - Chapter 9: Did I Choose, or Was I Chosen?: 6 pieces. First piece: https://deep-breath-book.github.io/en/text/v03/c09/p01.md . Full file: https://deep-breath-book.github.io/en/text/v03/c09.md
 - Chapter 10: Is the Mind in the Saddle?: 6 pieces. First piece: https://deep-breath-book.github.io/en/text/v03/c10/p01.md . Full file: https://deep-breath-book.github.io/en/text/v03/c10.md
-- Chapter 11: Are We What We Eat?: 7 pieces. First piece: https://deep-breath-book.github.io/en/text/v03/c11/p01.md . Full file: https://deep-breath-book.github.io/en/text/v03/c11.md
+- Chapter 11: Do We Become What We Eat?: 7 pieces. First piece: https://deep-breath-book.github.io/en/text/v03/c11/p01.md . Full file: https://deep-breath-book.github.io/en/text/v03/c11.md
 - Chapter 12: I’ll Quit Tomorrow?: 6 pieces. First piece: https://deep-breath-book.github.io/en/text/v03/c12/p01.md . Full file: https://deep-breath-book.github.io/en/text/v03/c12.md
 - Chapter 13: I’m Not Crazy, Am I?: 7 pieces. First piece: https://deep-breath-book.github.io/en/text/v03/c13/p01.md . Full file: https://deep-breath-book.github.io/en/text/v03/c13.md
 - Chapter 14: Behind the Curtain?: 8 pieces. First piece: https://deep-breath-book.github.io/en/text/v03/c14/p01.md . Full file: https://deep-breath-book.github.io/en/text/v03/c14.md

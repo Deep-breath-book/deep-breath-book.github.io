@@ -38,7 +38,7 @@ CH = {
   ("Is Anyone in There?", "How do we know that inside someone, or something, there is really someone who feels?"),
   ("Did I Choose, or Was I Chosen?", "When I do something, could I really have done otherwise?"),
   ("Mind Riding the Body?", "How far can the mind carry the body, and from where on is it the body that carries the mind?"),
-  ("Are We What We Eat?", "How much of us does food make, and how much have we put onto food?"),
+  ("Do We Become What We Eat?", "How much of us does food make, and how much have we put onto food?"),
   ("I'll Quit Tomorrow?", "When I know it harms me and do it anyway, am I sick, weak-willed, or does something else in me want something?"),
   ("I'm Not Crazy, Am I?", "Where is the line between suffering and illness, and why are we so ashamed of crossing it?"),
   ("Behind the Curtain?", "How do I tell whether someone is really behind the curtain, or only the wind moved it?"),

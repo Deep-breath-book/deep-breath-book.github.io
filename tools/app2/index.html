@@ -621,7 +621,7 @@ const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'$1');
 function blockEl(b,bi){const tag={p:'p',h2:'h2',h3:'h3',q:'blockquote',li:'p'}[b[0]]||'p';const e=document.createElement(tag);if(b[0]==='li')e.className='li';e.innerHTML=inl(b[1]);if(bi!=null)e.dataset.b=bi;return e}
 /* عنوان بلند: اول بیضی قاب پهن می‌شود، بعد اگر لازم بود حرف کمی ریز */
-function fitSar(){const t=document.getElementById('sart'),o=document.getElementById('sarov'),W=document.getElementById('sar').offsetWidth;t.style.fontSize='';o.removeAttribute('transform');if(!W)return;
+function fitSar(){const t=document.getElementById('sart'),o=document.getElementById('sarov'),W=document.getElementById('sar').offsetWidth;t.style.whiteSpace='nowrap';t.style.paddingInline='0';t.style.fontSize='';o.removeAttribute('transform');if(!W)return;
   const r=document.createRange();r.selectNodeContents(t);const w=r.getBoundingClientRect().width,m=W*.38;if(w<=m)return;const k=Math.min(1.9,w/m);o.setAttribute('transform','translate(200 0) scale('+k.toFixed(3)+' 1) translate(-200 0)');
   if(w>m*k)t.style.fontSize=(parseFloat(getComputedStyle(t).fontSize)*m*k/w).toFixed(2)+'px'}
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitSar);
