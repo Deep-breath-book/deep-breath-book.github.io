@@ -33,10 +33,10 @@ def put(im,lines,l,cx,cy,mw,mh,size,lead):
     c=m.crop(bb);m=Image.new('L',im.size,0);m.paste(c,(round(cx-c.width/2),round(cy-c.height/2)))
     im.paste((255,240,205),(1,2),m.filter(ImageFilter.GaussianBlur(1)).point(lambda v:int(v*.55)))
     im.paste(INK,(0,0),m);return size
-S=Image.open(U+'c8f63a0c-image.png').convert('RGB')
+SF=dict(fa='6c210a9b',en='a691df82')
 SY=[683,826,980,1121,1267,1402]
 for l in('fa','en'):
-    sh=S.copy();o=Image.new('RGB',(3*430,2*573))
+    sh=Image.open(U+SF[l]+'-image.png').convert('RGB');o=Image.new('RGB',(3*430,2*573))
     for i,(k,p,ft,fs,et,es) in enumerate(B):
         im=Image.open(U+p+'-image.png').convert('RGB')
         T,t=(ft,fs) if l=='fa' else(et,es)
