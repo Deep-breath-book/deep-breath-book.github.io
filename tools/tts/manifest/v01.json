@@ -183,9 +183,9 @@
 },
 "v01-c03-p01-farid": {
 "bytes": 1447200,
-"chars": 2783,
+"chars": 2784,
 "file": "v01-c03-p01-farid.mp3",
-"h": "3bcfb71e82353340",
+"h": "3ca92767e6fda9a4",
 "vol": "v01"
 },
 "v01-c03-p02-farid": {
@@ -266,10 +266,10 @@
 "vol": "v01"
 },
 "v01-c04-p01-farid": {
-"bytes": 957600,
-"chars": 1896,
+"bytes": 958608,
+"chars": 1898,
 "file": "v01-c04-p01-farid.mp3",
-"h": "294377c116f7f09a",
+"h": "521f9a76d3639682",
 "vol": "v01"
 },
 "v01-c04-p02-farid": {
@@ -588,10 +588,10 @@
 "vol": "v01"
 },
 "v01-c06-p15-farid": {
-"bytes": 1089936,
-"chars": 2170,
+"bytes": 1089648,
+"chars": 2171,
 "file": "v01-c06-p15-farid.mp3",
-"h": "52d0436fab862325",
+"h": "a577ef15b18fd6e5",
 "vol": "v01"
 },
 "v01-c06-p16-farid": {
@@ -882,10 +882,10 @@
 "vol": "v01"
 },
 "v01-start-p04-farid": {
-"bytes": 1088784,
-"chars": 1998,
+"bytes": 1089648,
+"chars": 2000,
 "file": "v01-start-p04-farid.mp3",
-"h": "7561183ed746541d",
+"h": "08a93ce89c51374e",
 "vol": "v01"
 }
 }
