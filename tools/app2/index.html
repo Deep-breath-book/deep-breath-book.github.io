@@ -294,7 +294,7 @@ ol{margin:0;padding-inline-start:1.3rem}
 .paper::before{content:"";position:absolute;inset:12px;border:1px solid #9a7630;box-shadow:inset 0 0 0 3px #f3ead3,inset 0 0 0 4px var(--acc),inset 0 0 0 6px #f3ead3,inset 0 0 0 7px #9a7630;pointer-events:none}
 #tocpage{padding:2.4rem 1.8rem 2.2rem;margin-bottom:6rem;text-align:center}
 #tocpage .tk{font:600 .74rem "Noto Naskh Arabic",serif;color:#9a7630;margin:0}
-#tocpage h2{font:700 2.1rem/2.3 "Noto Nastaliq Urdu",serif;color:var(--acc);margin:-.2rem 0 -.5rem}
+#tocpage h2{font:700 2.1rem/2.5 "Noto Nastaliq Urdu",serif;color:var(--acc);margin:-.4rem 0 .3rem}
 #tocpage .ts{font:600 1rem/1.8 "Noto Naskh Arabic",serif;margin:0}
 #tocpage .tm{font:400 .8rem Vazirmatn;color:#7a5a1e;margin:.2rem 0 0}
 #tocpage .orn{display:block;height:16px;margin:.9rem auto 1rem;width:160px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-60 -8 120 16' fill='none' stroke='%23c9a45c'%3E%3Cpath d='M-60 0H-14M14 0H60' stroke-width='.8'/%3E%3Cpath d='M0.00 -7.00L4.95 4.95L-7.00 0.00L4.95 -4.95L0.00 7.00L-4.95 -4.95L7.00 -0.00L-4.95 4.95L0.00 -7.00Z' stroke-width='.9'/%3E%3C/svg%3E") center/contain no-repeat;filter:brightness(.7)}
@@ -521,7 +521,7 @@ const corner=()=>`<path d="M0 0 H70 Q52 8 46 22 Q34 18 26 26 Q18 34 22 46 Q8 52 
 const flour=()=>`<path d="M0 0 C 14 2 22 10 24 24 M0 0 C 2 14 10 22 24 24"/><path d="M8 4 q10 -2 14 8 M4 8 q-2 10 8 14"/><circle cx="24" cy="24" r="3" fill="currentColor"/><path d="M28 6 q6 4 2 10 M6 28 q4 6 10 2"/>`;
 const rosette=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="9" fill="currentColor" fill-opacity=".2"/>${[0,45,90,135,180,225,270,315].map(a=>`<ellipse cy="-6" rx="2.4" ry="5" transform="rotate(${a})" fill="currentColor" fill-opacity=".55" stroke="none"/>`).join('')}<circle r="2.4" fill="currentColor"/></g>`;
 const four=f=>`<g transform="translate(27 27)">${f()}</g><g transform="translate(273 27) scale(-1 1)">${f()}</g><g transform="translate(27 393) scale(1 -1)">${f()}</g><g transform="translate(273 393) scale(-1 -1)">${f()}</g>`;
-function coverSVG(i){const t=V[i][0];return `<div class="cvimg" role="img" aria-label="جلد ${ORD[i]}: ${t}"><img src="/app/img/cover-${String(i+1).padStart(2,'0')}.webp" alt=""><span class="ct1" style="--fs:${t.length>13?3.9:t.length>9?4.6:5.4}cqw">${t}</span><span class="ct2">جلد ${ORD[i]}</span></div>`}
+function coverSVG(i){const t=V[i][0];return `<div class="cvimg" role="img" aria-label="جلد ${ORD[i]}: ${t}"><img src="/app/img/cvt-${String(i+1).padStart(2,'0')}.webp" alt=""></div>`}
 function coverSVG_old(i){const c=LEATHER[i],id='c'+i,st=i%3,t=V[i][0],big=t.length>10;
  let inner='',title='';
  if(st===0){ /* ترنج و لچک */
