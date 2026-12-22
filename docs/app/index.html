@@ -152,7 +152,8 @@ dialog .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:
 .gl{border-bottom:1.5px dotted #9a7630;cursor:help}
 .vw{display:flex;gap:.25rem;margin:.25rem 0 .1rem}.vw button{min-height:26px;padding:0 .6em;border-radius:99px;border:1px solid #c9a45c;background:transparent;color:#e3c587;font-size:.85em}.vw button[aria-pressed=true]{background:#c9a45c;color:#0c111c}
 .gll{display:grid;gap:.3rem;max-height:60vh;overflow:auto}.gll button{display:flex;justify-content:space-between;gap:.5rem;text-align:start;padding:.55rem .6rem;border:1px solid var(--line);background:transparent;color:var(--ink)}.gll small{color:var(--soft);direction:ltr}
-.srl{display:grid;gap:.4rem;max-height:55vh;overflow:auto}.srl a{color:var(--ink);font-size:.86rem;line-height:1.8;padding:.4rem 0;border-bottom:1px solid var(--line)}
+.srl{display:grid;gap:.4rem;max-height:55vh;overflow:auto}.srl .sn{margin:0;color:var(--ink);opacity:.82;font-size:.86rem;line-height:1.8;padding:.4rem 0;border-bottom:1px solid var(--line)}
+.srl a{color:var(--ink);font-size:.86rem;line-height:1.8;padding:.4rem 0;border-bottom:1px solid var(--line)}
 .rvt{font:400 1.05rem/2 "Noto Naskh Arabic",serif;min-height:6em}
 .case{position:relative;padding:14px 12px 6px;border-radius:4px;background:linear-gradient(90deg,#2a160b,#3d2212 8%,#2e190d 50%,#3d2212 92%,#2a160b);box-shadow:inset 0 0 0 1px #5a3a1e,0 30px 50px -24px rgba(0,0,0,.9)}
 .case::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 40% at 50% 0%,rgba(255,196,120,.22),transparent 70%);pointer-events:none}
@@ -551,8 +552,8 @@ V.forEach((v,i)=>{const b=document.createElement('a');b.href='#v'+(i+1);b.classN
 
 /* نمایش‌ها */
 const home=document.getElementById('homeView'),bookV=document.getElementById('bookView'),readV=document.getElementById('readView');
-let TOC=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):fetch('/data/book2/toc.json?v=3ddd04b8').then(r=>r.json()).then(j=>TOC=j);
-const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/data/book2/v'+String(n).padStart(2,'0')+'.json?v=3ddd04b8').then(r=>r.json()).then(j=>TEXT[n]=j);
+let TOC=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):fetch('/data/book2/toc.json?v=851aab1c').then(r=>r.json()).then(j=>TOC=j);
+const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/data/book2/v'+String(n).padStart(2,'0')+'.json?v=851aab1c').then(r=>r.json()).then(j=>TEXT[n]=j);
 let curV=0;
 function setView(x){home.hidden=x!=='home';bookV.hidden=x!=='book';readV.hidden=x!=='read';document.body.dataset.view=x;scrollTo(0,0)}
 function route(){const h=location.hash.slice(1);let m;
@@ -713,7 +714,7 @@ function askAI(which){const q=qIn.value.trim();if(!q){qIn.focus();return}
 document.getElementById('askG').onclick=()=>askAI('g');document.getElementById('askC').onclick=()=>askAI('c');
 function search(){const q=norm(qIn.value.trim());if(q.length<2){res.innerHTML='';return}
   res.innerHTML='<p class="small">در حال گشتن در ده جلد…</p>';
-  (IDX?Promise.resolve(IDX):fetch('/data/book2/search.json?v=3ddd04b8').then(r=>r.json()).then(j=>IDX=j.map(x=>x.concat([norm(x[3])])))).then(()=>getToc()).then(()=>{
+  (IDX?Promise.resolve(IDX):fetch('/data/book2/search.json?v=851aab1c').then(r=>r.json()).then(j=>IDX=j.map(x=>x.concat([norm(x[3])])))).then(()=>getToc()).then(()=>{
     const words=q.split(/\s+/).filter(Boolean),hits=[];
     for(const x of IDX){if(words.every(w=>x[4].includes(w))){hits.push(x);if(hits.length>=30)break}}
     res.innerHTML='';if(!hits.length){res.innerHTML='<p class="small">چیزی پیدا نشد. سؤالت را از هوش مصنوعی بپرس.</p>';return}
@@ -748,7 +749,7 @@ document.getElementById('tourBtn').onclick=()=>{ti=0;tourShow()};
 let seen=null;try{seen=localStorage.getItem('nafas-tour')}catch(e){}
 if(!seen&&!location.hash)setTimeout(()=>{ti=0;tourShow()},1200);
 /* واژه‌نامه: اصطلاح‌های کتاب با یک لمس */
-let GL=null;fetch('/data/book2/gloss.json?v=3ddd04b8').then(r=>r.json()).then(j=>{GL=j.sort((a,b)=>b[0].length-a[0].length)}).catch(()=>{});
+let GL=null;fetch('/data/book2/gloss.json?v=851aab1c').then(r=>r.json()).then(j=>{GL=j.sort((a,b)=>b[0].length-a[0].length)}).catch(()=>{});
 function glossMark(body){if(!GL)return;const seen=new Set();const tw=document.createTreeWalker(body,NodeFilter.SHOW_TEXT);const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
   for(const n of nodes){let t=n.nodeValue;for(const g of GL){if(seen.has(g[0]))continue;const i=t.indexOf(g[0]);if(i<0)continue;seen.add(g[0]);
       const r=document.createRange();r.setStart(n,i);r.setEnd(n,i+g[0].length);const sp=document.createElement('span');sp.className='gl';sp.dataset.g=GL.indexOf(g);r.surroundContents(sp);break}}}
@@ -767,10 +768,10 @@ ntD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const
 ntD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>ntD.close());
 /* منبع‌های فصل */
 let SRC=null;const srD=document.getElementById('srD');
-document.getElementById('srB').onclick=()=>{(SRC?Promise.resolve(SRC):fetch('/data/book2/sources.json?v=3ddd04b8').then(r=>r.json()).then(j=>SRC=j)).then(S=>{const L=(S[String(curV+1)]||{})[String(ch)]||[];const ul=srD.querySelector('.srl');ul.innerHTML='';
+document.getElementById('srB').onclick=()=>{(SRC?Promise.resolve(SRC):fetch('/data/book2/sources.json?v=851aab1c').then(r=>r.json()).then(j=>SRC=j)).then(S=>{const L=(S[String(curV+1)]||{})[String(ch)]||[];const ul=srD.querySelector('.srl');ul.innerHTML='';
   srD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;
   if(!L.length){const p=document.createElement('p');p.className='small';p.textContent=ch===0||ch===VOL.length-1?'برای آغاز و پایان جلد منبع جدایی نیست.':'منبع‌های این فصل هنوز برای انتشار آماده نشده‌اند.';ul.appendChild(p)}
-  L.forEach(([l,u])=>{const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';a.textContent=l;ul.appendChild(a)});srD.showModal()})};
+  L.forEach(([l,u])=>{const a=document.createElement(u?'a':'p');if(u){a.href=u;a.target='_blank';a.rel='noopener'}else a.className='sn';a.textContent=l;ul.appendChild(a)});srD.showModal()})};
 srD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>srD.close());
 /* مرور پایان فصل: «آنچه با خودت می‌بری» */
 function takeaways(){if(!VOL)return[];const B=VOL[ch].b;const i=B.findIndex(x=>x[0]==='h3'&&x[1].includes('آنچه با خودت'));if(i<0)return[];const out=[];for(let j=i+1;j<B.length&&B[j][0]!=='h2'&&B[j][0]!=='h3';j++)out.push(B[j][1].replace(/\*/g,''));return out}
@@ -792,7 +793,7 @@ const exB=document.getElementById('exB'),exD=document.getElementById('exD'),abD=
 function exUI(){const x=VOL&&VOL[ch].x;exB.hidden=!(x&&x.length)}
 function para(el,txt){txt.split(/\n\s*\n/).forEach(s=>{const p=document.createElement('p');p.textContent=plain(s);el.appendChild(p)})}
 exB.onclick=()=>{const w=exD.querySelector('.exl');w.innerHTML='';exD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;VOL[ch].x.forEach(x=>{const h=document.createElement('h4');h.textContent=x.k==='mem'?'از خاطرات نویسنده: '+x.t:x.t;w.appendChild(h);para(w,x.x);if(x.s){const s=document.createElement('small');s.textContent='منبع: '+x.s;w.appendChild(s)}});exD.showModal()};
-document.getElementById('abB').onclick=()=>{const w=document.getElementById('abT');if(!w.firstChild)getToc().then(()=>{});fetch('/data/book2/about.json?v=3ddd04b8').then(r=>r.json()).then(j=>{w.innerHTML='';para(w,j.about);abD.showModal()}).catch(()=>{})};
+document.getElementById('abB').onclick=()=>{const w=document.getElementById('abT');if(!w.firstChild)getToc().then(()=>{});fetch('/data/book2/about.json?v=851aab1c').then(r=>r.json()).then(j=>{w.innerHTML='';para(w,j.about);abD.showModal()}).catch(()=>{})};
 [exD,abD].forEach(d=>d.querySelector('[data-close]').onclick=()=>d.close());
 {const P0='می‌خواهم کتاب «نفس عمیق» را با تو بخوانم. لطفاً این راهنما را باز کن و طبق آن میزبان من شو: https://deep-breath-book.github.io/llms.txt',q=encodeURIComponent(P0);document.getElementById('gpt').href='https://chatgpt.com/?q='+q+'&hints=search';document.getElementById('cld').href='https://claude.ai/new?q='+q}
 /* میز من */
