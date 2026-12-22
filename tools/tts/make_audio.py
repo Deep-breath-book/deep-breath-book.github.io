@@ -12,7 +12,7 @@ from xml.sax.saxutils import escape
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 TEXT = ROOT / "docs" / "text"
 OUT = ROOT / "audio_out"
-MANIFEST = ROOT / "tools" / "tts" / "manifest.json"
+MANDIR = ROOT / "tools" / "tts" / "manifest"
 LEXICON = ROOT / "tools" / "tts" / "lexicon.tsv"
 REGION = os.environ.get("AZURE_SPEECH_REGION", "eastus")
 VOICES = {"farid": "fa-IR-FaridNeural", "dilara": "fa-IR-DilaraNeural"}
@@ -20,7 +20,7 @@ FORMAT = "audio-24khz-48kbitrate-mono-mp3"
 MAX_CHARS = 2500
 PARA_BREAK = "750ms"   # مکث میان بندها
 SENT_BREAK = "350ms"   # مکث میان جمله‌ها
-STYLE = "v2-pauses"  # با هر تغییر شیوهٔ خواندن عوض شود تا همه دوباره ساخته شوند  # هر درخواست؛ تکه‌های بلندتر چند تکه می‌شوند و پشت هم چسبانده می‌شوند
+STYLE = "v3-quotes"  # با هر تغییر شیوهٔ خواندن عوض شود تا همه دوباره ساخته شوند  # هر درخواست؛ تکه‌های بلندتر چند تکه می‌شوند و پشت هم چسبانده می‌شوند
 
 def book_text(md):
     """فقط متن کتاب، بی راهنمای میزبان و بی نشانه‌های مارک‌داون."""
@@ -47,6 +47,24 @@ def apply_lex(text, rules):
         text = text.replace(a, b)
     return text
 
+def speakable(text):
+    """آماده کردن متن برای گوش: نام‌های لاتین داخل پرانتز (که فارسی‌شان پیش از آن آمده) حذف،
+    سه‌نقطه و خط فاصله و / به مکث یا «یا» تبدیل."""
+    for _ in range(3):
+        text = re.sub(r"\s*\([^()]*[A-Za-z][^()]*\)", "", text)
+    text = text.replace("DNA", "دی‌اِن‌اِی")
+    text = re.sub(r"\s/\s", " یا ", text)
+    return text
+
+def ssml_marks(x):
+    """مکث‌های داخل بند، بعد از escape: پایان نقل‌قول، دونقطه، سه‌نقطه، خط فاصله."""
+    x = re.sub(r"([؟?!.])»(?=\s*\S)", r'\1»<break time="550ms"/>', x)
+    x = re.sub(r"»([:،])", r'»\1<break time="300ms"/>', x)
+    x = re.sub(r":\s", r':<break time="350ms"/> ', x)
+    x = re.sub(r"(\.\.\.|…)", r'<break time="450ms"/>', x)
+    x = re.sub(r"\s[—–]\s", r'<break time="300ms"/> ', x)
+    return x
+
 def chunks(text):
     paras, cur, out = text.split("\n\n"), "", []
     for p in paras:
@@ -65,9 +83,9 @@ def synth(text, voice, rate):
     parts = []
     for x in [y.strip() for y in text.split("\n\n") if y.strip()]:
         if x.startswith("§"):  # عنوان: مکث بلند پیش و پس از آن
-            parts.append(f'<break time="900ms"/><p>{escape(x[1:].strip())}</p><break time="1300ms"/>')
+            parts.append(f'<break time="900ms"/><p>{ssml_marks(escape(x[1:].strip()))}</p><break time="1300ms"/>')
         else:
-            parts.append(f'<p>{escape(x)}</p><break time="{PARA_BREAK}"/>')
+            parts.append(f'<p>{ssml_marks(escape(x))}</p><break time="{PARA_BREAK}"/>')
     ssml = (f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="fa-IR">'
             f'<voice name="{VOICES[voice]}"><mstts:silence type="Sentenceboundary" value="{SENT_BREAK}"/>'
             f'<prosody rate="{rate}">{"".join(parts)}</prosody></voice></speak>')
@@ -104,11 +122,13 @@ def main():
     voices = [v.strip() for v in a.voices.split(",") if v.strip()]
     only = [o.strip() for o in a.only.split(",") if o.strip()]
     rules = lexicon()
-    man = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
+    man = {}
+    for mf in MANDIR.glob("*.json"):
+        man.update(json.loads(mf.read_text(encoding="utf-8")))
     OUT.mkdir(exist_ok=True)
     spent = made = skipped = 0
     for vol, pid, f in pieces(only):
-        text = apply_lex(book_text(f.read_text(encoding="utf-8")), rules)
+        text = speakable(apply_lex(book_text(f.read_text(encoding="utf-8")), rules))
         for v in voices:
             k = f"{pid}-{v}"
             h = hashlib.sha256(f"{text}|{v}|{a.rate}|{FORMAT}|{STYLE}|{PARA_BREAK}|{SENT_BREAK}".encode()).hexdigest()[:16]
@@ -129,7 +149,10 @@ def main():
             continue
         break
     if not a.dry:
-        MANIFEST.write_text(json.dumps(man, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+        MANDIR.mkdir(exist_ok=True)
+        for vol in sorted({x["vol"] for x in man.values()}):
+            part = {k: x for k, x in man.items() if x["vol"] == vol}
+            (MANDIR / f"{vol}.json").write_text(json.dumps(part, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
     print(f"ساخته شد: {made} · بی‌تغییر: {skipped} · حرف مصرف‌شده: {spent}")
 
 if __name__ == "__main__":
