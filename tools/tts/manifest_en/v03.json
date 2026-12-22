@@ -462,17 +462,17 @@
 "vol": "v03"
 },
 "v03-c10-p06-andrew": {
-"bytes": 1679184,
-"chars": 3940,
+"bytes": 1674576,
+"chars": 3946,
 "file": "v03-c10-p06-andrew.mp3",
-"h": "7bf1a054ef778d2a",
+"h": "4a8b836765a1167f",
 "vol": "v03"
 },
 "v03-c11-p01-andrew": {
-"bytes": 1062144,
-"chars": 2510,
+"bytes": 1072512,
+"chars": 2516,
 "file": "v03-c11-p01-andrew.mp3",
-"h": "ca41f95406278267",
+"h": "7ad62d5ccc3bc241",
 "vol": "v03"
 },
 "v03-c11-p02-andrew": {
@@ -511,10 +511,10 @@
 "vol": "v03"
 },
 "v03-c11-p07-andrew": {
-"bytes": 1721232,
-"chars": 4045,
+"bytes": 1729440,
+"chars": 4051,
 "file": "v03-c11-p07-andrew.mp3",
-"h": "479c4c52fdc43f54",
+"h": "a74d409026aa316a",
 "vol": "v03"
 },
 "v03-c12-p01-andrew": {
