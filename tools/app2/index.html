@@ -43,6 +43,8 @@ b,strong,h2,h3{font-weight:800}
  body[data-view=read] .rwrap{padding:0}
  body[data-view=read] #sheet,body[data-view=read] #sheet:not(.night){position:fixed;inset:0;z-index:15;width:100vw!important;height:100svh!important;min-height:0!important;border-radius:0;background:#17140f!important;color:#dcd0b6;box-shadow:none;filter:none}
  body[data-view=read] #sheet::before{display:none}
+ body[data-view=read] #meas,body[data-view=read] #meas.first{height:auto!important}
+ body[data-view=read] .pbody.first{height:auto!important}
  body[data-view=read] #pg,body[data-view=read] #meas{inset:calc(14px + env(safe-area-inset-top)) max(7vw,calc(16px + env(safe-area-inset-right))) 14px max(7vw,calc(16px + env(safe-area-inset-left)))}
  body[data-view=read] .pbody,body[data-view=read] #meas{font-size:calc(var(--fz,18px)*1.3)!important;line-height:1.95}
  body[data-view=read] .pbody h2,body[data-view=read] .pbody h3,body[data-view=read] .pbody b,body[data-view=read] .pbody strong{color:#e3c587}
@@ -649,7 +651,7 @@ sheet.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-tx;if
 addEventListener('keydown',e=>{if(readV.hidden)return;if(e.key==='ArrowLeft')turn(1);if(e.key==='ArrowRight')turn(-1)});
 /* تنظیمات خواندن */
 const ST={fz:18,lh:'2.05',ff:'n',pp:'d',ai:'g',sp:'1'};try{Object.assign(ST,JSON.parse(localStorage.getItem('nafas-read')||'{}'))}catch(e){}
-const repag=()=>{if(!VOL||readV.hidden)return;const f=pages.length?pi/pages.length:0;paginate();pi=Math.min(pages.length-1,Math.floor(f*pages.length));drawPage()};
+const repag=()=>{if(!VOL||readV.hidden)return;if(meas.clientHeight<80||meas.clientWidth<120){clearTimeout(rz);rz=setTimeout(repag,300);return}const f=pages.length?pi/pages.length:0;paginate();pi=Math.max(0,Math.min(pages.length-1,Math.floor(f*pages.length)));drawPage();try{if(typeof AP!=='undefined'&&AP){AP.pg=null;auFollow()}}catch(e){}};
 function applyST(re){sheet.style.setProperty('--fz',ST.fz+'px');sheet.style.setProperty('--lh',ST.lh);sheet.classList.toggle('vz',ST.ff==='v');sheet.classList.toggle('night',ST.pp==='n');
   document.querySelectorAll('.seg[data-k]').forEach(g=>g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===String(ST[g.dataset.k])?'true':'false')));
   try{localStorage.setItem('nafas-read',JSON.stringify(ST))}catch(e){}if(re)repag()}
@@ -667,7 +669,7 @@ function chipsUp(){const c=document.getElementById('chips');if(!c||!VOL)return;c
 __PLAYER__
 function alertMsg(t){const w=document.getElementById('where');const o=w.textContent;w.textContent=t;w.style.whiteSpace='normal';setTimeout(()=>{w.textContent=o;w.style.whiteSpace=''},4500)}
 if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',()=>repag());
-let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(repag,250)});
+let rz;let rz2;const reflow=()=>{clearTimeout(rz);clearTimeout(rz2);rz=setTimeout(repag,350);rz2=setTimeout(repag,1100)};addEventListener('resize',reflow);addEventListener('orientationchange',reflow);try{screen.orientation&&screen.orientation.addEventListener('change',reflow)}catch(e){}
 /* دور میز: نگرش‌های هر فصل روی صندلی‌ها */
 const P=[[50,33.5],[72,34.5],[87,41],[87,52.5],[81,62.5],[50,66.5],[19,62.5],[13,52.5],[13,41],[28,34.5]];
 const MAP={1:[0],2:[3,7],3:[0,3,7],4:[1,9,3,7],5:[0,2,8,4,6],6:[1,9,3,7,4,6],7:[0,1,9,3,7,4,6],8:[0,1,9,2,8,3,7,4]};
@@ -913,7 +915,6 @@ emb.addEventListener('click',()=>guide?stopGuide():startGuide());
 route();sndUI();plP.innerHTML=ICO.play;
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/app/sw.js',{scope:'/app/'}).catch(()=>{}));
 
-}
 (()=>{const b=document.getElementById('moreB'),m=document.getElementById('more'),x=document.getElementById('moreX');
 const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o);document.body.classList.toggle('mopen',o);if(o)x.focus();else b.focus()};
 b.addEventListener('click',()=>set(true));x.addEventListener('click',()=>set(false));
@@ -921,8 +922,9 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden)set(false)});
 m.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a)set(false)});})();
 (()=>{const mq=matchMedia('(orientation:landscape) and (max-height:560px)');let t0=0,x0=0;
 sheet.addEventListener('touchstart',e=>{t0=Date.now();x0=e.touches[0].clientX},{passive:true});
-sheet.addEventListener('touchend',e=>{if(!mq.matches||Date.now()-t0>350)return;const x=e.changedTouches[0].clientX;if(Math.abs(x-x0)>12)return;const w=innerWidth;if(x>w*.3&&x<w*.7)document.body.classList.toggle('lsui');else if(typeof turn==='function')turn(x<w*.3?1:-1)},{passive:true});
+sheet.addEventListener('touchend',e=>{if(!mq.matches||Date.now()-t0>350)return;const x=e.changedTouches[0].clientX;if(Math.abs(x-x0)>12)return;const w=innerWidth;if(x>w*.3&&x<w*.7){try{begin()}catch(e){}document.getElementById('say').click();document.body.classList.add('lsui');clearTimeout(window.__lsT);window.__lsT=setTimeout(()=>document.body.classList.remove('lsui'),3500)}else if(typeof turn==='function')turn(x<w*.3?1:-1)},{passive:true});
 mq.addEventListener('change',()=>{if(!mq.matches)document.body.classList.remove('lsui')});})();
+}
 </script>
 </body>
 </html>
