@@ -19,6 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700;800&family=Noto+Nastaliq+Urdu:wght@500;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:"Noto Nastaliq Urdu";src:url(/app/img/nq700.woff2) format("woff2");font-weight:500 800;font-display:swap}
 :root{color-scheme:dark;
 --bg:light-dark(#f1e8d6,#0c111c);--bg2:light-dark(#e8dcc4,#111827);--ink:light-dark(#1d1710,#ece3cf);--soft:light-dark(#6b5b45,#9d927c);
 --gold:light-dark(#9a7630,#c9a45c);--gold2:light-dark(#7a5a1e,#e3c587);--line:light-dark(rgba(154,118,48,.45),rgba(201,164,92,.35));
@@ -279,9 +280,9 @@ ol{margin:0;padding-inline-start:1.3rem}
 .book .front{position:absolute;inset:0;transform-origin:100% 50%;transition:transform .85s cubic-bezier(.6,0,.3,1);border-radius:2px 5px 5px 2px;overflow:hidden;box-shadow:inset -10px 0 14px -6px rgba(0,0,0,.55),0 22px 40px -14px rgba(0,0,0,.85);backface-visibility:hidden}
 .book .front svg{width:100%;height:100%;display:block}
 .cvimg{position:relative;width:100%;height:100%}.cvimg img{width:100%;height:100%;object-fit:cover;display:block}
-.cvimg span{position:absolute;left:50%;translate:-50% -50%;white-space:nowrap;color:transparent;background:linear-gradient(180deg,#fbe7ad,#d1a14a 55%,#f0cf86);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 1px 1px rgba(0,0,0,.8))}
-.ct1{top:11.6%;font:700 clamp(.85rem,4.2cqw,1.25rem)/1 "Noto Nastaliq Urdu",serif;padding-top:.3em}
-.ct2{top:83%;font:700 clamp(.6rem,3.2cqw,.95rem)/1.9 "Noto Nastaliq Urdu",serif}
+.cvimg span{position:absolute;display:flex;align-items:center;justify-content:center;white-space:nowrap;color:#ecc979;text-shadow:0 1px 0 #5a3a12,0 2px 3px rgba(0,0,0,.7)}
+.ct1{top:8.6%;height:7.4%;left:34%;width:32%;font:700 var(--fs,5.4cqw)/1 "Noto Nastaliq Urdu",serif;padding-top:.55em}
+.ct2{top:79.6%;height:5.8%;left:38%;width:24%;font:700 3.6cqw/1 "Noto Nastaliq Urdu",serif;padding-top:.5em}
 .book .front{container-type:inline-size}
 .book .front::after{content:"";position:absolute;inset:0 0 0 auto;width:14px;background:linear-gradient(90deg,rgba(0,0,0,0),rgba(0,0,0,.45) 60%,rgba(255,255,255,.08));pointer-events:none}
 .book .rib{position:absolute;bottom:-26px;left:30%;width:12px;height:40px;background:linear-gradient(90deg,#6e1418,#a32a27,#6e1418);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%);transform:translateZ(-8px)}
@@ -289,7 +290,7 @@ ol{margin:0;padding-inline-start:1.3rem}
 .cv .ct{font-weight:700}
 .bact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.6rem;max-width:26rem;margin:2.2rem auto 1.4rem}
 .bact .btn{max-width:none}
-.paper{position:relative;background:#f3ead3;color:#2a1f14;border-radius:3px;box-shadow:0 26px 50px -18px rgba(0,0,0,.85),inset 0 0 60px rgba(120,80,30,.22);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .4 0 0 0 0 .25 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 50%,#f6eed9 40%,#e9dbbb 100%)}
+.paper{position:relative;background:#d8c9a6;color:#3a2c1c;filter:brightness(.9) saturate(.85);border-radius:3px;box-shadow:0 26px 50px -18px rgba(0,0,0,.85),inset 0 0 60px rgba(120,80,30,.22);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .4 0 0 0 0 .25 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 50%,#ddd0b0 40%,#c4b28a 100%)}
 .paper::before{content:"";position:absolute;inset:12px;border:1px solid #9a7630;box-shadow:inset 0 0 0 3px #f3ead3,inset 0 0 0 4px var(--acc),inset 0 0 0 6px #f3ead3,inset 0 0 0 7px #9a7630;pointer-events:none}
 #tocpage{padding:2.4rem 1.8rem 2.2rem;margin-bottom:6rem;text-align:center}
 #tocpage .tk{font:600 .74rem "Noto Naskh Arabic",serif;color:#9a7630;margin:0}
@@ -306,7 +307,7 @@ ol{margin:0;padding-inline-start:1.3rem}
 .wait{color:#9a7630;text-align:center}
 /* صفحهٔ کتاب */
 .rwrap{padding:.8rem .7rem 0;display:flex;flex-direction:column;align-items:center}
-#sheet:not(.night){background:url(/app/img/page-01.webp) center/100% 100% no-repeat}#sheet:not(.night)::before{display:none}
+#sheet:not(.night){background:url(/app/img/page-01.webp) center/100% 100% no-repeat;filter:brightness(.88) saturate(.85)}#sheet:not(.night)::before{display:none}
 #sheet{width:min(100%,34rem);height:calc(100svh - 240px);min-height:440px;overflow:hidden}
 #pg{position:absolute;inset:48px 32px 44px}
 #pg.l{animation:pl .45s ease}#pg.r{animation:pr .45s ease}
@@ -520,7 +521,7 @@ const corner=()=>`<path d="M0 0 H70 Q52 8 46 22 Q34 18 26 26 Q18 34 22 46 Q8 52 
 const flour=()=>`<path d="M0 0 C 14 2 22 10 24 24 M0 0 C 2 14 10 22 24 24"/><path d="M8 4 q10 -2 14 8 M4 8 q-2 10 8 14"/><circle cx="24" cy="24" r="3" fill="currentColor"/><path d="M28 6 q6 4 2 10 M6 28 q4 6 10 2"/>`;
 const rosette=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="9" fill="currentColor" fill-opacity=".2"/>${[0,45,90,135,180,225,270,315].map(a=>`<ellipse cy="-6" rx="2.4" ry="5" transform="rotate(${a})" fill="currentColor" fill-opacity=".55" stroke="none"/>`).join('')}<circle r="2.4" fill="currentColor"/></g>`;
 const four=f=>`<g transform="translate(27 27)">${f()}</g><g transform="translate(273 27) scale(-1 1)">${f()}</g><g transform="translate(27 393) scale(1 -1)">${f()}</g><g transform="translate(273 393) scale(-1 -1)">${f()}</g>`;
-function coverSVG(i){const t=V[i][0];return `<div class="cvimg" role="img" aria-label="جلد ${ORD[i]}: ${t}"><img src="/app/img/cover-${String(i+1).padStart(2,'0')}.webp" alt=""><span class="ct1">${t}</span><span class="ct2">جلد ${ORD[i]}</span></div>`}
+function coverSVG(i){const t=V[i][0];return `<div class="cvimg" role="img" aria-label="جلد ${ORD[i]}: ${t}"><img src="/app/img/cover-${String(i+1).padStart(2,'0')}.webp" alt=""><span class="ct1" style="--fs:${t.length>13?3.9:t.length>9?4.6:5.4}cqw">${t}</span><span class="ct2">جلد ${ORD[i]}</span></div>`}
 function coverSVG_old(i){const c=LEATHER[i],id='c'+i,st=i%3,t=V[i][0],big=t.length>10;
  let inner='',title='';
  if(st===0){ /* ترنج و لچک */
