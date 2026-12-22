@@ -420,6 +420,7 @@ body[data-view=read] .foot,body[data-view=book] .foot{display:none}
 @keyframes wv{50%{transform:scaleY(.4)}}
 #sndPanel{position:absolute;bottom:54px;left:0;width:min(80vw,280px);background:var(--bg);border:1px solid var(--gold);padding:1rem;box-shadow:0 20px 40px -16px rgba(0,0,0,.6)}
 .vhint{display:block;font-size:.72rem;color:var(--soft);line-height:1.6;margin:.2rem 0 .3rem}
+.undl{margin:.8rem 0 .4rem!important;font-size:.82rem!important}
 #sndPanel p{margin:0 0 .5rem;color:var(--gold2);font-weight:800;font-size:.9rem}
 .opts{display:grid;gap:.35rem}
 .opts button{min-height:44px;border:0;border-bottom:1px solid var(--line);background:transparent;font-size:.92rem;text-align:start;padding:0 .3rem;display:flex;align-items:center;justify-content:space-between}
@@ -478,8 +479,10 @@ body.pl .ctl{padding-bottom:100px}body.pl .foot,body.pl #tocpage{margin-bottom:1
       <button type="button" data-m="flute">فلوت · مهتاب</button>
       <button type="button" data-m="off">بی‌صدا</button>
     </div>
-    <label for="vol">بلندی موسیقی</label><small class="vhint">جدا از صدای گوینده. وقتی کتاب خوانده می‌شود، موسیقی خودش آرام زیر صدای گوینده می‌رود. صدای گوینده با دکمه‌های گوشی.</small>
+    <label for="vol">بلندی موسیقی</label><small class="vhint">جدا از صدای گوینده. صدای گوینده با دکمه‌های گوشی.</small>
     <input id="vol" type="range" min="0" max="1" step=".05">
+    <p class="undl">وقتی گوینده می‌خواند</p>
+    <div class="opts und"><button type="button" data-u="soft">موسیقی آرام زیر صدا</button><button type="button" data-u="off">موسیقی قطع شود</button></div>
   </div>
   <button type="button" id="sndBtn" aria-expanded="false" aria-pressed="false" aria-label="موسیقی پس‌زمینه">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path class="wv" d="M4 10v4"/><path class="wv" d="M8 7v10" style="animation-delay:-.3s"/><path class="wv" d="M12 4v16" style="animation-delay:-.6s"/><path class="wv" d="M16 7v10" style="animation-delay:-.9s"/><path class="wv" d="M20 10v4" style="animation-delay:-1.2s"/></svg>
@@ -872,12 +875,12 @@ function windOff(){clearInterval(wTimer);if(windG){windG.gain.cancelScheduledVal
 const sb=document.getElementById('sndBtn'),sp=document.getElementById('sndPanel'),vol=document.getElementById('vol'),NAMES={atlas:'ارکستر',ney:'نی',flute:'فلوت',off:'بی‌صدا'};
 if(!NAMES[PREF.mode])PREF.mode='atlas';
 /* موسیقی: سه آهنگ آماده (Pixabay، مجوز رایگان)؛ از راه همان گره صدا تا بلندی و آرام شدن هنگام نفس کار کند */
-const MUS={atlas:'/app/img/music/atlas.mp3',ney:'/app/img/music/ney.mp3',flute:'/app/img/music/flute.mp3'};let musEl=null,musSrc=null,duckG=null;const DUCK=.22;
+const MUS={atlas:'/app/img/music/atlas.mp3',ney:'/app/img/music/ney.mp3',flute:'/app/img/music/flute.mp3'};let musEl=null,musSrc=null,duckG=null;const DUCK_SOFT=.45;const duckLevel=()=>PREF.under==='off'?0:DUCK_SOFT;
 const isNarr=()=>{const a=document.getElementById('au');return !!(a&&!a.paused&&!a.ended)};
-const duck=()=>{if(duckG&&ctx)fade(duckG,isNarr()?DUCK:1,.8)};
+const duck=()=>{if(duckG&&ctx)fade(duckG,isNarr()?duckLevel():1,.8)};
 ['play','playing','pause','ended'].forEach(ev=>{const a=document.getElementById('au');a&&a.addEventListener(ev,duck)});
-if('speechSynthesis' in window)setInterval(()=>{if(duckG&&ctx){const t=(isNarr()||speechSynthesis.speaking)?DUCK:1;if(Math.abs(duckG.gain.value-t)>.05)fade(duckG,t,.8)}},1500);
-startMusic=function(mode){const c=ac();if(!c||!MUS[mode])return;if(!musEl){musEl=new Audio();musEl.loop=true;musEl.preload='none';musSrc=c.createMediaElementSource(musEl);mus=c.createGain();mus.gain.value=1;duckG=c.createGain();duckG.gain.value=isNarr()?DUCK:1;musSrc.connect(mus);mus.connect(duckG);duckG.connect(out)}
+if('speechSynthesis' in window)setInterval(()=>{if(duckG&&ctx){const t=(isNarr()||speechSynthesis.speaking)?duckLevel():1;if(Math.abs(duckG.gain.value-t)>.05)fade(duckG,t,.8)}},1500);
+startMusic=function(mode){const c=ac();if(!c||!MUS[mode])return;if(!musEl){musEl=new Audio();musEl.loop=true;musEl.preload='none';musSrc=c.createMediaElementSource(musEl);mus=c.createGain();mus.gain.value=1;duckG=c.createGain();duckG.gain.value=isNarr()?duckLevel():1;musSrc.connect(mus);mus.connect(duckG);duckG.connect(out)}
   if(!musEl.src.endsWith(MUS[mode]))musEl.src=MUS[mode];mus.gain.cancelScheduledValues(c.currentTime);mus.gain.setValueAtTime(0,c.currentTime);musEl.play().then(()=>fade(mus,guide?.55:1,2)).catch(()=>{})};
 stopMusic=function(){if(musEl){musEl.pause()}};
 let started=false,guide=null;
@@ -888,6 +891,9 @@ function begin(){if(started)return;started=true;if(PREF.mode!=='off')startMusic(
 function setMode(m){PREF.mode=m;savePref();started=true;if(m==='off')stopMusic();else startMusic(m);sndUI()}
 sb.addEventListener('click',e=>{e.stopPropagation();begin();sp.hidden=!sp.hidden;sb.setAttribute('aria-expanded',sp.hidden?'false':'true')});
 document.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
+if(PREF.under!=='off')PREF.under='soft';
+const undUI=()=>document.querySelectorAll('[data-u]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.u===PREF.under?'true':'false'));undUI();
+document.querySelectorAll('[data-u]').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();PREF.under=b.dataset.u;savePref();undUI();if(typeof duck==='function')duck()}));
 vol.value=PREF.vol;vol.addEventListener('input',()=>{PREF.vol=+vol.value;savePref();if(ctx)fade(out,PREF.vol,.1)});
 document.addEventListener('click',e=>{if(!sp.hidden&&!e.target.closest('.snd'))sp.hidden=true});
 try{const c=ac();if(c&&c.state==='running')begin()}catch(e){}
