@@ -44,7 +44,10 @@ def lexicon():
 
 def apply_lex(text, rules):
     for a, b in rules:
-        text = text.replace(a, b)
+        if a.startswith("|"):  # فقط خود کلمه، نه وقتی بخشی از کلمهٔ دیگر است (کج، نه کجا)
+            text = re.sub(r"(?<![\u0600-\u06FF])" + re.escape(a[1:]) + r"(?![\u0600-\u06FF])", b, text)
+        else:
+            text = text.replace(a, b)
     return text
 
 def speakable(text):
