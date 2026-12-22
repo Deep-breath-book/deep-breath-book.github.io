@@ -1,0 +1,968 @@
+{
+"v04-c01-p01-andrew": {
+"bytes": 1008144,
+"chars": 2430,
+"file": "v04-c01-p01-andrew.mp3",
+"h": "4ccd3ec4be83aad3",
+"vol": "v04"
+},
+"v04-c01-p02-andrew": {
+"bytes": 1104480,
+"chars": 2605,
+"file": "v04-c01-p02-andrew.mp3",
+"h": "32222b58d11a7d85",
+"vol": "v04"
+},
+"v04-c01-p03-andrew": {
+"bytes": 1945440,
+"chars": 4624,
+"file": "v04-c01-p03-andrew.mp3",
+"h": "7c1bc8ff2565e324",
+"vol": "v04"
+},
+"v04-c01-p04-andrew": {
+"bytes": 1857024,
+"chars": 4623,
+"file": "v04-c01-p04-andrew.mp3",
+"h": "b3b296b09e6ca889",
+"vol": "v04"
+},
+"v04-c01-p05-andrew": {
+"bytes": 1577376,
+"chars": 3800,
+"file": "v04-c01-p05-andrew.mp3",
+"h": "f62213ca6c96ad09",
+"vol": "v04"
+},
+"v04-c01-p06-andrew": {
+"bytes": 1858032,
+"chars": 4466,
+"file": "v04-c01-p06-andrew.mp3",
+"h": "c4a5a55d837e322e",
+"vol": "v04"
+},
+"v04-c01-p07-andrew": {
+"bytes": 1316736,
+"chars": 2975,
+"file": "v04-c01-p07-andrew.mp3",
+"h": "b5c4b8d960489c26",
+"vol": "v04"
+},
+"v04-c01-p08-andrew": {
+"bytes": 1090944,
+"chars": 2674,
+"file": "v04-c01-p08-andrew.mp3",
+"h": "a223dfb21663ec08",
+"vol": "v04"
+},
+"v04-c01-p09-andrew": {
+"bytes": 1176480,
+"chars": 2801,
+"file": "v04-c01-p09-andrew.mp3",
+"h": "9393a663a4fc9eeb",
+"vol": "v04"
+},
+"v04-c02-p01-andrew": {
+"bytes": 1060128,
+"chars": 2506,
+"file": "v04-c02-p01-andrew.mp3",
+"h": "0f4c719419206e97",
+"vol": "v04"
+},
+"v04-c02-p02-andrew": {
+"bytes": 1357920,
+"chars": 3214,
+"file": "v04-c02-p02-andrew.mp3",
+"h": "cf25f70385944a52",
+"vol": "v04"
+},
+"v04-c02-p03-andrew": {
+"bytes": 1972224,
+"chars": 4784,
+"file": "v04-c02-p03-andrew.mp3",
+"h": "e9df51cff0ee50d2",
+"vol": "v04"
+},
+"v04-c02-p04-andrew": {
+"bytes": 1906128,
+"chars": 4582,
+"file": "v04-c02-p04-andrew.mp3",
+"h": "e12c563fd5e3aa78",
+"vol": "v04"
+},
+"v04-c02-p05-andrew": {
+"bytes": 946080,
+"chars": 2266,
+"file": "v04-c02-p05-andrew.mp3",
+"h": "6a161c6b37b67bf7",
+"vol": "v04"
+},
+"v04-c02-p06-andrew": {
+"bytes": 1340640,
+"chars": 3225,
+"file": "v04-c02-p06-andrew.mp3",
+"h": "0070f854124163b8",
+"vol": "v04"
+},
+"v04-c02-p07-andrew": {
+"bytes": 1407744,
+"chars": 3197,
+"file": "v04-c02-p07-andrew.mp3",
+"h": "35c2d4d5fd31b782",
+"vol": "v04"
+},
+"v04-c02-p08-andrew": {
+"bytes": 1857456,
+"chars": 4457,
+"file": "v04-c02-p08-andrew.mp3",
+"h": "1a161be58679d40e",
+"vol": "v04"
+},
+"v04-c03-p01-andrew": {
+"bytes": 1064016,
+"chars": 2559,
+"file": "v04-c03-p01-andrew.mp3",
+"h": "99760d1e327b7dcf",
+"vol": "v04"
+},
+"v04-c03-p02-andrew": {
+"bytes": 1780272,
+"chars": 4123,
+"file": "v04-c03-p02-andrew.mp3",
+"h": "31d712da805d1a40",
+"vol": "v04"
+},
+"v04-c03-p03-andrew": {
+"bytes": 2016864,
+"chars": 4934,
+"file": "v04-c03-p03-andrew.mp3",
+"h": "453ea779c8c11baa",
+"vol": "v04"
+},
+"v04-c03-p04-andrew": {
+"bytes": 1853856,
+"chars": 4524,
+"file": "v04-c03-p04-andrew.mp3",
+"h": "bf682026536e7f95",
+"vol": "v04"
+},
+"v04-c03-p05-andrew": {
+"bytes": 1826208,
+"chars": 4475,
+"file": "v04-c03-p05-andrew.mp3",
+"h": "45a6594b3f6796f3",
+"vol": "v04"
+},
+"v04-c03-p06-andrew": {
+"bytes": 1100880,
+"chars": 2423,
+"file": "v04-c03-p06-andrew.mp3",
+"h": "2cec1832b98ace7e",
+"vol": "v04"
+},
+"v04-c03-p07-andrew": {
+"bytes": 1834272,
+"chars": 4392,
+"file": "v04-c03-p07-andrew.mp3",
+"h": "a198710191ec262f",
+"vol": "v04"
+},
+"v04-c04-p01-andrew": {
+"bytes": 1086912,
+"chars": 2555,
+"file": "v04-c04-p01-andrew.mp3",
+"h": "1073c84e5f6b293a",
+"vol": "v04"
+},
+"v04-c04-p02-andrew": {
+"bytes": 1742688,
+"chars": 4277,
+"file": "v04-c04-p02-andrew.mp3",
+"h": "d873562978b668b0",
+"vol": "v04"
+},
+"v04-c04-p03-andrew": {
+"bytes": 1999008,
+"chars": 4891,
+"file": "v04-c04-p03-andrew.mp3",
+"h": "331c94856e829f01",
+"vol": "v04"
+},
+"v04-c04-p04-andrew": {
+"bytes": 2031120,
+"chars": 5099,
+"file": "v04-c04-p04-andrew.mp3",
+"h": "f3174908040ffbbb",
+"vol": "v04"
+},
+"v04-c04-p05-andrew": {
+"bytes": 2017152,
+"chars": 5096,
+"file": "v04-c04-p05-andrew.mp3",
+"h": "7ddc1cfb6688481b",
+"vol": "v04"
+},
+"v04-c04-p06-andrew": {
+"bytes": 1350144,
+"chars": 3022,
+"file": "v04-c04-p06-andrew.mp3",
+"h": "6e630fa0e3601c31",
+"vol": "v04"
+},
+"v04-c04-p07-andrew": {
+"bytes": 1966464,
+"chars": 4791,
+"file": "v04-c04-p07-andrew.mp3",
+"h": "1f9571803033f80d",
+"vol": "v04"
+},
+"v04-c05-p01-andrew": {
+"bytes": 1817712,
+"chars": 4431,
+"file": "v04-c05-p01-andrew.mp3",
+"h": "5d0e778d7d12a50a",
+"vol": "v04"
+},
+"v04-c05-p02-andrew": {
+"bytes": 2029536,
+"chars": 4880,
+"file": "v04-c05-p02-andrew.mp3",
+"h": "3166f39b4480d52d",
+"vol": "v04"
+},
+"v04-c05-p03-andrew": {
+"bytes": 1544688,
+"chars": 3694,
+"file": "v04-c05-p03-andrew.mp3",
+"h": "5ba844768025f06f",
+"vol": "v04"
+},
+"v04-c05-p04-andrew": {
+"bytes": 2088000,
+"chars": 4888,
+"file": "v04-c05-p04-andrew.mp3",
+"h": "6b4de044d29caa4e",
+"vol": "v04"
+},
+"v04-c05-p05-andrew": {
+"bytes": 1895040,
+"chars": 4363,
+"file": "v04-c05-p05-andrew.mp3",
+"h": "45b194a8272b2523",
+"vol": "v04"
+},
+"v04-c05-p06-andrew": {
+"bytes": 1177776,
+"chars": 2879,
+"file": "v04-c05-p06-andrew.mp3",
+"h": "e38b3bcef60b2333",
+"vol": "v04"
+},
+"v04-c06-p01-andrew": {
+"bytes": 997200,
+"chars": 2346,
+"file": "v04-c06-p01-andrew.mp3",
+"h": "6e40300186beee19",
+"vol": "v04"
+},
+"v04-c06-p02-andrew": {
+"bytes": 1881072,
+"chars": 4558,
+"file": "v04-c06-p02-andrew.mp3",
+"h": "7b34f0bd3954683b",
+"vol": "v04"
+},
+"v04-c06-p03-andrew": {
+"bytes": 1922832,
+"chars": 4674,
+"file": "v04-c06-p03-andrew.mp3",
+"h": "e0ff5fd353b0d800",
+"vol": "v04"
+},
+"v04-c06-p04-andrew": {
+"bytes": 1449648,
+"chars": 3445,
+"file": "v04-c06-p04-andrew.mp3",
+"h": "0ea32fde23039902",
+"vol": "v04"
+},
+"v04-c06-p05-andrew": {
+"bytes": 1429344,
+"chars": 3409,
+"file": "v04-c06-p05-andrew.mp3",
+"h": "e9885473dd8d0502",
+"vol": "v04"
+},
+"v04-c06-p06-andrew": {
+"bytes": 1131408,
+"chars": 2633,
+"file": "v04-c06-p06-andrew.mp3",
+"h": "842cab75dbbf9a59",
+"vol": "v04"
+},
+"v04-c06-p07-andrew": {
+"bytes": 963216,
+"chars": 2276,
+"file": "v04-c06-p07-andrew.mp3",
+"h": "bd821b4b3931aa89",
+"vol": "v04"
+},
+"v04-c06-p08-andrew": {
+"bytes": 1134000,
+"chars": 2661,
+"file": "v04-c06-p08-andrew.mp3",
+"h": "a055c3318e238f99",
+"vol": "v04"
+},
+"v04-c07-p01-andrew": {
+"bytes": 1077984,
+"chars": 2490,
+"file": "v04-c07-p01-andrew.mp3",
+"h": "6a64c8f0e4b8ccc7",
+"vol": "v04"
+},
+"v04-c07-p02-andrew": {
+"bytes": 973008,
+"chars": 2353,
+"file": "v04-c07-p02-andrew.mp3",
+"h": "98922678c8152f19",
+"vol": "v04"
+},
+"v04-c07-p03-andrew": {
+"bytes": 2007360,
+"chars": 4711,
+"file": "v04-c07-p03-andrew.mp3",
+"h": "c4c2c51a5cc49b0e",
+"vol": "v04"
+},
+"v04-c07-p04-andrew": {
+"bytes": 1838160,
+"chars": 4439,
+"file": "v04-c07-p04-andrew.mp3",
+"h": "bdd59887fdd30ff6",
+"vol": "v04"
+},
+"v04-c07-p05-andrew": {
+"bytes": 1908000,
+"chars": 4704,
+"file": "v04-c07-p05-andrew.mp3",
+"h": "43b044435fde71c2",
+"vol": "v04"
+},
+"v04-c07-p06-andrew": {
+"bytes": 1452960,
+"chars": 3245,
+"file": "v04-c07-p06-andrew.mp3",
+"h": "3a03444760a32304",
+"vol": "v04"
+},
+"v04-c07-p07-andrew": {
+"bytes": 1989072,
+"chars": 4669,
+"file": "v04-c07-p07-andrew.mp3",
+"h": "2cef52cab2b93053",
+"vol": "v04"
+},
+"v04-c08-p01-andrew": {
+"bytes": 1077120,
+"chars": 2632,
+"file": "v04-c08-p01-andrew.mp3",
+"h": "96f5f9de76d35a63",
+"vol": "v04"
+},
+"v04-c08-p02-andrew": {
+"bytes": 1695888,
+"chars": 4123,
+"file": "v04-c08-p02-andrew.mp3",
+"h": "8fcdfa9e2a6286b3",
+"vol": "v04"
+},
+"v04-c08-p03-andrew": {
+"bytes": 1113408,
+"chars": 2701,
+"file": "v04-c08-p03-andrew.mp3",
+"h": "1a6ae5996788f378",
+"vol": "v04"
+},
+"v04-c08-p04-andrew": {
+"bytes": 1918512,
+"chars": 4674,
+"file": "v04-c08-p04-andrew.mp3",
+"h": "1dd2311350744bae",
+"vol": "v04"
+},
+"v04-c08-p05-andrew": {
+"bytes": 1688832,
+"chars": 4122,
+"file": "v04-c08-p05-andrew.mp3",
+"h": "3d6968c7c0826a14",
+"vol": "v04"
+},
+"v04-c08-p06-andrew": {
+"bytes": 1410480,
+"chars": 3388,
+"file": "v04-c08-p06-andrew.mp3",
+"h": "66fd3b022ea879e2",
+"vol": "v04"
+},
+"v04-c08-p07-andrew": {
+"bytes": 1322352,
+"chars": 2935,
+"file": "v04-c08-p07-andrew.mp3",
+"h": "10bf61c45ab354eb",
+"vol": "v04"
+},
+"v04-c08-p08-andrew": {
+"bytes": 1823040,
+"chars": 4415,
+"file": "v04-c08-p08-andrew.mp3",
+"h": "e57532f544119302",
+"vol": "v04"
+},
+"v04-c09-p01-andrew": {
+"bytes": 1160208,
+"chars": 2780,
+"file": "v04-c09-p01-andrew.mp3",
+"h": "bf871c0b628878b6",
+"vol": "v04"
+},
+"v04-c09-p02-andrew": {
+"bytes": 1639296,
+"chars": 3896,
+"file": "v04-c09-p02-andrew.mp3",
+"h": "ee0e4e9c8988a766",
+"vol": "v04"
+},
+"v04-c09-p03-andrew": {
+"bytes": 1478160,
+"chars": 3580,
+"file": "v04-c09-p03-andrew.mp3",
+"h": "dfad4f4ba1a8e600",
+"vol": "v04"
+},
+"v04-c09-p04-andrew": {
+"bytes": 2037456,
+"chars": 4985,
+"file": "v04-c09-p04-andrew.mp3",
+"h": "195d09bec795adfa",
+"vol": "v04"
+},
+"v04-c09-p05-andrew": {
+"bytes": 1380528,
+"chars": 3399,
+"file": "v04-c09-p05-andrew.mp3",
+"h": "5de375ec00983af1",
+"vol": "v04"
+},
+"v04-c09-p06-andrew": {
+"bytes": 1246176,
+"chars": 2773,
+"file": "v04-c09-p06-andrew.mp3",
+"h": "0dc3787048be4b60",
+"vol": "v04"
+},
+"v04-c09-p07-andrew": {
+"bytes": 2033424,
+"chars": 4855,
+"file": "v04-c09-p07-andrew.mp3",
+"h": "e74ed69ccb1363fb",
+"vol": "v04"
+},
+"v04-c10-p01-andrew": {
+"bytes": 1165248,
+"chars": 2806,
+"file": "v04-c10-p01-andrew.mp3",
+"h": "beb0d6d669f26ce6",
+"vol": "v04"
+},
+"v04-c10-p02-andrew": {
+"bytes": 978336,
+"chars": 2391,
+"file": "v04-c10-p02-andrew.mp3",
+"h": "e55008b7f9c51ae6",
+"vol": "v04"
+},
+"v04-c10-p03-andrew": {
+"bytes": 1457280,
+"chars": 3445,
+"file": "v04-c10-p03-andrew.mp3",
+"h": "61579820cc1fd3e2",
+"vol": "v04"
+},
+"v04-c10-p04-andrew": {
+"bytes": 1448928,
+"chars": 3477,
+"file": "v04-c10-p04-andrew.mp3",
+"h": "c67adf513d706851",
+"vol": "v04"
+},
+"v04-c10-p05-andrew": {
+"bytes": 1660896,
+"chars": 4026,
+"file": "v04-c10-p05-andrew.mp3",
+"h": "64856305d608620c",
+"vol": "v04"
+},
+"v04-c10-p06-andrew": {
+"bytes": 2070144,
+"chars": 4963,
+"file": "v04-c10-p06-andrew.mp3",
+"h": "6e613d347eae74f4",
+"vol": "v04"
+},
+"v04-c10-p07-andrew": {
+"bytes": 1312992,
+"chars": 2982,
+"file": "v04-c10-p07-andrew.mp3",
+"h": "b068a2af91c3e4ca",
+"vol": "v04"
+},
+"v04-c10-p08-andrew": {
+"bytes": 2116800,
+"chars": 5014,
+"file": "v04-c10-p08-andrew.mp3",
+"h": "4ca843859cf4c40b",
+"vol": "v04"
+},
+"v04-c11-p01-andrew": {
+"bytes": 1152432,
+"chars": 2651,
+"file": "v04-c11-p01-andrew.mp3",
+"h": "d3eb83a3bd58866a",
+"vol": "v04"
+},
+"v04-c11-p02-andrew": {
+"bytes": 1335744,
+"chars": 3234,
+"file": "v04-c11-p02-andrew.mp3",
+"h": "1f9414b56de11b4c",
+"vol": "v04"
+},
+"v04-c11-p03-andrew": {
+"bytes": 1541952,
+"chars": 3703,
+"file": "v04-c11-p03-andrew.mp3",
+"h": "54b3739906793282",
+"vol": "v04"
+},
+"v04-c11-p04-andrew": {
+"bytes": 2070432,
+"chars": 4834,
+"file": "v04-c11-p04-andrew.mp3",
+"h": "37cab5e9ddd4cb7b",
+"vol": "v04"
+},
+"v04-c11-p05-andrew": {
+"bytes": 1669680,
+"chars": 4063,
+"file": "v04-c11-p05-andrew.mp3",
+"h": "06714e52844d6d77",
+"vol": "v04"
+},
+"v04-c11-p06-andrew": {
+"bytes": 2022912,
+"chars": 4894,
+"file": "v04-c11-p06-andrew.mp3",
+"h": "83045bee075f41a2",
+"vol": "v04"
+},
+"v04-c11-p07-andrew": {
+"bytes": 1679760,
+"chars": 3750,
+"file": "v04-c11-p07-andrew.mp3",
+"h": "4f949e8088570d65",
+"vol": "v04"
+},
+"v04-c11-p08-andrew": {
+"bytes": 2185776,
+"chars": 5170,
+"file": "v04-c11-p08-andrew.mp3",
+"h": "789fdd2b80fe32da",
+"vol": "v04"
+},
+"v04-c12-p01-andrew": {
+"bytes": 1080144,
+"chars": 2615,
+"file": "v04-c12-p01-andrew.mp3",
+"h": "f2e1336491a7e89e",
+"vol": "v04"
+},
+"v04-c12-p02-andrew": {
+"bytes": 1241424,
+"chars": 3065,
+"file": "v04-c12-p02-andrew.mp3",
+"h": "6fb3efb7809bf721",
+"vol": "v04"
+},
+"v04-c12-p03-andrew": {
+"bytes": 1004832,
+"chars": 2337,
+"file": "v04-c12-p03-andrew.mp3",
+"h": "d3a20e4ba9d67b62",
+"vol": "v04"
+},
+"v04-c12-p04-andrew": {
+"bytes": 1385568,
+"chars": 3372,
+"file": "v04-c12-p04-andrew.mp3",
+"h": "0674cdacff92b2a2",
+"vol": "v04"
+},
+"v04-c12-p05-andrew": {
+"bytes": 1408752,
+"chars": 3464,
+"file": "v04-c12-p05-andrew.mp3",
+"h": "7b7b3ffdce12fb0d",
+"vol": "v04"
+},
+"v04-c12-p06-andrew": {
+"bytes": 1485216,
+"chars": 3575,
+"file": "v04-c12-p06-andrew.mp3",
+"h": "316a9a7c6c4d1224",
+"vol": "v04"
+},
+"v04-c12-p07-andrew": {
+"bytes": 1533024,
+"chars": 3377,
+"file": "v04-c12-p07-andrew.mp3",
+"h": "6fd98bd96a968b83",
+"vol": "v04"
+},
+"v04-c12-p08-andrew": {
+"bytes": 2222784,
+"chars": 5180,
+"file": "v04-c12-p08-andrew.mp3",
+"h": "f0d90432de4fca43",
+"vol": "v04"
+},
+"v04-c13-p01-andrew": {
+"bytes": 1057248,
+"chars": 2442,
+"file": "v04-c13-p01-andrew.mp3",
+"h": "ff3b78b2f5bc9da8",
+"vol": "v04"
+},
+"v04-c13-p02-andrew": {
+"bytes": 963216,
+"chars": 2320,
+"file": "v04-c13-p02-andrew.mp3",
+"h": "f5d8e69e110870da",
+"vol": "v04"
+},
+"v04-c13-p03-andrew": {
+"bytes": 1259568,
+"chars": 2928,
+"file": "v04-c13-p03-andrew.mp3",
+"h": "3ac11cb911067ad0",
+"vol": "v04"
+},
+"v04-c13-p04-andrew": {
+"bytes": 1571904,
+"chars": 3735,
+"file": "v04-c13-p04-andrew.mp3",
+"h": "7a60f7e53f1d372c",
+"vol": "v04"
+},
+"v04-c13-p05-andrew": {
+"bytes": 1446768,
+"chars": 3394,
+"file": "v04-c13-p05-andrew.mp3",
+"h": "8b252b95ceb01ef5",
+"vol": "v04"
+},
+"v04-c13-p06-andrew": {
+"bytes": 1205136,
+"chars": 2802,
+"file": "v04-c13-p06-andrew.mp3",
+"h": "90cf379a3eee0f6d",
+"vol": "v04"
+},
+"v04-c13-p07-andrew": {
+"bytes": 1226016,
+"chars": 2636,
+"file": "v04-c13-p07-andrew.mp3",
+"h": "f4f06e4ce0678157",
+"vol": "v04"
+},
+"v04-c13-p08-andrew": {
+"bytes": 2060640,
+"chars": 4937,
+"file": "v04-c13-p08-andrew.mp3",
+"h": "9e04f5553387e392",
+"vol": "v04"
+},
+"v04-c14-p01-andrew": {
+"bytes": 1115136,
+"chars": 2668,
+"file": "v04-c14-p01-andrew.mp3",
+"h": "a5efd123206dd642",
+"vol": "v04"
+},
+"v04-c14-p02-andrew": {
+"bytes": 1037232,
+"chars": 2422,
+"file": "v04-c14-p02-andrew.mp3",
+"h": "3e996d9e367e374b",
+"vol": "v04"
+},
+"v04-c14-p03-andrew": {
+"bytes": 1269360,
+"chars": 2979,
+"file": "v04-c14-p03-andrew.mp3",
+"h": "3eb9caa332712b35",
+"vol": "v04"
+},
+"v04-c14-p04-andrew": {
+"bytes": 1404432,
+"chars": 3305,
+"file": "v04-c14-p04-andrew.mp3",
+"h": "d86b074cb0df9f4d",
+"vol": "v04"
+},
+"v04-c14-p05-andrew": {
+"bytes": 1922832,
+"chars": 4668,
+"file": "v04-c14-p05-andrew.mp3",
+"h": "edc5dc8c29d6f7d1",
+"vol": "v04"
+},
+"v04-c14-p06-andrew": {
+"bytes": 1527984,
+"chars": 3672,
+"file": "v04-c14-p06-andrew.mp3",
+"h": "79d67f52f6bfc6c6",
+"vol": "v04"
+},
+"v04-c14-p07-andrew": {
+"bytes": 1422288,
+"chars": 3038,
+"file": "v04-c14-p07-andrew.mp3",
+"h": "9ce0737f0eea8470",
+"vol": "v04"
+},
+"v04-c14-p08-andrew": {
+"bytes": 1110384,
+"chars": 2587,
+"file": "v04-c14-p08-andrew.mp3",
+"h": "277f82ffa1a6c236",
+"vol": "v04"
+},
+"v04-c14-p09-andrew": {
+"bytes": 1237392,
+"chars": 2933,
+"file": "v04-c14-p09-andrew.mp3",
+"h": "a71e1f6e7b7a1704",
+"vol": "v04"
+},
+"v04-c15-p01-andrew": {
+"bytes": 1030752,
+"chars": 2491,
+"file": "v04-c15-p01-andrew.mp3",
+"h": "7c21f6cadb18d065",
+"vol": "v04"
+},
+"v04-c15-p02-andrew": {
+"bytes": 968544,
+"chars": 2244,
+"file": "v04-c15-p02-andrew.mp3",
+"h": "9cc60c6183572738",
+"vol": "v04"
+},
+"v04-c15-p03-andrew": {
+"bytes": 1013904,
+"chars": 2457,
+"file": "v04-c15-p03-andrew.mp3",
+"h": "049f9587dde7dbda",
+"vol": "v04"
+},
+"v04-c15-p04-andrew": {
+"bytes": 1850112,
+"chars": 4532,
+"file": "v04-c15-p04-andrew.mp3",
+"h": "7b89a10e43d73cca",
+"vol": "v04"
+},
+"v04-c15-p05-andrew": {
+"bytes": 1632672,
+"chars": 3994,
+"file": "v04-c15-p05-andrew.mp3",
+"h": "654df16c86ba8adb",
+"vol": "v04"
+},
+"v04-c15-p06-andrew": {
+"bytes": 1344096,
+"chars": 3333,
+"file": "v04-c15-p06-andrew.mp3",
+"h": "7bddf41b662c65ac",
+"vol": "v04"
+},
+"v04-c15-p07-andrew": {
+"bytes": 1479024,
+"chars": 3282,
+"file": "v04-c15-p07-andrew.mp3",
+"h": "a4cb4438f6305fde",
+"vol": "v04"
+},
+"v04-c15-p08-andrew": {
+"bytes": 2030976,
+"chars": 4775,
+"file": "v04-c15-p08-andrew.mp3",
+"h": "952dc06ceccbafca",
+"vol": "v04"
+},
+"v04-c16-p01-andrew": {
+"bytes": 1232928,
+"chars": 2917,
+"file": "v04-c16-p01-andrew.mp3",
+"h": "e6dc5b86cb67bc9a",
+"vol": "v04"
+},
+"v04-c16-p02-andrew": {
+"bytes": 996192,
+"chars": 2402,
+"file": "v04-c16-p02-andrew.mp3",
+"h": "47b6c9641594733b",
+"vol": "v04"
+},
+"v04-c16-p03-andrew": {
+"bytes": 1403424,
+"chars": 3459,
+"file": "v04-c16-p03-andrew.mp3",
+"h": "7137ced552437319",
+"vol": "v04"
+},
+"v04-c16-p04-andrew": {
+"bytes": 1543248,
+"chars": 3788,
+"file": "v04-c16-p04-andrew.mp3",
+"h": "432ce49740277dfe",
+"vol": "v04"
+},
+"v04-c16-p05-andrew": {
+"bytes": 1608768,
+"chars": 3917,
+"file": "v04-c16-p05-andrew.mp3",
+"h": "bd40fb37271cacaf",
+"vol": "v04"
+},
+"v04-c16-p06-andrew": {
+"bytes": 1189296,
+"chars": 2867,
+"file": "v04-c16-p06-andrew.mp3",
+"h": "92021b7ee0543b50",
+"vol": "v04"
+},
+"v04-c16-p07-andrew": {
+"bytes": 1860912,
+"chars": 4006,
+"file": "v04-c16-p07-andrew.mp3",
+"h": "cf8efa1044f365b7",
+"vol": "v04"
+},
+"v04-c16-p08-andrew": {
+"bytes": 1902960,
+"chars": 4482,
+"file": "v04-c16-p08-andrew.mp3",
+"h": "5e608628f7f44ad6",
+"vol": "v04"
+},
+"v04-c17-p01-andrew": {
+"bytes": 1190160,
+"chars": 2814,
+"file": "v04-c17-p01-andrew.mp3",
+"h": "2bda04d965914d80",
+"vol": "v04"
+},
+"v04-c17-p02-andrew": {
+"bytes": 944640,
+"chars": 2323,
+"file": "v04-c17-p02-andrew.mp3",
+"h": "96d3075573266fe0",
+"vol": "v04"
+},
+"v04-c17-p03-andrew": {
+"bytes": 1603584,
+"chars": 3800,
+"file": "v04-c17-p03-andrew.mp3",
+"h": "d76a34d1b0095d44",
+"vol": "v04"
+},
+"v04-c17-p04-andrew": {
+"bytes": 1873440,
+"chars": 4605,
+"file": "v04-c17-p04-andrew.mp3",
+"h": "497722447f9fa973",
+"vol": "v04"
+},
+"v04-c17-p05-andrew": {
+"bytes": 1514736,
+"chars": 3546,
+"file": "v04-c17-p05-andrew.mp3",
+"h": "7a3126d196012b81",
+"vol": "v04"
+},
+"v04-c17-p06-andrew": {
+"bytes": 1622304,
+"chars": 3971,
+"file": "v04-c17-p06-andrew.mp3",
+"h": "16cd9af292a802ce",
+"vol": "v04"
+},
+"v04-c17-p07-andrew": {
+"bytes": 1443168,
+"chars": 3222,
+"file": "v04-c17-p07-andrew.mp3",
+"h": "09cd05a342c2fb3f",
+"vol": "v04"
+},
+"v04-c17-p08-andrew": {
+"bytes": 2071584,
+"chars": 4964,
+"file": "v04-c17-p08-andrew.mp3",
+"h": "359912014a50fcd6",
+"vol": "v04"
+},
+"v04-end-p01-andrew": {
+"bytes": 1438560,
+"chars": 3231,
+"file": "v04-end-p01-andrew.mp3",
+"h": "d9b6f8ea553eacc2",
+"vol": "v04"
+},
+"v04-end-p02-andrew": {
+"bytes": 1046160,
+"chars": 2495,
+"file": "v04-end-p02-andrew.mp3",
+"h": "81bf66129581744b",
+"vol": "v04"
+},
+"v04-end-p03-andrew": {
+"bytes": 2097360,
+"chars": 5020,
+"file": "v04-end-p03-andrew.mp3",
+"h": "663cab05d18ce25e",
+"vol": "v04"
+},
+"v04-end-p04-andrew": {
+"bytes": 956448,
+"chars": 2355,
+"file": "v04-end-p04-andrew.mp3",
+"h": "601e9c21fc2604bd",
+"vol": "v04"
+},
+"v04-start-p01-andrew": {
+"bytes": 1172160,
+"chars": 2881,
+"file": "v04-start-p01-andrew.mp3",
+"h": "93b9ce1132807686",
+"vol": "v04"
+},
+"v04-start-p02-andrew": {
+"bytes": 1371600,
+"chars": 3273,
+"file": "v04-start-p02-andrew.mp3",
+"h": "afbd058462342fa6",
+"vol": "v04"
+}
+}
