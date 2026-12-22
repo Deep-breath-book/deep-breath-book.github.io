@@ -671,7 +671,9 @@ function chipsUp(){const c=document.getElementById('chips');if(!c||!VOL)return;c
 
 const AUB='https://github.com/Deep-breath-book/deep-breath-book.github.io/releases/download/';
 const au=document.getElementById('au'),plB=document.getElementById('pl'),plT=document.getElementById('plT'),plP=document.getElementById('plP'),plS=document.getElementById('plS'),plC=document.getElementById('plC');
-const sayB=document.getElementById('say');const APL=/iP(hone|ad|od)/.test(navigator.userAgent)||/^((?!chrome|chromium|android|crios|fxios).)*safari/i.test(navigator.userAgent),auU=(two,vv,f)=>two!==APL?'https://raw.githubusercontent.com/Deep-breath-book/deep-breath-book.github.io/refs/audio/en-'+vv+'/'+f:AUB+'audio-en-'+vv+'/'+f;let AP=null,seekTo=null,auTry=0;
+const sayB=document.getElementById('say');
+const APL=/iP(hone|ad|od)/.test(navigator.userAgent)||/^((?!chrome|chromium|android|crios|fxios).)*safari/i.test(navigator.userAgent),auU=(two,vv,f)=>two!==APL?'https://raw.githubusercontent.com/Deep-breath-book/deep-breath-book.github.io/refs/audio/en-'+vv+'/'+f:AUB+'audio-'+vv+'/'+f;
+let AP=null,seekTo=null,auTry=0;
 const ICO={play:'<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',pause:'<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>'};
 const plain=s=>s.replace(/\*\*/g,'').replace(/\*(.+?)\*/g,'$1');
 function offs(C){if(C._o)return C._o;let s=0;C._o=C.b.map(b=>{const x=s;s+=plain(b[1]).length;return x});C._o.push(s);return C._o}
