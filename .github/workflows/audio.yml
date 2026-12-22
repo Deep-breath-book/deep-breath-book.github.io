@@ -1,0 +1,60 @@
+name: ساخت صدای کتاب
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "sample = یک تکه با هر دو صدا · build = ساخت و به‌روزرسانی کتاب"
+        default: sample
+        type: choice
+        options: [sample, build]
+      voice:
+        description: "صدا برای build: farid یا dilara"
+        default: farid
+      only:
+        description: "خالی = همهٔ کتاب؛ یا مثلاً v01"
+        default: ""
+      max_chars:
+        description: "سقف حرف در این اجرا"
+        default: "600000"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audio
+  cancel-in-progress: false
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: eastus
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: کلید هست؟
+        run: test -n "$AZURE_SPEECH_KEY" || { echo "کلید AZURE_SPEECH_KEY در Secrets نیست."; exit 1; }
+      - name: نمونه
+        if: inputs.mode == 'sample'
+        run: python3 tools/tts/make_audio.py --voices farid,dilara --only v01-c01-p01
+      - name: ساخت
+        if: inputs.mode == 'build'
+        run: python3 tools/tts/make_audio.py --voices "${{ inputs.voice }}" --only "${{ inputs.only }}" --max-chars "${{ inputs.max_chars }}"
+      - name: گذاشتن در Release
+        run: |
+          for d in audio_out/*/; do
+            [ -d "$d" ] || continue
+            v=$(basename "$d")
+            tag="audio-$v"; [ "${{ inputs.mode }}" = sample ] && tag="audio-sample"
+            gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "صدای کتاب · $tag" --notes "فایل‌های صوتی ساخته‌شده با Azure Speech" --latest=false
+            gh release upload "$tag" "$d"*.mp3 --clobber
+          done
+      - name: ثبت اثر انگشت‌ها
+        if: inputs.mode == 'build'
+        run: |
+          git config user.name "audio-bot"; git config user.email "audio-bot@users.noreply.github.com"
+          git add tools/tts/manifest.json
+          git diff --cached --quiet || { git commit -m "صدا: به‌روزرسانی فهرست فایل‌ها"; git push; }
