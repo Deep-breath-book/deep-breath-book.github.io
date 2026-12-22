@@ -6,3 +6,9 @@
 4. برای گیت‌هاب: `python3 tools/to_github.py <خروجی> docs`، بعد commit و push.
 
 فایل‌های اپ چندجلدی در `tools/app/` هستند و روی نسخهٔ `netlify-original` نوشته می‌شوند.
+
+## طرح تازه (۲۱ دسامبر ۲۰۲۶)
+- بعد از قدم ۲: `python3 tools/build_app2.py <پوشهٔ متن> <خروجی>`. صفحهٔ اول، `data/book2/` و نقشهٔ تکه‌های صدا را می‌سازد. **بی این قدم، طرح قدیم برمی‌گردد.**
+- منبع طرح: `tools/app2/` (index.html، player.js، table.jpg، sources.json، gloss.json، seats_v01.json).
+- خوانندهٔ قدیم در `/app/r.html` مانده تا نشانی‌های قبلی کار کنند.
+- فرم بازخورد: فرم Netlify به اسم `feedback`.

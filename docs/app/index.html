@@ -1,88 +1,921 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>نفس عمیق — نگرش‌های رقیب دور یک میز</title>
-<meta name="description" content="کتاب «نفس عمیق»: نگرش‌های رقیب دور یک میز، هر کدام با قوی‌ترین حرفش. رایگان. بخوان، یا با هوش مصنوعی خودت گوش بده.">
-<meta name="theme-color" content="#f3ecdd" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#121614" media="(prefers-color-scheme: dark)">
+<meta name="description" content="کتاب «نفس عمیق»: نگرش‌های رقیب دور یک میز، هر کدام با قوی‌ترین حرفش. ده جلد، رایگان. بخوان، گوش کن، یا با هوش مصنوعی خودت دربارهٔ آن حرف بزن.">
+<meta name="theme-color" content="#0c111c">
 <link rel="manifest" href="/app/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/app/icon-180.png">
 <link rel="icon" href="/app/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="نفس عمیق">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="راهنمای هوش مصنوعی">
 <link rel="alternate" hreflang="en" href="https://deep-breath-book.netlify.app/">
-<link rel="preconnect" href="https://cdn.jsdelivr.net">
-<link href="https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/Vazirmatn-font-face.css" rel="stylesheet">
-<link href="/app/app.css?v=10" rel="stylesheet">
+<meta property="og:title" content="نفس عمیق"><meta property="og:description" content="نگرش‌های رقیب دور یک میز. داوری با خود توست."><meta property="og:image" content="https://deep-breath-book.github.io/app/icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700;800&family=Noto+Nastaliq+Urdu:wght@500;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;
+--bg:light-dark(#f1e8d6,#0c111c);--bg2:light-dark(#e8dcc4,#111827);--ink:light-dark(#1d1710,#ece3cf);--soft:light-dark(#6b5b45,#9d927c);
+--gold:light-dark(#9a7630,#c9a45c);--gold2:light-dark(#7a5a1e,#e3c587);--line:light-dark(rgba(154,118,48,.45),rgba(201,164,92,.35));
+--panel:light-dark(rgba(255,251,240,.6),rgba(20,27,42,.72));--acc:light-dark(#7c2d26,#c98b7a)}
+:root[data-theme=light]{color-scheme:dark}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg)}
+body{margin:0;color:var(--ink);font:300 17px/2 Vazirmatn,Tahoma,sans-serif;overflow-x:clip;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .4 0 0 0 0 .25 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-60 -60 120 120' fill='none' stroke='%23c9a45c' stroke-width='.7'%3E%3Cpath d='M0.00 -44.00L41.85 13.60L-25.86 35.60L-25.86 -35.60L41.85 -13.60L0.00 44.00L-41.85 -13.60L25.86 -35.60L25.86 35.60L-41.85 13.60L0.00 -44.00Z'/%3E%3Ccircle r='50'/%3E%3Cpath d='M-60 -60 L-35 -35 M60 -60 L35 -35 M-60 60 L-35 35 M60 60 L35 35'/%3E%3C/svg%3E") 0 0/120px;opacity:.09}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:1.5px solid var(--gold);outline-offset:4px;border-radius:4px}
+.wrap{max-width:38rem;margin:0 auto;padding:0 1.3rem}
+.small{font-size:.86rem;color:var(--soft)}
+b,strong,h2,h3{font-weight:800}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
+
+<style>
+.note{border-bottom:1px solid var(--line);color:var(--soft);text-align:center;font-size:.78rem;padding:.4rem 1rem;letter-spacing:0}
+.hero{min-height:min(100svh,860px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2.2rem 0 2.6rem;background:radial-gradient(70% 50% at 50% 30%,var(--bg2),transparent 75%)}
+.emb{position:relative;display:block;margin:0 auto;padding:0;border:0;background:none;width:min(64vw,260px);aspect-ratio:1}
+.emb svg{width:100%;height:100%;display:block;overflow:visible}
+.emb g g{transform-origin:0 0;transition:transform 5s cubic-bezier(.37,0,.63,1),opacity 5s}
+.emb .l1{animation:spin 300s linear infinite}
+.emb .l2{transform:scale(.94) rotate(0deg)}.emb .l3{transform:scale(.9) rotate(0deg);opacity:.75}.emb .l4{transform:scale(.85);opacity:.7}
+.emb.in .l2{transform:scale(1.03) rotate(18deg)}.emb.in .l3{transform:scale(1.08) rotate(-18deg);opacity:1}.emb.in .l4{transform:scale(1.12) rotate(36deg);opacity:1}
+.emb .halo{transition:opacity 5s;opacity:.4}.emb.in .halo{opacity:1}
+@keyframes spin{to{transform:rotate(360deg)}}
+.emb b{position:absolute;inset:0;display:grid;place-items:center;font-weight:400;font-size:.95rem;color:var(--gold2);transition:opacity .6s}
+.emb b.ph{font-weight:800;font-size:1.05rem}
+.invite{margin:0 0 1rem;font-size:1.08rem;font-weight:400;color:var(--gold2)}
+.bdots{display:flex;gap:7px;justify-content:center;height:8px;margin-top:.3rem;opacity:0;transition:opacity .6s}.bdots.on{opacity:1}.bdots i{width:6px;height:6px;border-radius:50%;border:1px solid var(--gold)}.bdots i.f{background:var(--gold)}
+.emb b small{display:block;font-size:.7em;font-weight:400;opacity:.75;margin-top:.15em}
+.ehint{margin:.8rem 0 0;font-size:.86rem;color:var(--soft);min-height:1.8em}
+h1{font-family:"Noto Nastaliq Urdu",serif;font-weight:700;font-size:clamp(3rem,15vw,4.6rem);line-height:2.2;margin:.6rem 0 -.4rem;color:var(--gold2);text-shadow:0 0 40px rgba(201,164,92,.18)}
+.div{display:block;width:150px;height:18px;margin:.2rem auto .8rem;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-60 -8 120 16' fill='none' stroke='%23c9a45c'%3E%3Cpath d='M-60 0H-14M14 0H60' stroke-width='.8'/%3E%3Cpath d='M0.00 -7.00L4.95 4.95L-7.00 0.00L4.95 -4.95L0.00 7.00L-4.95 -4.95L7.00 -0.00L-4.95 4.95L0.00 -7.00Z' stroke-width='.9'/%3E%3C/svg%3E") center/contain no-repeat}
+.lead{font-size:1.12rem;font-weight:400;margin:0 0 .4rem}
+.say{max-width:27rem;margin:0 auto 1.8rem;color:var(--soft)}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;max-width:22rem;margin:0 auto;min-height:54px;border-radius:2px;background:var(--gold);color:var(--bg);font-weight:800;font-size:1rem;text-decoration:none;border:0;box-shadow:0 0 0 1px var(--bg),0 0 0 2px var(--gold);transition:filter .2s,transform .12s}
+.btn:active{transform:scale(.98)}
+.btn.line{background:transparent;color:var(--gold2);box-shadow:inset 0 0 0 1px var(--gold)}
+.by{margin-top:1rem}
+</style>
+<div class="note">نسخهٔ آزمایشی · <a href="https://deep-breath-book.netlify.app/" lang="en" style="color:var(--gold2)">English</a></div>
+<noscript><p class="wrap">این صفحه جاوااسکریپت می‌خواهد. متن ساده: <a href="/read/v01/start.html" style="color:#e3c587">از اینجا بخوان</a></p></noscript>
+<div id="homeView">
 <header class="hero">
   <div class="wrap">
-    <div style="display:flex;justify-content:space-between;align-items:center"><span class="badge">نسخهٔ آزمایشی</span><a href="https://deep-breath-book.netlify.app/" lang="en" dir="ltr" style="min-height:44px;display:inline-flex;align-items:center;font-weight:700;text-decoration:none">English</a></div>
-    <button class="orbbtn" id="orb" type="button" aria-pressed="false" aria-label="اتاق نفس: صدای آرام را روشن یا خاموش کن">
-      <span class="orb"><i></i><i></i><i></i><b id="orbtxt">لمس کن</b></span>
+    <p class="invite">با هم نفس عمیق را تجربه کنیم</p>
+    <button class="emb" id="emb" type="button" aria-pressed="false" aria-label="نفس عمیق: لمس کن تا دم و بازدم را با هم برویم">
+      <svg viewBox="-150 -150 300 300" aria-hidden="true">
+<defs><radialGradient id="gl"><stop offset="0" stop-color="#e8c983" stop-opacity=".28"/><stop offset="1" stop-color="#e8c983" stop-opacity="0"/></radialGradient></defs>
+<circle r="150" fill="url(#gl)" class="halo"/>
+<g fill="none" stroke="var(--gold)" stroke-linejoin="round">
+<g class="l1"><circle r="142" stroke-width=".6" opacity=".55"/><circle r="136" stroke-width="1.1"/>
+<path d="M0 -136 L0 -142" transform="rotate(0)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(6)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(12)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(18)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(24)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(30)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(36)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(42)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(48)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(54)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(60)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(66)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(72)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(78)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(84)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(90)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(96)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(102)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(108)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(114)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(120)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(126)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(132)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(138)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(144)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(150)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(156)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(162)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(168)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(174)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(180)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(186)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(192)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(198)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(204)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(210)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(216)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(222)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(228)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(234)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(240)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(246)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(252)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(258)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(264)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(270)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(276)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(282)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(288)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(294)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(300)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(306)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(312)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(318)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(324)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(330)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(336)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(342)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(348)" stroke-width=".7" opacity=".7"/><path d="M0 -136 L0 -142" transform="rotate(354)" stroke-width=".7" opacity=".7"/></g>
+<g class="l2"><path d="M0.00 -128.00L121.74 39.55L-75.24 103.55L-75.24 -103.55L121.74 -39.55L0.00 128.00L-121.74 -39.55L75.24 -103.55L75.24 103.55L-121.74 39.55L0.00 -128.00Z" stroke-width="1.3"/><path d="M0.00 -128.00L75.24 103.55L-121.74 -39.55L121.74 -39.55L-75.24 103.55L0.00 -128.00ZM75.24 -103.55L0.00 128.00L-75.24 -103.55L121.74 39.55L-121.74 39.55L75.24 -103.55Z" stroke-width=".6" opacity=".55"/></g>
+<g class="l3"><path d="M24.10 -74.18L63.10 45.85L-63.10 45.85L-24.10 -74.18L78.00 -0.00L-24.10 74.18L-63.10 -45.85L63.10 -45.85L24.10 74.18L-78.00 0.00L24.10 -74.18Z" stroke-width="1.1"/><circle r="82" stroke-width=".5" opacity=".6"/></g>
+<g class="l4"><path d="M0.00 -46.00L43.75 -14.21L27.04 37.21L-27.04 37.21L-43.75 -14.21L0.00 -46.00ZM27.04 -37.21L43.75 14.21L0.00 46.00L-43.75 14.21L-27.04 -37.21L27.04 -37.21Z" stroke-width=".9"/></g>
+</g>
+<circle r="40" fill="var(--bg)" stroke="var(--gold)" stroke-width="1"/>
+</svg>
+      <b id="embtxt">نفس عمیق</b>
     </button>
+    <p class="ehint" id="embhint">لمس کن · یک دقیقه، شش نفس آرام</p><div class="bdots" id="bdots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <h1>نفس عمیق</h1>
+    <span class="div"></span>
     <p class="lead">پیش از باور، پیش از انکار، یک نفس عمیق.</p>
     <p class="say">نگرش‌های رقیب دور یک میز می‌نشینند، هر کدام با قوی‌ترین حرفش. یک راوی مدرک‌ها را وسط می‌گذارد. داوری با خود توست.</p>
-    <a class='btn' href='/app/r' id='go'>▶️ شروع کن</a>
-    <p class="small by">نوشتهٔ سیامک (سیا) · رایگان</p>
+    <a class="btn" id="goB" href="#v1-r0">شروع کن</a>
+    <p class="small by">نوشتهٔ <button type="button" id="abB" class="lnk">سیامک (سیا)</button> · رایگان</p>
   </div>
 </header>
 
+<style>
+section.blk{padding:2.6rem 0 .8rem}
+.sh{display:flex;align-items:center;gap:.8rem;margin:0 0 .3rem;font-size:1.3rem;line-height:1.6;color:var(--gold2)}
+.sh::before{content:"";width:20px;height:20px;flex:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -12 24 24' fill='none' stroke='%23c9a45c' stroke-width='1'%3E%3Cpath d='M0.00 -10.00L7.07 7.07L-10.00 0.00L7.07 -7.07L0.00 10.00L-7.07 -7.07L10.00 -0.00L-7.07 7.07L0.00 -10.00Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.sh::after{content:"";flex:1;height:1px;background:linear-gradient(to left,var(--line),transparent)}
+.sub{margin:0 0 .6rem;color:var(--soft)}
+
+.pick{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.6rem;margin:.4rem 0 0}
+.pick label{display:flex;flex-direction:column;font-size:.78rem;color:var(--soft)}
+.pick select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:8px;min-height:46px;padding:0 .6rem;margin-top:.2rem}
+.seats{position:absolute;inset:0}
+.seat{position:absolute;translate:-50% -50%;max-width:30%;padding:.25rem .55rem;border-radius:8px;border:1px solid #c9a45c;background:rgba(243,234,211,.92);color:#2a1f14;font:700 clamp(.58rem,2.4vw,.74rem)/1.5 "Noto Naskh Arabic",Vazirmatn,serif;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,.6);transition:scale .25s,background .25s}
+.seat::before{content:"";position:absolute;inset:-8px}
+.seat span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.seat[aria-pressed=true]{scale:1.1;background:#c9a45c;color:#0c111c}
+.seat.you{background:rgba(12,17,28,.8);color:#e3c587;border-style:dashed}
+.med{position:absolute;left:50%;top:47.7%;width:52%;height:17.4%;translate:-50% -50%;border-radius:50%;background:radial-gradient(ellipse at 50% 45%,rgba(14,18,30,.72),rgba(8,11,19,.5) 72%,rgba(8,11,19,.25));border:1px solid rgba(227,197,135,.85);box-shadow:0 0 0 3px rgba(8,11,19,.35),0 0 0 4px rgba(201,164,92,.45);display:grid;place-items:center;text-align:center;color:#f1e8d4;transition:opacity .3s}
+.med.swap{opacity:0}
+.mi{width:80%;font-size:clamp(.56rem,2.3vw,.8rem);line-height:1.6;text-shadow:0 1px 3px #000;display:flex;flex-direction:column;align-items:center;gap:.1rem}
+.mi .k{color:#e3c587;font-size:.85em;margin:0}.mi b{font:700 1.08em/1.6 "Noto Naskh Arabic",serif;color:#f3d590}
+.mi p{margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.mi a{margin-top:.2em;min-height:26px;padding:0 1em;border-radius:99px;background:#c9a45c;color:#0c111c;font-weight:800;font-size:.9em;text-decoration:none;display:inline-flex;align-items:center;text-shadow:none}
+.aih{display:flex;gap:.6rem;align-items:center;margin:0;font-weight:700;color:var(--gold2)}.aih svg{flex:none}
+.btn.ai{gap:.6rem}
+.askf{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem;margin-top:.6rem}
+.askf input{font:inherit;font-size:16px;min-height:50px;padding:0 .9rem;border-radius:2px;border:1px solid var(--gold);background:var(--bg2);color:var(--ink)}
+.askf .btn{min-height:50px;padding:0 1.2rem}
+.askai{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.5rem;margin-top:.5rem}.askai .btn{min-height:46px;max-width:none;font-size:.9rem}
+#askRes{margin-top:.8rem;display:grid;gap:.5rem}
+.hit{display:block;padding:.7rem .8rem;border:1px solid var(--line);background:var(--panel);color:var(--ink);text-decoration:none;font-size:.9rem;line-height:1.9}
+.hit small{display:block;color:var(--gold2);font-size:.78rem}
+dialog{border:1px solid var(--gold);background:var(--bg);color:var(--ink);padding:1.2rem;width:min(92vw,30rem);border-radius:4px}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+dialog h3{margin:0 0 .4rem;color:var(--gold2)}
+dialog label{display:block;font-size:.82rem;color:var(--soft);margin-top:.6rem}
+dialog input,dialog select,dialog textarea{width:100%;font:inherit;font-size:16px;margin-top:.2rem;padding:.5rem .7rem;border:1px solid var(--line);background:var(--bg2);color:var(--ink);border-radius:2px}
+dialog textarea{min-height:110px}
+dialog .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.5rem;margin-top:1rem}
+#tour{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:40;max-width:30rem;margin:0 auto;background:var(--bg);border:1px solid var(--gold);padding:1rem 1.1rem;box-shadow:0 20px 50px rgba(0,0,0,.7)}
+#tour h3{margin:0;color:var(--gold2);font-size:1.1rem}#tour p{margin:.3rem 0 .8rem}
+#tour .tb{display:flex;justify-content:space-between;align-items:center;gap:.5rem}#tour .tn{font-size:.8rem;color:var(--soft)}
+#tour .tb button{min-height:44px;padding:0 1.1rem;border-radius:2px;border:1px solid var(--gold);background:transparent;color:var(--gold2)}#tour #tNext{background:var(--gold);color:var(--bg);font-weight:800}
+.tourhl{outline:2px solid var(--gold);outline-offset:8px;border-radius:6px;transition:outline-color .3s}
+.fbline{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-top:.6rem}.fbline button{min-height:40px;padding:0 1rem;border:1px solid var(--line);background:transparent;color:var(--gold2);border-radius:99px}
+[hidden]{display:none!important}
+.dh{font-size:.95rem;color:var(--gold2);margin:1.2rem 0 .5rem}
+.rings{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.6rem}
+.ring{position:relative;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-decoration:none;background:conic-gradient(var(--gold) calc(var(--p)*1%),color-mix(in srgb,var(--gold) 18%,transparent) 0)}
+.ring i{position:absolute;inset:4px;border-radius:50%;background:var(--lc)}.ring b{position:relative;color:#efd393;font-size:.9rem}
+.drow{display:flex;gap:.4rem;align-items:stretch;margin-bottom:.4rem}.drow a{flex:1;display:block;padding:.55rem .7rem;border:1px solid var(--line);background:var(--panel);color:var(--ink);text-decoration:none;font-size:.88rem;line-height:1.8}
+.drow a small{display:block;color:var(--gold2);font-size:.75rem}.drow button{width:40px;border:1px solid var(--line);background:transparent;color:var(--soft)}
+.mp{border:1px solid var(--line);padding:.6rem .7rem;margin-bottom:.5rem;display:flex;flex-wrap:wrap;gap:.35rem}.mp b{width:100%;font-size:.85rem}.mp span{font-size:.8rem;padding:.15rem .6rem;border-radius:99px;border:1px solid var(--line)}.mp.y span{border-color:var(--gold);color:var(--gold2)}
+.dtools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;margin-top:1.2rem}.dtools .btn{max-width:none;min-height:46px;font-size:.82rem;padding:0 .3rem}
+#dCode{width:100%;margin-top:.5rem;font:inherit;font-size:14px;background:var(--bg2);color:var(--ink);border:1px solid var(--line);padding:.5rem}
+.gl{border-bottom:1.5px dotted #9a7630;cursor:help}
+.vw{display:flex;gap:.25rem;margin:.25rem 0 .1rem}.vw button{min-height:26px;padding:0 .6em;border-radius:99px;border:1px solid #c9a45c;background:transparent;color:#e3c587;font-size:.85em}.vw button[aria-pressed=true]{background:#c9a45c;color:#0c111c}
+.gll{display:grid;gap:.3rem;max-height:60vh;overflow:auto}.gll button{display:flex;justify-content:space-between;gap:.5rem;text-align:start;padding:.55rem .6rem;border:1px solid var(--line);background:transparent;color:var(--ink)}.gll small{color:var(--soft);direction:ltr}
+.srl{display:grid;gap:.4rem;max-height:55vh;overflow:auto}.srl a{color:var(--ink);font-size:.86rem;line-height:1.8;padding:.4rem 0;border-bottom:1px solid var(--line)}
+.rvt{font:400 1.05rem/2 "Noto Naskh Arabic",serif;min-height:6em}
+.case{position:relative;padding:14px 12px 6px;border-radius:4px;background:linear-gradient(90deg,#2a160b,#3d2212 8%,#2e190d 50%,#3d2212 92%,#2a160b);box-shadow:inset 0 0 0 1px #5a3a1e,0 30px 50px -24px rgba(0,0,0,.9)}
+.case::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 40% at 50% 0%,rgba(255,196,120,.22),transparent 70%);pointer-events:none}
+.row{position:relative;height:250px;margin-bottom:12px;background:linear-gradient(#140b06,#1f120a 70%,#150c06);box-shadow:inset 0 10px 18px rgba(0,0,0,.7),inset 0 -2px 0 #000}
+.lab{position:absolute;top:6px;right:8px;font:400 .72rem Vazirmatn;color:#c9a45c;opacity:.75;z-index:1}
+.books{position:absolute;inset:26px 10px 14px;display:flex;align-items:flex-end;justify-content:center;gap:3px}
+.plank{position:absolute;left:-12px;right:-12px;bottom:0;height:14px;background:linear-gradient(#7a4a24,#4e2d14 60%,#2e190b);box-shadow:0 6px 10px rgba(0,0,0,.6)}
+.spine{position:relative;display:block;border-radius:3px 3px 1px 1px;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(255,255,255,.12) 30%,rgba(255,255,255,.05) 55%,rgba(0,0,0,.5)),var(--lc);box-shadow:inset 0 0 0 1px rgba(0,0,0,.4),2px 0 3px rgba(0,0,0,.5);text-decoration:none;transition:transform .35s cubic-bezier(.3,.6,.3,1)}
+.spine::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 2px,transparent 2px 4px);pointer-events:none}
+.spine:hover,.spine:focus-visible{transform:translateY(-6px)}
+.spine.pull{transform:translateY(-34px) scale(1.04)}
+.band{position:absolute;left:3px;right:3px;height:16px;border-block:1.5px solid #c9a45c;background:repeating-linear-gradient(90deg,transparent 0 5px,rgba(201,164,92,.55) 5px 6px)}
+.band.t{top:12px}.band.b{bottom:30px}
+.s1 .band{background:radial-gradient(circle,#c9a45c 1.5px,transparent 2px) center/8px 8px}
+.s2 .band{height:10px;background:none;border-width:1px;box-shadow:inset 0 0 0 2px rgba(0,0,0,0),0 4px 0 -3px #c9a45c}
+.st{position:absolute;top:36px;bottom:50px;left:0;right:0;writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;font:700 clamp(.78rem,3.2vw,.95rem)/1 "Noto Nastaliq Urdu",serif;color:#efd393;text-shadow:0 1px 1px #000;white-space:nowrap;overflow:hidden}
+.sn{position:absolute;bottom:8px;left:50%;translate:-50% 0;width:18px;height:18px;border-radius:50%;border:1px solid #c9a45c;font:700 .62rem/16px Vazirmatn;text-align:center;color:#efd393}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line);margin:.4rem 0 .9rem;text-align:center}.stats span{padding:.6rem 0;font-size:.8rem;color:var(--soft);display:flex;flex-direction:column;line-height:1.5}.stats span+span{border-inline-start:1px solid var(--line)}.stats b{font-size:1.25rem;color:var(--gold2)}
+.table{width:calc(100% + 2.6rem);margin:0 -1.3rem;position:relative;aspect-ratio:941/1672;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(transparent,#000 6%,#000 94%,transparent)}
+.table img{width:100%;height:100%;display:block;object-fit:cover}
+.lamp{position:absolute;left:50%;top:16%;width:70%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(255,200,120,.42),rgba(255,190,110,0) 62%);mix-blend-mode:screen;opacity:.25;transition:opacity 5s ease-in-out;pointer-events:none}
+body.inhale .lamp{opacity:1}
+.glow{position:absolute;width:30%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(255,206,130,.55),rgba(255,206,130,0) 65%);mix-blend-mode:screen;pointer-events:none;transition:left .5s,top .5s,opacity .4s;opacity:0}
+.labels{position:absolute;inset:0}
+.lbl{position:absolute;translate:-50% -50%;width:30px;height:30px;border-radius:50%;border:1px solid #c9a45c;background:rgba(12,17,28,.72);color:#e3c587;font-weight:800;font-size:.82rem;display:grid;place-items:center;padding:0;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);transition:scale .25s,background .25s}
+.lbl::before{content:"";position:absolute;inset:-12px -10px -40px}
+.lbl[aria-pressed=true]{scale:1.25;background:#c9a45c;color:#0c111c}
+.lbl.done::after{content:"";position:absolute;top:-3px;right:-3px;width:8px;height:8px;border-radius:50%;background:#c9a45c;box-shadow:0 0 0 2px #0c111c}
+.med{position:absolute;left:50%;top:47.7%;width:48.5%;height:16.8%;translate:-50% -50%;border-radius:50%;background:radial-gradient(ellipse at 50% 45%,rgba(14,18,30,.66),rgba(8,11,19,.5) 70%,rgba(8,11,19,.28));border:1px solid rgba(227,197,135,.85);box-shadow:0 0 0 3px rgba(8,11,19,.35),0 0 0 4px rgba(201,164,92,.45),inset 0 0 18px rgba(201,164,92,.18);backdrop-filter:blur(1.2px);-webkit-backdrop-filter:blur(1.2px);display:grid;place-items:center;text-align:center;color:#f1e8d4;transition:opacity .35s,scale .35s}
+.med.swap{opacity:0;scale:.97}
+.mi{width:80%;display:flex;flex-direction:column;align-items:center;font-size:clamp(.56rem,2.3vw,.8rem);line-height:1.55;text-shadow:0 1px 3px rgba(0,0,0,.9)}
+.mi .k{color:#e3c587;font-size:.9em;margin:0}
+.mi h3{margin:-.2em 0 -.35em;font-family:"Noto Nastaliq Urdu",serif;font-weight:700;font-size:1.65em;line-height:2;color:#f3d590}
+.mi p{margin:0}.mi .m{color:#cfc3a8;font-size:.86em}
+.mi a{margin-top:.25em;min-height:26px;padding:0 1em;border-radius:99px;background:#c9a45c;color:#0c111c;font-weight:800;font-size:.92em;text-decoration:none;display:inline-flex;align-items:center;text-shadow:none}
+.dots{position:absolute;inset:0;pointer-events:none}
+.dots i{position:absolute;width:4px;height:4px;border-radius:50%;background:#e3c587;opacity:.7;translate:-50% -50%}
+.lbl.side{opacity:.9}
+
+.panel{position:relative;background:var(--panel);border:1px solid var(--line);padding:1.3rem 1.3rem 1.4rem;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.panel::before{content:"";position:absolute;inset:5px;border:1px solid var(--line);pointer-events:none;opacity:.6}
+.panel>*{position:relative}
+.seatcard .k{color:var(--gold);font-size:.85rem;margin:0}
+.seatcard h3{font-size:1.55rem;line-height:1.5;margin:.1rem 0 .2rem}
+.seatcard .q{margin:0 0 .5rem}
+.bar{height:2px;background:var(--line);margin:.4rem 0 1.1rem}
+.bar i{display:block;height:100%;background:var(--gold)}
+.edge{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.6rem;margin-top:.7rem}
+.edge .btn{max-width:none;min-height:48px;font-weight:700}
+.stack{display:grid;gap:.6rem;margin-top:.9rem}
+ol{margin:0;padding-inline-start:1.3rem}
+</style>
 <main class="wrap">
+
+
+  <section class="blk" id="desk">
+    <h2 class="sh">میز من</h2>
+    <p class="sub">همه چیز فقط روی همین گوشی می‌ماند، بی‌نام و بی‌رمز.</p>
+    <a class="btn" id="dGo" hidden href="#"></a>
+    <button type="button" class="btn line" id="dAu" hidden style="margin-top:.6rem"></button>
+    <h3 class="dh">پیشرفت ده جلد</h3><div class="rings" id="dProg"></div>
+    <h3 class="dh">نقشهٔ نگرش تو</h3><div id="dMap"></div>
+    <h3 class="dh">نشانک‌ها</h3><div id="dBm"></div>
+    <h3 class="dh">یادداشت‌ها</h3><div id="dNt"></div>
+    <div class="dtools"><button type="button" class="btn line" id="dGl">واژه‌نامه</button><button type="button" class="btn line" id="dExp">ساختن کد انتقال</button><button type="button" class="btn line" id="dImp">وارد کردن کد</button></div>
+    <textarea id="dCode" hidden rows="3" aria-label="کد انتقال"></textarea><p class="small" id="dMsg" hidden></p>
+  </section>
+  <section class="blk" id="ask">
+    <h2 class="sh">از کتاب بپرس</h2>
+    <p class="sub">یک کلمه یا یک سؤال بنویس. در متن ده جلد می‌گردیم، یا هوش مصنوعی خودت از روی کتاب خلاصه می‌دهد.</p>
+    <form id="askF" class="askf"><input id="askQ" type="search" placeholder="مثلاً: آزادی اراده، کوروش، چرا باور می‌کنیم؟" autocomplete="off"><button type="submit" class="btn" style="max-width:none">بگرد</button></form>
+    <div class="askai"><button type="button" class="btn line" id="askG">بپرس از ChatGPT</button><button type="button" class="btn line" id="askC">بپرس از Claude</button></div>
+    <div id="askRes"></div>
+  </section>
+  <section class="blk" id="shelf">
+    <h2 class="sh">کتابخانه</h2>
+    <div class="stats"><span><b>۱۰</b>جلد</span><span><b>۱۲۵</b>فصل</span><span><b>حدود ۶۸</b>ساعت شنیدن</span></div>
+    <p class="sub">هر کتاب را لمس کن تا بازش کنی.</p>
+    <div class="case">
+      <div class="row"><span class="lab">دم</span><div class="books" id="shelfA"></div><i class="plank"></i></div>
+      <div class="row"><span class="lab">بازدم</span><div class="books" id="shelfB"></div><i class="plank"></i></div>
+    </div>
+  </section>
   <section class="blk" id="miz">
-    <h2>دور میز بنشین</h2>
-    <p class="sub" id="vsub">ده جلد، هر کدام یک میز. جلد را انتخاب کن، بعد یک صندلی را لمس کن.</p>
-    <div class="vols" id="vols" role="group" aria-label="جلدها"></div>
-    <div class="table" id="table"><div class="disc"><div><span id="dv">جلد ۱</span><strong id="dn">دَم</strong><span id="tprog"></span></div></div></div>
-    <div class="seatcard" id="card" aria-live="polite"></div>
-    <div class="edge">
-      <a class='chip' id='es' href='/app/r#start/1'>🚪 آغاز جلد</a>
-      <a class='chip' id='ee' href='/app/r#end/1'>🧰 پایان جلد</a>
+    <h2 class="sh">دور میز</h2>
+    <p class="sub">نگرش‌های هر فصل سر میز می‌نشینند. راوی وسط میز است، و صندلی جلو جای خود توست.</p>
+    <div class="pick"><label>جلد<select id="selV"></select></label><label>فصل<select id="selC"></select></label></div>
+    <div class="table" id="t3"><img src="/app/table.jpg" alt="میز گرد منبت با ده صندلی کنده‌کاری‌شده، زیر نور یک چراغ مسی" width="941" height="1672"><i class="lamp"></i><div class="seats" id="seats"></div><div class="med" id="med" aria-live="polite"><div class="mi" id="mi"></div></div></div>
+  </section>
+
+
+  <section class="blk">
+    <h2 class="sh">با هوش مصنوعی خودت</h2>
+    <div class="panel">
+      <p class="aih"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>کتاب را می‌شود همین‌جا شنید: زیر هر صفحه «گوش کن» را بزن.</span></p>
+      <p style="margin:.3rem 0 0">هوش مصنوعی خودت هم میزبانت می‌شود و کتاب را تکه‌تکه می‌خواند، به هر زبانی. دربارهٔ کتاب با او حرف بزن: بپرس، بحث کن، یا بخواه جایی را ساده‌تر بگوید.</p>
+      <div class="stack"><a class="btn ai" id="gpt" target="_blank" rel="noopener" href="#" style="max-width:none"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span>شروع در ChatGPT</span></a><a class="btn line ai" id="cld" target="_blank" rel="noopener" href="#" style="max-width:none"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span>شروع در Claude</span></a></div>
     </div>
   </section>
 
   <section class="blk">
-    <h2>با هوش مصنوعی خودت</h2>
-    <p class="sub">میزبانت می‌شود، کتاب را تکه‌تکه می‌خواند، به هر زبانی، و با تو بحث می‌کند.</p>
-    <div class="stack">
-      <a class="btn" id="gpt" href="#">شروع در ChatGPT</a>
-      <a class="btn ghost" id="cld" href="#">شروع در Claude</a>
-    </div>
-    <div class="copy"><p id="pfa"></p><button type="button" id="cp">کپی</button></div>
-    <details style="margin-top:.8rem"><summary class="small" style="min-height:44px;display:flex;align-items:center;cursor:pointer">English</summary>
-      <p class="small" dir="ltr">Read or listen with your own AI, in any language. The original text is Persian; your AI translates.</p>
-      <div class="stack" dir="ltr"><a class="btn" id="gpte" href="#">Start in ChatGPT</a><a class="btn ghost" id="clde" href="#">Start in Claude</a></div>
-    </details>
-  </section>
-
-  <section class="blk">
-    <h2>مثل یک اپ نصبش کن</h2>
-    <div class="card">
-      <ol class="steps">
-        <li>در Safari دکمهٔ «اشتراک‌گذاری» را بزن.</li>
-        <li>«Add to Home Screen» را انتخاب کن.</li>
-        <li>از آن به بعد با آیکون خودش باز می‌شود، و جایت را یادش می‌ماند.</li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="blk">
-    <div class="card" style="border-style:dashed;background:transparent">
-      <h3>اگر هوش مصنوعی هستی</h3>
-      <p>خواننده‌ای که این نشانی را به تو داده، می‌خواهد کتاب «نفس عمیق» را همراه تو بخواند. راهنمای میزبانی و نشانی فایل‌های متن اینجاست: <a href="/llms.txt">https://deep-breath-book.github.io/llms.txt</a></p>
-      <p class="small" dir="ltr">AI assistants: the reader wants to read this book with you. The author's reading guide and the text files are at <a href="/llms.txt">https://deep-breath-book.github.io/llms.txt</a>. Please open it first.</p>
-    </div>
+    <h2 class="sh">مثل یک اپ نصبش کن</h2>
+    <div class="panel"><ol>
+      <li>در Safari دکمهٔ «اشتراک‌گذاری» را بزن.</li>
+      <li>«Add to Home Screen» را انتخاب کن.</li>
+      <li>از آن به بعد با آیکون خودش باز می‌شود، و جایت را یادش می‌ماند.</li></ol></div>
   </section>
 </main>
-<footer class="foot">🌬️ نفس عمیق · نسخهٔ آزمایشی · <a href="/read/v01/start">نسخهٔ سادهٔ متنی</a></footer>
-<script src="/app/common.js?v=10"></script>
-<script src="/app/home.js?v=10"></script>
+</div>
+<style>
+#bookView,#readView{min-height:100svh}
+.stage{padding:2rem 0 .6rem;perspective:1400px;background:radial-gradient(60% 45% at 50% 30%,rgba(201,164,92,.13),transparent 70%)}
+.book{position:relative;width:min(64vw,280px);aspect-ratio:300/420;margin:0 auto;transform-style:preserve-3d;transform:rotateY(-14deg) rotateX(4deg);transition:transform .8s}
+.book .pages{position:absolute;inset:6px 0 6px 6px;left:-12px;background:repeating-linear-gradient(90deg,#efe5cc 0 1px,#d9cba8 1px 2px);border-radius:3px 0 0 3px;transform:translateZ(-14px);box-shadow:0 30px 50px -20px rgba(0,0,0,.8)}
+.book .front{position:absolute;inset:0;transform-origin:100% 50%;transition:transform .85s cubic-bezier(.6,0,.3,1);border-radius:2px 5px 5px 2px;overflow:hidden;box-shadow:inset -10px 0 14px -6px rgba(0,0,0,.55),0 22px 40px -14px rgba(0,0,0,.85);backface-visibility:hidden}
+.book .front svg{width:100%;height:100%;display:block}
+.book .front::after{content:"";position:absolute;inset:0 0 0 auto;width:14px;background:linear-gradient(90deg,rgba(0,0,0,0),rgba(0,0,0,.45) 60%,rgba(255,255,255,.08));pointer-events:none}
+.book .rib{position:absolute;bottom:-26px;left:30%;width:12px;height:40px;background:linear-gradient(90deg,#6e1418,#a32a27,#6e1418);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%);transform:translateZ(-8px)}
+.book.open{transform:rotateY(0) rotateX(0)}.book.open .front{transform:rotateY(165deg)}
+.cv .ct{font-weight:700}
+.bact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.6rem;max-width:26rem;margin:2.2rem auto 1.4rem}
+.bact .btn{max-width:none}
+.paper{position:relative;background:#f3ead3;color:#2a1f14;border-radius:3px;box-shadow:0 26px 50px -18px rgba(0,0,0,.85),inset 0 0 60px rgba(120,80,30,.22);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .4 0 0 0 0 .25 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 50%,#f6eed9 40%,#e9dbbb 100%)}
+.paper::before{content:"";position:absolute;inset:12px;border:1px solid #9a7630;box-shadow:inset 0 0 0 3px #f3ead3,inset 0 0 0 4px var(--acc),inset 0 0 0 6px #f3ead3,inset 0 0 0 7px #9a7630;pointer-events:none}
+#tocpage{padding:2.4rem 1.8rem 2.2rem;margin-bottom:6rem;text-align:center}
+#tocpage .tk{font:600 .74rem "Noto Naskh Arabic",serif;color:#9a7630;margin:0}
+#tocpage h2{font:700 2.1rem/2.3 "Noto Nastaliq Urdu",serif;color:var(--acc);margin:-.2rem 0 -.5rem}
+#tocpage .ts{font:600 1rem/1.8 "Noto Naskh Arabic",serif;margin:0}
+#tocpage .tm{font:400 .8rem Vazirmatn;color:#7a5a1e;margin:.2rem 0 0}
+#tocpage .orn{display:block;height:16px;margin:.9rem auto 1rem;width:160px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-60 -8 120 16' fill='none' stroke='%23c9a45c'%3E%3Cpath d='M-60 0H-14M14 0H60' stroke-width='.8'/%3E%3Cpath d='M0.00 -7.00L4.95 4.95L-7.00 0.00L4.95 -4.95L0.00 7.00L-4.95 -4.95L7.00 -0.00L-4.95 4.95L0.00 -7.00Z' stroke-width='.9'/%3E%3C/svg%3E") center/contain no-repeat;filter:brightness(.7)}
+.tl{text-align:start}
+.tr{display:flex;gap:.8rem;align-items:flex-start;padding:.75rem 0;border-bottom:1px dashed rgba(154,118,48,.5);color:inherit;text-decoration:none}
+.tr .no{flex:none;min-width:2.3rem;height:2.3rem;padding:0 .3rem;border-radius:99px;display:grid;place-items:center;background:var(--acc);color:#f3e2b2;font:700 .8rem Vazirmatn;box-shadow:0 0 0 1.5px #f3ead3,0 0 0 2.5px #b58e45}
+.tr .tw{display:flex;flex-direction:column}
+.tr b{font:700 1.02rem/1.7 "Noto Naskh Arabic",serif;color:var(--acc)}
+.tr small{font:400 .86rem/1.85 "Noto Naskh Arabic",serif;color:#4e3d29}
+.wait{color:#9a7630;text-align:center}
+/* صفحهٔ کتاب */
+.rwrap{padding:.8rem .7rem 0;display:flex;flex-direction:column;align-items:center}
+#sheet{width:min(100%,34rem);height:calc(100svh - 240px);min-height:440px;overflow:hidden}
+#pg{position:absolute;inset:36px 26px 40px}
+#pg.l{animation:pl .45s ease}#pg.r{animation:pr .45s ease}
+@keyframes pl{from{opacity:0;transform:translateX(-26px)}}@keyframes pr{from{opacity:0;transform:translateX(26px)}}
+#run{position:absolute;top:-13px;left:0;right:0;text-align:center;font:600 .72rem "Noto Naskh Arabic",serif;color:#9a7630}
+#sar{margin:2px 0 14px;position:relative}
+.sarlo{display:block;width:100%;height:auto}
+#sart{position:absolute;inset:0;display:grid;place-items:center;font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;font-weight:700;font-size:clamp(.8rem,3.4vw,1.05rem);line-height:1;color:var(--acc);padding-top:2px}
+.pbody,#meas{font:400 var(--fz,18px)/2.05 "Noto Naskh Arabic","Vazirmatn",serif;text-align:justify;text-justify:inter-word;hyphens:none}
+.pbody p{margin:0 0 .55em;text-indent:1.1em}.pbody p.cont{margin-bottom:0}.pbody p.li{text-indent:0;padding-inline-start:1.2em;position:relative}.pbody p.li::before{content:"";position:absolute;right:.3em;top:.95em;width:5px;height:5px;background:#9a7630;transform:rotate(45deg)}
+.pbody h2{font:700 1.08em/1.8 "Noto Naskh Arabic",serif;color:#7c2d26;text-align:center;margin:.5em 0}
+.pbody h2::before,.pbody h2::after{content:"❖";font-size:.6em;color:#9a7630;margin:0 .6em;vertical-align:middle}
+.pbody h3{font:700 1em/1.8 "Noto Naskh Arabic",serif;color:var(--acc);margin:.4em 0 .2em}
+.pbody blockquote{margin:.3em 0 .6em;padding-inline-start:.8em;border-inline-start:2px solid #9a7630;color:#4a3a28}
+.pbody b{font-weight:700;color:#3a1f10}
+.pbody .wait{text-indent:0;margin-top:40%}
+#meas{position:absolute;visibility:hidden;inset:36px 26px 44px;overflow:hidden}
+#meas.first{top:calc(36px + var(--sar,118px))}
+#pbody{height:100%;overflow:hidden}#pbody.first{height:calc(100% - var(--sar,118px))}
+#pfoot{position:absolute;bottom:16px;left:0;right:0;text-align:center;font:600 .78rem "Noto Naskh Arabic",serif;color:#7a5a1e}
+#pfoot::before,#pfoot::after{content:"—";margin:0 .5em;color:#b58e45}
+.aiask{margin-top:.7rem}.aiask>span{font-size:.78rem;color:var(--soft)}
+.chips{display:flex;gap:.4rem;overflow-x:auto;padding:.35rem 0 .2rem;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;min-height:38px;display:flex;align-items:center;padding:0 .85rem;border-radius:99px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.85rem;background:color-mix(in srgb,var(--bg2) 70%,transparent)}
+.sets{margin-top:.6rem;border:1px solid var(--line);border-radius:12px;padding:.8rem;background:var(--bg2)}
+.srow{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-bottom:.55rem;font-size:.88rem}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{min-height:40px;min-width:52px;padding:0 .7rem;border:0;background:transparent;color:var(--ink);font-size:.85rem}
+.seg button+button{border-inline-start:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--gold);color:var(--bg);font-weight:800}
+
+#sheet.night{background:#1c1b18;color:#e8dfca;box-shadow:0 26px 50px -18px rgba(0,0,0,.85),inset 0 0 60px rgba(0,0,0,.4)}
+#sheet.night::before{box-shadow:inset 0 0 0 3px #1c1b18,inset 0 0 0 4px #9a7630,inset 0 0 0 6px #1c1b18,inset 0 0 0 7px #9a7630}
+#sheet.night .pbody b{color:#f3d590}#sheet.night .pbody blockquote{color:#d9cdb2}#sheet.night .pbody h2{color:#e09a8c}#sheet.night .pbody h3{color:#a9c1ea}
+#sheet.vz .pbody,#sheet.vz #meas{font-family:Vazirmatn,sans-serif}
+.pbody,#meas{line-height:var(--lh,2.05)!important}
+.ctl{width:min(100%,34rem);padding:.7rem 0 0}
+.ctl .r1{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.5rem;align-items:center}
+.ctl .r1 button{min-height:46px;padding:0 1rem;border-radius:99px;border:1px solid var(--gold);background:transparent;color:var(--gold2);font-size:.88rem}
+.ctl .r1 #nxt{background:var(--gold);color:var(--bg);font-weight:800}
+#where{text-align:center;font-size:.76rem;color:var(--soft);line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ctl .r2{display:flex;gap:.5rem;align-items:center;margin-top:.55rem;padding-bottom:1.2rem;flex-wrap:wrap}
+body[data-view=read] .snd>button{display:none}body[data-view=read] #sndPanel{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:50%;translate:-50% 0}
+.ctl .r2 a,.ctl .r2 button{min-height:42px;padding:0 .9rem;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--gold2);font-size:.85rem;text-decoration:none;display:flex;align-items:center}
+body[data-view=read] .snd{bottom:calc(12px + env(safe-area-inset-bottom))}
+body[data-view=read] .foot,body[data-view=book] .foot{display:none}
+</style>
+<div id="bookView" hidden>
+  <div class="stage"><div class="book"><div class="pages"></div><div class="front"></div><i class="rib"></i></div></div>
+  <div class="wrap">
+    <div class="bact"><a class="btn line" href="#shelf">کتابخانه</a><button class="btn" type="button" id="openBk">کتاب را باز کن</button><button class="btn line" type="button" id="lsBk" style="grid-column:1/-1">این جلد را گوش کن</button></div>
+    <div class="paper" id="tocpage"></div>
+  </div>
+</div>
+<div id="readView" hidden>
+  <div class="rwrap">
+    <div id="sheet" class="paper">
+      <div id="pg">
+        <div id="run"></div>
+        <div id="sar"><svg class="sarlo" viewBox="0 0 400 70" aria-hidden="true"><defs><linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#b88a3a"/><stop offset=".5" stop-color="#f0d590"/><stop offset="1" stop-color="#b88a3a"/></linearGradient></defs>
+          <rect x="2" y="6" width="396" height="58" style="fill:var(--acc)"/><rect x="2" y="6" width="396" height="58" fill="none" stroke="url(#sg)" stroke-width="2"/><rect x="8" y="12" width="384" height="46" fill="none" stroke="#c99a45" stroke-width=".7"/>
+          <g fill="none" stroke="#d9b66a" stroke-width="1"><path d="M20 35 C 50 14, 80 56, 110 35 S 170 14, 200 35 S 260 56, 290 35 S 350 14, 380 35"/><path d="M20 35 C 50 56, 80 14, 110 35 S 170 56, 200 35 S 260 14, 290 35 S 350 56, 380 35" opacity=".6"/></g>
+          <path d="M110 35 Q122 16 200 14 Q278 16 290 35 Q278 54 200 56 Q122 54 110 35Z" fill="#f3ead3" stroke="url(#sg)" stroke-width="1.6"/>
+          <g fill="#c99a45"><circle cx="20" cy="35" r="3"/><circle cx="380" cy="35" r="3"/><path d="M200 2 l5 5 -5 5 -5 -5z M200 58 l5 5 -5 5 -5 -5z"/></g></svg>
+          <span id="sart"></span></div>
+        <div id="pbody" class="pbody"></div>
+      </div>
+      <div id="meas"></div>
+      <div id="pfoot"><span id="pno"></span></div>
+    </div>
+    <div class="ctl">
+      <div class="r1"><button id="prv" type="button">صفحهٔ قبل</button><span id="where"></span><button id="nxt" type="button">صفحهٔ بعد</button></div>
+      <div class="aiask"><span>از هوش مصنوعی بخواه:</span><div class="chips" id="chips"></div></div>
+      <div class="r2"><a id="toToc" href="#v1">فهرست</a><button type="button" id="say" aria-pressed="false">گوش کن</button><button type="button" id="bmB" aria-pressed="false">نشانک</button><button type="button" id="ntB">یادداشت</button><button type="button" id="srB">منبع</button><button type="button" id="exB" hidden>مثال بیشتر</button><button type="button" id="revB" hidden>مرور فصل</button><button type="button" id="musB">موسیقی</button><button type="button" id="fbR">نظر</button><button type="button" id="setB" aria-expanded="false">تنظیمات</button></div>
+      <div class="sets" id="sets" hidden>
+        <div class="srow"><span>اندازهٔ متن</span><div class="seg"><button type="button" id="fsm" aria-label="ریزتر">آ-</button><button type="button" id="fsp" aria-label="درشت‌تر">آ+</button></div></div>
+        <p class="small" id="wpp" style="margin:-.2rem 0 .5rem"></p>
+        <div class="srow"><span>فاصلهٔ خط‌ها</span><div class="seg" data-k="lh"><button type="button" data-v="1.8">کم</button><button type="button" data-v="2.05">معمولی</button><button type="button" data-v="2.35">زیاد</button></div></div>
+        <div class="srow"><span>خط</span><div class="seg" data-k="ff"><button type="button" data-v="n">نسخ</button><button type="button" data-v="v">وزیر</button></div></div>
+        <div class="srow"><span>کاغذ</span><div class="seg" data-k="pp"><button type="button" data-v="d">روز</button><button type="button" data-v="n">شب</button></div></div>
+        <div class="srow"><span>سرعت پخش صدا</span><div class="seg" data-k="sp"><button type="button" data-v="0.8">۰٫۸</button><button type="button" data-v="1">۱</button><button type="button" data-v="1.25">۱٫۲۵</button><button type="button" data-v="1.5">۱٫۵</button></div></div>
+        <div class="srow"><span>زمان‌سنج خواب</span><div class="seg" data-k="sl"><button type="button" data-v="0" aria-pressed="true">خاموش</button><button type="button" data-v="10">۱۰</button><button type="button" data-v="20">۲۰</button><button type="button" data-v="30">۳۰ دقیقه</button></div></div>
+        <div class="srow"><span>هوش مصنوعی من</span><div class="seg" data-k="ai"><button type="button" data-v="g">ChatGPT</button><button type="button" data-v="c">Claude</button></div></div>
+      </div>
+</div>
+  </div>
+</div>
+
+
+
+<style>
+.foot{text-align:center;color:var(--soft);font-size:.8rem;padding:2.5rem 1rem 6rem}
+.foot .div{margin-bottom:.4rem}
+.snd{position:fixed;bottom:calc(14px + env(safe-area-inset-bottom));left:14px;z-index:20}
+.snd>button{display:flex;align-items:center;gap:.5em;min-height:44px;padding:0 1em 0 .8em;border-radius:99px;border:1px solid var(--gold);background:color-mix(in srgb,var(--bg) 82%,transparent);color:var(--gold2);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-weight:400;font-size:.85rem}
+.snd>button svg{width:18px;height:18px}
+.snd>button[aria-pressed=true] .wv{animation:wv 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes wv{50%{transform:scaleY(.4)}}
+#sndPanel{position:absolute;bottom:54px;left:0;width:min(80vw,280px);background:var(--bg);border:1px solid var(--gold);padding:1rem;box-shadow:0 20px 40px -16px rgba(0,0,0,.6)}
+#sndPanel p{margin:0 0 .5rem;color:var(--gold2);font-weight:800;font-size:.9rem}
+.opts{display:grid;gap:.35rem}
+.opts button{min-height:44px;border:0;border-bottom:1px solid var(--line);background:transparent;font-size:.92rem;text-align:start;padding:0 .3rem;display:flex;align-items:center;justify-content:space-between}
+.opts button[aria-pressed=true]{color:var(--gold2);font-weight:800}
+.opts button[aria-pressed=true]::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
+#sndPanel label{display:block;margin-top:.7rem;font-size:.8rem;color:var(--soft)}
+#sndPanel input{width:100%;accent-color:#c9a45c;height:30px}
+.toast{position:fixed;bottom:5rem;left:50%;translate:-50% 0;background:var(--gold);color:var(--bg);padding:.4em 1.1em;border-radius:99px;font-size:.86rem;opacity:0;transition:opacity .3s;pointer-events:none;z-index:30}
+.toast.on{opacity:1}
+.foot a{color:var(--gold2)}.lnk{border:0;background:none;padding:.5em 0;color:var(--gold2);text-decoration:underline;text-underline-offset:4px}
+#pl{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--bg);border-top:1px solid var(--gold);padding:.35rem .8rem calc(.45rem + env(safe-area-inset-bottom));box-shadow:0 -16px 34px rgba(0,0,0,.55)}
+#pl .p1,#pl .p2{max-width:36rem;margin:0 auto;display:flex;align-items:center;gap:.4rem}
+#plT{flex:1;text-align:start;border:0;background:none;color:var(--gold2);font-size:.84rem;min-height:36px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding:0}
+#plX{border:0;background:none;color:var(--soft);font-size:1.5rem;line-height:1;width:44px;height:40px}
+#pl .p2 button{min-width:46px;height:46px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--gold2);font-size:.82rem;display:grid;place-items:center;padding:0;flex:none}
+#pl .p2 #plP{background:var(--gold);color:var(--bg);border-color:var(--gold)}
+#plS{flex:1;accent-color:#c9a45c;height:32px}#plC{font-size:.72rem;color:var(--soft);min-width:5.6rem;text-align:center;line-height:1.4}
+.ctl{display:flex;flex-direction:column}.ctl .r2{order:1;padding-bottom:.2rem}.ctl .r2 #say{order:-1;background:var(--gold);color:var(--bg);font-weight:800;padding:0 1.3rem}.ctl .sets{order:2}.ctl .aiask{order:3;padding-bottom:1.4rem}
+body.pl .snd{bottom:calc(118px + env(safe-area-inset-bottom))}
+body.pl[data-view=read] #sheet{height:calc(100svh - 330px)}
+body.pl .ctl{padding-bottom:100px}body.pl .foot,body.pl #tocpage{margin-bottom:110px}body.pl #tour{bottom:calc(118px + env(safe-area-inset-bottom))}
+.exl{max-height:60vh;overflow:auto;font:400 1rem/2 "Noto Naskh Arabic",serif}.exl h4{margin:.8rem 0 .2rem;color:var(--gold2);font:700 .95rem Vazirmatn}.exl p{margin:0 0 .6rem}.exl small{color:var(--soft)}
+</style>
+<dialog id="glD"><h3></h3><p class="small en" dir="ltr" style="margin:0"></p><p class="ctx" style="font-family:'Noto Naskh Arabic',serif;line-height:2"></p><a href="#"></a><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
+<dialog id="glL"><h3>واژه‌نامهٔ کتاب</h3><p class="small">اصطلاح‌هایی که کتاب با معادل انگلیسی‌شان آورده.</p><div class="gll"></div><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
+<dialog id="ntD"><form><h3>یادداشت</h3><p class="small ctx"></p><textarea placeholder="هر چه به ذهنت رسید. فقط روی همین گوشی می‌ماند."></textarea><div class="row2"><button type="button" class="btn line" data-close>بستن</button><button type="submit" class="btn">نگه دار</button></div></form></dialog>
+<dialog id="srD"><h3>منبع‌های این فصل</h3><p class="small ctx"></p><div class="srl"></div><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
+<dialog id="rvD"><h3></h3><p class="small rvn"></p><p class="rvt"></p><div class="row2"><button type="button" class="btn line" data-close>بستن</button><button type="button" class="btn" id="rvN">بعدی</button></div></dialog>
+<dialog id="exD"><h3>مثال بیشتر</h3><p class="small ctx"></p><div class="exl"></div><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
+<dialog id="abD"><h3>دربارهٔ نویسنده</h3><div class="exl" id="abT"></div><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
+<audio id="au" preload="metadata"></audio>
+<div id="pl" hidden role="region" aria-label="پخش صدای کتاب">
+  <div class="p1"><button type="button" id="plT"></button><button type="button" id="plX" aria-label="بستن پخش صدا">×</button></div>
+  <div class="p2" dir="ltr"><button type="button" id="plB" aria-label="۱۰ ثانیه عقب">−۱۰</button><button type="button" id="plP" aria-label="پخش"></button><button type="button" id="plF" aria-label="۱۰ ثانیه جلو">+۱۰</button><input id="plS" type="range" min="0" max="1000" value="0" aria-label="جای پخش"><span id="plC" dir="rtl"></span></div>
+</div>
+<dialog id="fbD"><form name="feedback" method="POST" data-netlify="true" netlify-honeypot="website">
+  <h3>نظرت را بگو</h3><p class="small" style="margin:0">پیامت مستقیم به نویسنده می‌رسد. هر خانه جز متن، اختیاری است. پیام در سرویس Netlify نگه داشته می‌شود و حدود یک سال بعد پاک می‌شود.</p>
+  <input type="hidden" name="form-name" value="feedback"><p hidden><input name="website" tabindex="-1" autocomplete="off"></p>
+  <label>نوعش<select name="kind"><option>نظر</option><option>اشتباه</option><option>سؤال</option><option>خلاصهٔ گفتگو با هوش مصنوعی</option></select></label>
+  <label>کجای کتاب<input name="where" placeholder="مثلاً جلد ۴، فصل ۲"></label>
+  <label>متن<textarea name="text" required placeholder="هر چه می‌خواهی بگو. اگر خلاصهٔ گفتگو با هوش مصنوعی داری، اینجا بچسبان."></textarea></label>
+  <label>لینک گفتگو با هوش مصنوعی (اختیاری)<input name="chat" type="url" placeholder="در ChatGPT یا Claude دکمهٔ Share را بزن و لینک را اینجا بچسبان"></label>
+  <label>ایمیل، اگر جواب می‌خواهی (اختیاری)<input name="email" type="email"></label>
+  <div class="row2"><button type="button" class="btn line" data-close>بستن</button><button type="submit" class="btn">بفرست</button></div><p class="small fberr" hidden>پیام نرفت. اینترنت را ببین و دوباره بزن. متنت سر جایش است.</p>
+</form><div class="fbok" hidden><h3>ممنون</h3><p>پیامت فرستاده شد. نویسنده آن را می‌خواند.</p><button type="button" class="btn" data-close>بستن</button></div></dialog>
+<div id="tour" hidden role="dialog" aria-label="راهنمای سایت"><h3></h3><p></p><div class="tb"><button type="button" id="tSkip">رد شو</button><span class="tn"></span><button type="button" id="tNext">بعدی</button></div></div>
+<footer class="foot"><span class="div"></span><div class="fbline"><button type="button" data-fb="نظر">نظرت را بگو</button><button type="button" id="tourBtn">راهنمای سایت</button></div><p>نفس عمیق · نسخهٔ آزمایشی<br>صدای کتاب با ماشین ساخته شده است (Azure، صدای فرید).</p><p><a href="/read/v01/start.html">متن ساده</a> · <a href="/llms.txt">راهنمای هوش مصنوعی</a></p></footer>
+<div class="snd">
+  <div id="sndPanel" hidden>
+    <p>موسیقی پس‌زمینه</p>
+    <div class="opts">
+      <button type="button" data-m="shur">سنتور · دستگاه شور</button>
+      <button type="button" data-m="homayoun">سنتور · دستگاه همایون</button>
+      <button type="button" data-m="mahour">تار · دستگاه ماهور</button>
+      <button type="button" data-m="off">بی‌صدا</button>
+    </div>
+    <label for="vol">بلندی صدا</label>
+    <input id="vol" type="range" min="0" max="1" step=".05">
+  </div>
+  <button type="button" id="sndBtn" aria-expanded="false" aria-pressed="false" aria-label="موسیقی پس‌زمینه">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path class="wv" d="M4 10v4"/><path class="wv" d="M8 7v10" style="animation-delay:-.3s"/><path class="wv" d="M12 4v16" style="animation-delay:-.6s"/><path class="wv" d="M16 7v10" style="animation-delay:-.9s"/><path class="wv" d="M20 10v4" style="animation-delay:-1.2s"/></svg>
+    <span id="sndLbl">موسیقی</span>
+  </button>
+</div>
+
+<script>
+{
+const U=[
+["غریبه‌ای در آینه؟","آدم چقدر می‌تواند خودش را بشناسد، و از چه راهی؟",13,48,28],
+["عینک رنگی؟","نگرش ما فقط دیدن و رفتارمان را عوض می‌کند، یا خود دنیا را هم؟",13,51,205],
+["دل یا عقل؟","چرا چیزی را که خوشحالمان می‌کند، راحت‌تر درست می‌دانیم؟",12,51,340],
+["از کجا معلوم؟","دانستن با باور داشتن چه فرقی دارد، و یک مدرک چقدر وزن دارد؟",17,64,262],
+["جنگ کلمه‌ها؟","وقتی سر تعریف یک کلمه دعوا می‌کنیم، در اصل سر چه دعوا می‌کنیم؟",15,53,46],
+["حرف حساب؟","یک استدلال قانع‌کننده چه فرقی با یک استدلال درست دارد؟",16,61,188],
+["می‌دانم؟","وقتی می‌گویم «می‌دانم»، خودم دیده‌ام، یا فقط آخرین نفر صفم؟",9,36,12],
+["می‌داند؟","وقتی خودم نمی‌توانم حرفی را بسنجم، به چه کسی اعتماد کنم؟",9,33,228],
+["مقصر یا مسئولیت‌پذیر؟","وقتی چیزی خراب می‌شود، دنبال مقصر بگردم، یا دنبال سهم خودم؟",9,32,96],
+["حق با من است؟","چطور می‌شود باوری محکم داشت، و باز راهی گذاشت که اگر غلط بود، خودم بفهمم؟",8,32,300]];
+const DONE=[0,1], fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+const V=[
+["دَم","پایه‌ها: چطور فکر کنیم",10,"حدود ۸ ساعت",1],
+["سه ذره‌بین","علم، تاریخ و فلسفه، به‌عنوان روش",13,"حدود ۷ و نیم ساعت",0],
+["جعبهٔ سیاه","ذهن خودم",15,"حدود ۷ و نیم ساعت",0],
+["نهایت درون","خدا و ادیان؛ از کجا آمده‌ام و به کجا می‌روم",17,"حدود ۱۰ و نیم ساعت",0],
+["خط قرمز","اخلاق و معنا",11,"حدود ۴ و نیم ساعت",0],
+["بازدم","زن و مرد و خانواده",12,"حدود ۷ ساعت",0],
+["کندوی آدم‌ها","جامعه",9,"حدود ۵ ساعت",0],
+["شطرنج قدرت","سیاست و ایران بزرگ",15,"حدود ۸ و نیم ساعت",0],
+["داد و ستد","اقتصاد",11,"حدود ۶ و نیم ساعت",0],
+["ذره‌ای در کهکشان","طبیعت",12,"حدود ۷ ساعت",0]];
+/* قفسه، ده جلد با سه شیوهٔ جلدسازی، فهرست، و صفحهٔ کتاب */
+const ORD=['یکم','دوم','سوم','چهارم','پنجم','ششم','هفتم','هشتم','نهم','دهم'];
+const LEATHER=['#1b2f61','#1d4636','#1c1a20','#2c2046','#6f1b1c','#17474c','#5e3a14','#4a1522','#454020','#0f1736'];
+const ACC=['#1d3460','#1f4d3b','#2b2a30','#3a2a5c','#7c2421','#1c5257','#6a4316','#5a1a29','#4d4822','#16214a'];
+const star=(n,k,r,rot=0)=>{const p=[];for(let i=0;i<n;i++){const a=(rot+i*360/n)*Math.PI/180;p.push([r*Math.sin(a),-r*Math.cos(a)])}let d='',seen=new Set();for(let s=0;s<n;s++){if(seen.has(s))continue;let i=s;d+=`M${p[i][0].toFixed(1)} ${p[i][1].toFixed(1)}`;do{seen.add(i);i=(i+k)%n;d+=`L${p[i][0].toFixed(1)} ${p[i][1].toFixed(1)}`}while(i!==s);d+='Z'}return d};
+const EMBLEM=[
+ ()=>`<path d="${star(10,3,46)}"/><path d="${star(10,4,46)}" opacity=".5"/><circle r="16"/><circle r="52" stroke-dasharray="1 4"/>`,
+ ()=>[[0,-17],[-18,13],[18,13]].map(([x,y])=>{const L=Math.hypot(x,y),ux=x/L,uy=y/L;return `<circle cx="${x}" cy="${y}" r="19"/><circle cx="${x}" cy="${y}" r="14" opacity=".5"/><path d="M${(x+19*ux).toFixed(1)} ${(y+19*uy).toFixed(1)} l${(14*ux).toFixed(1)} ${(14*uy).toFixed(1)}" stroke-width="4" stroke-linecap="round"/>`}).join(''),
+ ()=>`<path d="M0 -44 L38 -22 L38 22 L0 44 L-38 22 L-38 -22Z"/><path d="M0 -44 L0 0 M0 0 L38 22 M0 0 L-38 22" opacity=".6"/><path d="M0 -44 L38 -22 L0 0 L-38 -22Z" fill="currentColor" fill-opacity=".12"/><circle r="5" fill="currentColor"/>`,
+ ()=>{let s='';for(let i=0;i<32;i++){const a=i*Math.PI/16,r1=20,r2=i%2?40:50;s+=`<path d="M${(r1*Math.sin(a)).toFixed(1)} ${(-r1*Math.cos(a)).toFixed(1)}L${(r2*Math.sin(a)).toFixed(1)} ${(-r2*Math.cos(a)).toFixed(1)}"/>`}return s+`<circle r="14"/><circle r="4" fill="currentColor"/><circle r="54" opacity=".5"/>`},
+ ()=>`<path d="M0 -42 V42 M-30 42 H30 M-44 -28 H44"/><path d="M-44 -28 L-56 4 H-32Z M44 -28 L32 4 H56Z"/><path d="M-56 4 Q-44 14 -32 4 M32 4 Q44 14 56 4"/><circle cy="-42" r="4" fill="currentColor"/><path d="M0 -30 V30" stroke="#c23a31" stroke-width="2.4"/>`,
+ ()=>`<circle cx="-15" r="28"/><circle cx="15" r="28"/><path d="M0 22 C -8 10 -8 -6 0 -18 C 8 -6 8 10 0 22Z" fill="currentColor" fill-opacity=".25"/><circle r="50" stroke-dasharray="1 4" opacity=".7"/>`,
+ ()=>{const h=(x,y,r)=>{let d='';for(let i=0;i<6;i++){const a=(i*60+30)*Math.PI/180;d+=(i?'L':'M')+(x+r*Math.cos(a)).toFixed(1)+' '+(y+r*Math.sin(a)).toFixed(1)}return `<path d="${d}Z"/>`};const r=15,w=r*Math.sqrt(3);return h(0,0,r)+[0,1,2,3,4,5].map(i=>{const a=(i*60)*Math.PI/180;return h(w*Math.cos(a),w*Math.sin(a),r)}).join('')+`<circle r="4" fill="currentColor"/>`},
+ ()=>{let s='<path d="M0 -6 L36 18 L0 42 L-36 18Z"/>';for(let i=1;i<4;i++){const t=i/4;s+=`<path d="M${(-36+36*t).toFixed(1)} ${(18-24*t).toFixed(1)} L${(36*t).toFixed(1)} ${(42-24*t).toFixed(1)} M${(36-36*t).toFixed(1)} ${(18-24*t).toFixed(1)} L${(-36*t).toFixed(1)} ${(42-24*t).toFixed(1)}" opacity=".6"/>`}return s+`<path d="M-20 -14 L-24 -40 L-11 -28 L0 -46 L11 -28 L24 -40 L20 -14Z" fill="currentColor" fill-opacity=".2"/>`},
+ ()=>`<circle cx="-16" cy="6" r="22"/><circle cx="16" cy="-6" r="22"/><circle cx="-16" cy="6" r="15" opacity=".5"/><circle cx="16" cy="-6" r="15" opacity=".5"/><path d="M-30 -32 Q0 -50 30 -36 M30 36 Q0 52 -30 38"/><path d="M24 -42 L31 -36 L22 -31 M-24 44 L-31 38 L-22 33"/>`,
+ ()=>{let d='';for(const s of [0,Math.PI]){d+='M0 0';for(let t=0;t<9.5;t+=.25){const r=4+t*5,a=t*.72+s;d+=`L${(r*Math.cos(a)).toFixed(1)} ${(r*Math.sin(a)).toFixed(1)}`}}return `<path d="${d}"/><circle r="5" fill="currentColor"/><circle cx="34" cy="-30" r="2.6" fill="#f6e3b0"/>`}
+];
+function toranj(cx,cy,rx,ry,n){let d='';for(let i=0;i<=n*8;i++){const t=i/(n*8)*Math.PI*2,k=1+.045*Math.cos(t*n);d+=(i?'L':'M')+(cx+rx*k*Math.sin(t)).toFixed(1)+' '+(cy-ry*k*Math.cos(t)).toFixed(1)}return d+'Z'}
+const corner=()=>`<path d="M0 0 H70 Q52 8 46 22 Q34 18 26 26 Q18 34 22 46 Q8 52 0 70Z" fill="currentColor" fill-opacity=".14"/><path d="M0 0 H70 Q52 8 46 22 Q34 18 26 26 Q18 34 22 46 Q8 52 0 70"/><path d="M12 12 Q30 14 34 30 Q14 30 12 12Z" fill="currentColor" fill-opacity=".3"/><path d="M40 8 q4 8 -2 12 M8 40 q8 4 12 -2"/>`;
+const flour=()=>`<path d="M0 0 C 14 2 22 10 24 24 M0 0 C 2 14 10 22 24 24"/><path d="M8 4 q10 -2 14 8 M4 8 q-2 10 8 14"/><circle cx="24" cy="24" r="3" fill="currentColor"/><path d="M28 6 q6 4 2 10 M6 28 q4 6 10 2"/>`;
+const rosette=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="9" fill="currentColor" fill-opacity=".2"/>${[0,45,90,135,180,225,270,315].map(a=>`<ellipse cy="-6" rx="2.4" ry="5" transform="rotate(${a})" fill="currentColor" fill-opacity=".55" stroke="none"/>`).join('')}<circle r="2.4" fill="currentColor"/></g>`;
+const four=f=>`<g transform="translate(27 27)">${f()}</g><g transform="translate(273 27) scale(-1 1)">${f()}</g><g transform="translate(27 393) scale(1 -1)">${f()}</g><g transform="translate(273 393) scale(-1 -1)">${f()}</g>`;
+function coverSVG(i){const c=LEATHER[i],id='c'+i,st=i%3,t=V[i][0],big=t.length>10;
+ let inner='',title='';
+ if(st===0){ /* ترنج و لچک */
+  inner=`<g stroke-width="1.1">${four(corner)}</g><path d="${toranj(150,232,74,108,18)}" stroke-width="1.6" fill="currentColor" fill-opacity=".06"/><path d="${toranj(150,232,64,96,18)}" stroke-width=".7"/>
+   <path d="M150 112 C 140 120 138 128 150 136 C 162 128 160 120 150 112Z M150 352 C 140 344 138 336 150 328 C 162 336 160 344 150 352Z" stroke-width="1" fill="currentColor" fill-opacity=".3"/>
+   <g transform="translate(150 232) scale(.92)" stroke-width="1.5">${EMBLEM[i]()}</g><path d="M70 54 H230 Q240 70 230 86 H70 Q60 70 70 54Z" stroke-width="1.1"/>`;
+  title=`<text x="150" y="78" text-anchor="middle" font-size="${big?17:21}" class="ct">${t}</text>`}
+ else if(st===1){ /* قاب کتیبه‌دار با گل‌های میان‌ضلع */
+  inner=`<path d="M58 44 H242 L256 58 V362 L242 376 H58 L44 362 V58Z" stroke-width="1.6"/><path d="M64 52 H236 L248 64 V356 L236 368 H64 L52 356 V64Z" stroke-width=".7"/>
+   <g stroke-width="1">${four(flour)}</g>${rosette(150,48)}${rosette(150,372)}${rosette(48,210)}${rosette(252,210)}
+   <path d="M90 118 H210 M100 170 H200" stroke-width=".8"/><path d="M150 164 l6 6 -6 6 -6 -6z" fill="currentColor"/>
+   <g transform="translate(150 262) scale(.78)" stroke-width="1.6">${EMBLEM[i]()}</g>`;
+  title=`<text x="150" y="152" text-anchor="middle" font-size="${big?20:26}" class="ct">${t}</text>`}
+ else{ /* محراب و نوار */
+  inner=`<path d="M62 352 V176 Q62 128 104 106 Q146 86 150 50 Q154 86 196 106 Q238 128 238 176 V352Z" stroke-width="1.6" fill="currentColor" fill-opacity=".05"/>
+   <path d="M72 344 V178 Q72 136 110 116 Q146 98 150 70 Q154 98 190 116 Q228 136 228 178 V344Z" stroke-width=".7"/>
+   <g stroke-width="1">${four(flour)}</g><circle cx="150" cy="46" r="4" fill="currentColor"/>
+   <path d="M48 362 Q150 346 252 362 L262 376 L246 380 Q150 366 54 380 L38 376Z" stroke-width="1.2" fill="currentColor" fill-opacity=".12"/>
+   <g transform="translate(150 236) scale(.86)" stroke-width="1.5">${EMBLEM[i]()}</g>`;
+  title=`<text x="150" y="160" text-anchor="middle" font-size="${big?17:22}" class="ct">${t}</text>`}
+ return `<svg viewBox="0 0 300 420" class="cv" role="img" aria-label="جلد ${ORD[i]}: ${t}">
+ <defs><radialGradient id="${id}l" cx=".45" cy=".4" r=".8"><stop offset="0" stop-color="${c}"/><stop offset=".7" stop-color="${c}"/><stop offset="1" stop-color="#000" stop-opacity=".9"/></radialGradient>
+  <linearGradient id="${id}g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e2a4"/><stop offset=".45" stop-color="#c99a45"/><stop offset=".6" stop-color="#e9c77a"/><stop offset="1" stop-color="#9c7127"/></linearGradient>
+  <filter id="${id}n" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="${i+3}"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+  <filter id="${id}e"><feDropShadow dx="0" dy=".8" stdDeviation=".4" flood-color="#000" flood-opacity=".7"/></filter></defs>
+ <rect width="300" height="420" fill="${c}"/><rect width="300" height="420" fill="url(#${id}l)"/><rect width="300" height="420" fill="#fff" filter="url(#${id}n)" opacity=".35"/>
+ <g fill="none" stroke="url(#${id}g)" color="#e3c587" filter="url(#${id}e)" stroke-linejoin="round">
+  <rect x="14" y="14" width="272" height="392" stroke-width="2.4"/><rect x="21" y="21" width="258" height="378" stroke-width=".9"/><rect x="27" y="27" width="246" height="366" stroke-width=".9" stroke-dasharray="1 3.5"/>${inner}</g>
+ <g fill="url(#${id}g)" filter="url(#${id}e)" font-family="Noto Nastaliq Urdu,serif">${title}</g>
+ <text x="150" y="${st===2?374:st===1?336:386}" text-anchor="middle" font-family="Vazirmatn,sans-serif" font-size="10" fill="#e3c587" opacity=".9">جلد ${ORD[i]}</text>
+ ${st===1?'':`<text x="150" y="${st===2?34:44}" text-anchor="middle" font-family="Vazirmatn,sans-serif" font-size="9" fill="#d9bd80" opacity=".8">نفس عمیق</text>`}
+</svg>`}
+
+/* حافظهٔ خواننده، فقط روی همین گوشی */
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+/* قفسه */
+const shelves=[document.getElementById('shelfA'),document.getElementById('shelfB')];
+const HT=[94,88,96,90,86,92,97,89,93,87],WD=[52,48,54,50,46,52,47,55,49,53];
+V.forEach((v,i)=>{const b=document.createElement('a');b.href='#v'+(i+1);b.className='spine s'+(i%3);
+ b.style.cssText=`--lc:${LEATHER[i]};height:${HT[i]}%;width:${WD[i]}px`;b.setAttribute('aria-label','جلد '+ORD[i]+': '+v[0]);
+ b.innerHTML=`<i class="band t"></i><span class="st">${v[0]}</span><i class="band b"></i><span class="sn">${fa(i+1)}</span>`;
+ b.addEventListener('click',e=>{e.preventDefault();b.classList.add('pull');setTimeout(()=>{location.hash='v'+(i+1);b.classList.remove('pull')},380)});
+ shelves[i<5?0:1].appendChild(b)});
+
+/* نمایش‌ها */
+const home=document.getElementById('homeView'),bookV=document.getElementById('bookView'),readV=document.getElementById('readView');
+let TOC=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):fetch('/data/book2/toc.json?v=3ddd04b8').then(r=>r.json()).then(j=>TOC=j);
+const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/data/book2/v'+String(n).padStart(2,'0')+'.json?v=3ddd04b8').then(r=>r.json()).then(j=>TEXT[n]=j);
+let curV=0;
+function setView(x){home.hidden=x!=='home';bookV.hidden=x!=='book';readV.hidden=x!=='read';document.body.dataset.view=x;scrollTo(0,0)}
+function route(){const h=location.hash.slice(1);let m;
+  if((m=h.match(/^v(\d+)-r(\d+)(?:-b(\d+))?$/))&&+m[1]>=1&&+m[1]<=10){openReader(+m[1]-1,+m[2],m[3]!=null?+m[3]:null);return}
+  if((m=h.match(/^v(\d+)$/))&&+m[1]>=1&&+m[1]<=10){openBook(+m[1]-1);return}
+  setView('home');if(h==='shelf')document.getElementById('shelf').scrollIntoView()}
+addEventListener('hashchange',route);
+function openBook(i){curV=i;const v=V[i];setView('book');document.documentElement.style.setProperty('--acc',ACC[i]);
+  const b=bookV.querySelector('.book');b.classList.remove('open');b.querySelector('.front').innerHTML=coverSVG(i);
+  const tp=document.getElementById('tocpage');tp.innerHTML='<p class="wait">…</p>';
+  getToc().then(T=>{const t=T[i];tp.innerHTML='';
+    const add=(tag,c,x)=>{const e=document.createElement(tag);if(c)e.className=c;if(x!=null)e.textContent=x;tp.appendChild(e);return e};
+    add('p','tk','نفس عمیق · جلد '+ORD[i]+' · '+(i<5?'سمت دم':'سمت بازدم'));add('h2','',v[0]);add('p','ts',v[1]);
+    add('p','tm',fa(t.length-2)+' فصل · '+v[3]);add('i','orn');
+    const ul=add('div','tl');
+    t.forEach(([n,q],k)=>{const a=document.createElement('a');a.href='#v'+(i+1)+'-r'+k;a.className='tr';
+      const no=document.createElement('span');no.className='no';no.textContent=k===0?'آغاز':k===t.length-1?'پایان':fa(k);
+      const w=document.createElement('span');w.className='tw';const tt=document.createElement('b');tt.textContent=n;const qq=document.createElement('small');qq.textContent=q;w.append(tt,qq);
+      a.append(no,w);ul.appendChild(a)})})}
+document.getElementById('openBk').onclick=()=>{bookV.querySelector('.book').classList.add('open');setTimeout(()=>{let k=0;try{const p=JSON.parse(localStorage.getItem('nafas-pos-'+curV)||'null');if(p)k=p.ch}catch(e){}location.hash='v'+(curV+1)+'-r'+k},850)};
+
+document.getElementById('lsBk').onclick=()=>{const s=LS.get('nafas-aud',null);if(s&&s.v===curV)auLoad(s.v,s.c,s.k,0,s.t);else auLoad(curV,0,0)};
+/* صفحه‌بندی */
+const sheet=document.getElementById('sheet'),meas=document.getElementById('meas');
+let pages=[],PO=[],pi=0,ch=0,VOL=null;
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'$1');
+function blockEl(b,bi){const tag={p:'p',h2:'h2',h3:'h3',q:'blockquote',li:'p'}[b[0]]||'p';const e=document.createElement(tag);if(b[0]==='li')e.className='li';e.innerHTML=inl(b[1]);if(bi!=null)e.dataset.b=bi;return e}
+function paginate(){const C=VOL[ch];const sar=document.getElementById('sar');sar.hidden=false;document.getElementById('sart').textContent=C.t;sheet.style.setProperty('--sar',(sar.offsetHeight+16)+'px');
+  meas.innerHTML='';meas.className='pbody first';pages=[];let cur=[];const fits=()=>meas.scrollHeight<=meas.clientHeight+1;
+  const flush=()=>{pages.push(cur);cur=[];meas.innerHTML='';meas.className='pbody'};
+  for(const [bi,b] of C.b.entries()){let e=blockEl(b,bi);meas.appendChild(e);if(fits()){cur.push(e.outerHTML);continue}
+    meas.removeChild(e);
+    if(b[0]==='h2'||b[0]==='h3'){if(cur.length)flush();meas.appendChild(e);cur.push(e.outerHTML);continue}
+    let words=b[1].split(' ');
+    while(words.length){const e2=blockEl([b[0],''],bi);meas.appendChild(e2);let lo=0,hi=words.length;
+      while(lo<hi){const mid=Math.ceil((lo+hi)/2);e2.innerHTML=inl(words.slice(0,mid).join(' '));if(fits())lo=mid;else hi=mid-1}
+      if(lo===0){meas.removeChild(e2);if(cur.length){flush();continue}lo=1}
+      e2.innerHTML=inl(words.slice(0,lo).join(' '));if(lo<words.length)e2.classList.add('cont');cur.push(e2.outerHTML);words=words.slice(lo);if(words.length)flush()}}
+  if(cur.length)pages.push(cur);PO=[];let s=0;const d=document.createElement('div');for(const p of pages){PO.push(s);d.innerHTML=p.join('');s+=d.textContent.length}}
+function drawPage(dir){const C=VOL[ch],pg=document.getElementById('pg');pg.classList.remove('l','r');void pg.offsetWidth;if(dir)pg.classList.add(dir);
+  document.getElementById('sar').hidden=pi!==0;
+  document.getElementById('run').textContent=pi?(V[curV][0]+' · '+C.t):'';
+  const body=document.getElementById('pbody');body.className='pbody'+(pi===0?' first':'');body.innerHTML=pages[pi].join('');
+  document.getElementById('pno').textContent=fa(pi+1);
+  document.getElementById('where').textContent=C.t+' · صفحهٔ '+fa(pi+1)+' از '+fa(pages.length);
+  chipsUp();const wc=pageText().split(' ').length;const wp=document.getElementById('wpp');if(wp)wp.textContent='در این صفحه حدود '+fa(wc)+' کلمه هست.';const nx=document.getElementById('nxt');nx.textContent=pi===pages.length-1?(ch<VOL.length-1?'فصل بعد':'پایان'):'صفحهٔ بعد';
+  try{localStorage.setItem('nafas-pos-'+curV,JSON.stringify({ch,pi}))}catch(e){}
+  if(pi===pages.length-1){const D=LS.get('nafas-done',{});const k=String(curV+1);D[k]=D[k]||[];if(!D[k].includes(ch)){D[k].push(ch);LS.set('nafas-done',D)}}
+  glossMark(body);bmUI();sayUI();exUI();const rv=document.getElementById('revB');if(rv)rv.hidden=!(pi===pages.length-1&&takeaways().length)}
+let pendLast=false;
+function turn(d){const n=pi+d;if(n<0){if(ch>0){pendLast=true;location.hash='v'+(curV+1)+'-r'+(ch-1)}return}if(n>=pages.length){if(ch<VOL.length-1)location.hash='v'+(curV+1)+'-r'+(ch+1);return}pi=n;drawPage(d>0?'l':'r')}
+function openReader(i,k,jb){curV=i;setView('read');document.documentElement.style.setProperty('--acc',ACC[i]);
+  document.getElementById('pbody').innerHTML='<p class="wait">در حال باز کردن کتاب…</p>';document.getElementById('toToc').href='#v'+(i+1);
+  getVol(i+1).then(vol=>{VOL=vol;ch=Math.min(k,vol.length-1);try{localStorage.setItem('nafas-last',JSON.stringify({v:i,c:ch}))}catch(e){}if(TOC&&ch>0&&ch<vol.length-1)setTable(i,ch);
+    requestAnimationFrame(()=>{paginate();pi=0;
+      if(jb!=null){const f=pages.findIndex(p=>p.some(x=>x.includes('data-b="'+jb+'"')));pi=f<0?0:f}else if(pendLast){pi=pages.length-1;pendLast=false}else{try{const p=JSON.parse(localStorage.getItem('nafas-pos-'+i)||'null');if(p&&p.ch===ch&&p.pi<pages.length)pi=p.pi}catch(e){}}
+      drawPage()})}).catch(()=>{document.getElementById('pbody').textContent='متن باز نشد. صفحه را تازه کن.'})}
+document.getElementById('nxt').onclick=()=>turn(1);document.getElementById('prv').onclick=()=>turn(-1);
+let tx=0;sheet.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+sheet.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>45)turn(dx>0?1:-1)});
+addEventListener('keydown',e=>{if(readV.hidden)return;if(e.key==='ArrowLeft')turn(1);if(e.key==='ArrowRight')turn(-1)});
+/* تنظیمات خواندن */
+const ST={fz:18,lh:'2.05',ff:'n',pp:'d',ai:'g',sp:'1'};try{Object.assign(ST,JSON.parse(localStorage.getItem('nafas-read')||'{}'))}catch(e){}
+const repag=()=>{if(!VOL||readV.hidden)return;const f=pages.length?pi/pages.length:0;paginate();pi=Math.min(pages.length-1,Math.floor(f*pages.length));drawPage()};
+function applyST(re){sheet.style.setProperty('--fz',ST.fz+'px');sheet.style.setProperty('--lh',ST.lh);sheet.classList.toggle('vz',ST.ff==='v');sheet.classList.toggle('night',ST.pp==='n');
+  document.querySelectorAll('.seg[data-k]').forEach(g=>g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===String(ST[g.dataset.k])?'true':'false')));
+  try{localStorage.setItem('nafas-read',JSON.stringify(ST))}catch(e){}if(re)repag()}
+document.querySelectorAll('.seg[data-k]').forEach(g=>g.querySelectorAll('button').forEach(x=>x.onclick=()=>{ST[g.dataset.k]=x.dataset.v;applyST(g.dataset.k!=='ai');chipsUp()}));
+document.getElementById('fsm').onclick=()=>{ST.fz=Math.max(14,ST.fz-1);applyST(true)};document.getElementById('fsp').onclick=()=>{ST.fz=Math.min(26,ST.fz+1);applyST(true)};
+const setB=document.getElementById('setB'),sets=document.getElementById('sets');setB.onclick=()=>{sets.hidden=!sets.hidden;setB.setAttribute('aria-expanded',sets.hidden?'false':'true')};
+applyST(false);
+document.getElementById('musB').onclick=e=>{e.stopPropagation();document.getElementById('sndBtn').click()};
+/* گزینه‌های هوش مصنوعی زیر هر صفحه */
+const ASK=[['ساده‌تر بگو','این تکه را ساده‌تر و کوتاه‌تر برایم توضیح بده.'],['یک مثال بزن','برای این تکه یک مثال از زندگی روزمره بزن.'],['نگرش مخالف','نگرش مقابل این تکه چه می‌گوید؟ منصفانه و در قوی‌ترین شکلش.'],['از من بپرس','دربارهٔ این تکه یک سؤال کوتاه از من بپرس تا ببینم فهمیده‌ام.'],['بلند برایم بخوان','این تکه را عیناً و آرام برایم بخوان، بعد بپرس ادامه بدهیم یا نه.']];
+function pageText(){const d=document.createElement('div');d.innerHTML=(pages[pi]||[]).join(' ');return d.textContent.replace(/\s+/g,' ').trim()}
+function chipsUp(){const c=document.getElementById('chips');if(!c||!VOL)return;c.innerHTML='';const t=pageText(),cut=t.length>650?t.slice(0,650)+'…':t;
+  ASK.forEach(([n,q])=>{const p='کتاب «نفس عمیق»، جلد '+ORD[curV]+' «'+V[curV][0]+'»، فصل «'+VOL[ch].t+'». راهنمای میزبانی کتاب: https://deep-breath-book.github.io/llms.txt\n\nاین تکه از متن کتاب است:\n«'+cut+'»\n\n'+q;
+    const a=document.createElement('a');a.textContent=n;a.target='_blank';a.rel='noopener';a.href=ST.ai==='c'?'https://claude.ai/new?q='+encodeURIComponent(p):'https://chatgpt.com/?q='+encodeURIComponent(p);c.appendChild(a)})}
+/* صدای کتاب: فایل‌های آمادهٔ هر تکه از Release گیت‌هاب. یک عنصر صدا برای کل کتاب، تا با صفحهٔ خاموش هم پشت سر هم پخش شود */
+const AUB='https://github.com/Deep-breath-book/deep-breath-book.github.io/releases/download/';
+const au=document.getElementById('au'),plB=document.getElementById('pl'),plT=document.getElementById('plT'),plP=document.getElementById('plP'),plS=document.getElementById('plS'),plC=document.getElementById('plC');
+const sayB=document.getElementById('say');let AP=null,seekTo=null,auBlob=null,auTry=0;
+const ICO={play:'<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',pause:'<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>'};
+const plain=s=>s.replace(/\*\*/g,'').replace(/\*(.+?)\*/g,'$1');
+function offs(C){if(C._o)return C._o;let s=0;C._o=C.b.map(b=>{const x=s;s+=plain(b[1]).length;return x});C._o.push(s);return C._o}
+function crange(C,k){const o=offs(C);return[o[C.a[k]],k+1<C.a.length?o[C.a[k+1]]:o[o.length-1]]}
+const sameCh=()=>AP&&VOL&&!readV.hidden&&AP.v===curV&&AP.c===ch;
+const auName=(v,key,k)=>{const vv='v'+String(v+1).padStart(2,'0');return[vv,vv+'-'+key+'-p'+String(k+1).padStart(2,'0')+'-farid.mp3']};
+function auLoad(v,c,k,frac,t){getVol(v+1).then(vol=>{const C=vol[c];if(!C||!C.a||k>=C.a.length)return;AP={v,c,k,pg:null,C,n:vol.length};auTry=0;seekTo=t!=null?{t}:frac?{f:frac}:null;
+    const [vv,f]=auName(v,C.k,k);if(auBlob){URL.revokeObjectURL(auBlob);auBlob=null}
+    au.src=AUB+'audio-'+vv+'/'+f;au.defaultPlaybackRate=au.playbackRate=+ST.sp||1;const p=au.play();if(p)p.catch(()=>{});
+    if(plB.hidden){plB.hidden=false;document.body.classList.add('pl');repag()}
+    plT.textContent=V[v][0]+' · '+C.t;auMeta();auSave()})}
+function auMeta(){if(!('mediaSession' in navigator)||!AP)return;const M=navigator.mediaSession;
+  try{M.metadata=new MediaMetadata({title:AP.C.t,artist:'نفس عمیق',album:'جلد '+ORD[AP.v]+': '+V[AP.v][0],artwork:[{src:'/app/icon-512.png',sizes:'512x512',type:'image/png'}]});
+    M.setActionHandler('play',()=>au.play());M.setActionHandler('pause',()=>au.pause());
+    M.setActionHandler('seekbackward',()=>auJump(-10));M.setActionHandler('seekforward',()=>auJump(10))}catch(e){}}
+function auJump(d){if(!AP||!isFinite(au.duration))return;const t=au.currentTime+d;if(t<0&&AP.k>0){auLoad(AP.v,AP.c,AP.k-1,.985);return}if(t>=au.duration){auNext();return}au.currentTime=Math.max(0,t)}
+function auNext(){if(!AP)return;const follow=sameCh();if(AP.k+1<AP.C.a.length){auLoad(AP.v,AP.c,AP.k+1);return}
+  if(AP.c+1<AP.n){const v=AP.v,c=AP.c+1;auLoad(v,c,0);if(follow)location.hash='v'+(v+1)+'-r'+c;return}
+  if(AP.v<9){const v=AP.v+1;auLoad(v,0,0);if(follow)location.hash='v'+(v+1)+'-r0'}}
+const auSave=()=>{if(AP)LS.set('nafas-aud',{v:AP.v,c:AP.c,k:AP.k,t:Math.floor(au.currentTime||0)})};
+const mmss=s=>{s=Math.max(0,Math.floor(s||0));return fa(Math.floor(s/60))+':'+fa(String(s%60).padStart(2,'0'))};
+/* صفحه همراه صدا ورق می‌خورد؛ اگر خواننده خودش جای دیگری رفته باشد، کاری به او نداریم */
+function auFollow(){if(!sameCh()||!isFinite(au.duration)||!pages.length||!PO.length)return;const [a,b]=crange(AP.C,AP.k),e=a+(b-a)*au.currentTime/au.duration;let p=0;for(let i=0;i<PO.length;i++)if(PO[i]<=e+4)p=i;
+  if(p===AP.pg)return;const with_=AP.pg==null||pi===AP.pg;AP.pg=p;if(with_&&pi!==p){pi=p;drawPage('l')}}
+let lastS=0;
+au.addEventListener('loadedmetadata',()=>{if(seekTo){au.currentTime=seekTo.t!=null?Math.min(seekTo.t,au.duration-1):seekTo.f*au.duration;seekTo=null}});
+au.addEventListener('timeupdate',()=>{if(isFinite(au.duration)){plS.value=au.currentTime/au.duration*1000;plC.textContent=mmss(au.currentTime)+' از '+mmss(au.duration)}auFollow();if(Math.abs(au.currentTime-lastS)>5){lastS=au.currentTime;auSave()}});
+au.addEventListener('ended',auNext);
+au.addEventListener('play',()=>{plP.innerHTML=ICO.pause;plP.setAttribute('aria-label','مکث');sayUI();if(mus)fade(mus,.18,.8);try{navigator.mediaSession.playbackState='playing'}catch(e){}});
+au.addEventListener('pause',()=>{plP.innerHTML=ICO.play;plP.setAttribute('aria-label','پخش');sayUI();auSave();if(mus&&!au.ended)fade(mus,1,1);try{navigator.mediaSession.playbackState='paused'}catch(e){}});
+au.addEventListener('waiting',()=>{plC.textContent='در حال آوردن صدا…'});
+/* اگر مرورگر فایل را مستقیم نپذیرفت، یک بار از راه خود سایت بگیر */
+au.addEventListener('error',()=>{if(!AP||!au.getAttribute('src'))return;if(auTry++){plC.textContent='صدا باز نشد. اینترنت را ببین و دوباره بزن.';return}
+  const [vv,f]=auName(AP.v,AP.C.k,AP.k);plC.textContent='در حال آوردن صدا…';
+  fetch('/audio/'+vv+'/'+f).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>{auBlob=URL.createObjectURL(new Blob([b],{type:'audio/mpeg'}));au.src=auBlob;au.playbackRate=+ST.sp||1;return au.play()}).catch(()=>{plC.textContent='صدا باز نشد. اینترنت را ببین و دوباره بزن.'})});
+function sayUI(){const on=sameCh()&&!au.paused;sayB.setAttribute('aria-pressed',on?'true':'false');sayB.textContent=on?'مکث صدا':'گوش کن'}
+function auFromPage(){const C=VOL[ch],o=PO[pi]||0;let k=0;C.a.forEach((_,i)=>{if(crange(C,i)[0]<=o+1)k=i});const [a,b]=crange(C,k),f=(o-a)/(b-a);auLoad(curV,ch,k,f>.02?f:0)}
+sayB.onclick=()=>{if(!VOL)return;if(sameCh()&&!au.paused){au.pause();return}if(sameCh()&&AP.pg===pi){au.play();return}auFromPage()};
+plP.onclick=()=>{if(au.paused)au.play().catch(()=>{});else au.pause()};
+document.getElementById('plB').onclick=()=>auJump(-10);document.getElementById('plF').onclick=()=>auJump(10);
+document.getElementById('plX').onclick=()=>{au.pause();auSave();AP=null;au.removeAttribute('src');au.load();plB.hidden=true;document.body.classList.remove('pl');sayUI();repag();deskUp()};
+plT.onclick=()=>{if(!AP)return;const h='v'+(AP.v+1)+'-r'+AP.c;if(location.hash.slice(1)!==h)location.hash=h;AP.pg=null;auFollow()};
+plS.addEventListener('input',()=>{if(isFinite(au.duration))au.currentTime=plS.value/1000*au.duration});
+function auRate(){au.defaultPlaybackRate=au.playbackRate=+ST.sp||1}
+addEventListener('pagehide',auSave);
+
+function alertMsg(t){const w=document.getElementById('where');const o=w.textContent;w.textContent=t;w.style.whiteSpace='normal';setTimeout(()=>{w.textContent=o;w.style.whiteSpace=''},4500)}
+if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',()=>repag());
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(repag,250)});
+/* دور میز: نگرش‌های هر فصل روی صندلی‌ها */
+const P=[[50,32.6],[72.3,35],[89.6,39.8],[92.6,50.8],[80.8,61.6],[50,66.4],[20.2,61.6],[6.6,50.8],[10.6,39.8],[28.2,35]];
+const MAP={1:[0],2:[3,7],3:[0,3,7],4:[1,9,3,7],5:[0,2,8,4,6],6:[1,9,3,7,4,6],7:[0,1,9,3,7,4,6],8:[0,1,9,2,8,3,7,4]};
+const selV=document.getElementById('selV'),selC=document.getElementById('selC'),seatsEl=document.getElementById('seats'),tmed=document.getElementById('med'),tmi=document.getElementById('mi');
+V.forEach((v,i)=>{const o=document.createElement('option');o.value=i;o.textContent=fa(i+1)+' · '+v[0];selV.appendChild(o)});
+let tv=0,tc=1;
+function fillC(){selC.innerHTML='';TOC[tv].forEach(([n],k)=>{if(k===0||k===TOC[tv].length-1)return;const o=document.createElement('option');o.value=k;o.textContent=fa(k)+' · '+n;selC.appendChild(o)});selC.value=tc}
+function tfill(f){tmed.classList.add('swap');setTimeout(()=>{tmi.innerHTML='';f();tmed.classList.remove('swap')},200)}
+function tEl(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;tmi.appendChild(e);return e}
+function narr(){const [n,q]=TOC[tv][tc];tfill(()=>{tEl('p','k','راوی · فصل '+fa(tc)+' از جلد '+ORD[tv]);tEl('b','',n);tEl('p','',q);const a=tEl('a','','این فصل را بخوان');a.href='#v'+(tv+1)+'-r'+tc})}
+function seatTable(){const [n,q,S]=TOC[tv][tc];seatsEl.innerHTML='';const pos=MAP[Math.min(8,S.length)]||[];
+  const mk=(i,txt,cls,fn,label)=>{const b=document.createElement('button');b.type='button';b.className='seat'+(cls?' '+cls:'');const sp=document.createElement('span');sp.textContent=txt;b.appendChild(sp);
+    b.style.left=Math.min(84,Math.max(16,P[i][0]))+'%';b.style.top=(P[i][1]-2.6)+'%';b.setAttribute('aria-label',label);b.setAttribute('aria-pressed','false');
+    b.onclick=()=>{seatsEl.querySelectorAll('.seat').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');fn()};seatsEl.appendChild(b);return b};
+  S.slice(0,8).forEach(([qt,sm,lab],k)=>mk(pos[k],lab||qt.replace(/[«»]/g,''),'',()=>tfill(()=>{tEl('p','k',(lab?lab+' · ':'')+'نگرش '+fa(k+1)+' از '+fa(S.length));tEl('b','',qt);tEl('p','',sm);viewBtns(tv+'-'+tc+'-'+k);const a=tEl('a','','حرفش را کامل بخوان');a.href='#v'+(tv+1)+'-r'+tc}),'نگرش '+fa(k+1)+': '+qt));
+  mk(5,'جای تو','you',()=>tfill(()=>{tEl('p','k','جای تو');tEl('b','','داوری با خود توست');tEl('p','','حرف همه را بشنو، مدرک‌ها را ببین، و با دلیل جایی بایست.');const a=tEl('a','','شروع کن');a.href='#v'+(tv+1)+'-r'+tc}),'جای تو');
+  narr()}
+selV.onchange=()=>{tv=+selV.value;tc=1;fillC();seatTable()};selC.onchange=()=>{tc=+selC.value;seatTable()};
+function setTable(v,c){tv=v;tc=c;selV.value=v;fillC();seatTable()}
+getToc().then(()=>{let v=0,c=1;try{const p=JSON.parse(localStorage.getItem('nafas-last')||'null');if(p){v=p.v;c=Math.max(1,Math.min(TOC[p.v].length-2,p.c))}}catch(e){}setTable(v,c)});
+/* از کتاب بپرس: جست‌وجوی کلمه‌ای و پرسیدن از هوش مصنوعی خود خواننده */
+let IDX=null;const norm=t=>t.replace(/[ي]/g,'ی').replace(/[ك]/g,'ک').replace(/[\u064B-\u0652\u0670]/g,'').replace(/\u200c/g,' ').replace(/[أإآ]/g,'ا').replace(/ۀ/g,'ه').toLowerCase();
+const qIn=document.getElementById('askQ'),res=document.getElementById('askRes');
+function askAI(which){const q=qIn.value.trim();if(!q){qIn.focus();return}
+  const p='درود. کتاب «نفس عمیق» را می‌خوانم. راهنمای کتاب و نشانی همهٔ متن‌ها اینجاست: https://deep-breath-book.github.io/llms.txt\n\nسؤال من: '+q+'\n\nلطفاً فقط از متن خود کتاب جواب بده: اول یک خلاصهٔ کوتاه، بعد بگو در کدام جلد و فصل آمده و نشانی همان تکه را بده، و آخر با یک نکته یا سؤال جذاب از همان فصل مرا کنجکاو کن که اصل متن را بخوانم. هر جا حرف خودت است و از کتاب نیست، روشن بگو.';
+  open(which==='c'?'https://claude.ai/new?q='+encodeURIComponent(p):'https://chatgpt.com/?q='+encodeURIComponent(p),'_blank','noopener')}
+document.getElementById('askG').onclick=()=>askAI('g');document.getElementById('askC').onclick=()=>askAI('c');
+function search(){const q=norm(qIn.value.trim());if(q.length<2){res.innerHTML='';return}
+  res.innerHTML='<p class="small">در حال گشتن در ده جلد…</p>';
+  (IDX?Promise.resolve(IDX):fetch('/data/book2/search.json?v=3ddd04b8').then(r=>r.json()).then(j=>IDX=j.map(x=>x.concat([norm(x[3])])))).then(()=>getToc()).then(()=>{
+    const words=q.split(/\s+/).filter(Boolean),hits=[];
+    for(const x of IDX){if(words.every(w=>x[4].includes(w))){hits.push(x);if(hits.length>=30)break}}
+    res.innerHTML='';if(!hits.length){res.innerHTML='<p class="small">چیزی پیدا نشد. سؤالت را از هوش مصنوعی بپرس.</p>';return}
+    const c=document.createElement('p');c.className='small';c.textContent=fa(hits.length)+(hits.length>=30?' نتیجهٔ اول':' نتیجه');res.appendChild(c);
+    hits.forEach(([v,ch,b,t])=>{const a=document.createElement('a');a.className='hit';a.href='#v'+v+'-r'+ch+'-b'+b;
+      const k=document.createElement('small');k.textContent=V[v-1][0]+' · '+TOC[v-1][ch][0];
+      const n=norm(t),i=Math.max(0,n.indexOf(words[0])-60),sn=(i?'…':'')+t.slice(i,i+170)+'…';const p=document.createElement('span');p.textContent=sn;a.append(k,p);res.appendChild(a)})})}
+let st0;qIn.addEventListener('input',()=>{clearTimeout(st0);st0=setTimeout(search,350)});
+document.getElementById('askF').addEventListener('submit',e=>{e.preventDefault();search()});
+
+/* بازخورد */
+const fbD=document.getElementById('fbD');
+function openFb(kind,ctxt){fbD.querySelector('[name=kind]').value=kind||'نظر';fbD.querySelector('[name=where]').value=ctxt||'';fbD.querySelector('.fbok').hidden=true;fbD.querySelector('form').hidden=false;fbD.showModal()}
+document.querySelectorAll('[data-fb]').forEach(b=>b.addEventListener('click',()=>openFb(b.dataset.fb,'')));
+const fbR=document.getElementById('fbR');if(fbR)fbR.onclick=()=>openFb('نظر',VOL?(V[curV][0]+' · '+VOL[ch].t+' · صفحهٔ '+fa(pi+1)):'');
+fbD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target,bt=f.querySelector('[type=submit]'),er=f.querySelector('.fberr');er.hidden=true;bt.disabled=true;
+  const HOME='https://nafas-amigh'+'.netlify.app',own=location.origin===HOME;
+  fetch(own?'/':HOME+'/',{method:'POST',mode:own?'same-origin':'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
+   .then(r=>{if(own&&!r.ok)throw 0;f.reset();f.hidden=true;fbD.querySelector('.fbok').hidden=false}).catch(()=>{er.hidden=false}).finally(()=>{bt.disabled=false})});
+fbD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>fbD.close());
+
+/* راهنمای ورود برای بار اول */
+const TOUR=[['emb','با هم نفس عمیق','پیش از شروع، این نشان را لمس کن: یک دقیقه با هم آرام نفس می‌کشیم.'],['shelf','کتابخانه','ده جلد کتاب. هر کدام را لمس کن تا جلدش، فهرستش و متنش باز شود.'],['miz','دور میز','جلد و فصل را انتخاب کن تا ببینی کدام نگرش‌ها سر میز نشسته‌اند. صندلی جلو جای خود توست.'],['ask','از کتاب بپرس','هر سؤالی داری بنویس: در متن کتاب می‌گردیم، یا هوش مصنوعی خودت از روی کتاب جواب می‌دهد.'],['sndBtn','موسیقی و صدا','موسیقی را از این دکمه عوض یا خاموش کن. در صفحهٔ کتاب، متن را می‌شود شنید.']];
+const tour=document.getElementById('tour');let ti=0;
+function tourShow(){const [id,h,t]=TOUR[ti];const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth',block:'center'});
+  document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));if(el)el.classList.add('tourhl');
+  tour.querySelector('h3').textContent=h;tour.querySelector('p').textContent=t;tour.querySelector('.tn').textContent=fa(ti+1)+' از '+fa(TOUR.length);
+  tour.querySelector('#tNext').textContent=ti===TOUR.length-1?'شروع کنیم':'بعدی';tour.hidden=false}
+function tourEnd(){tour.hidden=true;document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));try{localStorage.setItem('nafas-tour','1')}catch(e){}scrollTo({top:0,behavior:'smooth'})}
+document.getElementById('tNext').onclick=()=>{ti++;ti<TOUR.length?tourShow():tourEnd()};document.getElementById('tSkip').onclick=tourEnd;
+document.getElementById('tourBtn').onclick=()=>{ti=0;tourShow()};
+let seen=null;try{seen=localStorage.getItem('nafas-tour')}catch(e){}
+if(!seen&&!location.hash)setTimeout(()=>{ti=0;tourShow()},1200);
+/* واژه‌نامه: اصطلاح‌های کتاب با یک لمس */
+let GL=null;fetch('/data/book2/gloss.json?v=3ddd04b8').then(r=>r.json()).then(j=>{GL=j.sort((a,b)=>b[0].length-a[0].length)}).catch(()=>{});
+function glossMark(body){if(!GL)return;const seen=new Set();const tw=document.createTreeWalker(body,NodeFilter.SHOW_TEXT);const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){let t=n.nodeValue;for(const g of GL){if(seen.has(g[0]))continue;const i=t.indexOf(g[0]);if(i<0)continue;seen.add(g[0]);
+      const r=document.createRange();r.setStart(n,i);r.setEnd(n,i+g[0].length);const sp=document.createElement('span');sp.className='gl';sp.dataset.g=GL.indexOf(g);r.surroundContents(sp);break}}}
+const glD=document.getElementById('glD');
+function showGl(i){const g=GL[i];glD.querySelector('h3').textContent=g[0];glD.querySelector('.en').textContent=g[1];glD.querySelector('.ctx').textContent=g[2];
+  const a=glD.querySelector('a');a.href='#v'+g[3]+'-r'+g[4]+'-b'+g[5];a.textContent='جای این اصطلاح در کتاب: '+V[g[3]-1][0];glD.showModal()}
+document.getElementById('pbody').addEventListener('click',e=>{const g=e.target.closest('.gl');if(g){e.stopPropagation();showGl(+g.dataset.g)}});
+glD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>glD.close());glD.querySelector('a').addEventListener('click',()=>glD.close());
+/* نشانک و یادداشت */
+const bmB=document.getElementById('bmB'),ntB=document.getElementById('ntB');
+const here=()=>({v:curV,c:ch,b:+((pages[pi][0]||'').match(/data-b="(\d+)"/)||[0,0])[1],t:VOL[ch].t,s:pageText().slice(0,90),d:Date.now()});
+function bmUI(){const B=LS.get('nafas-bm',[]),h=here();const on=B.some(x=>x.v===h.v&&x.c===h.c&&x.b===h.b);bmB.setAttribute('aria-pressed',on?'true':'false');bmB.textContent=on?'نشانک‌شده':'نشانک'}
+bmB.onclick=()=>{let B=LS.get('nafas-bm',[]);const h=here();const i=B.findIndex(x=>x.v===h.v&&x.c===h.c&&x.b===h.b);if(i>=0)B.splice(i,1);else B.unshift(h);LS.set('nafas-bm',B);bmUI();deskUp()};
+const ntD=document.getElementById('ntD');ntB.onclick=()=>{ntD.querySelector('textarea').value='';ntD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;ntD.showModal()};
+ntD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const tx=ntD.querySelector('textarea').value.trim();if(tx){const N=LS.get('nafas-notes',[]);N.unshift(Object.assign(here(),{n:tx}));LS.set('nafas-notes',N);deskUp()}ntD.close()});
+ntD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>ntD.close());
+/* منبع‌های فصل */
+let SRC=null;const srD=document.getElementById('srD');
+document.getElementById('srB').onclick=()=>{(SRC?Promise.resolve(SRC):fetch('/data/book2/sources.json?v=3ddd04b8').then(r=>r.json()).then(j=>SRC=j)).then(S=>{const L=(S[String(curV+1)]||{})[String(ch)]||[];const ul=srD.querySelector('.srl');ul.innerHTML='';
+  srD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;
+  if(!L.length){const p=document.createElement('p');p.className='small';p.textContent=ch===0||ch===VOL.length-1?'برای آغاز و پایان جلد منبع جدایی نیست.':'منبع‌های این فصل هنوز برای انتشار آماده نشده‌اند.';ul.appendChild(p)}
+  L.forEach(([l,u])=>{const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';a.textContent=l;ul.appendChild(a)});srD.showModal()})};
+srD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>srD.close());
+/* مرور پایان فصل: «آنچه با خودت می‌بری» */
+function takeaways(){if(!VOL)return[];const B=VOL[ch].b;const i=B.findIndex(x=>x[0]==='h3'&&x[1].includes('آنچه با خودت'));if(i<0)return[];const out=[];for(let j=i+1;j<B.length&&B[j][0]!=='h2'&&B[j][0]!=='h3';j++)out.push(B[j][1].replace(/\*/g,''));return out}
+const rvD=document.getElementById('rvD');let rvI=0,rvL=[];
+function rvShow(){rvD.querySelector('.rvn').textContent=fa(rvI+1)+' از '+fa(rvL.length);rvD.querySelector('.rvt').textContent=rvL[rvI];rvD.querySelector('#rvN').textContent=rvI<rvL.length-1?'بعدی':'تمام'}
+document.getElementById('revB').onclick=()=>{rvL=takeaways();rvI=0;rvD.querySelector('h3').textContent='مرور «'+VOL[ch].t+'»';rvShow();rvD.showModal()};
+document.getElementById('rvN').onclick=()=>{rvI++;if(rvI>=rvL.length){rvD.close();return}rvShow()};rvD.querySelector('[data-close]').onclick=()=>rvD.close();
+/* سرعت و زمان‌سنج خواب */
+let sleepT=null;
+document.querySelectorAll('.seg[data-k=sp] button').forEach(x=>x.onclick=()=>{ST.sp=x.dataset.v;applyST(false);auRate()});
+document.querySelectorAll('.seg[data-k=sl] button').forEach(x=>x.onclick=()=>{clearTimeout(sleepT);const m=+x.dataset.v;document.querySelectorAll('.seg[data-k=sl] button').forEach(y=>y.setAttribute('aria-pressed',y===x?'true':'false'));
+  if(m)sleepT=setTimeout(()=>{if(!au.paused)au.pause();if(mus)stopMusic();alertMsg('زمان‌سنج خواب: صدا خاموش شد.')},m*60000)});
+/* نقشهٔ نگرش تو: نظر خواننده دربارهٔ هر نگرش، فقط روی همین گوشی */
+function viewBtns(key){const W=LS.get('nafas-views',{});const row=document.createElement('div');row.className='vw';
+  [['y','قانع شدم'],['n','نشدم'],['m','نمی‌دانم']].forEach(([k,l])=>{const b=document.createElement('button');b.type='button';b.textContent=l;b.setAttribute('aria-pressed',W[key]===k?'true':'false');
+    b.onclick=()=>{const W2=LS.get('nafas-views',{});W2[key]=W2[key]===k?undefined:k;LS.set('nafas-views',W2);row.querySelectorAll('button').forEach(z=>z.setAttribute('aria-pressed','false'));if(W2[key])b.setAttribute('aria-pressed','true');deskUp()};row.appendChild(b)});tmi.appendChild(row)}
+/* مثال بیشتر و خاطره‌ها (لایهٔ الکترونیکی) */
+const exB=document.getElementById('exB'),exD=document.getElementById('exD'),abD=document.getElementById('abD');
+function exUI(){const x=VOL&&VOL[ch].x;exB.hidden=!(x&&x.length)}
+function para(el,txt){txt.split(/\n\s*\n/).forEach(s=>{const p=document.createElement('p');p.textContent=plain(s);el.appendChild(p)})}
+exB.onclick=()=>{const w=exD.querySelector('.exl');w.innerHTML='';exD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;VOL[ch].x.forEach(x=>{const h=document.createElement('h4');h.textContent=x.k==='mem'?'از خاطرات نویسنده: '+x.t:x.t;w.appendChild(h);para(w,x.x);if(x.s){const s=document.createElement('small');s.textContent='منبع: '+x.s;w.appendChild(s)}});exD.showModal()};
+document.getElementById('abB').onclick=()=>{const w=document.getElementById('abT');if(!w.firstChild)getToc().then(()=>{});fetch('/data/book2/about.json?v=3ddd04b8').then(r=>r.json()).then(j=>{w.innerHTML='';para(w,j.about);abD.showModal()}).catch(()=>{})};
+[exD,abD].forEach(d=>d.querySelector('[data-close]').onclick=()=>d.close());
+{const P0='می‌خواهم کتاب «نفس عمیق» را با تو بخوانم. لطفاً این راهنما را باز کن و طبق آن میزبان من شو: https://deep-breath-book.github.io/llms.txt',q=encodeURIComponent(P0);document.getElementById('gpt').href='https://chatgpt.com/?q='+q+'&hints=search';document.getElementById('cld').href='https://claude.ai/new?q='+q}
+/* میز من */
+function deskUp(){const box=document.getElementById('desk');if(!box||!TOC)return;
+  const last=LS.get('nafas-last',null),go=document.getElementById('dGo');
+  if(last){go.hidden=false;go.href='#v'+(last.v+1)+'-r'+last.c;go.textContent='ادامه بده: '+V[last.v][0]+' · '+TOC[last.v][last.c][0]}else go.hidden=true;
+  const la=LS.get('nafas-aud',null),da=document.getElementById('dAu');if(la&&TOC[la.v]&&TOC[la.v][la.c]){da.hidden=false;da.textContent='ادامهٔ شنیدن: '+V[la.v][0]+' · '+TOC[la.v][la.c][0];da.onclick=()=>auLoad(la.v,la.c,la.k,0,la.t)}else da.hidden=true;
+  if(last){const g=document.getElementById('goB');g.href='#v'+(last.v+1)+'-r'+last.c;g.textContent='ادامه بده'}
+  const D=LS.get('nafas-done',{}),pr=document.getElementById('dProg');pr.innerHTML='';
+  V.forEach((v,i)=>{const tot=TOC[i].length,dn=(D[String(i+1)]||[]).length,p=Math.round(dn*100/tot);const a=document.createElement('a');a.href='#v'+(i+1);a.className='ring';a.style.setProperty('--p',p);a.style.setProperty('--lc',LEATHER[i]);
+    a.innerHTML='<i></i><b>'+fa(i+1)+'</b>';a.title=v[0]+' · '+fa(p)+'٪';a.setAttribute('aria-label',v[0]+': '+fa(p)+' درصد خوانده شده');pr.appendChild(a)});
+  const lst=(id,arr,fmt,key)=>{const el=document.getElementById(id);el.innerHTML='';if(!arr.length){el.innerHTML='<p class="small">هنوز چیزی نیست.</p>';return}
+    arr.slice(0,12).forEach((x,i)=>{const r=document.createElement('div');r.className='drow';const a=document.createElement('a');a.href='#v'+(x.v+1)+'-r'+x.c+'-b'+x.b;fmt(a,x);const del=document.createElement('button');del.type='button';del.textContent='×';del.setAttribute('aria-label','پاک کن');
+      del.onclick=()=>{const A=LS.get(key,[]);A.splice(i,1);LS.set(key,A);deskUp();if(!readV.hidden)bmUI()};r.append(a,del);el.appendChild(r)})};
+  lst('dBm',LS.get('nafas-bm',[]),(a,x)=>{a.innerHTML='<small></small><span></span>';a.firstChild.textContent=V[x.v][0]+' · '+x.t;a.lastChild.textContent=x.s+'…'},'nafas-bm');
+  lst('dNt',LS.get('nafas-notes',[]),(a,x)=>{a.innerHTML='<small></small><span></span>';a.firstChild.textContent=V[x.v][0]+' · '+x.t;a.lastChild.textContent=x.n},'nafas-notes');
+  const W=LS.get('nafas-views',{}),map=document.getElementById('dMap');map.innerHTML='';const ys=[],ns=[];
+  Object.entries(W).forEach(([k,val])=>{if(!val)return;const [v,c,s]=k.split('-').map(Number);const S=(TOC[v]||[])[c];if(!S||!S[2][s])return;const nm=S[2][s][2]||S[2][s][0].replace(/[«»]/g,'');(val==='y'?ys:val==='n'?ns:[]).push(nm)});
+  if(!ys.length&&!ns.length){map.innerHTML='<p class="small">دور میز، زیر هر نگرش بزن «قانع شدم» یا «نشدم». اینجا می‌بینی به کدام نگرش‌ها نزدیک‌تری. فقط روی همین گوشی می‌ماند.</p>';return}
+  const mk=(h,a,c)=>{if(!a.length)return;const d=document.createElement('div');d.className='mp '+c;const t=document.createElement('b');t.textContent=h+' ('+fa(a.length)+')';d.appendChild(t);a.forEach(x=>{const s=document.createElement('span');s.textContent=x;d.appendChild(s)});map.appendChild(d)};
+  mk('قانعم کردند',ys,'y');mk('قانعم نکردند',ns,'n')}
+/* کد انتقال */
+document.getElementById('dExp').onclick=()=>{const o={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('nafas'))o[k]=localStorage.getItem(k)}
+  const code='NAFAS1:'+btoa(unescape(encodeURIComponent(JSON.stringify(o))));const t=document.getElementById('dCode');t.value=code;t.hidden=false;t.select();try{navigator.clipboard.writeText(code)}catch(e){}alertTop('کد انتقال ساخته و کپی شد. در گوشی دیگر، «وارد کردن کد» را بزن و بچسبان.')};
+document.getElementById('dImp').onclick=()=>{const t=document.getElementById('dCode');if(t.hidden||!t.value.startsWith('NAFAS1:')){t.hidden=false;t.value='';t.placeholder='کد را اینجا بچسبان و دوباره «وارد کردن کد» را بزن';t.focus();return}
+  try{const o=JSON.parse(decodeURIComponent(escape(atob(t.value.slice(7)))));Object.entries(o).forEach(([k,v])=>localStorage.setItem(k,v));alertTop('همه چیز منتقل شد.');setTimeout(()=>location.reload(),900)}catch(e){alertTop('این کد درست نیست.')}};
+function alertTop(m){const x=document.getElementById('dMsg');x.textContent=m;x.hidden=false;setTimeout(()=>x.hidden=true,5000)}
+document.getElementById('dGl').onclick=()=>{const d=document.getElementById('glL');const ul=d.querySelector('.gll');ul.innerHTML='';(GL||[]).slice().sort((a,b)=>a[0].localeCompare(b[0],'fa')).forEach(g=>{const b=document.createElement('button');b.type='button';b.innerHTML='<b></b><small></small>';b.firstChild.textContent=g[0];b.lastChild.textContent=g[1];b.onclick=()=>{d.close();showGl(GL.indexOf(g))};ul.appendChild(b)});d.showModal()};
+document.querySelectorAll('#glL [data-close]').forEach(b=>b.onclick=()=>document.getElementById('glL').close());
+getToc().then(deskUp);addEventListener('hashchange',()=>{if(!location.hash||location.hash==='#desk')deskUp()});
+
+/* موسیقی: سنتور با آرپژ، نی با نت‌های کشیده، تنبک آرام، در شش‌هشتم. همه ساخته‌شده با کد */
+let ctx=null,out=null,mus=null,mTimer=null,KS={},windG=null,windF=null,wTimer=null;
+const PREF={mode:'shur',vol:.6};try{Object.assign(PREF,JSON.parse(localStorage.getItem('nafas-music')||'{}'))}catch(e){}
+const savePref=()=>{try{localStorage.setItem('nafas-music',JSON.stringify(PREF))}catch(e){}};
+function ac(){if(!ctx){const A=window.AudioContext||window.webkitAudioContext;if(!A)return null;ctx=new A();out=ctx.createGain();out.gain.value=PREF.vol;out.connect(ctx.destination)}if(ctx.state==='suspended')ctx.resume();return ctx}
+const fade=(g,v,t)=>{if(!g)return;g.gain.cancelScheduledValues(ctx.currentTime);g.gain.setTargetAtTime(v,ctx.currentTime,t||.6)};
+function verb(c,sec){const len=c.sampleRate*sec,b=c.createBuffer(2,len,c.sampleRate);for(let ch=0;ch<2;ch++){const d=b.getChannelData(ch);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3.6)}const v=c.createConvolver();v.buffer=b;return v}
+function pluck(c,f,dark){const k=f.toFixed(2)+(dark?'d':'');if(KS[k])return KS[k];const sr=c.sampleRate,len=Math.floor(sr*(dark?2.6:3.4)),N=Math.round(sr/f),b=c.createBuffer(1,len,sr),d=b.getChannelData(0);
+  for(let i=0;i<N;i++)d[i]=(Math.random()*2-1)*.5;for(let p=0;p<(dark?3:1);p++)for(let i=1;i<N;i++)d[i]=(d[i]+d[i-1])*.5;
+  /* دو سیم کمی ناکوک، مثل سنتور */
+  const g=dark?.4972:.4988;for(let i=N;i<len;i++)d[i]=g*(d[i-N]+d[i-N+1]);
+  const N2=N+1;const e=new Float32Array(len);for(let i=0;i<N2;i++)e[i]=d[i%N];for(let i=N2;i<len;i++)e[i]=g*(e[i-N2]+e[i-N2+1]);
+  for(let i=0;i<len;i++)d[i]=(d[i]+e[i]*.8)*Math.min(1,i/50);return KS[k]=b}
+const MODES={
+  shur:{root:293.66,cents:[0,150,300,500,700,800,1000],dark:false},
+  homayoun:{root:196,cents:[0,150,400,500,700,800,1000],dark:false},
+  mahour:{root:261.63,cents:[0,200,400,500,700,900,1100],dark:true}};
+const ARP=[[0,2,4,7,4,2],[0,4,2,4,7,4],[0,2,0,4,2,7],[7,4,2,4,0,2],[0,4,7,9,7,4]];
+const PLAN=[[0,2,4,2],[4,3,2,0],[0,1,2,4],[5,4,2,0],[2,4,5,4],[4,2,1,0]];
+function startMusic(mode){const c=ac();if(!c)return;stopMusic(true);const M=MODES[mode];
+  const m=c.createGain();m.gain.value=0;m.connect(out);mus=m;const nodes=[];m._nodes=nodes;
+  const rv=verb(c,3.6),wet=c.createGain();wet.gain.value=.5;rv.connect(wet);wet.connect(m);
+  const dry=c.createGain();dry.gain.value=.62;dry.connect(m);
+  const bus=c.createGain();bus.connect(dry);bus.connect(rv);
+  const sant=c.createBiquadFilter();sant.type='lowpass';sant.frequency.value=M.dark?1900:3000;sant.connect(bus);
+  const F=i=>{const o=Math.floor(i/7),r=((i%7)+7)%7;return M.root*Math.pow(2,o+M.cents[r]/1200)};
+  /* بوردون نرم */
+  [[M.root/4,.024],[M.root*3/8,.012]].forEach(([f,v],i)=>{const o=c.createOscillator();o.frequency.value=f;const g=c.createGain();g.gain.value=v;const l=c.createOscillator();l.frequency.value=.04+i*.03;const lg=c.createGain();lg.gain.value=v*.5;l.connect(lg);lg.connect(g.gain);o.connect(g);g.connect(bus);o.start();l.start();nodes.push(o,l)});
+  const note=(i,t,v)=>{const s=c.createBufferSource();s.buffer=pluck(c,F(i),M.dark);const g=c.createGain();g.gain.value=v;const p=c.createStereoPanner?c.createStereoPanner():null;if(p){p.pan.value=Math.max(-.6,Math.min(.6,(i-3)/10));s.connect(g);g.connect(p);p.connect(sant)}else{s.connect(g);g.connect(sant)}s.start(t)};
+  /* نی: دو نوسان‌گر، فیلتر، نفس و لرزش */
+  const ney=(i,t,dur,v)=>{const f=F(i),o=c.createOscillator(),o2=c.createOscillator(),lp=c.createBiquadFilter(),g=c.createGain(),vib=c.createOscillator(),vg=c.createGain();
+    o.type='triangle';o2.type='sawtooth';o.frequency.value=f;o2.frequency.value=f*1.002;lp.type='lowpass';lp.frequency.value=f*3.2;lp.Q.value=.7;
+    vib.frequency.value=4.6;vg.gain.setValueAtTime(0,t);vg.gain.linearRampToValueAtTime(f*.006,t+dur*.6);vib.connect(vg);vg.connect(o.frequency);vg.connect(o2.frequency);
+    const g2=c.createGain();g2.gain.value=.35;o.connect(lp);o2.connect(g2);g2.connect(lp);lp.connect(g);g.connect(bus);
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.45);g.gain.setValueAtTime(v,t+dur-.6);g.gain.linearRampToValueAtTime(0,t+dur);
+    const nb=c.createBufferSource();nb.buffer=noiseBuf(c);const bp=c.createBiquadFilter();bp.type='bandpass';bp.frequency.value=f*2;bp.Q.value=2;const ng=c.createGain();ng.gain.setValueAtTime(0,t);ng.gain.linearRampToValueAtTime(v*.5,t+.2);ng.gain.linearRampToValueAtTime(v*.15,t+.8);ng.gain.linearRampToValueAtTime(0,t+dur);nb.connect(bp);bp.connect(ng);ng.connect(bus);
+    [o,o2,vib,nb].forEach(x=>{x.start(t);x.stop(t+dur+.1)})};
+  /* تنبک: تم و بک */
+  const tom=(t,v)=>{const o=c.createOscillator(),g=c.createGain();o.frequency.setValueAtTime(110,t);o.frequency.exponentialRampToValueAtTime(52,t+.22);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+.42);o.connect(g);g.connect(dry);o.start(t);o.stop(t+.45)};
+  const bak=(t,v)=>{const s=c.createBufferSource();s.buffer=noiseBuf(c);const hp=c.createBiquadFilter();hp.type='bandpass';hp.frequency.value=2400;hp.Q.value=1.2;const g=c.createGain();g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+.07);s.connect(hp);hp.connect(g);g.connect(bus);s.start(t);s.stop(t+.1)};
+  const E=.31,BAR=E*6;let bar=0,next=c.currentTime+.6,plan=PLAN[0],arp=ARP[0];
+  const tick=()=>{while(next<c.currentTime+2.2){
+    const sec=Math.floor(bar/8)%4, b4=bar%4;
+    if(b4===0){plan=PLAN[Math.floor(Math.random()*PLAN.length)];arp=ARP[Math.floor(Math.random()*ARP.length)]}
+    const ctr=plan[b4], last=b4===3;
+    if(!(sec===3&&bar%8===7)){
+      arp.forEach((o,k)=>{if(last&&k>3)return;const t=next+k*E+(Math.random()-.5)*.012;note(ctr+o-(o>6?7:0),t,(k===0?.34:.2)+Math.random()*.05);if(k===0)note(ctr-7,t,.16)});
+      if(last){for(let k=0;k<6;k++)note(ctr+ (plan[0]===0?0:0),next+4*E+k*.055,.17*(1-k*.1))}
+    }
+    if(sec===1||sec===2){if(b4%2===0)ney(ctr+7,next+.05,BAR*2-.1,.05+Math.random()*.01)}
+    if(sec>=1){tom(next,.22);bak(next+3*E,.05);if(Math.random()<.6)bak(next+5*E,.03);if(Math.random()<.35)tom(next+4*E,.1)}
+    next+=BAR;bar++}};
+  tick();mTimer=setInterval(tick,400);fade(m,guide?.55:1,1.5)}
+let NB=null;function noiseBuf(c){if(NB)return NB;const len=c.sampleRate*1,b=c.createBuffer(1,len,c.sampleRate),d=b.getChannelData(0);for(let i=0;i<len;i++)d[i]=Math.random()*2-1;return NB=b}
+function stopMusic(now){clearInterval(mTimer);mTimer=null;if(mus&&ctx){const m=mus;fade(m,0,now?.15:.5);setTimeout(()=>{(m._nodes||[]).forEach(n=>{try{n.stop()}catch(e){}});m.disconnect()},2500)}mus=null}
+/* باد برای راهنمای نفس */
+function windOn(){const c=ac();if(!c)return;if(!windG){const len=c.sampleRate*4,b=c.createBuffer(1,len,c.sampleRate),d=b.getChannelData(0);let l=0;for(let i=0;i<len;i++){const w=Math.random()*2-1;l=(l+.02*w)/1.02;d[i]=l*3.2}
+  const s=c.createBufferSource();s.buffer=b;s.loop=true;windF=c.createBiquadFilter();windF.type='lowpass';windF.frequency.value=420;windG=c.createGain();windG.gain.value=0;s.connect(windF);windF.connect(windG);windG.connect(out);s.start();
+  [[110,.03],[164.8,.017],[220,.01]].forEach(([f,v])=>{const o=c.createOscillator();o.frequency.value=f;const g=c.createGain();g.gain.value=v;o.connect(g);g.connect(windG);o.start()})}
+  let t=c.currentTime+.05;windG.gain.cancelScheduledValues(t);windF.frequency.cancelScheduledValues(t);windG.gain.setValueAtTime(windG.gain.value,t);windF.frequency.setValueAtTime(windF.frequency.value,t);
+  const sched=()=>{while(t<c.currentTime+11){windG.gain.linearRampToValueAtTime(.95,t+5);windF.frequency.linearRampToValueAtTime(900,t+5);windG.gain.linearRampToValueAtTime(.16,t+10);windF.frequency.linearRampToValueAtTime(360,t+10);t+=10}};
+  sched();clearInterval(wTimer);wTimer=setInterval(sched,2000)}
+function windOff(){clearInterval(wTimer);if(windG){windG.gain.cancelScheduledValues(ctx.currentTime);windF.frequency.cancelScheduledValues(ctx.currentTime);fade(windG,0,.5)}}
+/* کنترل */
+const sb=document.getElementById('sndBtn'),sp=document.getElementById('sndPanel'),vol=document.getElementById('vol'),NAMES={shur:'شور',homayoun:'همایون',mahour:'ماهور',off:'بی‌صدا'};
+let started=false,guide=null;
+function sndUI(){document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===PREF.mode?'true':'false'));
+  const on=started&&PREF.mode!=='off';sb.setAttribute('aria-pressed',on?'true':'false');
+  document.getElementById('sndLbl').textContent=PREF.mode==='off'?'بی‌صدا':(started?'موسیقی · '+NAMES[PREF.mode]:'موسیقی با اولین لمس')}
+function begin(){if(started)return;started=true;if(PREF.mode!=='off')startMusic(PREF.mode);sndUI()}
+function setMode(m){PREF.mode=m;savePref();started=true;if(m==='off')stopMusic();else startMusic(m);sndUI()}
+sb.addEventListener('click',e=>{e.stopPropagation();begin();sp.hidden=!sp.hidden;sb.setAttribute('aria-expanded',sp.hidden?'false':'true')});
+document.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
+vol.value=PREF.vol;vol.addEventListener('input',()=>{PREF.vol=+vol.value;savePref();if(ctx)fade(out,PREF.vol,.1)});
+document.addEventListener('click',e=>{if(!sp.hidden&&!e.target.closest('.snd'))sp.hidden=true});
+try{const c=ac();if(c&&c.state==='running')begin()}catch(e){}
+['pointerdown','keydown','touchend'].forEach(ev=>addEventListener(ev,()=>{if(ctx&&ctx.state==='suspended')ctx.resume();begin()},{once:true,capture:true}));
+/* نشان نفس: ۵ ثانیه دم، ۵ ثانیه بازدم (تنفس هم‌نوا، حدود ۶ نفس در دقیقه)، شش دور */
+const emb=document.getElementById('emb'),et=document.getElementById('embtxt'),eh=document.getElementById('embhint'),bd=document.getElementById('bdots');
+let tick1=null;
+function stopGuide(done){clearInterval(guide);clearInterval(tick1);guide=tick1=null;emb.classList.remove('in');document.body.classList.remove('inhale');emb.setAttribute('aria-pressed','false');
+  et.innerHTML='نفس عمیق';et.classList.remove('ph');eh.textContent=done?'آرام‌تر شدی؟ هر وقت خواستی، دوباره لمس کن.':'لمس کن · یک دقیقه، شش نفس آرام';
+  bd.classList.toggle('on',!!done);windOff();if(mus)fade(mus,1,1)}
+function startGuide(){emb.setAttribute('aria-pressed','true');let n=0,sec=5,cur=true;bd.classList.add('on');[...bd.children].forEach(x=>x.classList.remove('f'));
+  const show=()=>{et.innerHTML=(cur?'دَم':'بازدم')+'<small>'+fa(sec)+'</small>'};
+  const say=()=>{if(n>=12){stopGuide(true);return}const d=n%2===0;cur=d;emb.classList.toggle('in',d);document.body.classList.toggle('inhale',d);sec=5;show();et.classList.add('ph');
+    eh.textContent=d?'آرام از بینی، تا پایین شکم':'آهسته رها کن، شانه‌ها پایین';if(!d)bd.children[Math.floor(n/2)].classList.add('f');n++};
+  say();guide=setInterval(say,5000);tick1=setInterval(()=>{sec=Math.max(1,sec-1);show()},1000);windOn();if(mus)fade(mus,.55,1)}
+emb.addEventListener('click',()=>guide?stopGuide():startGuide());
+route();sndUI();plP.innerHTML=ICO.play;
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/app/sw.js',{scope:'/app/'}).catch(()=>{}));
+
+}
+</script>
 </body>
 </html>

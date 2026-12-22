@@ -1,0 +1,81 @@
+# -*- coding: utf-8 -*-
+"""طرح تازهٔ سایت (کتاب نفیس) را روی خروجی build_all.py می‌گذارد.
+
+usage: python3 tools/build_app2.py <src: v01..v10/*.md> <out: خروجی build_all.py>
+می‌سازد: data/book2/{v01..v10,toc,gloss,search,sources,about}.json، app/table.jpg، صفحهٔ اول و app/index.html.
+خوانندهٔ قدیم در app/r.html می‌ماند تا نشانی‌های قبلی کار کنند.
+"""
+import json, os, re, sys, hashlib, shutil
+SRC, OUT = sys.argv[1], sys.argv[2]
+HERE = os.path.dirname(os.path.abspath(__file__)); A2 = os.path.join(HERE, "app2")
+D = f"{OUT}/data/book2"; os.makedirs(D, exist_ok=True)
+J = lambda p: json.load(open(p, encoding="utf-8"))
+def W(name, o): json.dump(o, open(f"{D}/{name}.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+flat = lambda s: re.sub(r"\s+", " ", s.replace("*", "")).strip()
+seats1 = J(f"{A2}/seats_v01.json")           # خلاصه و نام صندلی‌های جلد ۱ (نوشتهٔ جدا)
+toc, search, texts = [], [], {}
+for v in range(1, 11):
+    vv = "v%02d" % v; d = f"{SRC}/{vv}"
+    keys = ["start"] + sorted(k[:-3] for k in os.listdir(d) if re.match(r"c\d\d\.md$", k)) + ["end"]
+    vol, tv = [], []
+    for ci, key in enumerate(keys):
+        raw = open(f"{d}/{key}.md", encoding="utf-8").read().replace("\r\n", "\n").strip()
+        body = raw.split("\n", 1)[1]
+        items = [l.strip() for l in body.split("\n") if l.strip()]
+        title, b = None, []
+        for l in items:
+            m = re.match(r"(#{1,3}) (.*)$", l)
+            if m and len(m[1]) == 1 and title is None and not b: title = m[2]; continue
+            if m: b.append(["h3" if len(m[1]) == 3 else "h2", m[2]])
+            elif re.match(r"[-•] ", l): b.append(["li", l[2:]])
+            else: b.append(["p", l])
+        t = "آغاز جلد" if key == "start" else title
+        mm = re.search(r"\*\*سؤال اصلی همین است: (.+?)\*\*", raw)
+        q = mm[1].strip() if mm else next(flat(x[1]) for x in b if x[0] == "p")
+        # آغاز هر تکهٔ صدا: اولین بند همان تکه در متن
+        parts = J(f"{OUT}/data/{vv}/{key}.json")["parts"]
+        a, pos, x = [], 0, []
+        for pi, p in enumerate(parts):
+            if pi == 0: a.append(0)
+            else:
+                want = flat(p["b"][0][1])[:60]
+                hit = next((i for i in range(pos, len(b)) if flat(b[i][1])[:60] == want or want.startswith(flat(b[i][1])) and len(b[i][1]) > 20), None)
+                assert hit is not None, (vv, key, pi, want)
+                a.append(hit); pos = hit
+            x += [dict(k=i["k"], t=i["t"], x=i["x"], s=i.get("s", "")) for i in (p.get("x") or []) if i["k"] in ("ex", "mem")]
+        c = dict(k=key, t=t, q=q, b=b, a=a)
+        if x: c["x"] = x
+        vol.append(c)
+        seats = []
+        if key[0] == "c":
+            if v == 1: seats = seats1[key]
+            else:
+                for i, (tg, s) in enumerate(b):
+                    if tg == "h2" and s.startswith("«"):
+                        sm = ""
+                        for tg2, s2 in b[i + 1:]:
+                            if tg2 != "p": break
+                            if s2.startswith("**") and s2.endswith("**"): sm = flat(s2); break
+                        seats.append([s, sm])
+                assert seats and all(z[1] for z in seats), (vv, key, seats)
+        tv.append([t, q, seats])
+        search += [[v, ci, i, flat(s)] for i, (tg, s) in enumerate(b) if tg == "p" and len(s) > 20]
+        texts[v, ci] = b
+    toc.append(tv); W(vv, vol)
+gloss, lost = [], []
+for g in J(f"{A2}/gloss.json"):
+    b = texts[g[3], g[4]]; ctx = flat(g[2])
+    hit = next((i for i, x in enumerate(b) if ctx in flat(x[1])), None)
+    if hit is None: lost.append(g[0]); continue
+    gloss.append(g[:5] + [hit])
+W("toc", toc); W("gloss", gloss); W("search", search); W("sources", J(f"{A2}/sources.json"))
+W("about", dict(about=J(f"{OUT}/data/v01/index.json")["about"]))
+ver = hashlib.sha256(b"".join(open(f"{D}/{f}", "rb").read() for f in sorted(os.listdir(D)))).hexdigest()[:8]
+h = open(f"{A2}/index.html", encoding="utf-8").read().replace("__PLAYER__", open(f"{A2}/player.js", encoding="utf-8").read()).replace("__VER__", ver)
+assert "__" not in re.sub(r"__proto__", "", h) or not re.search(r"__[A-Z]+__", h)
+for f in ("index.html", "app/index.html"): open(f"{OUT}/{f}", "w", encoding="utf-8").write(h)
+shutil.copyfile(f"{A2}/table.jpg", f"{OUT}/app/table.jpg")
+p = f"{OUT}/app/manifest.webmanifest"; m = J(p); m["background_color"] = m["theme_color"] = "#0c111c"; json.dump(m, open(p, "w", encoding="utf-8"), ensure_ascii=False)
+p = f"{OUT}/app/sw.js"; s = open(p, encoding="utf-8").read(); open(p, "w", encoding="utf-8").write(s.replace("'nafas-3'", "'nafas-%s'" % ver))
+open(f"{OUT}/_redirects", "w").write("/audio/:vol/:file https://github.com/Deep-breath-book/deep-breath-book.github.io/releases/download/audio-:vol/:file 200\n")
+print("book2 ok", ver, "seats", [sum(len(c[2]) for c in t) for t in toc], "search", len(search), "gloss", len(gloss), "lost", lost)
