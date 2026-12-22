@@ -10,7 +10,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 SRC, FA, OUT = f"{ROOT}/src-en", f"{ROOT}/docs/data/book2", f"{ROOT}/docs/en"
 A2, AE = f"{HERE}/app2", f"{HERE}/app2_en"
 sys.path.insert(0, AE)
-BASE = "https://deep-breath-book.github.io/en"
+BASE = "https://deepbreathbook.com/en"
 NAMES = ["Inhale", "Three Lenses", "The Black Box", "The Depths Within", "The Red Line", "Exhale", "The Human Hive", "The Chess of Power", "Give and Take", "A Speck in the Galaxy"]
 TOPICS = ["foundations: how to think", "science, history and philosophy as ways of knowing", "my own mind", "God and the religions; where I came from and where I am going", "ethics and meaning", "women, men and family", "society", "politics and greater Iran", "economics", "nature"]
 J = lambda p: json.load(open(p, encoding="utf-8"))

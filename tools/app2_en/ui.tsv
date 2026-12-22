@@ -114,8 +114,8 @@ aria-label="پخش صدای کتاب"	aria-label="Book audio player"
 در ChatGPT یا Claude دکمهٔ Share را بزن و لینک را اینجا بچسبان	In ChatGPT or Claude tap Share and paste the link here
 ایمیل، اگر جواب می‌خواهی (اختیاری)	Email, if you’d like a reply (optional)
 >بفرست<	>Send<
-پیام نرفت. اینترنت را ببین و دوباره بزن. متنت سر جایش است.	The message didn’t go through. Check your connection and try again. Your text is still here.
-<h3>ممنون</h3><p>پیامت فرستاده شد. نویسنده آن را می‌خواند.</p>	<h3>Thank you</h3><p>Your message was sent. The author will read it.</p>
+پیام نرسید. اینترنت را ببین و کمی بعد دوباره بزن. متنت همین‌جا می‌ماند.	The message didn’t go through. Check your connection and try again. Your text is still here.
+<h3>ممنون</h3><p>پیامت رسید. نویسنده آن را می‌خواند.</p>	<h3>Thank you</h3><p>Your message was sent. The author will read it.</p>
 aria-label="راهنمای سایت"	aria-label="Site tour"
 >راهنمای سایت<	>Site tour<
 >رد شو<	>Skip<

@@ -28,12 +28,12 @@ def build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE):
     h = h.replace("__HOURS__", str(round(sum(dur) / 60)))
     # زبان، جهت، نشانی‌ها
     rep('<html lang="fa" dir="rtl">', '<html lang="en" dir="ltr">')
-    rep('<link rel="alternate" hreflang="en" href="https://deep-breath-book.github.io/en/">', '<link rel="alternate" hreflang="fa" href="https://deep-breath-book.github.io/">')
+    rep('<link rel="alternate" hreflang="en" href="https://deepbreathbook.com/en/">', '<link rel="alternate" hreflang="fa" href="https://deepbreathbook.com/">')
     h = re.sub(r'<div class="note">.*?</div>', '<div class="note">Test edition · <a href="/" lang="fa" hreflang="fa" style="color:var(--gold2)">فارسی</a></div>', h, count=1)
-    rep("https://nafas-amigh.netlify.app/app/icon-512.png", "https://deep-breath-book.github.io/app/icon-512.png")
+    rep("https://nafas-amigh.netlify.app/app/icon-512.png", "https://deepbreathbook.com/app/icon-512.png")
     rep("https://nafas-amigh.netlify.app/llms.txt", f"{BASE}/llms.txt")
     rep("/data/book2/", "/en/data/book2/"); rep('href="/llms.txt"', 'href="/en/llms.txt"'); rep("/read/v01/start.html", "/en/text/v01/start.md")
-    rep("/app/manifest.webmanifest", "/en/manifest.webmanifest"); rep("'/app/sw.js',{scope:'/app/'}", "'/en/sw.js',{scope:'/en/'}")
+    rep("/app/manifest.webmanifest", "/en/manifest.webmanifest"); rep("'/sw.js',{scope:'/'}", "'/en/sw.js',{scope:'/en/'}")
     rep("/app/img/shelf-06.webp", "/en/img/shelf-en.webp"); rep("/app/img/cvt-", "/en/img/cover-")
     h = h.replace("'nafas-", "'dben-").replace("startsWith('nafas')", "startsWith('dben')").replace("NAFAS1:", "DEEPBREATH1:").replace("slice(7)", "slice(12)")
     rep("https://nafas-amigh'+'.netlify.app", "https://nafas-amigh'+'.netlify.app")
@@ -64,8 +64,7 @@ def build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE):
     for f in os.listdir(f"{AE}/img"): shutil.copyfile(f"{AE}/img/{f}", f"{OUT}/img/{f}")
     json.dump({"name": "Deep Breath", "short_name": "Deep Breath", "description": "Rival views at one table", "lang": "en", "dir": "ltr", "start_url": "/en/", "scope": "/en/", "display": "standalone", "background_color": "#0c111c", "theme_color": "#0c111c",
       "icons": [{"src": "/app/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, open(f"{OUT}/manifest.webmanifest", "w"), ensure_ascii=False)
-    s = open(f"{OUT}/../app/sw.js", encoding="utf-8").read(); s = re.sub(r"/\*.*?\*/\n", "", s, flags=re.S); s = re.sub(r"'nafas-[^']*'", f"'dben-{ver}'", s)
-    s = s.replace("k !== C;", "k.indexOf('dben-') === 0 && k !== C;"); s = re.sub(r"if \(!\(u\.pathname.*\n", "  if (u.pathname.indexOf('/en/') !== 0) return;\n", s); open(f"{OUT}/sw.js", "w").write(s)
+    open(f"{OUT}/sw.js", "w", encoding="utf-8").write(open(f"{AE}/sw.js", encoding="utf-8").read().replace("__VER__", ver))
     g = open(f"{AE}/llms.txt", encoding="utf-8").read()
     rows = []
     for v in range(1, 11):

@@ -28,4 +28,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://deep-breath-book.github.io/sitemap.xml
+Sitemap: https://deepbreathbook.com/sitemap.xml

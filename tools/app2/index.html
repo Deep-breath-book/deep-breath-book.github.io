@@ -14,7 +14,7 @@
 <meta name="apple-mobile-web-app-title" content="نفس عمیق">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="راهنمای هوش مصنوعی">
-<link rel="alternate" hreflang="en" href="https://deep-breath-book.github.io/en/">
+<link rel="alternate" hreflang="en" href="https://deepbreathbook.com/en/">
 <meta property="og:title" content="نفس عمیق"><meta property="og:description" content="نگرش‌های رقیب دور یک میز. داوری با خود توست."><meta property="og:image" content="https://nafas-amigh.netlify.app/app/icon-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700;800&family=Noto+Nastaliq+Urdu:wght@500;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
@@ -94,7 +94,7 @@ body:not([data-view=home]) .moreB{display:none}
 body.mopen{overflow:hidden}
 
 </style>
-<div class="note">نسخهٔ آزمایشی · <a href="https://deep-breath-book.github.io/en/" lang="en" style="color:var(--gold2)">English</a></div>
+<div class="note">نسخهٔ آزمایشی · <a href="https://deepbreathbook.com/en/" lang="en" style="color:var(--gold2)">English</a></div>
 <noscript><p class="wrap">این صفحه جاوااسکریپت می‌خواهد. متن ساده: <a href="/read/v01/start.html" style="color:#e3c587">از اینجا بخوان</a></p></noscript>
 <div id="homeView">
 <header class="hero">
@@ -473,8 +473,8 @@ body.pl .ctl{padding-bottom:100px}body.pl .foot,body.pl #tocpage{margin-bottom:1
   <label>متن<textarea name="text" required placeholder="هر چه می‌خواهی بگو. اگر خلاصهٔ گفتگو با هوش مصنوعی داری، اینجا بچسبان."></textarea></label>
   <label>لینک گفتگو با هوش مصنوعی (اختیاری)<input name="chat" type="url" placeholder="در ChatGPT یا Claude دکمهٔ Share را بزن و لینک را اینجا بچسبان"></label>
   <label>ایمیل، اگر جواب می‌خواهی (اختیاری)<input name="email" type="email"></label>
-  <div class="row2"><button type="button" class="btn line" data-close>بستن</button><button type="submit" class="btn">بفرست</button></div><p class="small fberr" hidden>پیام نرفت. اینترنت را ببین و دوباره بزن. متنت سر جایش است.</p>
-</form><div class="fbok" hidden><h3>ممنون</h3><p>پیامت فرستاده شد. نویسنده آن را می‌خواند.</p><button type="button" class="btn" data-close>بستن</button></div></dialog>
+  <div class="row2"><button type="button" class="btn line" data-close>بستن</button><button type="submit" class="btn">بفرست</button></div><p class="small fberr" hidden>پیام نرسید. اینترنت را ببین و کمی بعد دوباره بزن. متنت همین‌جا می‌ماند.</p>
+</form><div class="fbok" hidden><h3>ممنون</h3><p>پیامت رسید. نویسنده آن را می‌خواند.</p><button type="button" class="btn" data-close>بستن</button></div></dialog>
 <div id="tour" hidden role="dialog" aria-label="راهنمای سایت"><h3></h3><p></p><div class="tb"><button type="button" id="tSkip">رد شو</button><span class="tn"></span><button type="button" id="tNext">بعدی</button></div></div>
 <footer class="foot"><span class="div"></span><div class="fbline"><button type="button" data-fb="نظر">نظرت را بگو</button><button type="button" id="tourBtn">راهنمای سایت</button></div><p>نفس عمیق · نسخهٔ آزمایشی<br>صدای کتاب با ماشین ساخته شده است (Azure، صدای فرید).</p><p><a href="/read/v01/start.html">متن ساده</a> · <a href="/llms.txt">راهنمای هوش مصنوعی</a></p></footer>
 <div class="snd">
@@ -723,13 +723,15 @@ document.getElementById('askF').addEventListener('submit',e=>{e.preventDefault()
 
 /* بازخورد */
 const fbD=document.getElementById('fbD');
-function openFb(kind,ctxt){fbD.querySelector('[name=kind]').value=kind||'نظر';fbD.querySelector('[name=where]').value=ctxt||'';fbD.querySelector('.fbok').hidden=true;fbD.querySelector('form').hidden=false;fbD.showModal()}
+function openFb(kind,ctxt){fbD.querySelector('[name=kind]').value=kind||'نظر';fbD.querySelector('[name=where]').value=ctxt||'';fbD.querySelector('.fbok').hidden=true;fbD.querySelector('form').hidden=false;const tx=fbD.querySelector('[name=text]');try{if(!tx.value)tx.value=localStorage.getItem('fbDraft')||''}catch(e){}fbD.showModal()}
+fbD.querySelector('[name=text]').addEventListener('input',e=>{try{localStorage.setItem('fbDraft',e.target.value)}catch(x){}});
 document.querySelectorAll('[data-fb]').forEach(b=>b.addEventListener('click',()=>openFb(b.dataset.fb,'')));
 const fbR=document.getElementById('fbR');if(fbR)fbR.onclick=()=>openFb('نظر',VOL?(V[curV][0]+' · '+VOL[ch].t+' · صفحهٔ '+fa(pi+1)):'');
 fbD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target,bt=f.querySelector('[type=submit]'),er=f.querySelector('.fberr');er.hidden=true;bt.disabled=true;
-  const HOME='https://nafas-amigh'+'.netlify.app',own=location.origin===HOME;
-  fetch(own?'/':HOME+'/',{method:'POST',mode:own?'same-origin':'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
-   .then(r=>{if(own&&!r.ok)throw 0;f.reset();f.hidden=true;fbD.querySelector('.fbok').hidden=false}).catch(()=>{er.hidden=false}).finally(()=>{bt.disabled=false})});
+  /* جواب Netlify خوانده می‌شود؛ «رسید» فقط وقتی است که واقعاً ثبت شده باشد */
+  const HOME='https://nafas-amigh'+'.netlify.app';
+  fetch(HOME+'/',{method:'POST',mode:'cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
+   .then(r=>{if(!r.ok)throw 0;try{localStorage.removeItem('fbDraft')}catch(e){}f.reset();f.hidden=true;fbD.querySelector('.fbok').hidden=false}).catch(()=>{er.hidden=false}).finally(()=>{bt.disabled=false})});
 fbD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>fbD.close());
 
 /* راهنمای ورود برای بار اول */
@@ -925,7 +927,7 @@ function startGuide(){emb.setAttribute('aria-pressed','true');let n=0,sec=5,cur=
 emb.addEventListener('click',()=>guide?stopGuide():startGuide());
 if(/netlify\.app$/.test(location.hostname))document.body.classList.add('nb');
 route();sndUI();plP.innerHTML=ICO.play;
-if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/app/sw.js',{scope:'/app/'}).catch(()=>{}));
+if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js',{scope:'/'}).catch(()=>{});navigator.serviceWorker.ready.then(g=>g.active&&g.active.postMessage({keep:['/'].concat(performance.getEntriesByType('resource').map(x=>x.name).filter(n=>n.indexOf(location.origin+'/')===0))})).catch(()=>{})});
 
 (()=>{const b=document.getElementById('moreB'),m=document.getElementById('more'),x=document.getElementById('moreX');
 const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o);document.body.classList.toggle('mopen',o);if(o)x.focus();else b.focus()};

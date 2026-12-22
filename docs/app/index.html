@@ -14,8 +14,8 @@
 <meta name="apple-mobile-web-app-title" content="نفس عمیق">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="راهنمای هوش مصنوعی">
-<link rel="alternate" hreflang="en" href="https://deep-breath-book.github.io/en/">
-<meta property="og:title" content="نفس عمیق"><meta property="og:description" content="نگرش‌های رقیب دور یک میز. داوری با خود توست."><meta property="og:image" content="https://deep-breath-book.github.io/app/icon-512.png">
+<link rel="alternate" hreflang="en" href="https://deepbreathbook.com/en/">
+<meta property="og:title" content="نفس عمیق"><meta property="og:description" content="نگرش‌های رقیب دور یک میز. داوری با خود توست."><meta property="og:image" content="https://deepbreathbook.com/app/icon-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700;800&family=Noto+Nastaliq+Urdu:wght@500;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -94,7 +94,7 @@ body:not([data-view=home]) .moreB{display:none}
 body.mopen{overflow:hidden}
 
 </style>
-<div class="note">نسخهٔ آزمایشی · <a href="https://deep-breath-book.github.io/en/" lang="en" style="color:var(--gold2)">English</a></div>
+<div class="note">نسخهٔ آزمایشی · <a href="https://deepbreathbook.com/en/" lang="en" style="color:var(--gold2)">English</a></div>
 <noscript><p class="wrap">این صفحه جاوااسکریپت می‌خواهد. متن ساده: <a href="/read/v01/start.html" style="color:#e3c587">از اینجا بخوان</a></p></noscript>
 <div id="homeView">
 <header class="hero">
@@ -473,8 +473,8 @@ body.pl .ctl{padding-bottom:100px}body.pl .foot,body.pl #tocpage{margin-bottom:1
   <label>متن<textarea name="text" required placeholder="هر چه می‌خواهی بگو. اگر خلاصهٔ گفتگو با هوش مصنوعی داری، اینجا بچسبان."></textarea></label>
   <label>لینک گفتگو با هوش مصنوعی (اختیاری)<input name="chat" type="url" placeholder="در ChatGPT یا Claude دکمهٔ Share را بزن و لینک را اینجا بچسبان"></label>
   <label>ایمیل، اگر جواب می‌خواهی (اختیاری)<input name="email" type="email"></label>
-  <div class="row2"><button type="button" class="btn line" data-close>بستن</button><button type="submit" class="btn">بفرست</button></div><p class="small fberr" hidden>پیام نرفت. اینترنت را ببین و دوباره بزن. متنت سر جایش است.</p>
-</form><div class="fbok" hidden><h3>ممنون</h3><p>پیامت فرستاده شد. نویسنده آن را می‌خواند.</p><button type="button" class="btn" data-close>بستن</button></div></dialog>
+  <div class="row2"><button type="button" class="btn line" data-close>بستن</button><button type="submit" class="btn">بفرست</button></div><p class="small fberr" hidden>پیام نرسید. اینترنت را ببین و کمی بعد دوباره بزن. متنت همین‌جا می‌ماند.</p>
+</form><div class="fbok" hidden><h3>ممنون</h3><p>پیامت رسید. نویسنده آن را می‌خواند.</p><button type="button" class="btn" data-close>بستن</button></div></dialog>
 <div id="tour" hidden role="dialog" aria-label="راهنمای سایت"><h3></h3><p></p><div class="tb"><button type="button" id="tSkip">رد شو</button><span class="tn"></span><button type="button" id="tNext">بعدی</button></div></div>
 <footer class="foot"><span class="div"></span><div class="fbline"><button type="button" data-fb="نظر">نظرت را بگو</button><button type="button" id="tourBtn">راهنمای سایت</button></div><p>نفس عمیق · نسخهٔ آزمایشی<br>صدای کتاب با ماشین ساخته شده است (Azure، صدای فرید).</p><p><a href="/read/v01/start.html">متن ساده</a> · <a href="/llms.txt">راهنمای هوش مصنوعی</a></p></footer>
 <div class="snd">
@@ -675,7 +675,7 @@ document.getElementById('musB').onclick=e=>{e.stopPropagation();document.getElem
 const ASK=[['ساده‌تر بگو','این تکه را ساده‌تر و کوتاه‌تر برایم توضیح بده.'],['یک مثال بزن','برای این تکه یک مثال از زندگی روزمره بزن.'],['نگرش مخالف','نگرش مقابل این تکه چه می‌گوید؟ منصفانه و در قوی‌ترین شکلش.'],['از من بپرس','دربارهٔ این تکه یک سؤال کوتاه از من بپرس تا ببینم فهمیده‌ام.'],['بلند برایم بخوان','این تکه را عیناً و آرام برایم بخوان، بعد بپرس ادامه بدهیم یا نه.']];
 function pageText(){const d=document.createElement('div');d.innerHTML=(pages[pi]||[]).join(' ');return d.textContent.replace(/\s+/g,' ').trim()}
 function chipsUp(){const c=document.getElementById('chips');if(!c||!VOL)return;c.innerHTML='';const t=pageText(),cut=t.length>650?t.slice(0,650)+'…':t;
-  ASK.forEach(([n,q])=>{const p='کتاب «نفس عمیق»، جلد '+ORD[curV]+' «'+V[curV][0]+'»، فصل «'+VOL[ch].t+'». راهنمای میزبانی کتاب: https://deep-breath-book.github.io/llms.txt\n\nاین تکه از متن کتاب است:\n«'+cut+'»\n\n'+q;
+  ASK.forEach(([n,q])=>{const p='کتاب «نفس عمیق»، جلد '+ORD[curV]+' «'+V[curV][0]+'»، فصل «'+VOL[ch].t+'». راهنمای میزبانی کتاب: https://deepbreathbook.com/llms.txt\n\nاین تکه از متن کتاب است:\n«'+cut+'»\n\n'+q;
     const a=document.createElement('a');a.textContent=n;a.target='_blank';a.rel='noopener';a.href=ST.ai==='c'?'https://claude.ai/new?q='+encodeURIComponent(p):'https://chatgpt.com/?q='+encodeURIComponent(p);c.appendChild(a)})}
 /* صدای کتاب: فایل‌های آمادهٔ هر تکه از Release گیت‌هاب. یک عنصر صدا برای کل کتاب، تا با صفحهٔ خاموش هم پشت سر هم پخش شود */
 const AUB='https://github.com/Deep-breath-book/deep-breath-book.github.io/releases/download/';
@@ -753,7 +753,7 @@ getToc().then(()=>{let v=0,c=1;try{const p=JSON.parse(localStorage.getItem('nafa
 let IDX=null;const norm=t=>t.replace(/[ي]/g,'ی').replace(/[ك]/g,'ک').replace(/[\u064B-\u0652\u0670]/g,'').replace(/\u200c/g,' ').replace(/[أإآ]/g,'ا').replace(/ۀ/g,'ه').toLowerCase();
 const qIn=document.getElementById('askQ'),res=document.getElementById('askRes');
 function askAI(which){const q=qIn.value.trim();if(!q){qIn.focus();return}
-  const p='درود. کتاب «نفس عمیق» را می‌خوانم. راهنمای کتاب و نشانی همهٔ متن‌ها اینجاست: https://deep-breath-book.github.io/llms.txt\n\nسؤال من: '+q+'\n\nلطفاً فقط از متن خود کتاب جواب بده: اول یک خلاصهٔ کوتاه، بعد بگو در کدام جلد و فصل آمده و نشانی همان تکه را بده، و آخر با یک نکته یا سؤال جذاب از همان فصل مرا کنجکاو کن که اصل متن را بخوانم. هر جا حرف خودت است و از کتاب نیست، روشن بگو.';
+  const p='درود. کتاب «نفس عمیق» را می‌خوانم. راهنمای کتاب و نشانی همهٔ متن‌ها اینجاست: https://deepbreathbook.com/llms.txt\n\nسؤال من: '+q+'\n\nلطفاً فقط از متن خود کتاب جواب بده: اول یک خلاصهٔ کوتاه، بعد بگو در کدام جلد و فصل آمده و نشانی همان تکه را بده، و آخر با یک نکته یا سؤال جذاب از همان فصل مرا کنجکاو کن که اصل متن را بخوانم. هر جا حرف خودت است و از کتاب نیست، روشن بگو.';
   open(which==='c'?'https://claude.ai/new?q='+encodeURIComponent(p):'https://chatgpt.com/?q='+encodeURIComponent(p),'_blank','noopener')}
 document.getElementById('askG').onclick=()=>askAI('g');document.getElementById('askC').onclick=()=>askAI('c');
 function search(){const q=norm(qIn.value.trim());if(q.length<2){res.innerHTML='';return}
@@ -771,13 +771,15 @@ document.getElementById('askF').addEventListener('submit',e=>{e.preventDefault()
 
 /* بازخورد */
 const fbD=document.getElementById('fbD');
-function openFb(kind,ctxt){fbD.querySelector('[name=kind]').value=kind||'نظر';fbD.querySelector('[name=where]').value=ctxt||'';fbD.querySelector('.fbok').hidden=true;fbD.querySelector('form').hidden=false;fbD.showModal()}
+function openFb(kind,ctxt){fbD.querySelector('[name=kind]').value=kind||'نظر';fbD.querySelector('[name=where]').value=ctxt||'';fbD.querySelector('.fbok').hidden=true;fbD.querySelector('form').hidden=false;const tx=fbD.querySelector('[name=text]');try{if(!tx.value)tx.value=localStorage.getItem('fbDraft')||''}catch(e){}fbD.showModal()}
+fbD.querySelector('[name=text]').addEventListener('input',e=>{try{localStorage.setItem('fbDraft',e.target.value)}catch(x){}});
 document.querySelectorAll('[data-fb]').forEach(b=>b.addEventListener('click',()=>openFb(b.dataset.fb,'')));
 const fbR=document.getElementById('fbR');if(fbR)fbR.onclick=()=>openFb('نظر',VOL?(V[curV][0]+' · '+VOL[ch].t+' · صفحهٔ '+fa(pi+1)):'');
 fbD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target,bt=f.querySelector('[type=submit]'),er=f.querySelector('.fberr');er.hidden=true;bt.disabled=true;
-  const HOME='https://nafas-amigh'+'.netlify.app',own=location.origin===HOME;
-  fetch(own?'/':HOME+'/',{method:'POST',mode:own?'same-origin':'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
-   .then(r=>{if(own&&!r.ok)throw 0;f.reset();f.hidden=true;fbD.querySelector('.fbok').hidden=false}).catch(()=>{er.hidden=false}).finally(()=>{bt.disabled=false})});
+  /* جواب Netlify خوانده می‌شود؛ «رسید» فقط وقتی است که واقعاً ثبت شده باشد */
+  const HOME='https://nafas-amigh'+'.netlify.app';
+  fetch(HOME+'/',{method:'POST',mode:'cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
+   .then(r=>{if(!r.ok)throw 0;try{localStorage.removeItem('fbDraft')}catch(e){}f.reset();f.hidden=true;fbD.querySelector('.fbok').hidden=false}).catch(()=>{er.hidden=false}).finally(()=>{bt.disabled=false})});
 fbD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>fbD.close());
 
 /* راهنمای ورود برای بار اول */
@@ -839,7 +841,7 @@ function para(el,txt){txt.split(/\n\s*\n/).forEach(s=>{const p=document.createEl
 exB.onclick=()=>{const w=exD.querySelector('.exl');w.innerHTML='';exD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;VOL[ch].x.forEach(x=>{const h=document.createElement('h4');h.textContent=x.k==='mem'?'از خاطرات نویسنده: '+x.t:x.t;w.appendChild(h);para(w,x.x);if(x.s){const s=document.createElement('small');s.textContent='منبع: '+x.s;w.appendChild(s)}});exD.showModal()};
 document.getElementById('abB').onclick=()=>{const w=document.getElementById('abT');if(!w.firstChild)getToc().then(()=>{});fetch('/data/book2/about.json?v=c164ac3f').then(r=>r.json()).then(j=>{w.innerHTML='';para(w,j.about);abD.showModal()}).catch(()=>{})};
 [exD,abD].forEach(d=>d.querySelector('[data-close]').onclick=()=>d.close());
-{const P0='می‌خواهم کتاب «نفس عمیق» را با تو بخوانم. لطفاً این راهنما را باز کن و طبق آن میزبان من شو: https://deep-breath-book.github.io/llms.txt',q=encodeURIComponent(P0);document.getElementById('gpt').href='https://chatgpt.com/?q='+q+'&hints=search';document.getElementById('cld').href='https://claude.ai/new?q='+q}
+{const P0='می‌خواهم کتاب «نفس عمیق» را با تو بخوانم. لطفاً این راهنما را باز کن و طبق آن میزبان من شو: https://deepbreathbook.com/llms.txt',q=encodeURIComponent(P0);document.getElementById('gpt').href='https://chatgpt.com/?q='+q+'&hints=search';document.getElementById('cld').href='https://claude.ai/new?q='+q}
 /* میز من */
 function deskUp(){const box=document.getElementById('desk');if(!box||!TOC)return;
   const last=LS.get('nafas-last',null),go=document.getElementById('dGo');
@@ -973,7 +975,7 @@ function startGuide(){emb.setAttribute('aria-pressed','true');let n=0,sec=5,cur=
 emb.addEventListener('click',()=>guide?stopGuide():startGuide());
 if(/netlify\.app$/.test(location.hostname))document.body.classList.add('nb');
 route();sndUI();plP.innerHTML=ICO.play;
-if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/app/sw.js',{scope:'/app/'}).catch(()=>{}));
+if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js',{scope:'/'}).catch(()=>{});navigator.serviceWorker.ready.then(g=>g.active&&g.active.postMessage({keep:['/'].concat(performance.getEntriesByType('resource').map(x=>x.name).filter(n=>n.indexOf(location.origin+'/')===0))})).catch(()=>{})});
 
 (()=>{const b=document.getElementById('moreB'),m=document.getElementById('more'),x=document.getElementById('moreX');
 const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o);document.body.classList.toggle('mopen',o);if(o)x.focus();else b.focus()};

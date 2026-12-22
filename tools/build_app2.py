@@ -76,6 +76,6 @@ assert "__" not in re.sub(r"__proto__", "", h) or not re.search(r"__[A-Z]+__", h
 for f in ("index.html", "app/index.html"): open(f"{OUT}/{f}", "w", encoding="utf-8").write(h)
 shutil.copyfile(f"{A2}/table.jpg", f"{OUT}/app/table.jpg")
 p = f"{OUT}/app/manifest.webmanifest"; m = J(p); m["background_color"] = m["theme_color"] = "#0c111c"; json.dump(m, open(p, "w", encoding="utf-8"), ensure_ascii=False)
-p = f"{OUT}/app/sw.js"; s = open(p, encoding="utf-8").read(); open(p, "w", encoding="utf-8").write(s.replace("'nafas-3'", "'nafas-%s'" % ver))
+for f in ("sw.js", "app/sw.js"): shutil.copyfile(f"{A2}/sw.js", f"{OUT}/{f}")   # /app/sw.js برای نصب‌های قدیمی
 os.makedirs(f"{OUT}/netlify/edge-functions", exist_ok=True); shutil.copyfile(f"{A2}/edge/audio.js", f"{OUT}/netlify/edge-functions/audio.js")
 print("book2 ok", ver, "seats", [sum(len(c[2]) for c in t) for t in toc], "search", len(search), "gloss", len(gloss), "lost", lost)

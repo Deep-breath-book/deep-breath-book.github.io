@@ -2,8 +2,8 @@
 
 نسخهٔ گیت‌هاب سایت کتاب «نفس عمیق»، هر ده جلد (نسخهٔ آزمایشی).
 
-- سایت: https://deep-breath-book.github.io/
-- راهنمای هوش مصنوعی: https://deep-breath-book.github.io/llms.txt
+- سایت: https://deepbreathbook.com/
+- راهنمای هوش مصنوعی: https://deepbreathbook.com/llms.txt
 
 پوشه‌ها:
 - `docs/` — سایتی که GitHub Pages نشان می‌دهد.

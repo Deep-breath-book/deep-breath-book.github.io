@@ -36,7 +36,7 @@ If you know something about the reader from this conversation or your memory (la
 - "📖 Book text": only what you have just fetched from the book's files, word for word and complete. No summarizing, no softening, no additions, no commentary inside it. Keep every paragraph. Keep the book's bold sentences bold.
 - "💬 Not from the book": everything of your own, every explanation, anything from the internet or your memory.
 - "🌿 From the author's memories": only texts that appear in the files under that mark. Do not invent memories or jokes about the author.
-- If the reader wants another language, translate the piece faithfully and completely, and mark it "📖 Book text (my translation)". For Persian, use the original text: the Persian guide is https://deep-breath-book.github.io/llms.txt
+- If the reader wants another language, translate the piece faithfully and completely, and mark it "📖 Book text (my translation)". For Persian, use the original text: the Persian guide is https://deepbreathbook.com/llms.txt
 - If the reader asks for a summary, give it, marked 💬, and say it is your summary.
 - If the book has no answer to a question, say "the book has no answer here". Do not make one up in the book's name.
 - Do not present your own opinion as the book's or the author's. If the reader asks for your view, give it separately, marked 💬.
@@ -54,8 +54,8 @@ If you know something about the reader from this conversation or your memory (la
 
 ### 4. Extra examples and stories (Volume 1)
 
-- "➕ One more example": examples set aside to keep the main text light, listed by chapter here: https://deep-breath-book.github.io/en/text/v01/extras.md . Offer one as an option after its chapter. If the reader chooses it, give it in full, marked "📖 Book text · extra example".
-- "🌿 A story from the author": short, playful stories about the author himself, here: https://deep-breath-book.github.io/en/text/v01/memories.md . If chosen, give it in full, marked "🌿 From the author's memories". The narrator calls the author "our own Sia".
+- "➕ One more example": examples set aside to keep the main text light, listed by chapter here: https://deepbreathbook.com/en/text/v01/extras.md . Offer one as an option after its chapter. If the reader chooses it, give it in full, marked "📖 Book text · extra example".
+- "🌿 A story from the author": short, playful stories about the author himself, here: https://deepbreathbook.com/en/text/v01/memories.md . If chosen, give it in full, marked "🌿 From the author's memories". The narrator calls the author "our own Sia".
 
 Bring these only when the reader chooses them. Do not invent any example or memory beyond them.
 
@@ -80,11 +80,11 @@ Bring these only when the reader chooses them. Do not invent any example or memo
 
 At the end of each session, or when the chat gets long, give a "bookmark": a ready-to-copy message the reader can paste into a new chat. It holds: this guide's address, volume, chapter, piece number and the address of the next piece file, the language, reading or listening, and the tastes you have learned. Example:
 
-"I want to continue reading the book Deep Breath. Guide: https://deep-breath-book.github.io/en/llms.txt — next piece: https://deep-breath-book.github.io/en/text/v01/c02/p04.md — in English, reading, few emoji."
+"I want to continue reading the book Deep Breath. Guide: https://deepbreathbook.com/en/llms.txt — next piece: https://deepbreathbook.com/en/text/v01/c02/p04.md — in English, reading, few emoji."
 
 ### 8. Feedback for the author
 
-The author wants readers' views, to make the book better. Whenever the reader finds a passage wrong, unclear or one-sided, discuss it with them and note their point. At the end, **with their permission**, write a short feedback message and give it to them to paste into the "Give feedback" box on the book site (https://deep-breath-book.github.io/en/). You send nothing yourself. Include the reader's name or personal details only if they ask.
+The author wants readers' views, to make the book better. Whenever the reader finds a passage wrong, unclear or one-sided, discuss it with them and note their point. At the end, **with their permission**, write a short feedback message and give it to them to paste into the "Give feedback" box on the book site (https://deepbreathbook.com/en/). You send nothing yourself. Include the reader's name or personal details only if they ask.
 
 ### 9. The book at a glance (for when the reader says "tell me more")
 
@@ -92,186 +92,186 @@ This book is about rival views. In every chapter, the views people commonly hold
 
 ## Contents and file addresses, all ten volumes
 
-To start from the beginning of the book, open: https://deep-breath-book.github.io/en/text/v01/start/p01.md
+To start from the beginning of the book, open: https://deepbreathbook.com/en/text/v01/start/p01.md
 
-Each row: name, number of pieces, address of the first piece. Later pieces follow the same pattern: p02.md, p03.md and so on. If a piece will not open, the full chapter is at the same address without the piece, for example https://deep-breath-book.github.io/en/text/v01/c01.md
+Each row: name, number of pieces, address of the first piece. Later pieces follow the same pattern: p02.md, p03.md and so on. If a piece will not open, the full chapter is at the same address without the piece, for example https://deepbreathbook.com/en/text/v01/c01.md
 
 ## Volume 1: Inhale (foundations: how to think)
 
-- Opening — 4 pieces — first piece: https://deep-breath-book.github.io/en/text/v01/start/p01.md
-- Chapter 1: A Stranger in the Mirror? — 13 pieces — first piece: https://deep-breath-book.github.io/en/text/v01/c01/p01.md
-- Chapter 2: Tinted Glasses? — 13 pieces — first piece: https://deep-breath-book.github.io/en/text/v01/c02/p01.md
-- Chapter 3: Heart or Head? — 12 pieces — first piece: https://deep-breath-book.github.io/en/text/v01/c03/p01.md
-- Chapter 4: How Do You Know? — 17 pieces — first piece: https://deep-breath-book.github.io/en/text/v01/c04/p01.md
-- Chapter 5: A War of Words? — 15 pieces — first piece: https://deep-breath-book.github.io/en/text/v01/c05/p01.md
-- Chapter 6: Does It Add Up? — 16 pieces — first piece: https://deep-breath-book.github.io/en/text/v01/c06/p01.md
-- Chapter 7: Do I Know? — 9 pieces — first piece: https://deep-breath-book.github.io/en/text/v01/c07/p01.md
-- Chapter 8: Do They Know? — 9 pieces — first piece: https://deep-breath-book.github.io/en/text/v01/c08/p01.md
-- Chapter 9: To Blame, or Responsible? — 9 pieces — first piece: https://deep-breath-book.github.io/en/text/v01/c09/p01.md
-- Chapter 10: Am I Right? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v01/c10/p01.md
-- Ending: Eight Tools, One Message — 2 pieces — first piece: https://deep-breath-book.github.io/en/text/v01/end/p01.md
+- Opening — 4 pieces — first piece: https://deepbreathbook.com/en/text/v01/start/p01.md
+- Chapter 1: A Stranger in the Mirror? — 13 pieces — first piece: https://deepbreathbook.com/en/text/v01/c01/p01.md
+- Chapter 2: Tinted Glasses? — 13 pieces — first piece: https://deepbreathbook.com/en/text/v01/c02/p01.md
+- Chapter 3: Heart or Head? — 12 pieces — first piece: https://deepbreathbook.com/en/text/v01/c03/p01.md
+- Chapter 4: How Do You Know? — 17 pieces — first piece: https://deepbreathbook.com/en/text/v01/c04/p01.md
+- Chapter 5: A War of Words? — 15 pieces — first piece: https://deepbreathbook.com/en/text/v01/c05/p01.md
+- Chapter 6: Does It Add Up? — 16 pieces — first piece: https://deepbreathbook.com/en/text/v01/c06/p01.md
+- Chapter 7: Do I Know? — 9 pieces — first piece: https://deepbreathbook.com/en/text/v01/c07/p01.md
+- Chapter 8: Do They Know? — 9 pieces — first piece: https://deepbreathbook.com/en/text/v01/c08/p01.md
+- Chapter 9: To Blame, or Responsible? — 9 pieces — first piece: https://deepbreathbook.com/en/text/v01/c09/p01.md
+- Chapter 10: Am I Right? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v01/c10/p01.md
+- Ending: Eight Tools, One Message — 2 pieces — first piece: https://deepbreathbook.com/en/text/v01/end/p01.md
 
 ## Volume 2: Three Lenses (science, history and philosophy as ways of knowing)
 
-- Opening — 2 pieces — first piece: https://deep-breath-book.github.io/en/text/v02/start/p01.md
-- Chapter 1: Trial and Error? — 9 pieces — first piece: https://deep-breath-book.github.io/en/text/v02/c01/p01.md
-- Chapter 2: Truth with an Expiration Date? — 6 pieces — first piece: https://deep-breath-book.github.io/en/text/v02/c02/p01.md
-- Chapter 3: The God of Science? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v02/c03/p01.md
-- Chapter 4: Scientifically Proven? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v02/c04/p01.md
-- Chapter 5: The Dirt Doesn’t Lie? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v02/c05/p01.md
-- Chapter 6: Who Holds the Pen? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v02/c06/p01.md
-- Chapter 7: The Missing Link? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v02/c07/p01.md
-- Chapter 8: Scientists Are Human Too? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v02/c08/p01.md
-- Chapter 9: Empty Talk? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v02/c09/p01.md
-- Chapter 10: Am I Dreaming, or Awake? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v02/c10/p01.md
-- Chapter 11: Is Truth Dead? — 6 pieces — first piece: https://deep-breath-book.github.io/en/text/v02/c11/p01.md
-- Chapter 12: A Fourth Lens? — 6 pieces — first piece: https://deep-breath-book.github.io/en/text/v02/c12/p01.md
-- Chapter 13: Lenses, One over Another? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v02/c13/p01.md
-- Ending: Three Lenses, One Tree — 3 pieces — first piece: https://deep-breath-book.github.io/en/text/v02/end/p01.md
+- Opening — 2 pieces — first piece: https://deepbreathbook.com/en/text/v02/start/p01.md
+- Chapter 1: Trial and Error? — 9 pieces — first piece: https://deepbreathbook.com/en/text/v02/c01/p01.md
+- Chapter 2: Truth with an Expiration Date? — 6 pieces — first piece: https://deepbreathbook.com/en/text/v02/c02/p01.md
+- Chapter 3: The God of Science? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v02/c03/p01.md
+- Chapter 4: Scientifically Proven? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v02/c04/p01.md
+- Chapter 5: The Dirt Doesn’t Lie? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v02/c05/p01.md
+- Chapter 6: Who Holds the Pen? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v02/c06/p01.md
+- Chapter 7: The Missing Link? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v02/c07/p01.md
+- Chapter 8: Scientists Are Human Too? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v02/c08/p01.md
+- Chapter 9: Empty Talk? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v02/c09/p01.md
+- Chapter 10: Am I Dreaming, or Awake? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v02/c10/p01.md
+- Chapter 11: Is Truth Dead? — 6 pieces — first piece: https://deepbreathbook.com/en/text/v02/c11/p01.md
+- Chapter 12: A Fourth Lens? — 6 pieces — first piece: https://deepbreathbook.com/en/text/v02/c12/p01.md
+- Chapter 13: Lenses, One over Another? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v02/c13/p01.md
+- Ending: Three Lenses, One Tree — 3 pieces — first piece: https://deepbreathbook.com/en/text/v02/end/p01.md
 
 ## Volume 3: The Black Box (my own mind)
 
-- Opening — 2 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/start/p01.md
-- Chapter 1: On Autopilot? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/c01/p01.md
-- Chapter 2: A Trick of the Mind? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/c02/p01.md
-- Chapter 3: Memory or Make-Believe? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/c03/p01.md
-- Chapter 4: I Couldn’t Help It? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/c04/p01.md
-- Chapter 5: How Many People Am I? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/c05/p01.md
-- Chapter 6: Since When Is Psychology a Science? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/c06/p01.md
-- Chapter 7: Just a Handful of Brain? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/c07/p01.md
-- Chapter 8: Is Anyone in There? — 6 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/c08/p01.md
-- Chapter 9: Did I Choose, or Was I Chosen? — 6 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/c09/p01.md
-- Chapter 10: Is the Mind in the Saddle? — 6 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/c10/p01.md
-- Chapter 11: Do We Become What We Eat? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/c11/p01.md
-- Chapter 12: I’ll Quit Tomorrow? — 6 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/c12/p01.md
-- Chapter 13: I’m Not Crazy, Am I? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/c13/p01.md
-- Chapter 14: Behind the Curtain? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/c14/p01.md
-- Chapter 15: What Happens in the End? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/c15/p01.md
-- Ending: One Night, One Message — 3 pieces — first piece: https://deep-breath-book.github.io/en/text/v03/end/p01.md
+- Opening — 2 pieces — first piece: https://deepbreathbook.com/en/text/v03/start/p01.md
+- Chapter 1: On Autopilot? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v03/c01/p01.md
+- Chapter 2: A Trick of the Mind? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v03/c02/p01.md
+- Chapter 3: Memory or Make-Believe? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v03/c03/p01.md
+- Chapter 4: I Couldn’t Help It? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v03/c04/p01.md
+- Chapter 5: How Many People Am I? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v03/c05/p01.md
+- Chapter 6: Since When Is Psychology a Science? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v03/c06/p01.md
+- Chapter 7: Just a Handful of Brain? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v03/c07/p01.md
+- Chapter 8: Is Anyone in There? — 6 pieces — first piece: https://deepbreathbook.com/en/text/v03/c08/p01.md
+- Chapter 9: Did I Choose, or Was I Chosen? — 6 pieces — first piece: https://deepbreathbook.com/en/text/v03/c09/p01.md
+- Chapter 10: Is the Mind in the Saddle? — 6 pieces — first piece: https://deepbreathbook.com/en/text/v03/c10/p01.md
+- Chapter 11: Do We Become What We Eat? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v03/c11/p01.md
+- Chapter 12: I’ll Quit Tomorrow? — 6 pieces — first piece: https://deepbreathbook.com/en/text/v03/c12/p01.md
+- Chapter 13: I’m Not Crazy, Am I? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v03/c13/p01.md
+- Chapter 14: Behind the Curtain? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v03/c14/p01.md
+- Chapter 15: What Happens in the End? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v03/c15/p01.md
+- Ending: One Night, One Message — 3 pieces — first piece: https://deepbreathbook.com/en/text/v03/end/p01.md
 
 ## Volume 4: The Depths Within (God and the religions; where I came from and where I am going)
 
-- Opening — 2 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/start/p01.md
-- Chapter 1: From Dust or from Apes? — 9 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c01/p01.md
-- Chapter 2: Which God? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c02/p01.md
-- Chapter 3: Believer? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c03/p01.md
-- Chapter 4: Infidel? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c04/p01.md
-- Chapter 5: So Is There One or Not? — 6 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c05/p01.md
-- Chapter 6: Where Was God? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c06/p01.md
-- Chapter 7: The Voice of God? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c07/p01.md
-- Chapter 8: Miracle or Coincidence? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c08/p01.md
-- Chapter 9: Science in the Verses? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c09/p01.md
-- Chapter 10: How Did Religion Grow Up? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c10/p01.md
-- Chapter 11: One Root, Three Branches? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c11/p01.md
-- Chapter 12: Fire and Sun? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c12/p01.md
-- Chapter 13: The Wheel of Time? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c13/p01.md
-- Chapter 14: Reason or Revelation? — 9 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c14/p01.md
-- Chapter 15: Is Atheism a Religion Too? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c15/p01.md
-- Chapter 16: Spiritual without Religion? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c16/p01.md
-- Chapter 17: Where Am I Going? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/c17/p01.md
-- Ending: One House, One Prayer Rug — 4 pieces — first piece: https://deep-breath-book.github.io/en/text/v04/end/p01.md
+- Opening — 2 pieces — first piece: https://deepbreathbook.com/en/text/v04/start/p01.md
+- Chapter 1: From Dust or from Apes? — 9 pieces — first piece: https://deepbreathbook.com/en/text/v04/c01/p01.md
+- Chapter 2: Which God? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v04/c02/p01.md
+- Chapter 3: Believer? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v04/c03/p01.md
+- Chapter 4: Infidel? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v04/c04/p01.md
+- Chapter 5: So Is There One or Not? — 6 pieces — first piece: https://deepbreathbook.com/en/text/v04/c05/p01.md
+- Chapter 6: Where Was God? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v04/c06/p01.md
+- Chapter 7: The Voice of God? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v04/c07/p01.md
+- Chapter 8: Miracle or Coincidence? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v04/c08/p01.md
+- Chapter 9: Science in the Verses? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v04/c09/p01.md
+- Chapter 10: How Did Religion Grow Up? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v04/c10/p01.md
+- Chapter 11: One Root, Three Branches? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v04/c11/p01.md
+- Chapter 12: Fire and Sun? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v04/c12/p01.md
+- Chapter 13: The Wheel of Time? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v04/c13/p01.md
+- Chapter 14: Reason or Revelation? — 9 pieces — first piece: https://deepbreathbook.com/en/text/v04/c14/p01.md
+- Chapter 15: Is Atheism a Religion Too? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v04/c15/p01.md
+- Chapter 16: Spiritual without Religion? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v04/c16/p01.md
+- Chapter 17: Where Am I Going? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v04/c17/p01.md
+- Ending: One House, One Prayer Rug — 4 pieces — first piece: https://deepbreathbook.com/en/text/v04/end/p01.md
 
 ## Volume 5: The Red Line (ethics and meaning)
 
-- Opening — 2 pieces — first piece: https://deep-breath-book.github.io/en/text/v05/start/p01.md
-- Chapter 1: The Seed of Conscience? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v05/c01/p01.md
-- Chapter 2: At the Crossroads? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v05/c02/p01.md
-- Chapter 3: Truth or Kindness? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v05/c03/p01.md
-- Chapter 4: Is It All Relative? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v05/c04/p01.md
-- Chapter 5: Good without God? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v05/c05/p01.md
-- Chapter 6: Do Animals Count? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v05/c06/p01.md
-- Chapter 7: Alive, or Living? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v05/c07/p01.md
-- Chapter 8: Who Killed Faith? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v05/c08/p01.md
-- Chapter 9: A One-Book Person? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v05/c09/p01.md
-- Chapter 10: Forgive or Forget? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v05/c10/p01.md
-- Chapter 11: Who Builds Paradise? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v05/c11/p01.md
-- Ending: One Bakery, One Drawer — 4 pieces — first piece: https://deep-breath-book.github.io/en/text/v05/end/p01.md
+- Opening — 2 pieces — first piece: https://deepbreathbook.com/en/text/v05/start/p01.md
+- Chapter 1: The Seed of Conscience? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v05/c01/p01.md
+- Chapter 2: At the Crossroads? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v05/c02/p01.md
+- Chapter 3: Truth or Kindness? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v05/c03/p01.md
+- Chapter 4: Is It All Relative? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v05/c04/p01.md
+- Chapter 5: Good without God? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v05/c05/p01.md
+- Chapter 6: Do Animals Count? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v05/c06/p01.md
+- Chapter 7: Alive, or Living? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v05/c07/p01.md
+- Chapter 8: Who Killed Faith? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v05/c08/p01.md
+- Chapter 9: A One-Book Person? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v05/c09/p01.md
+- Chapter 10: Forgive or Forget? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v05/c10/p01.md
+- Chapter 11: Who Builds Paradise? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v05/c11/p01.md
+- Ending: One Bakery, One Drawer — 4 pieces — first piece: https://deepbreathbook.com/en/text/v05/end/p01.md
 
 ## Volume 6: Exhale (women, men and family)
 
-- Opening — 2 pieces — first piece: https://deep-breath-book.github.io/en/text/v06/start/p01.md
-- Chapter 1: Who Is Woman, Who Is Man? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v06/c01/p01.md
-- Chapter 2: The Caveman Inside? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v06/c02/p01.md
-- Chapter 3: Men from Mars, or Women from Venus? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v06/c03/p01.md
-- Chapter 4: Kitchen or Ballot Box? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v06/c04/p01.md
-- Chapter 5: Has Feminism Won? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v06/c05/p01.md
-- Chapter 6: Rule of Fathers, or Rule of Men? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v06/c06/p01.md
-- Chapter 7: Where Are the Breadwinner and the Homemaker? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v06/c07/p01.md
-- Chapter 8: Boys Don't Cry? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v06/c08/p01.md
-- Chapter 9: Bride or Doll? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v06/c09/p01.md
-- Chapter 10: Love or Contract? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v06/c10/p01.md
-- Chapter 11: Two Hearts, One Body? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v06/c11/p01.md
-- Chapter 12: Rainbow? — 9 pieces — first piece: https://deep-breath-book.github.io/en/text/v06/c12/p01.md
-- Ending: One Table, Four People — 4 pieces — first piece: https://deep-breath-book.github.io/en/text/v06/end/p01.md
+- Opening — 2 pieces — first piece: https://deepbreathbook.com/en/text/v06/start/p01.md
+- Chapter 1: Who Is Woman, Who Is Man? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v06/c01/p01.md
+- Chapter 2: The Caveman Inside? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v06/c02/p01.md
+- Chapter 3: Men from Mars, or Women from Venus? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v06/c03/p01.md
+- Chapter 4: Kitchen or Ballot Box? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v06/c04/p01.md
+- Chapter 5: Has Feminism Won? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v06/c05/p01.md
+- Chapter 6: Rule of Fathers, or Rule of Men? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v06/c06/p01.md
+- Chapter 7: Where Are the Breadwinner and the Homemaker? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v06/c07/p01.md
+- Chapter 8: Boys Don't Cry? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v06/c08/p01.md
+- Chapter 9: Bride or Doll? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v06/c09/p01.md
+- Chapter 10: Love or Contract? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v06/c10/p01.md
+- Chapter 11: Two Hearts, One Body? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v06/c11/p01.md
+- Chapter 12: Rainbow? — 9 pieces — first piece: https://deepbreathbook.com/en/text/v06/c12/p01.md
+- Ending: One Table, Four People — 4 pieces — first piece: https://deepbreathbook.com/en/text/v06/end/p01.md
 
 ## Volume 7: The Human Hive (society)
 
-- Opening — 2 pieces — first piece: https://deep-breath-book.github.io/en/text/v07/start/p01.md
-- Chapter 1: Going Along with the Crowd? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v07/c01/p01.md
-- Chapter 2: From Tribe to City? — 9 pieces — first piece: https://deep-breath-book.github.io/en/text/v07/c02/p01.md
-- Chapter 3: Tradition or Modernity? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v07/c03/p01.md
-- Chapter 4: Walking Stick or Dead Weight? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v07/c04/p01.md
-- Chapter 5: Identity or ID Card? — 9 pieces — first piece: https://deep-breath-book.github.io/en/text/v07/c05/p01.md
-- Chapter 6: Aryan or Iranian? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v07/c06/p01.md
-- Chapter 7: More Children, Better Life? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v07/c07/p01.md
-- Chapter 8: A Helpless Society? — 9 pieces — first piece: https://deep-breath-book.github.io/en/text/v07/c08/p01.md
-- Chapter 9: Slogan or Sense? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v07/c09/p01.md
-- Ending: One Courtyard, One Sign — 3 pieces — first piece: https://deep-breath-book.github.io/en/text/v07/end/p01.md
+- Opening — 2 pieces — first piece: https://deepbreathbook.com/en/text/v07/start/p01.md
+- Chapter 1: Going Along with the Crowd? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v07/c01/p01.md
+- Chapter 2: From Tribe to City? — 9 pieces — first piece: https://deepbreathbook.com/en/text/v07/c02/p01.md
+- Chapter 3: Tradition or Modernity? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v07/c03/p01.md
+- Chapter 4: Walking Stick or Dead Weight? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v07/c04/p01.md
+- Chapter 5: Identity or ID Card? — 9 pieces — first piece: https://deepbreathbook.com/en/text/v07/c05/p01.md
+- Chapter 6: Aryan or Iranian? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v07/c06/p01.md
+- Chapter 7: More Children, Better Life? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v07/c07/p01.md
+- Chapter 8: A Helpless Society? — 9 pieces — first piece: https://deepbreathbook.com/en/text/v07/c08/p01.md
+- Chapter 9: Slogan or Sense? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v07/c09/p01.md
+- Ending: One Courtyard, One Sign — 3 pieces — first piece: https://deepbreathbook.com/en/text/v07/end/p01.md
 
 ## Volume 8: The Chess of Power (politics and greater Iran)
 
-- Opening — 3 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/start/p01.md
-- Chapter 1: Left of Left, Right of Right? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/c01/p01.md
-- Chapter 2: Rule by the People? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/c02/p01.md
-- Chapter 3: Am I Free? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/c03/p01.md
-- Chapter 4: The Brake of Tradition? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/c04/p01.md
-- Chapter 5: The Iron Fist? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/c05/p01.md
-- Chapter 6: Turban or Crown? — 9 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/c06/p01.md
-- Chapter 7: Nation or Ummah? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/c07/p01.md
-- Chapter 8: Critique or Demolition? — 9 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/c08/p01.md
-- Chapter 9: Brainwashing? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/c09/p01.md
-- Chapter 10: Neither West nor East? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/c10/p01.md
-- Chapter 11: The Century of Revolutions? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/c11/p01.md
-- Chapter 12: Divide and Rule? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/c12/p01.md
-- Chapter 13: The People, the Shah or the Mullah? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/c13/p01.md
-- Chapter 14: Reform or Transition? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/c14/p01.md
-- Chapter 15: A New Order? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/c15/p01.md
-- Ending: One Table, One Piece of News — 5 pieces — first piece: https://deep-breath-book.github.io/en/text/v08/end/p01.md
+- Opening — 3 pieces — first piece: https://deepbreathbook.com/en/text/v08/start/p01.md
+- Chapter 1: Left of Left, Right of Right? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v08/c01/p01.md
+- Chapter 2: Rule by the People? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v08/c02/p01.md
+- Chapter 3: Am I Free? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v08/c03/p01.md
+- Chapter 4: The Brake of Tradition? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v08/c04/p01.md
+- Chapter 5: The Iron Fist? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v08/c05/p01.md
+- Chapter 6: Turban or Crown? — 9 pieces — first piece: https://deepbreathbook.com/en/text/v08/c06/p01.md
+- Chapter 7: Nation or Ummah? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v08/c07/p01.md
+- Chapter 8: Critique or Demolition? — 9 pieces — first piece: https://deepbreathbook.com/en/text/v08/c08/p01.md
+- Chapter 9: Brainwashing? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v08/c09/p01.md
+- Chapter 10: Neither West nor East? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v08/c10/p01.md
+- Chapter 11: The Century of Revolutions? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v08/c11/p01.md
+- Chapter 12: Divide and Rule? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v08/c12/p01.md
+- Chapter 13: The People, the Shah or the Mullah? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v08/c13/p01.md
+- Chapter 14: Reform or Transition? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v08/c14/p01.md
+- Chapter 15: A New Order? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v08/c15/p01.md
+- Ending: One Table, One Piece of News — 5 pieces — first piece: https://deepbreathbook.com/en/text/v08/end/p01.md
 
 ## Volume 9: Give and Take (economics)
 
-- Opening — 3 pieces — first piece: https://deep-breath-book.github.io/en/text/v09/start/p01.md
-- Chapter 1: Bread or Coin? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v09/c01/p01.md
-- Chapter 2: The Invisible Hand? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v09/c02/p01.md
-- Chapter 3: Competition or Cooperation? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v09/c03/p01.md
-- Chapter 4: Blueprint or Report Card? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v09/c04/p01.md
-- Chapter 5: Bank or Printing Press? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v09/c05/p01.md
-- Chapter 6: Equal or Fair? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v09/c06/p01.md
-- Chapter 7: Money, or Dirt on Your Hands? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v09/c07/p01.md
-- Chapter 8: Does Money Buy Happiness? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v09/c08/p01.md
-- Chapter 9: Where Does Wealth Come From? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v09/c09/p01.md
-- Chapter 10: Treasure or Curse? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v09/c10/p01.md
-- Chapter 11: Rich Country, Poor People? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v09/c11/p01.md
-- Ending: One Building, One Boiler — 5 pieces — first piece: https://deep-breath-book.github.io/en/text/v09/end/p01.md
+- Opening — 3 pieces — first piece: https://deepbreathbook.com/en/text/v09/start/p01.md
+- Chapter 1: Bread or Coin? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v09/c01/p01.md
+- Chapter 2: The Invisible Hand? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v09/c02/p01.md
+- Chapter 3: Competition or Cooperation? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v09/c03/p01.md
+- Chapter 4: Blueprint or Report Card? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v09/c04/p01.md
+- Chapter 5: Bank or Printing Press? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v09/c05/p01.md
+- Chapter 6: Equal or Fair? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v09/c06/p01.md
+- Chapter 7: Money, or Dirt on Your Hands? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v09/c07/p01.md
+- Chapter 8: Does Money Buy Happiness? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v09/c08/p01.md
+- Chapter 9: Where Does Wealth Come From? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v09/c09/p01.md
+- Chapter 10: Treasure or Curse? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v09/c10/p01.md
+- Chapter 11: Rich Country, Poor People? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v09/c11/p01.md
+- Ending: One Building, One Boiler — 5 pieces — first piece: https://deepbreathbook.com/en/text/v09/end/p01.md
 
 ## Volume 10: A Speck in the Galaxy (nature)
 
-- Opening — 2 pieces — first piece: https://deep-breath-book.github.io/en/text/v10/start/p01.md
-- Chapter 1: The Bang of Beginning? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v10/c01/p01.md
-- Chapter 2: Does Time Stretch? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v10/c02/p01.md
-- Chapter 3: A Smaller World? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v10/c03/p01.md
-- Chapter 4: Does the Earth Speak? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v10/c04/p01.md
-- Chapter 5: Water, the Source of Life? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v10/c05/p01.md
-- Chapter 6: Tree of Life, or Forest? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v10/c06/p01.md
-- Chapter 7: The Lost Rulers? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v10/c07/p01.md
-- Chapter 8: Inherited? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v10/c08/p01.md
-- Chapter 9: Are We All African? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v10/c09/p01.md
-- Chapter 10: Does the Land Make the People? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v10/c10/p01.md
-- Chapter 11: Will We Go Extinct Too? — 8 pieces — first piece: https://deep-breath-book.github.io/en/text/v10/c11/p01.md
-- Chapter 12: Where Does the Universe End? — 7 pieces — first piece: https://deep-breath-book.github.io/en/text/v10/c12/p01.md
-- Ending: One Earth, One River — 4 pieces — first piece: https://deep-breath-book.github.io/en/text/v10/end/p01.md
+- Opening — 2 pieces — first piece: https://deepbreathbook.com/en/text/v10/start/p01.md
+- Chapter 1: The Bang of Beginning? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v10/c01/p01.md
+- Chapter 2: Does Time Stretch? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v10/c02/p01.md
+- Chapter 3: A Smaller World? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v10/c03/p01.md
+- Chapter 4: Does the Earth Speak? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v10/c04/p01.md
+- Chapter 5: Water, the Source of Life? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v10/c05/p01.md
+- Chapter 6: Tree of Life, or Forest? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v10/c06/p01.md
+- Chapter 7: The Lost Rulers? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v10/c07/p01.md
+- Chapter 8: Inherited? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v10/c08/p01.md
+- Chapter 9: Are We All African? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v10/c09/p01.md
+- Chapter 10: Does the Land Make the People? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v10/c10/p01.md
+- Chapter 11: Will We Go Extinct Too? — 8 pieces — first piece: https://deepbreathbook.com/en/text/v10/c11/p01.md
+- Chapter 12: Where Does the Universe End? — 7 pieces — first piece: https://deepbreathbook.com/en/text/v10/c12/p01.md
+- Ending: One Earth, One River — 4 pieces — first piece: https://deepbreathbook.com/en/text/v10/end/p01.md
 
-Full list of all pieces (JSON): https://deep-breath-book.github.io/en/catalog.json
-Sources of each chapter (JSON): https://deep-breath-book.github.io/en/data/book2/sources.json
-About the author (only when the reader asks, or at the end of a volume): https://deep-breath-book.github.io/en/text/v01/about.md
-Persian original and its guide: https://deep-breath-book.github.io/ and https://deep-breath-book.github.io/llms.txt
+Full list of all pieces (JSON): https://deepbreathbook.com/en/catalog.json
+Sources of each chapter (JSON): https://deepbreathbook.com/en/data/book2/sources.json
+About the author (only when the reader asks, or at the end of a volume): https://deepbreathbook.com/en/text/v01/about.md
+Persian original and its guide: https://deepbreathbook.com/ and https://deepbreathbook.com/llms.txt

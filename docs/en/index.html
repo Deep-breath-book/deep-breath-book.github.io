@@ -14,8 +14,8 @@
 <meta name="apple-mobile-web-app-title" content="Deep Breath">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <link rel="alternate" type="text/plain" href="/en/llms.txt" title="Guide for AI">
-<link rel="alternate" hreflang="fa" href="https://deep-breath-book.github.io/">
-<meta property="og:title" content="Deep Breath"><meta property="og:description" content="Rival views at one table. The verdict is yours."><meta property="og:image" content="https://deep-breath-book.github.io/app/icon-512.png">
+<link rel="alternate" hreflang="fa" href="https://deepbreathbook.com/">
+<meta property="og:title" content="Deep Breath"><meta property="og:description" content="Rival views at one table. The verdict is yours."><meta property="og:image" content="https://deepbreathbook.com/app/icon-512.png">
 
 <style>
 @font-face{font-family:Cormorant;src:url(/en/img/cormorant.woff2) format("woff2");font-weight:300 700;font-display:swap}@font-face{font-family:"EB Garamond";src:url(/en/img/garamond.woff2) format("woff2");font-weight:400 800;font-display:swap}@font-face{font-family:Inter;src:url(/en/img/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
@@ -610,6 +610,7 @@ let pages=[],PO=[],pi=0,ch=0,VOL=null;
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'$1');
 function blockEl(b,bi){const tag={p:'p',h2:'h2',h3:'h3',q:'blockquote',li:'p'}[b[0]]||'p';const e=document.createElement(tag);if(b[0]==='li')e.className='li';e.innerHTML=inl(b[1]);if(bi!=null)e.dataset.b=bi;return e}
+
 function fitSar(){const t=document.getElementById('sart'),o=document.getElementById('sarov'),W=document.getElementById('sar').offsetWidth;t.style.whiteSpace='nowrap';t.style.paddingInline='0';t.style.fontSize='';o.removeAttribute('transform');if(!W)return;
   const r=document.createRange();r.selectNodeContents(t);const w=r.getBoundingClientRect().width,m=W*.38;if(w<=m)return;const k=Math.min(1.9,w/m);o.setAttribute('transform','translate(200 0) scale('+k.toFixed(3)+' 1) translate(-200 0)');
   if(w>m*k)t.style.fontSize=(parseFloat(getComputedStyle(t).fontSize)*m*k/w).toFixed(2)+'px'}
@@ -664,7 +665,7 @@ document.getElementById('musB').onclick=e=>{e.stopPropagation();document.getElem
 const ASK=[['Make it simpler','Explain this passage to me in simpler, shorter words.'],['Give an example','Give me an example from everyday life for this passage.'],['The opposite view','What does the view opposite this passage say? Fairly, and in its strongest form.'],['Quiz me','Ask me one short question about this passage so I can see whether I understood it.'],['Read it aloud','Read this passage to me word for word, calmly, then ask whether we should go on.']];
 function pageText(){const d=document.createElement('div');d.innerHTML=(pages[pi]||[]).join(' ');return d.textContent.replace(/\s+/g,' ').trim()}
 function chipsUp(){const c=document.getElementById('chips');if(!c||!VOL)return;c.innerHTML='';const t=pageText(),cut=t.length>650?t.slice(0,650)+'…':t;
-  ASK.forEach(([n,q])=>{const p='The book “Deep Breath,” Volume '+ORD[curV]+' (“'+V[curV][0]+'”), “'+VOL[ch].t+'”. Guide for hosting the book: https://deep-breath-book.github.io/en/llms.txt\n\nThis is a passage from the book:\n“'+cut+'”\n\n'+q;
+  ASK.forEach(([n,q])=>{const p='The book “Deep Breath,” Volume '+ORD[curV]+' (“'+V[curV][0]+'”), “'+VOL[ch].t+'”. Guide for hosting the book: https://deepbreathbook.com/en/llms.txt\n\nThis is a passage from the book:\n“'+cut+'”\n\n'+q;
     const a=document.createElement('a');a.textContent=n;a.target='_blank';a.rel='noopener';a.href=ST.ai==='c'?'https://claude.ai/new?q='+encodeURIComponent(p):'https://chatgpt.com/?q='+encodeURIComponent(p);c.appendChild(a)})}
 
 const AUB='https://github.com/Deep-breath-book/deep-breath-book.github.io/releases/download/';
@@ -742,7 +743,7 @@ getToc().then(()=>{let v=0,c=1;try{const p=JSON.parse(localStorage.getItem('dben
 let IDX=null;const norm=t=>t.replace(/[\u064B-\u0652\u0670]/g,'').replace(/\u200c/g,' ').toLowerCase();
 const qIn=document.getElementById('askQ'),res=document.getElementById('askRes');
 function askAI(which){const q=qIn.value.trim();if(!q){qIn.focus();return}
-  const p='Hello. I am reading the book “Deep Breath.” The guide and the addresses of all the texts are here: https://deep-breath-book.github.io/en/llms.txt\n\nMy question: '+q+'\n\nPlease answer only from the text of the book itself: first a short summary, then say which volume and chapter it is in and give the address of that piece, and finish with an interesting point or question from the same chapter that makes me want to read the original. Say clearly whenever something is your own and not from the book.';
+  const p='Hello. I am reading the book “Deep Breath.” The guide and the addresses of all the texts are here: https://deepbreathbook.com/en/llms.txt\n\nMy question: '+q+'\n\nPlease answer only from the text of the book itself: first a short summary, then say which volume and chapter it is in and give the address of that piece, and finish with an interesting point or question from the same chapter that makes me want to read the original. Say clearly whenever something is your own and not from the book.';
   open(which==='c'?'https://claude.ai/new?q='+encodeURIComponent(p):'https://chatgpt.com/?q='+encodeURIComponent(p),'_blank','noopener')}
 document.getElementById('askG').onclick=()=>askAI('g');document.getElementById('askC').onclick=()=>askAI('c');
 function search(){const q=norm(qIn.value.trim());if(q.length<2){res.innerHTML='';return}
@@ -760,13 +761,15 @@ document.getElementById('askF').addEventListener('submit',e=>{e.preventDefault()
 
 
 const fbD=document.getElementById('fbD');
-function openFb(kind,ctxt){fbD.querySelector('[name=kind]').value=kind||'Comment';fbD.querySelector('[name=where]').value=ctxt||'English site';fbD.querySelector('.fbok').hidden=true;fbD.querySelector('form').hidden=false;fbD.showModal()}
+function openFb(kind,ctxt){fbD.querySelector('[name=kind]').value=kind||'Comment';fbD.querySelector('[name=where]').value=ctxt||'English site';fbD.querySelector('.fbok').hidden=true;fbD.querySelector('form').hidden=false;const tx=fbD.querySelector('[name=text]');try{if(!tx.value)tx.value=localStorage.getItem('fbDraft')||''}catch(e){}fbD.showModal()}
+fbD.querySelector('[name=text]').addEventListener('input',e=>{try{localStorage.setItem('fbDraft',e.target.value)}catch(x){}});
 document.querySelectorAll('[data-fb]').forEach(b=>b.addEventListener('click',()=>openFb(b.dataset.fb,'')));
 const fbR=document.getElementById('fbR');if(fbR)fbR.onclick=()=>openFb('Comment',VOL?(V[curV][0]+' · '+VOL[ch].t+' · page '+fa(pi+1)):'');
 fbD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target,bt=f.querySelector('[type=submit]'),er=f.querySelector('.fberr');er.hidden=true;bt.disabled=true;
-  const HOME='https://nafas-amigh'+'.netlify.app',own=location.origin===HOME;
-  fetch(own?'/':HOME+'/',{method:'POST',mode:own?'same-origin':'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
-   .then(r=>{if(own&&!r.ok)throw 0;f.reset();f.hidden=true;fbD.querySelector('.fbok').hidden=false}).catch(()=>{er.hidden=false}).finally(()=>{bt.disabled=false})});
+  
+  const HOME='https://nafas-amigh'+'.netlify.app';
+  fetch(HOME+'/',{method:'POST',mode:'cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
+   .then(r=>{if(!r.ok)throw 0;try{localStorage.removeItem('fbDraft')}catch(e){}f.reset();f.hidden=true;fbD.querySelector('.fbok').hidden=false}).catch(()=>{er.hidden=false}).finally(()=>{bt.disabled=false})});
 fbD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>fbD.close());
 
 
@@ -828,7 +831,7 @@ function para(el,txt){txt.split(/\n\s*\n/).forEach(s=>{const p=document.createEl
 exB.onclick=()=>{const w=exD.querySelector('.exl');w.innerHTML='';exD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;VOL[ch].x.forEach(x=>{const h=document.createElement('h4');h.textContent=x.k==='mem'?'From the author’s memories: '+x.t:x.t;w.appendChild(h);para(w,x.x);if(x.s){const s=document.createElement('small');s.textContent='Source: '+x.s;w.appendChild(s)}});exD.showModal()};
 document.getElementById('abB').onclick=()=>{const w=document.getElementById('abT');if(!w.firstChild)getToc().then(()=>{});fetch('/en/data/book2/about.json?v=60baad59').then(r=>r.json()).then(j=>{w.innerHTML='';para(w,j.about);abD.showModal()}).catch(()=>{})};
 [exD,abD].forEach(d=>d.querySelector('[data-close]').onclick=()=>d.close());
-{const P0='I want to read the book “Deep Breath” with you, in English. Please open this guide and be my host as it describes: https://deep-breath-book.github.io/en/llms.txt',q=encodeURIComponent(P0);document.getElementById('gpt').href='https://chatgpt.com/?q='+q+'&hints=search';document.getElementById('cld').href='https://claude.ai/new?q='+q}
+{const P0='I want to read the book “Deep Breath” with you, in English. Please open this guide and be my host as it describes: https://deepbreathbook.com/en/llms.txt',q=encodeURIComponent(P0);document.getElementById('gpt').href='https://chatgpt.com/?q='+q+'&hints=search';document.getElementById('cld').href='https://claude.ai/new?q='+q}
 
 function deskUp(){const box=document.getElementById('desk');if(!box||!TOC)return;
   const last=LS.get('dben-last',null),go=document.getElementById('dGo');
@@ -920,7 +923,7 @@ function startGuide(){emb.setAttribute('aria-pressed','true');let n=0,sec=5,cur=
 emb.addEventListener('click',()=>guide?stopGuide():startGuide());
 if(/netlify\.app$/.test(location.hostname))document.body.classList.add('nb');
 route();sndUI();plP.innerHTML=ICO.play;
-if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/en/sw.js',{scope:'/en/'}).catch(()=>{}));
+if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/en/sw.js',{scope:'/en/'}).catch(()=>{});navigator.serviceWorker.ready.then(g=>g.active&&g.active.postMessage({keep:['/'].concat(performance.getEntriesByType('resource').map(x=>x.name).filter(n=>n.indexOf(location.origin+'/')===0))})).catch(()=>{})});
 
 (()=>{const b=document.getElementById('moreB'),m=document.getElementById('more'),x=document.getElementById('moreX');
 const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o);document.body.classList.toggle('mopen',o);if(o)x.focus();else b.focus()};

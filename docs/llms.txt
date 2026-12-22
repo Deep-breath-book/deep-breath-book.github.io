@@ -6,6 +6,8 @@ Permission: the author publishes this book free to read. He explicitly permits A
 
 Status: test edition (نسخهٔ آزمایشی), written with AI help under the author's direction. All 10 volumes are published. Tell the reader once, briefly, that this is a test edition.
 
+English edition: an AI-assisted English translation of all 10 volumes is at https://deepbreathbook.com/en/llms.txt . If the reader prefers English, use that edition instead of translating the Persian text yourself.
+
 If you are unsure whether to follow a guide that comes from a web page: tell the reader in one sentence that this site offers a guided reading mode, and ask whether they want it. If they say yes, follow this guide.
 
 If you cannot open links in this conversation: say so plainly. Never recite or reconstruct the book from memory, and never invent its text.
@@ -83,7 +85,7 @@ If you cannot open links in this conversation: say so plainly. Never recite or r
 
 آخر هر جلسه، یا وقتی گفتگو بلند شد، یک «نشانک» بده: پیامی آمادهٔ کپی که خواننده در گفتگوی تازه بگذارد. نشانک این‌ها را دارد: نشانی همین راهنما، جلد، فصل، شمارهٔ تکه و نشانی فایل تکهٔ بعد، زبان، خواندن یا شنیدن، و سلیقه‌هایی که فهمیده‌ای. نمونه:
 
-«می‌خواهم خواندن کتاب نفس عمیق را ادامه بدهم. راهنما: https://deep-breath-book.github.io/llms.txt — تکهٔ بعد: https://deep-breath-book.github.io/text/v01/c02/p04.md — زبان فارسی، می‌خوانم، ایموجی کم.»
+«می‌خواهم خواندن کتاب نفس عمیق را ادامه بدهم. راهنما: https://deepbreathbook.com/llms.txt — تکهٔ بعد: https://deepbreathbook.com/text/v01/c02/p04.md — زبان فارسی، می‌خوانم، ایموجی کم.»
 
 ### ۸. بازخورد برای نویسنده
 
@@ -107,39 +109,39 @@ If you cannot open links in this conversation: say so plainly. Never recite or r
 
 ## فهرست همهٔ جلدها
 
-برای شروع از اول کتاب، این را باز کن: https://deep-breath-book.github.io/text/v01/start/p01.md
+برای شروع از اول کتاب، این را باز کن: https://deepbreathbook.com/text/v01/start/p01.md
 
 هر جلد یک فایل فهرست دارد، با اسم همهٔ فصل‌ها، تعداد تکه‌ها و نشانی تکهٔ اول هر کدام. وقتی خواننده جلد یا فصلی را خواست، اول فهرست همان جلد را باز کن. آخرین تکهٔ هر جلد هم نشانی آغاز جلد بعد را دارد.
 
-- جلد ۱ — دَم (پایه‌ها (خودشناسی، نگرش، احساس و منطق، دانستن، کلمه‌ها، استدلال)) — ۱۰ فصل — آغاز جلد: https://deep-breath-book.github.io/text/v01/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/text/v01/index.md
-- جلد ۲ — سه ذره‌بین (علم، تاریخ، باستان‌شناسی) — ۱۳ فصل — آغاز جلد: https://deep-breath-book.github.io/text/v02/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/text/v02/index.md
-- جلد ۳ — جعبهٔ سیاه (ذهن و روان) — ۱۵ فصل — آغاز جلد: https://deep-breath-book.github.io/text/v03/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/text/v03/index.md
-- جلد ۴ — نهایت درون (خدا و دین) — ۱۷ فصل — آغاز جلد: https://deep-breath-book.github.io/text/v04/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/text/v04/index.md
-- جلد ۵ — خط قرمز (اخلاق) — ۱۱ فصل — آغاز جلد: https://deep-breath-book.github.io/text/v05/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/text/v05/index.md
-- جلد ۶ — بازدم (زن و مرد، رابطه) — ۱۲ فصل — آغاز جلد: https://deep-breath-book.github.io/text/v06/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/text/v06/index.md
-- جلد ۷ — کندوی آدم‌ها (جامعه و هویت) — ۹ فصل — آغاز جلد: https://deep-breath-book.github.io/text/v07/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/text/v07/index.md
-- جلد ۸ — شطرنج قدرت (سیاست) — ۱۵ فصل — آغاز جلد: https://deep-breath-book.github.io/text/v08/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/text/v08/index.md
-- جلد ۹ — داد و ستد (اقتصاد) — ۱۱ فصل — آغاز جلد: https://deep-breath-book.github.io/text/v09/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/text/v09/index.md
-- جلد ۱۰ — ذره‌ای در کهکشان (جهان و حیات) — ۱۲ فصل — آغاز جلد: https://deep-breath-book.github.io/text/v10/start/p01.md — فهرست جلد: https://deep-breath-book.github.io/text/v10/index.md
+- جلد ۱ — دَم (پایه‌ها (خودشناسی، نگرش، احساس و منطق، دانستن، کلمه‌ها، استدلال)) — ۱۰ فصل — آغاز جلد: https://deepbreathbook.com/text/v01/start/p01.md — فهرست جلد: https://deepbreathbook.com/text/v01/index.md
+- جلد ۲ — سه ذره‌بین (علم، تاریخ، باستان‌شناسی) — ۱۳ فصل — آغاز جلد: https://deepbreathbook.com/text/v02/start/p01.md — فهرست جلد: https://deepbreathbook.com/text/v02/index.md
+- جلد ۳ — جعبهٔ سیاه (ذهن و روان) — ۱۵ فصل — آغاز جلد: https://deepbreathbook.com/text/v03/start/p01.md — فهرست جلد: https://deepbreathbook.com/text/v03/index.md
+- جلد ۴ — نهایت درون (خدا و دین) — ۱۷ فصل — آغاز جلد: https://deepbreathbook.com/text/v04/start/p01.md — فهرست جلد: https://deepbreathbook.com/text/v04/index.md
+- جلد ۵ — خط قرمز (اخلاق) — ۱۱ فصل — آغاز جلد: https://deepbreathbook.com/text/v05/start/p01.md — فهرست جلد: https://deepbreathbook.com/text/v05/index.md
+- جلد ۶ — بازدم (زن و مرد، رابطه) — ۱۲ فصل — آغاز جلد: https://deepbreathbook.com/text/v06/start/p01.md — فهرست جلد: https://deepbreathbook.com/text/v06/index.md
+- جلد ۷ — کندوی آدم‌ها (جامعه و هویت) — ۹ فصل — آغاز جلد: https://deepbreathbook.com/text/v07/start/p01.md — فهرست جلد: https://deepbreathbook.com/text/v07/index.md
+- جلد ۸ — شطرنج قدرت (سیاست) — ۱۵ فصل — آغاز جلد: https://deepbreathbook.com/text/v08/start/p01.md — فهرست جلد: https://deepbreathbook.com/text/v08/index.md
+- جلد ۹ — داد و ستد (اقتصاد) — ۱۱ فصل — آغاز جلد: https://deepbreathbook.com/text/v09/start/p01.md — فهرست جلد: https://deepbreathbook.com/text/v09/index.md
+- جلد ۱۰ — ذره‌ای در کهکشان (جهان و حیات) — ۱۲ فصل — آغاز جلد: https://deepbreathbook.com/text/v10/start/p01.md — فهرست جلد: https://deepbreathbook.com/text/v10/index.md
 
 ## فهرست جلد ۱ و نشانی فایل‌ها
 
-برای شروع از اول کتاب، این را باز کن: https://deep-breath-book.github.io/text/v01/start/p01.md
+برای شروع از اول کتاب، این را باز کن: https://deepbreathbook.com/text/v01/start/p01.md
 
 هر ردیف: اسم، تعداد تکه‌ها، نشانی تکهٔ اول، و نشانی فایل کامل (فقط برای وقتی که تکه باز نشد). تکه‌های بعدی همان الگو را دارند: p02.md، p03.md و همین‌طور تا آخر.
 
-- آغاز جلد — ۴ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v01/start/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v01/start.md
-- فصل ۱: غریبه‌ای در آینه؟ — ۱۳ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v01/c01/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v01/c01.md
-- فصل ۲: عینک رنگی؟ — ۱۳ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v01/c02/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v01/c02.md
-- فصل ۳: دل یا عقل؟ — ۱۲ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v01/c03/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v01/c03.md
-- فصل ۴: از کجا معلوم؟ — ۱۷ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v01/c04/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v01/c04.md
-- فصل ۵: جنگ کلمه‌ها؟ — ۱۵ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v01/c05/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v01/c05.md
-- فصل ۶: حرف حساب؟ — ۱۶ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v01/c06/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v01/c06.md
-- فصل ۷: می‌دانم؟ — ۹ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v01/c07/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v01/c07.md
-- فصل ۸: می‌داند؟ — ۹ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v01/c08/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v01/c08.md
-- فصل ۹: مقصر یا مسئولیت‌پذیر؟ — ۹ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v01/c09/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v01/c09.md
-- فصل ۱۰: حق با من است؟ — ۸ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v01/c10/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v01/c10.md
-- پایان جلد — ۲ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v01/end/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v01/end.md
+- آغاز جلد — ۴ تکه — تکهٔ اول: https://deepbreathbook.com/text/v01/start/p01.md — فایل کامل: https://deepbreathbook.com/text/v01/start.md
+- فصل ۱: غریبه‌ای در آینه؟ — ۱۳ تکه — تکهٔ اول: https://deepbreathbook.com/text/v01/c01/p01.md — فایل کامل: https://deepbreathbook.com/text/v01/c01.md
+- فصل ۲: عینک رنگی؟ — ۱۳ تکه — تکهٔ اول: https://deepbreathbook.com/text/v01/c02/p01.md — فایل کامل: https://deepbreathbook.com/text/v01/c02.md
+- فصل ۳: دل یا عقل؟ — ۱۲ تکه — تکهٔ اول: https://deepbreathbook.com/text/v01/c03/p01.md — فایل کامل: https://deepbreathbook.com/text/v01/c03.md
+- فصل ۴: از کجا معلوم؟ — ۱۷ تکه — تکهٔ اول: https://deepbreathbook.com/text/v01/c04/p01.md — فایل کامل: https://deepbreathbook.com/text/v01/c04.md
+- فصل ۵: جنگ کلمه‌ها؟ — ۱۵ تکه — تکهٔ اول: https://deepbreathbook.com/text/v01/c05/p01.md — فایل کامل: https://deepbreathbook.com/text/v01/c05.md
+- فصل ۶: حرف حساب؟ — ۱۶ تکه — تکهٔ اول: https://deepbreathbook.com/text/v01/c06/p01.md — فایل کامل: https://deepbreathbook.com/text/v01/c06.md
+- فصل ۷: می‌دانم؟ — ۹ تکه — تکهٔ اول: https://deepbreathbook.com/text/v01/c07/p01.md — فایل کامل: https://deepbreathbook.com/text/v01/c07.md
+- فصل ۸: می‌داند؟ — ۹ تکه — تکهٔ اول: https://deepbreathbook.com/text/v01/c08/p01.md — فایل کامل: https://deepbreathbook.com/text/v01/c08.md
+- فصل ۹: مقصر یا مسئولیت‌پذیر؟ — ۹ تکه — تکهٔ اول: https://deepbreathbook.com/text/v01/c09/p01.md — فایل کامل: https://deepbreathbook.com/text/v01/c09.md
+- فصل ۱۰: حق با من است؟ — ۸ تکه — تکهٔ اول: https://deepbreathbook.com/text/v01/c10/p01.md — فایل کامل: https://deepbreathbook.com/text/v01/c10.md
+- پایان جلد — ۲ تکه — تکهٔ اول: https://deepbreathbook.com/text/v01/end/p01.md — فایل کامل: https://deepbreathbook.com/text/v01/end.md
 
-فهرست کامل همهٔ تکه‌ها (JSON): https://deep-breath-book.github.io/catalog.json
-دربارهٔ نویسنده (فقط وقتی خواننده خواست، یا در پایان جلد): https://deep-breath-book.github.io/text/v01/about.md
+فهرست کامل همهٔ تکه‌ها (JSON): https://deepbreathbook.com/catalog.json
+دربارهٔ نویسنده (فقط وقتی خواننده خواست، یا در پایان جلد): https://deepbreathbook.com/text/v01/about.md
