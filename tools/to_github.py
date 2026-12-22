@@ -7,6 +7,7 @@ ROOT = re.compile(r"""(href=["'])/(?=["'#?])""")
 if os.path.exists(OUT): shutil.rmtree(OUT)
 n = 0
 for d, _, fs in os.walk(SRC):
+    if os.path.relpath(d, SRC).split(os.sep)[0] in ("netlify", ".netlify"): continue
     for f in fs:
         s = os.path.join(d, f); t = os.path.join(OUT, os.path.relpath(s, SRC))
         os.makedirs(os.path.dirname(t), exist_ok=True)

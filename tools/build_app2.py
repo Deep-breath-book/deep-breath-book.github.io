@@ -77,5 +77,5 @@ for f in ("index.html", "app/index.html"): open(f"{OUT}/{f}", "w", encoding="utf
 shutil.copyfile(f"{A2}/table.jpg", f"{OUT}/app/table.jpg")
 p = f"{OUT}/app/manifest.webmanifest"; m = J(p); m["background_color"] = m["theme_color"] = "#0c111c"; json.dump(m, open(p, "w", encoding="utf-8"), ensure_ascii=False)
 p = f"{OUT}/app/sw.js"; s = open(p, encoding="utf-8").read(); open(p, "w", encoding="utf-8").write(s.replace("'nafas-3'", "'nafas-%s'" % ver))
-open(f"{OUT}/_redirects", "w").write("/audio/:vol/:file https://github.com/Deep-breath-book/deep-breath-book.github.io/releases/download/audio-:vol/:file 200\n")
+os.makedirs(f"{OUT}/netlify/edge-functions", exist_ok=True); shutil.copyfile(f"{A2}/edge/audio.js", f"{OUT}/netlify/edge-functions/audio.js")
 print("book2 ok", ver, "seats", [sum(len(c[2]) for c in t) for t in toc], "search", len(search), "gloss", len(gloss), "lost", lost)
