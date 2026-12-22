@@ -40,8 +40,8 @@ b,strong,h2,h3{font-weight:800}
 
 <style>
 .note{border-bottom:1px solid var(--line);color:var(--soft);text-align:center;font-size:.78rem;padding:.4rem 1rem;letter-spacing:0}
-.hero{min-height:min(100svh,860px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2.2rem 0 2.6rem;background:radial-gradient(70% 50% at 50% 30%,var(--bg2),transparent 75%)}
-.emb{position:relative;display:block;margin:0 auto;padding:0;border:0;background:none;width:min(64vw,260px);aspect-ratio:1}
+.hero{min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:3.2rem 0 .6rem;background:radial-gradient(70% 50% at 50% 30%,var(--bg2),transparent 75%)}
+.emb{position:relative;display:block;margin:0 auto;padding:0;border:0;background:none;width:min(44vw,170px);aspect-ratio:1}
 .emb .bimg{width:100%;height:100%;display:block;transform:scale(.86);transition:transform 5s cubic-bezier(.37,0,.63,1),filter 5s;filter:brightness(.85)}
 .emb.in .bimg{transform:scale(1.06);filter:brightness(1.15) drop-shadow(0 0 18px rgba(227,197,135,.35))}
 .emb svg{width:100%;height:100%;display:block;overflow:visible}
@@ -51,7 +51,7 @@ b,strong,h2,h3{font-weight:800}
 .emb.in .l2{transform:scale(1.03) rotate(18deg)}.emb.in .l3{transform:scale(1.08) rotate(-18deg);opacity:1}.emb.in .l4{transform:scale(1.12) rotate(36deg);opacity:1}
 .emb .halo{transition:opacity 5s;opacity:.4}.emb.in .halo{opacity:1}
 @keyframes spin{to{transform:rotate(360deg)}}
-.emb b{position:absolute;inset:0;display:grid;place-items:center;font-weight:400;font-size:.95rem;color:var(--gold2);transition:opacity .6s}
+.emb b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:400;font-size:.95rem;color:var(--gold2);transition:opacity .6s}
 .emb b.ph{font-weight:800;font-size:1.05rem}
 .invite{margin:0 0 1rem;font-size:1.08rem;font-weight:400;color:var(--gold2)}
 .bdots{display:flex;gap:7px;justify-content:center;height:8px;margin-top:.3rem;opacity:0;transition:opacity .6s}.bdots.on{opacity:1}.bdots i{width:6px;height:6px;border-radius:50%;border:1px solid var(--gold)}.bdots i.f{background:var(--gold)}
@@ -155,11 +155,11 @@ dialog .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:
 .books{position:absolute;inset:26px 10px 14px;display:flex;align-items:flex-end;justify-content:center;gap:3px}
 .plank{position:absolute;left:-12px;right:-12px;bottom:0;height:14px;background:linear-gradient(#7a4a24,#4e2d14 60%,#2e190b);box-shadow:0 6px 10px rgba(0,0,0,.6)}
 .shelfimg{position:relative;width:calc(100% + 2.6rem);margin:0 -1.3rem}.shelfimg img{width:100%;height:auto;display:block}
-.hot{position:absolute;translate:-50% -50%;width:13%;height:21.5%;border-radius:4px;transition:transform .35s cubic-bezier(.3,.6,.3,1),box-shadow .3s}
+.hot{position:absolute;translate:-50% -50%;width:10.6%;height:25.3%;border-radius:4px;container-type:size;transition:transform .35s cubic-bezier(.3,.6,.3,1),box-shadow .3s}
 .hot:focus-visible,.hot:hover{box-shadow:0 0 0 2px #e3c587,0 0 24px rgba(227,197,135,.45)}
-.hot.pull{transform:translateY(-8%) scale(1.04);box-shadow:0 0 0 2px #e3c587,0 0 30px rgba(227,197,135,.6)}
-.hot i{position:absolute;left:50%;top:31%;translate:-50% -50%;width:72%;text-align:center;font:700 clamp(.5rem,2.3vw,.74rem)/1.35 "Noto Naskh Arabic",Vazirmatn,serif;color:#f6dc98;text-shadow:0 1px 2px #000,0 0 4px #000;font-style:normal}
-.hot em{position:absolute;left:50%;top:84%;translate:-50% -50%;font:700 clamp(.5rem,2vw,.66rem)/1 Vazirmatn;color:#e3c587;font-style:normal;text-shadow:0 1px 2px #000}
+.hot.pull{transform:translateY(-6%) scale(1.04);box-shadow:0 0 0 2px #e3c587,0 0 30px rgba(227,197,135,.6)}
+.hot i{position:absolute;left:50%;top:48.5%;translate:-50% -50%;width:58%;height:38%;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;text-align:center;font:700 min(24cqw,7.5cqh)/1.75 "Noto Nastaliq Urdu","Noto Naskh Arabic",serif;color:transparent;background:linear-gradient(90deg,#fbe7ad,#d6a54c 55%,#f3d58f);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 1px 1px rgba(0,0,0,.9));font-style:normal;overflow:hidden}
+.hot em{position:absolute;left:50%;top:104%;translate:-50% -50%;white-space:nowrap;font:700 min(17cqw,5cqh)/1 Vazirmatn,sans-serif;color:#f0d28e;font-style:normal;text-shadow:0 1px 2px #000}
 .spine{position:relative;display:block;border-radius:3px 3px 1px 1px;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(255,255,255,.12) 30%,rgba(255,255,255,.05) 55%,rgba(0,0,0,.5)),var(--lc);box-shadow:inset 0 0 0 1px rgba(0,0,0,.4),2px 0 3px rgba(0,0,0,.5);text-decoration:none;transition:transform .35s cubic-bezier(.3,.6,.3,1)}
 .spine::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 2px,transparent 2px 4px);pointer-events:none}
 .spine:hover,.spine:focus-visible{transform:translateY(-6px)}
@@ -212,7 +212,7 @@ ol{margin:0;padding-inline-start:1.3rem}
     <h2 class="sh">کتابخانه</h2>
     <div class="stats"><span><b>۱۰</b>جلد</span><span><b>۱۲۵</b>فصل</span><span><b>حدود ۶۸</b>ساعت شنیدن</span></div>
     <p class="sub">هر کتاب را لمس کن تا بازش کنی.</p>
-    <div class="shelfimg"><img src="/app/img/shelf-03.webp" alt="قفسهٔ چوبی منبت با ده کتاب چرمی تذهیب‌شده، پنج در هر طبقه" width="941" height="1672"><div id="shelfHot"></div></div>
+    <div class="shelfimg"><img src="/app/img/shelf-04.webp" alt="قفسهٔ چوبی منبت با ده کتاب چرمی تذهیب‌شده، پنج در هر طبقه" width="941" height="1671"><div id="shelfHot"></div></div>
   </section>
   <section class="blk" id="miz">
     <h2 class="sh">دور میز</h2>
@@ -281,7 +281,7 @@ ol{margin:0;padding-inline-start:1.3rem}
 .cvimg{position:relative;width:100%;height:100%}.cvimg img{width:100%;height:100%;object-fit:cover;display:block}
 .cvimg span{position:absolute;left:50%;translate:-50% -50%;white-space:nowrap;color:transparent;background:linear-gradient(180deg,#fbe7ad,#d1a14a 55%,#f0cf86);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 1px 1px rgba(0,0,0,.8))}
 .ct1{top:11.6%;font:700 clamp(.85rem,4.2cqw,1.25rem)/1 "Noto Nastaliq Urdu",serif;padding-top:.3em}
-.ct2{top:83%;font:700 clamp(.55rem,2.6cqw,.8rem)/1 Vazirmatn}
+.ct2{top:83%;font:700 clamp(.6rem,3.2cqw,.95rem)/1.9 "Noto Nastaliq Urdu",serif}
 .book .front{container-type:inline-size}
 .book .front::after{content:"";position:absolute;inset:0 0 0 auto;width:14px;background:linear-gradient(90deg,rgba(0,0,0,0),rgba(0,0,0,.45) 60%,rgba(255,255,255,.08));pointer-events:none}
 .book .rib{position:absolute;bottom:-26px;left:30%;width:12px;height:40px;background:linear-gradient(90deg,#6e1418,#a32a27,#6e1418);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%);transform:translateZ(-8px)}
@@ -559,8 +559,8 @@ const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.par
 /* قفسه */
 const shelfHot=document.getElementById('shelfHot');
 V.forEach((v,i)=>{const b=document.createElement('a');b.href='#v'+(i+1);b.className='hot';const col=4-i%5,top=i<5;
- b.style.left=(21.1+14.6*col)+'%';b.style.top=(top?40.6:66.6)+'%';b.setAttribute('aria-label','جلد '+ORD[i]+': '+v[0]);
- b.innerHTML='<i></i><em>'+fa(i+1)+'</em>';b.firstChild.textContent=v[0];
+ b.style.left=(27.2+11.4*col)+'%';b.style.top=(top?39.85:70.85)+'%';b.setAttribute('aria-label','جلد '+ORD[i]+': '+v[0]);
+ b.innerHTML='<i></i><em></em>';b.firstChild.textContent=v[0];b.lastChild.textContent='جلد '+ORD[i];
  b.addEventListener('click',e=>{e.preventDefault();b.classList.add('pull');setTimeout(()=>{location.hash='v'+(i+1);b.classList.remove('pull')},420)});
  shelfHot.appendChild(b)});
 
