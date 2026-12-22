@@ -13,7 +13,7 @@
 - فصل ۸: کسی آن داخل هست؟ — ۶ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v03/c08/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v03/c08.md
 - فصل ۹: انتخاب کردم یا انتخاب شدم؟ — ۶ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v03/c09/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v03/c09.md
 - فصل ۱۰: ذهن سوار بر بدن؟ — ۶ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v03/c10/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v03/c10.md
-- فصل ۱۱: ما همان چیزی هستیم که می‌خوریم؟ — ۷ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v03/c11/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v03/c11.md
+- فصل ۱۱: ما تبدیل به آن چیزی می‌شویم که می‌خوریم؟ — ۷ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v03/c11/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v03/c11.md
 - فصل ۱۲: از فردا ترک می‌کنم؟ — ۶ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v03/c12/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v03/c12.md
 - فصل ۱۳: دیوانه که نیستم؟ — ۷ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v03/c13/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v03/c13.md
 - فصل ۱۴: پشت پرده؟ — ۸ تکه — تکهٔ اول: https://deep-breath-book.github.io/text/v03/c14/p01.md — فایل کامل: https://deep-breath-book.github.io/text/v03/c14.md

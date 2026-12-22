@@ -389,7 +389,7 @@ body[data-view=read] .foot,body[data-view=book] .foot{display:none}
         <div id="sar"><svg class="sarlo" viewBox="0 0 400 70" aria-hidden="true"><defs><linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#b88a3a"/><stop offset=".5" stop-color="#f0d590"/><stop offset="1" stop-color="#b88a3a"/></linearGradient></defs>
           <rect x="2" y="6" width="396" height="58" style="fill:var(--acc)"/><rect x="2" y="6" width="396" height="58" fill="none" stroke="url(#sg)" stroke-width="2"/><rect x="8" y="12" width="384" height="46" fill="none" stroke="#c99a45" stroke-width=".7"/>
           <g fill="none" stroke="#d9b66a" stroke-width="1"><path d="M20 35 C 50 14, 80 56, 110 35 S 170 14, 200 35 S 260 56, 290 35 S 350 14, 380 35"/><path d="M20 35 C 50 56, 80 14, 110 35 S 170 56, 200 35 S 260 14, 290 35 S 350 56, 380 35" opacity=".6"/></g>
-          <path d="M110 35 Q122 16 200 14 Q278 16 290 35 Q278 54 200 56 Q122 54 110 35Z" fill="#f3ead3" stroke="url(#sg)" stroke-width="1.6"/>
+          <path id="sarov" d="M110 35 Q122 16 200 14 Q278 16 290 35 Q278 54 200 56 Q122 54 110 35Z" fill="#f3ead3" stroke="url(#sg)" stroke-width="1.6"/>
           <g fill="#c99a45"><circle cx="20" cy="35" r="3"/><circle cx="380" cy="35" r="3"/><path d="M200 2 l5 5 -5 5 -5 -5z M200 58 l5 5 -5 5 -5 -5z"/></g></svg>
           <span id="sart"></span></div>
         <div id="pbody" class="pbody"></div>
@@ -620,7 +620,13 @@ let pages=[],PO=[],pi=0,ch=0,VOL=null;
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'$1');
 function blockEl(b,bi){const tag={p:'p',h2:'h2',h3:'h3',q:'blockquote',li:'p'}[b[0]]||'p';const e=document.createElement(tag);if(b[0]==='li')e.className='li';e.innerHTML=inl(b[1]);if(bi!=null)e.dataset.b=bi;return e}
-function paginate(){const C=VOL[ch];const sar=document.getElementById('sar');sar.hidden=false;document.getElementById('sart').textContent=C.t;sheet.style.setProperty('--sar',(sar.offsetHeight+16)+'px');
+/* عنوان بلند: اول بیضی قاب پهن می‌شود، بعد اگر لازم بود حرف کمی ریز */
+function fitSar(){const t=document.getElementById('sart'),o=document.getElementById('sarov'),W=document.getElementById('sar').offsetWidth;t.style.fontSize='';o.removeAttribute('transform');if(!W)return;
+  const r=document.createRange();r.selectNodeContents(t);const w=r.getBoundingClientRect().width,m=W*.38;if(w<=m)return;const k=Math.min(1.9,w/m);o.setAttribute('transform','translate(200 0) scale('+k.toFixed(3)+' 1) translate(-200 0)');
+  if(w>m*k)t.style.fontSize=(parseFloat(getComputedStyle(t).fontSize)*m*k/w).toFixed(2)+'px'}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitSar);
+if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',fitSar);
+function paginate(){const C=VOL[ch];const sar=document.getElementById('sar');sar.hidden=false;document.getElementById('sart').textContent=C.t;fitSar();sheet.style.setProperty('--sar',(sar.offsetHeight+16)+'px');
   meas.innerHTML='';meas.className='pbody first';pages=[];let cur=[];const fits=()=>meas.scrollHeight<=meas.clientHeight+1;
   const flush=()=>{pages.push(cur);cur=[];meas.innerHTML='';meas.className='pbody'};
   for(const [bi,b] of C.b.entries()){let e=blockEl(b,bi);meas.appendChild(e);if(fits()){cur.push(e.outerHTML);continue}
