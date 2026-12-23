@@ -17,6 +17,7 @@ def build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE):
         nonlocal h
         assert x in h, ("missing", x[:90]); assert n is None or h.count(x) == n, (x[:60], h.count(x)); h = h.replace(x, y)
     h, k = re.subn(r"\.replace\(/[^/\n]*[\u0600-\u06FF][^/\n]*/g,'[^']*'\)", "", h); print("normalizers dropped:", k)
+    rep("const norm=t=>t.", "const norm=t=>t.replace(/[\u2018\u2019]/g,\"'\").replace(/[\u201C\u201D]/g,'\"').", 1)   # جست‌وجوی انگلیسی: آپاستروف و گیومهٔ خمیده و صاف یکی حساب شوند
     rep("[name=where]').value=ctxt||''", "[name=where]').value=ctxt||'English site'")
     miss = []
     for l in open(f"{AE}/ui.tsv", encoding="utf-8"):
