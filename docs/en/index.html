@@ -90,7 +90,7 @@ body:not([data-view=home]) .moreB{display:none}
 .more{position:fixed;inset:0;z-index:70;overflow:auto;background:rgba(8,11,19,.97);padding:0 1.3rem 3rem;overscroll-behavior:contain}
 .mhd{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:.9rem 0;background:rgba(8,11,19,.97);color:var(--gold2);z-index:1}
 .mintro{text-align:center;padding-top:.5rem}.mintro h1{font-size:2.2rem;margin:.2rem 0}
-body.mopen{overflow:hidden}
+body.mopen{overflow:hidden}body.mopen #tour{z-index:80}
 
 </style>
 <div class="note"><a href="/" lang="fa" hreflang="fa" style="color:var(--gold2)">فارسی</a></div>
@@ -688,7 +688,7 @@ addEventListener('hashchange',route);
 function openBook(i){curV=i;const v=V[i];setView('book');document.documentElement.style.setProperty('--acc',ACC[i]);
   const b=bookV.querySelector('.book');b.classList.remove('open');b.querySelector('.front').innerHTML=coverSVG(i);
   const tp=document.getElementById('tocpage');tp.innerHTML='<p class="wait">…</p>';
-  document.getElementById('lsBk').hidden=NA(i);getToc().then(T=>{document.getElementById('lsBk').hidden=NA(i);const t=T[i];if(!t){location.hash='shelf';return}tp.innerHTML='';
+  document.getElementById('lsBk').hidden=NA(i);document.getElementById('lsBk').textContent=i>9?'Listen to this book':'Listen to this volume';getToc().then(T=>{document.getElementById('lsBk').hidden=NA(i);const t=T[i];if(!t){location.hash='shelf';return}tp.innerHTML='';
     const add=(tag,c,x)=>{const e=document.createElement(tag);if(c)e.className=c;if(x!=null)e.textContent=x;tp.appendChild(e);return e};
     add('p','tk',i>9?'Second Wind · Book '+ORD[i]:'Deep Breath · Volume '+ORD[i]+' · '+(i<5?'the Inhale side':'the Exhale side'));add('h2','',v[0]);add('p','ts',v[1]);
     add('p','tm',fa(t.length-2)+' chapters · '+v[3]);add('i','orn');
@@ -767,7 +767,7 @@ function chipsUp(){const c=document.getElementById('chips');if(!c||!VOL)return;c
 const AUB='https://github.com/Deep-breath-book/deep-breath-book.github.io/releases/download/';
 const au=document.getElementById('au'),plB=document.getElementById('pl'),plT=document.getElementById('plT'),plP=document.getElementById('plP'),plS=document.getElementById('plS'),plC=document.getElementById('plC');
 const sayB=document.getElementById('say');
-const APL=/iP(hone|ad|od)/.test(navigator.userAgent)||/^((?!chrome|chromium|android|crios|fxios).)*safari/i.test(navigator.userAgent),auU=(two,vv,f)=>two!==APL?'https://raw.githubusercontent.com/Deep-breath-book/deep-breath-book.github.io/refs/audio/en-'+vv+'/'+f:AUB+'audio-'+vv+'/'+f;
+const APL=/iP(hone|ad|od)/.test(navigator.userAgent)||/^((?!chrome|chromium|android|crios|fxios).)*safari/i.test(navigator.userAgent),auU=(two,vv,f)=>two!==APL?'https://raw.githubusercontent.com/Deep-breath-book/deep-breath-book.github.io/refs/audio/en-'+vv+'/'+f:AUB+'audio-en-'+vv+'/'+f;
 let AP=null,seekTo=null,auTry=0;
 const ICO={play:'<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',pause:'<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>'};
 const plain=s=>s.replace(/\*\*/g,'').replace(/\*(.+?)\*/g,'$1');
@@ -833,12 +833,15 @@ function seatTable(){const [n,q,S]=TOC[tv][tc];seatsEl.innerHTML='';const pos=MA
     b.onclick=()=>{seatsEl.querySelectorAll('.seat').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');fn()};seatsEl.appendChild(b);return b};
   S.slice(0,8).forEach(([qt,sm,lab],k)=>mk(pos[k],lab||qt.replace(/[«»]/g,''),'',()=>tfill(()=>{tEl('p','k',(lab?lab+' · ':'')+'View '+fa(k+1)+' of '+fa(S.length));tEl('b','',qt);tEl('p','',sm);viewBtns(tv+'-'+tc+'-'+k);const a=tEl('a','','Read the full case');a.href='#'+HV(tv)+'-r'+tc}),'View '+fa(k+1)+': '+qt));
   mk(5,'Your seat','you',()=>tfill(()=>{tEl('p','k','Your seat');tEl('b','','The verdict is yours');tEl('p','','Hear everyone out, look at the evidence, and take a place you can give reasons for.');const a=tEl('a','','Start');a.href='#'+HV(tv)+'-r'+tc}),'Your seat');
-  narr()}
+  seatFit();narr()}
+
+function seatFit(){seatsEl.querySelectorAll('.seat').forEach(b=>{b.style.width='';const s=b.firstChild;if(s&&s.scrollHeight>s.clientHeight+1)b.style.width='max-content'})}
+if(window.ResizeObserver)new ResizeObserver(seatFit).observe(seatsEl);if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',seatFit);
 selV.onchange=()=>{tv=+selV.value;tc=1;fillC();seatTable()};selC.onchange=()=>{tc=+selC.value;seatTable()};
 function setTable(v,c){tv=v;tc=c;selV.value=v;fillC();seatTable()}
 getToc().then(()=>{let v=0,c=1;try{const p=JSON.parse(localStorage.getItem('dben-last')||'null');if(p&&p.v<10){v=p.v;c=Math.max(1,Math.min(TOC[p.v].length-2,p.c))}}catch(e){}setTable(v,c)});
 
-const norm=t=>t.replace(/[\u064B-\u0652\u0670]/g,'').replace(/\u200c/g,' ').toLowerCase();
+const norm=t=>t.replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/[\u064B-\u0652\u0670]/g,'').replace(/\u200c/g,' ').toLowerCase();
 const qIn=document.getElementById('askQ'),res=document.getElementById('askRes');
 function askAI(which){const q=qIn.value.trim();if(!q){qIn.focus();return}
   const p='Hello. I am reading the book “Deep Breath.” The guide and the addresses of all the texts are here: https://deepbreathbook.com/en/llms.txt\n\nMy question: '+q+'\n\nPlease answer only from the text of the book itself: first a short summary, then say which volume and chapter it is in and give the address of that piece, and finish with an interesting point or question from the same chapter that makes me want to read the original. Say clearly whenever something is your own and not from the book.';
@@ -862,34 +865,35 @@ function search(){const q=norm(qIn.value.trim()),tok=++sTok;if(q.length<2){res.i
         const i=Math.max(0,x[4].indexOf(words[0])-60),sn=(i?'…':'')+t.slice(i,i+170)+'…';const p=document.createElement('span');p.textContent=sn;a.append(k2,p);res.appendChild(a);
         if(n>=30)break}}}
     if(tok!==sTok)return;
-    if(bad){c.textContent=(n?fa(n)+' results'+'. ':'')+'The rest of the book did not load. Check your connection and search again.';return}
+    if(bad){c.textContent=(n?fa(n)+(n===1?' result':' results')+'. ':'')+'The rest of the book did not load. Check your connection and search again.';return}
     if(!n){c.textContent='Nothing found. Try asking your AI.';return}
-    c.textContent=fa(n)+(n>=30?' first results':' results');sRest(ids)})}
+    c.textContent=fa(n)+(n>=30?' first results':n===1?' result':' results');sRest(ids)})}
 qIn.addEventListener('focus',()=>{sPart(0).catch(()=>{})},{once:true});
 let st0;qIn.addEventListener('input',()=>{clearTimeout(st0);st0=setTimeout(search,350)});
 document.getElementById('askF').addEventListener('submit',e=>{e.preventDefault();search()});
 
 
 const fbD=document.getElementById('fbD');
-function openFb(kind,ctxt){fbD.querySelector('[name=kind]').value=kind||'Feedback';fbD.querySelector('[name=where]').value=ctxt||'English site';fbD.querySelector('.fbok').hidden=true;fbD.querySelector('form').hidden=false;const tx=fbD.querySelector('[name=text]');try{if(!tx.value)tx.value=localStorage.getItem('fbDraft')||''}catch(e){}fbD.showModal()}
-fbD.querySelector('[name=text]').addEventListener('input',e=>{try{localStorage.setItem('fbDraft',e.target.value)}catch(x){}});
+function openFb(kind,ctxt){fbD.querySelector('[name=kind]').value=kind||'Feedback';fbD.querySelector('[name=where]').value=ctxt||'English site';fbD.querySelector('.fbok').hidden=true;fbD.querySelector('form').hidden=false;const tx=fbD.querySelector('[name=text]');try{if(!tx.value)tx.value=localStorage.getItem('dben-fbDraft')||''}catch(e){}fbD.showModal()}
+fbD.querySelector('[name=text]').addEventListener('input',e=>{try{localStorage.setItem('dben-fbDraft',e.target.value)}catch(x){}});
 document.querySelectorAll('[data-fb]').forEach(b=>b.addEventListener('click',()=>openFb(b.dataset.fb,'')));
 const fbR=document.getElementById('fbR');if(fbR)fbR.onclick=()=>openFb('Feedback',VOL?(V[curV][0]+' · '+VOL[ch].t+' · page '+fa(pi+1)):'');
 fbD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target,bt=f.querySelector('[type=submit]'),er=f.querySelector('.fberr');er.hidden=true;bt.disabled=true;
   
   const HOME='https://nafas-amigh'+'.netlify.app';
   fetch(HOME+'/',{method:'POST',mode:'cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
-   .then(r=>{if(!r.ok)throw 0;try{localStorage.removeItem('fbDraft')}catch(e){}f.reset();f.hidden=true;fbD.querySelector('.fbok').hidden=false}).catch(()=>{er.hidden=false}).finally(()=>{bt.disabled=false})});
+   .then(r=>{if(!r.ok)throw 0;try{localStorage.removeItem('dben-fbDraft')}catch(e){}f.reset();f.hidden=true;fbD.querySelector('.fbok').hidden=false}).catch(()=>{er.hidden=false}).finally(()=>{bt.disabled=false})});
 fbD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>fbD.close());
 
 
-const TOUR=[['emb','A deep breath together','Tap the arch at the top of the bookcase: one minute of calm breathing together.'],['shelf','The library','Ten volumes. Tap any one to open its cover, contents and text.'],['miz','At the table','Pick a volume and a chapter to see which views are sitting at the table. The front seat is yours.'],['ask','Ask the book','Type any question: we search the text, or your own AI answers from the book.'],['sndBtn','Music and sound','Change the music or turn it off here. On a book page you can listen to the text.']];
-const tour=document.getElementById('tour');let ti=0;
-function tourShow(){const [id,h,t]=TOUR[ti];const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth',block:'center'});
+const TOUR=[['emb','A deep breath together','Tap the arch at the top of the bookcase: one minute of calm breathing together.'],['shelf','The library','Ten volumes. Tap any one to open its cover, contents and text.'],['miz','At the table','Pick a volume and a chapter to see which views are sitting at the table. The front seat is yours.'],['ask','Ask the book','Under the “More” button: type any question. We search the text, or your own AI answers from the book.'],['sndBtn','Music and sound','Change the music or turn it off here. On a book page you can listen to the text.']];
+const tour=document.getElementById('tour');let ti=0,tourM=0;
+const tourMenu=o=>{if(o===!!tourM||!window.__more)return;tourM=o?1:0;window.__more(o)};
+function tourShow(){const [id,h,t]=TOUR[ti];const el=document.getElementById(id),mn=document.getElementById('more');tourMenu(!!(el&&mn.contains(el)&&(tourM||mn.hidden)));if(el)el.scrollIntoView({behavior:'smooth',block:'center'});
   document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));if(el)el.classList.add('tourhl');
   tour.querySelector('h3').textContent=h;tour.querySelector('p').textContent=t;tour.querySelector('.tn').textContent=fa(ti+1)+' of '+fa(TOUR.length);
   tour.querySelector('#tNext').textContent=ti===TOUR.length-1?'Let’s begin':'Next';tour.hidden=false}
-function tourEnd(){tour.hidden=true;document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));try{localStorage.setItem('dben-tour','1')}catch(e){}scrollTo({top:0,behavior:'smooth'})}
+function tourEnd(){tour.hidden=true;tourMenu(false);document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));try{localStorage.setItem('dben-tour','1')}catch(e){}scrollTo({top:0,behavior:'smooth'})}
 document.getElementById('tNext').onclick=()=>{ti++;ti<TOUR.length?tourShow():tourEnd()};document.getElementById('tSkip').onclick=tourEnd;
 document.getElementById('tourBtn').onclick=()=>{ti=0;tourShow()};
 let seen=null;try{seen=localStorage.getItem('dben-tour')}catch(e){}
@@ -1042,11 +1046,11 @@ const s2D=document.getElementById('s2D');
 s2D.querySelector('[data-close]').onclick=()=>s2D.close();
 if(/netlify\.app$/.test(location.hostname))document.body.classList.add('nb');
 route();sndUI();plP.innerHTML=ICO.play;
-if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/en/sw.js',{scope:'/en/'}).catch(()=>{});navigator.serviceWorker.ready.then(g=>g.active&&g.active.postMessage({keep:['/'].concat(performance.getEntriesByType('resource').map(x=>x.name).filter(n=>n.indexOf(location.origin+'/')===0))})).catch(()=>{})});
+if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/en/sw.js',{scope:'/en/'}).catch(()=>{});navigator.serviceWorker.ready.then(g=>g.active&&g.active.postMessage({keep:['/en/','/app/img/pl-gold.webp','/app/img/pl-wood.webp','/app/img/fr-panel.webp'].concat(performance.getEntriesByType('resource').map(x=>x.name).filter(n=>n.indexOf(location.origin+'/')===0))})).catch(()=>{})});
 
 (()=>{const b=document.getElementById('moreB'),m=document.getElementById('more'),x=document.getElementById('moreX');
 const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o);document.body.classList.toggle('mopen',o);if(o)x.focus();else b.focus()};
-b.addEventListener('click',()=>set(true));x.addEventListener('click',()=>set(false));
+window.__more=set;b.addEventListener('click',()=>set(true));x.addEventListener('click',()=>set(false));
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden)set(false)});
 m.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a)set(false)});})();
 (()=>{const mq=matchMedia('(orientation:landscape) and (max-height:560px)');let t0=0,x0=0;

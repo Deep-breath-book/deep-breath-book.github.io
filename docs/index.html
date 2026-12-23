@@ -91,7 +91,7 @@ body:not([data-view=home]) .moreB{display:none}
 .more{position:fixed;inset:0;z-index:70;overflow:auto;background:rgba(8,11,19,.97);padding:0 1.3rem 3rem;overscroll-behavior:contain}
 .mhd{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:.9rem 0;background:rgba(8,11,19,.97);color:var(--gold2);z-index:1}
 .mintro{text-align:center;padding-top:.5rem}.mintro h1{font-size:2.2rem;margin:.2rem 0}
-body.mopen{overflow:hidden}
+body.mopen{overflow:hidden}body.mopen #tour{z-index:80}
 
 </style>
 <div class="note"><a href="https://deepbreathbook.com/en/" lang="en" style="color:var(--gold2)">English</a></div>
@@ -292,7 +292,7 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
   <section class="blk" id="ask">
     <h2 class="sh">از کتاب بپرس</h2>
     <p class="sub">یک کلمه یا یک سؤال بنویس. در متن ده جلد می‌گردیم، یا هوش مصنوعی خودت از روی کتاب خلاصه می‌دهد.</p>
-    <form id="askF" class="askf"><input id="askQ" type="search" placeholder="مثلاً: آزادی اراده، کوروش، چرا باور می‌کنیم؟" autocomplete="off"><button type="submit" class="btn" style="max-width:none">بگرد</button></form>
+    <form id="askF" class="askf"><input id="askQ" type="search" placeholder="مثلاً: قانون جذب، کوروش، چرا باور می‌کنیم؟" autocomplete="off"><button type="submit" class="btn" style="max-width:none">بگرد</button></form>
     <div class="askai"><button type="button" class="btn line" id="askG"><img class="aiic" src="/app/img/ai-chatgpt.webp" alt="" width="96" height="96">بپرس از ChatGPT</button><button type="button" class="btn line" id="askC"><img class="aiic" src="/app/img/ai-claude.webp" alt="" width="96" height="96">بپرس از Claude</button></div>
     <div id="askRes"></div>
   </section>
@@ -697,7 +697,7 @@ addEventListener('hashchange',route);
 function openBook(i){curV=i;const v=V[i];setView('book');document.documentElement.style.setProperty('--acc',ACC[i]);
   const b=bookV.querySelector('.book');b.classList.remove('open');b.querySelector('.front').innerHTML=coverSVG(i);
   const tp=document.getElementById('tocpage');tp.innerHTML='<p class="wait">…</p>';
-  document.getElementById('lsBk').hidden=NA(i);getToc().then(T=>{document.getElementById('lsBk').hidden=NA(i);const t=T[i];if(!t){location.hash='shelf';return}tp.innerHTML='';
+  document.getElementById('lsBk').hidden=NA(i);document.getElementById('lsBk').textContent=i>9?'این کتاب را گوش کن':'این جلد را گوش کن';getToc().then(T=>{document.getElementById('lsBk').hidden=NA(i);const t=T[i];if(!t){location.hash='shelf';return}tp.innerHTML='';
     const add=(tag,c,x)=>{const e=document.createElement(tag);if(c)e.className=c;if(x!=null)e.textContent=x;tp.appendChild(e);return e};
     add('p','tk',i>9?'نفس دوم · کتاب '+ORD[i]:'نفس عمیق · جلد '+ORD[i]+' · '+(i<5?'سمت دم':'سمت بازدم'));add('h2','',v[0]);add('p','ts',v[1]);
     add('p','tm',fa(t.length-2)+' فصل · '+v[3]);add('i','orn');
@@ -842,7 +842,10 @@ function seatTable(){const [n,q,S]=TOC[tv][tc];seatsEl.innerHTML='';const pos=MA
     b.onclick=()=>{seatsEl.querySelectorAll('.seat').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');fn()};seatsEl.appendChild(b);return b};
   S.slice(0,8).forEach(([qt,sm,lab],k)=>mk(pos[k],lab||qt.replace(/[«»]/g,''),'',()=>tfill(()=>{tEl('p','k',(lab?lab+' · ':'')+'نگرش '+fa(k+1)+' از '+fa(S.length));tEl('b','',qt);tEl('p','',sm);viewBtns(tv+'-'+tc+'-'+k);const a=tEl('a','','حرفش را کامل بخوان');a.href='#'+HV(tv)+'-r'+tc}),'نگرش '+fa(k+1)+': '+qt));
   mk(5,'جای تو','you',()=>tfill(()=>{tEl('p','k','جای تو');tEl('b','','داوری با خود توست');tEl('p','','حرف همه را بشنو، مدرک‌ها را ببین، و با دلیل جایی بایست.');const a=tEl('a','','شروع کن');a.href='#'+HV(tv)+'-r'+tc}),'جای تو');
-  narr()}
+  seatFit();narr()}
+/* نامی که در پلاک کناری جا نشده و بریده می‌شود: همان پلاک به اندازهٔ نوشته‌اش باز می‌شود (سقف max-width سر جایش است)؛ بقیهٔ پلاک‌ها دست نمی‌خورند */
+function seatFit(){seatsEl.querySelectorAll('.seat').forEach(b=>{b.style.width='';const s=b.firstChild;if(s&&s.scrollHeight>s.clientHeight+1)b.style.width='max-content'})}
+if(window.ResizeObserver)new ResizeObserver(seatFit).observe(seatsEl);if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',seatFit);
 selV.onchange=()=>{tv=+selV.value;tc=1;fillC();seatTable()};selC.onchange=()=>{tc=+selC.value;seatTable()};
 function setTable(v,c){tv=v;tc=c;selV.value=v;fillC();seatTable()}
 getToc().then(()=>{let v=0,c=1;try{const p=JSON.parse(localStorage.getItem('nafas-last')||'null');if(p&&p.v<10){v=p.v;c=Math.max(1,Math.min(TOC[p.v].length-2,p.c))}}catch(e){}setTable(v,c)});
@@ -892,13 +895,14 @@ fbD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const
 fbD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>fbD.close());
 
 /* راهنمای ورود برای بار اول */
-const TOUR=[['emb','با هم نفس عمیق','نام «نفس عمیق» را بالای قفسه لمس کن: یک دقیقه با هم آرام نفس می‌کشیم.'],['shelf','کتابخانه','ده جلد کتاب. هر کدام را لمس کن تا جلدش، فهرستش و متنش باز شود.'],['miz','دور میز','جلد و فصل را انتخاب کن تا ببینی کدام نگرش‌ها سر میز نشسته‌اند. صندلی جلو جای خود توست.'],['ask','از کتاب بپرس','هر سؤالی داری بنویس: در متن کتاب می‌گردیم، یا هوش مصنوعی خودت از روی کتاب جواب می‌دهد.'],['sndBtn','موسیقی و صدا','موسیقی را از این دکمه عوض یا خاموش کن. در صفحهٔ کتاب، متن را می‌شود شنید.']];
-const tour=document.getElementById('tour');let ti=0;
-function tourShow(){const [id,h,t]=TOUR[ti];const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth',block:'center'});
+const TOUR=[['emb','با هم نفس عمیق','نام «نفس عمیق» را بالای قفسه لمس کن: یک دقیقه با هم آرام نفس می‌کشیم.'],['shelf','کتابخانه','ده جلد کتاب. هر کدام را لمس کن تا جلدش، فهرستش و متنش باز شود.'],['miz','دور میز','جلد و فصل را انتخاب کن تا ببینی کدام نگرش‌ها سر میز نشسته‌اند. صندلی جلو جای خود توست.'],['ask','از کتاب بپرس','زیر دکمهٔ «بیشتر»: هر سؤالی داری بنویس. در متن کتاب می‌گردیم، یا هوش مصنوعی خودت از روی کتاب جواب می‌دهد.'],['sndBtn','موسیقی و صدا','موسیقی را از این دکمه عوض یا خاموش کن. در صفحهٔ کتاب، متن را می‌شود شنید.']];
+const tour=document.getElementById('tour');let ti=0,tourM=0;
+const tourMenu=o=>{if(o===!!tourM||!window.__more)return;tourM=o?1:0;window.__more(o)};
+function tourShow(){const [id,h,t]=TOUR[ti];const el=document.getElementById(id),mn=document.getElementById('more');tourMenu(!!(el&&mn.contains(el)&&(tourM||mn.hidden)));if(el)el.scrollIntoView({behavior:'smooth',block:'center'});
   document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));if(el)el.classList.add('tourhl');
   tour.querySelector('h3').textContent=h;tour.querySelector('p').textContent=t;tour.querySelector('.tn').textContent=fa(ti+1)+' از '+fa(TOUR.length);
   tour.querySelector('#tNext').textContent=ti===TOUR.length-1?'شروع کنیم':'بعدی';tour.hidden=false}
-function tourEnd(){tour.hidden=true;document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));try{localStorage.setItem('nafas-tour','1')}catch(e){}scrollTo({top:0,behavior:'smooth'})}
+function tourEnd(){tour.hidden=true;tourMenu(false);document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));try{localStorage.setItem('nafas-tour','1')}catch(e){}scrollTo({top:0,behavior:'smooth'})}
 document.getElementById('tNext').onclick=()=>{ti++;ti<TOUR.length?tourShow():tourEnd()};document.getElementById('tSkip').onclick=tourEnd;
 document.getElementById('tourBtn').onclick=()=>{ti=0;tourShow()};
 let seen=null;try{seen=localStorage.getItem('nafas-tour')}catch(e){}
@@ -1093,11 +1097,11 @@ const s2D=document.getElementById('s2D');
 s2D.querySelector('[data-close]').onclick=()=>s2D.close();
 if(/netlify\.app$/.test(location.hostname))document.body.classList.add('nb');
 route();sndUI();plP.innerHTML=ICO.play;
-if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js',{scope:'/'}).catch(()=>{});navigator.serviceWorker.ready.then(g=>g.active&&g.active.postMessage({keep:['/'].concat(performance.getEntriesByType('resource').map(x=>x.name).filter(n=>n.indexOf(location.origin+'/')===0))})).catch(()=>{})});
+if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js',{scope:'/'}).catch(()=>{});navigator.serviceWorker.ready.then(g=>g.active&&g.active.postMessage({keep:['/','/app/img/pl-gold.webp','/app/img/pl-wood.webp','/app/img/fr-panel.webp'].concat(performance.getEntriesByType('resource').map(x=>x.name).filter(n=>n.indexOf(location.origin+'/')===0))})).catch(()=>{})});
 
 (()=>{const b=document.getElementById('moreB'),m=document.getElementById('more'),x=document.getElementById('moreX');
 const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o);document.body.classList.toggle('mopen',o);if(o)x.focus();else b.focus()};
-b.addEventListener('click',()=>set(true));x.addEventListener('click',()=>set(false));
+window.__more=set;b.addEventListener('click',()=>set(true));x.addEventListener('click',()=>set(false));
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden)set(false)});
 m.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a)set(false)});})();
 (()=>{const mq=matchMedia('(orientation:landscape) and (max-height:560px)');let t0=0,x0=0;
