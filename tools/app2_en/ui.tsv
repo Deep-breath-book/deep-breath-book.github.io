@@ -184,6 +184,8 @@ k===0?'آغاز':k===t.length-1?'پایان':fa(k)	k===0?'Start':k===t.length-1?
 در حال گشتن در ده جلد…	Searching ten volumes…
 چیزی پیدا نشد. سؤالت را از هوش مصنوعی بپرس.	Nothing found. Try asking your AI.
 ' نتیجهٔ اول':' نتیجه'	' first results':' results'
+' نتیجه'+'. '	' results'+'. '
+بقیهٔ کتاب بار نشد. اینترنت را ببین و دوباره بگرد.	The rest of the book did not load. Check your connection and search again.
 ' · صفحهٔ '+fa(pi+1)):''	' · page '+fa(pi+1)):''
 'با هم نفس عمیق','پیش از شروع، این نشان را لمس کن: یک دقیقه با هم آرام نفس می‌کشیم.'	'A deep breath together','Before you start, tap this emblem: one minute of calm breathing together.'
 'کتابخانه','ده جلد کتاب. هر کدام را لمس کن تا جلدش، فهرستش و متنش باز شود.'	'The library','Ten volumes. Tap any one to open its cover, contents and text.'

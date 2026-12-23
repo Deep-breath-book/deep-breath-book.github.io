@@ -615,7 +615,7 @@ const ORD=['یکم','دوم','سوم','چهارم','پنجم','ششم','هفتم
 const LEATHER=['#1b2f61','#1d4636','#1c1a20','#2c2046','#6f1b1c','#17474c','#5e3a14','#4a1522','#454020','#0f1736'];
 const ACC=['#1d3460','#1f4d3b','#2b2a30','#3a2a5c','#7c2421','#1c5257','#6a4316','#5a1a29','#4d4822','#16214a'];
 /* «نفس دوم»: کتاب‌های جدا؛ شمارهٔ درونی ۱۰ تا ۱۵، نشانی #s1 تا #s6. آنچه در toc2.json است خواندنی است */
-const S2=['خدا انسان را آفرید، یا انسان خدا را؟','از آسمان آمد، یا از زمین؟','حق با زن است، یا با مرد؟','قدرت مال مردم است، یا مردم مال قدرت؟','ما زبان را نگه داشتیم، یا زبان ما را؟','راه را گم کردیم، یا راه را بستند؟'],S2VER='75e87a61';S2.forEach((t,i)=>{V[10+i]=[t,'',0,'',0];ORD[10+i]=ORD[i];ACC[10+i]=['#1b2f61','#5e3a14','#5a1a29','#4d4822','#1c5257','#1f4d3b'][i]});
+const S2=['خدا انسان را آفرید، یا انسان خدا را؟','از آسمان آمد، یا از زمین؟','حق با زن است، یا با مرد؟','قدرت مال مردم است، یا مردم مال قدرت؟','ما زبان را نگه داشتیم، یا زبان ما را؟','راه را گم کردیم، یا راه را بستند؟'],S2VER='ca7e5f4d';S2.forEach((t,i)=>{V[10+i]=[t,'',0,'',0];ORD[10+i]=ORD[i];ACC[10+i]=['#1b2f61','#5e3a14','#5a1a29','#4d4822','#1c5257','#1f4d3b'][i]});
 const NA=i=>i>9&&!(TOC&&TOC.au&&TOC.au[i]),HV=i=>i>9?'s'+(i-9):'v'+(i+1),J2=f=>fetch('/data/book2/'+f+'.json?v='+S2VER).then(r=>r.ok?r.json():{}).catch(()=>({}));
 const star=(n,k,r,rot=0)=>{const p=[];for(let i=0;i<n;i++){const a=(rot+i*360/n)*Math.PI/180;p.push([r*Math.sin(a),-r*Math.cos(a)])}let d='',seen=new Set();for(let s=0;s<n;s++){if(seen.has(s))continue;let i=s;d+=`M${p[i][0].toFixed(1)} ${p[i][1].toFixed(1)}`;do{seen.add(i);i=(i+k)%n;d+=`L${p[i][0].toFixed(1)} ${p[i][1].toFixed(1)}`}while(i!==s);d+='Z'}return d};
 const EMBLEM=[
@@ -683,8 +683,8 @@ V.slice(0,10).forEach((v,i)=>{const b=document.createElement('a');b.href='#'+HV(
 
 /* نمایش‌ها */
 const home=document.getElementById('homeView'),bookV=document.getElementById('bookView'),readV=document.getElementById('readView');
-let TOC=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):Promise.all([fetch('/data/book2/toc.json?v=08738962').then(r=>r.json()),J2('toc2')]).then(([j,s])=>{for(const k in s){const i=+k+9;(j.au=j.au||{})[i]=s[k].audio;j[i]=s[k].toc;V[i][1]=s[k].sub;V[i][3]=s[k].time}return TOC=j});
-const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/data/book2/'+(n>10?'s'+String(n-10).padStart(2,'0')+'.json?v='+S2VER:'v'+String(n).padStart(2,'0')+'.json?v=08738962')).then(r=>r.json()).then(j=>TEXT[n]=j);
+let TOC=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):Promise.all([fetch('/data/book2/toc.json?v=126ff0f3').then(r=>r.json()),J2('toc2')]).then(([j,s])=>{for(const k in s){const i=+k+9;(j.au=j.au||{})[i]=s[k].audio;j[i]=s[k].toc;V[i][1]=s[k].sub;V[i][3]=s[k].time}return TOC=j});
+const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/data/book2/'+(n>10?'s'+String(n-10).padStart(2,'0')+'.json?v='+S2VER:'v'+String(n).padStart(2,'0')+'.json?v=126ff0f3')).then(r=>r.json()).then(j=>TEXT[n]=j);
 let curV=0;
 function setView(x){home.hidden=x!=='home';bookV.hidden=x!=='book';readV.hidden=x!=='read';document.body.dataset.view=x;scrollTo(0,0)}
 function route(){const h=location.hash.slice(1);let m;
@@ -847,22 +847,34 @@ selV.onchange=()=>{tv=+selV.value;tc=1;fillC();seatTable()};selC.onchange=()=>{t
 function setTable(v,c){tv=v;tc=c;selV.value=v;fillC();seatTable()}
 getToc().then(()=>{let v=0,c=1;try{const p=JSON.parse(localStorage.getItem('nafas-last')||'null');if(p&&p.v<10){v=p.v;c=Math.max(1,Math.min(TOC[p.v].length-2,p.c))}}catch(e){}setTable(v,c)});
 /* از کتاب بپرس: جست‌وجوی کلمه‌ای و پرسیدن از هوش مصنوعی خود خواننده */
-let IDX=null;const norm=t=>t.replace(/[ي]/g,'ی').replace(/[ك]/g,'ک').replace(/[\u064B-\u0652\u0670]/g,'').replace(/\u200c/g,' ').replace(/[أإآ]/g,'ا').replace(/ۀ/g,'ه').toLowerCase();
+const norm=t=>t.replace(/[ي]/g,'ی').replace(/[ك]/g,'ک').replace(/[\u064B-\u0652\u0670]/g,'').replace(/\u200c/g,' ').replace(/[أإآ]/g,'ا').replace(/ۀ/g,'ه').toLowerCase();
 const qIn=document.getElementById('askQ'),res=document.getElementById('askRes');
 function askAI(which){const q=qIn.value.trim();if(!q){qIn.focus();return}
   const p='درود. کتاب «نفس عمیق» را می‌خوانم. راهنمای کتاب و نشانی همهٔ متن‌ها اینجاست: https://deepbreathbook.com/llms.txt\n\nسؤال من: '+q+'\n\nلطفاً فقط از متن خود کتاب جواب بده: اول یک خلاصهٔ کوتاه، بعد بگو در کدام جلد و فصل آمده و نشانی همان تکه را بده، و آخر با یک نکته یا سؤال جذاب از همان فصل مرا کنجکاو کن که اصل متن را بخوانم. هر جا حرف خودت است و از کتاب نیست، روشن بگو.';
   open(which==='c'?'https://claude.ai/new?q='+encodeURIComponent(p):'https://chatgpt.com/?q='+encodeURIComponent(p),'_blank','noopener')}
 document.getElementById('askG').onclick=()=>askAI('g');document.getElementById('askC').onclick=()=>askAI('c');
-function search(){const q=norm(qIn.value.trim());if(q.length<2){res.innerHTML='';return}
-  res.innerHTML='<p class="small">در حال گشتن در ده جلد…</p>';
-  (IDX?Promise.resolve(IDX):Promise.all([fetch('/data/book2/search.json?v=08738962').then(r=>r.json()),J2('search2')]).then(([j,s])=>IDX=j.concat(Array.isArray(s)?s:[]).map(x=>x.concat([norm(x[3])])))).then(()=>getToc()).then(()=>{
-    const words=q.split(/\s+/).filter(Boolean),hits=[];
-    for(const x of IDX){if(words.every(w=>x[4].includes(w))){hits.push(x);if(hits.length>=30)break}}
-    res.innerHTML='';if(!hits.length){res.innerHTML='<p class="small">چیزی پیدا نشد. سؤالت را از هوش مصنوعی بپرس.</p>';return}
-    const c=document.createElement('p');c.className='small';c.textContent=fa(hits.length)+(hits.length>=30?' نتیجهٔ اول':' نتیجه');res.appendChild(c);
-    hits.forEach(([v,ch,b,t])=>{const a=document.createElement('a');a.className='hit';a.href='#'+HV(v-1)+'-r'+ch+'-b'+b;
-      const k=document.createElement('small');k.textContent=V[v-1][0]+' · '+TOC[v-1][ch][0];
-      const n=norm(t),i=Math.max(0,n.indexOf(words[0])-60),sn=(i?'…':'')+t.slice(i,i+170)+'…';const p=document.createElement('span');p.textContent=sn;a.append(k,p);res.appendChild(a)})})}
+/* جست‌وجو: هر جلد یک فایل (search-v01 … search-s06). به ترتیب جلدها می‌آیند و نتیجه‌ها همان ترتیب قدیم را دارند؛ با سی نتیجه، بقیه لازم نیست */
+const SP=[],sPart=i=>SP[i]||(SP[i]=fetch('/data/book2/search-'+(i>9?'s'+String(i-9).padStart(2,'0')+'.json?v='+S2VER:'v'+String(i+1).padStart(2,'0')+'.json?v=126ff0f3')).then(r=>r.ok?r.json():i>9&&r.status===404?[]:Promise.reject(r.status)).then(j=>(Array.isArray(j)?j:[]).map(x=>x.concat([norm(x[3])]))).catch(e=>{SP[i]=null;throw e}));
+let sTok=0,sBg=0;
+function sRest(ids){if(sBg||(navigator.connection&&navigator.connection.saveData))return;sBg=1;ids.reduce((p,i)=>p.then(()=>sPart(i)),Promise.resolve()).catch(()=>{sBg=0})}
+function search(){const q=norm(qIn.value.trim()),tok=++sTok;if(q.length<2){res.innerHTML='';return}
+  res.innerHTML='<p class="small">در حال گشتن در ده جلد…</p>';const c=res.firstChild;
+  getToc().then(async()=>{
+    const words=q.split(/\s+/).filter(Boolean),ids=V.map((_,i)=>i).filter(i=>i<10||TOC[i]);let n=0,bad=false;
+    for(let k=0;k<ids.length&&n<30;k++){
+      ids.slice(k+1,k+3).forEach(i=>sPart(i).catch(()=>{}));
+      let part;try{part=await sPart(ids[k])}catch(e){bad=true;break}
+      if(tok!==sTok)return;
+      for(const x of part){if(words.every(w=>x[4].includes(w))){const [v,ch,b,t]=x;n++;
+        const a=document.createElement('a');a.className='hit';a.href='#'+HV(v-1)+'-r'+ch+'-b'+b;
+        const k2=document.createElement('small');k2.textContent=V[v-1][0]+' · '+TOC[v-1][ch][0];
+        const i=Math.max(0,x[4].indexOf(words[0])-60),sn=(i?'…':'')+t.slice(i,i+170)+'…';const p=document.createElement('span');p.textContent=sn;a.append(k2,p);res.appendChild(a);
+        if(n>=30)break}}}
+    if(tok!==sTok)return;
+    if(bad){c.textContent=(n?fa(n)+' نتیجه'+'. ':'')+'بقیهٔ کتاب بار نشد. اینترنت را ببین و دوباره بگرد.';return}
+    if(!n){c.textContent='چیزی پیدا نشد. سؤالت را از هوش مصنوعی بپرس.';return}
+    c.textContent=fa(n)+(n>=30?' نتیجهٔ اول':' نتیجه');sRest(ids)})}
+qIn.addEventListener('focus',()=>{sPart(0).catch(()=>{})},{once:true});
 let st0;qIn.addEventListener('input',()=>{clearTimeout(st0);st0=setTimeout(search,350)});
 document.getElementById('askF').addEventListener('submit',e=>{e.preventDefault();search()});
 
@@ -892,7 +904,7 @@ document.getElementById('tourBtn').onclick=()=>{ti=0;tourShow()};
 let seen=null;try{seen=localStorage.getItem('nafas-tour')}catch(e){}
 if(!seen&&!location.hash)setTimeout(()=>{ti=0;tourShow()},1200);
 /* واژه‌نامه: اصطلاح‌های کتاب با یک لمس */
-let GL=null;fetch('/data/book2/gloss.json?v=08738962').then(r=>r.json()).then(j=>{GL=j.sort((a,b)=>b[0].length-a[0].length)}).catch(()=>{});
+let GL=null;fetch('/data/book2/gloss.json?v=126ff0f3').then(r=>r.json()).then(j=>{GL=j.sort((a,b)=>b[0].length-a[0].length)}).catch(()=>{});
 function glossMark(body){if(!GL)return;const seen=new Set();const tw=document.createTreeWalker(body,NodeFilter.SHOW_TEXT);const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
   for(const n of nodes){let t=n.nodeValue;for(const g of GL){if(seen.has(g[0]))continue;const i=t.indexOf(g[0]);if(i<0)continue;seen.add(g[0]);
       const r=document.createRange();r.setStart(n,i);r.setEnd(n,i+g[0].length);const sp=document.createElement('span');sp.className='gl';sp.dataset.g=GL.indexOf(g);r.surroundContents(sp);break}}}
@@ -911,7 +923,7 @@ ntD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const
 ntD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>ntD.close());
 /* منبع‌های فصل */
 let SRC=null;const srD=document.getElementById('srD');
-document.getElementById('srB').onclick=()=>{(SRC?Promise.resolve(SRC):Promise.all([fetch('/data/book2/sources.json?v=08738962').then(r=>r.json()),J2('sources2')]).then(([j,s])=>SRC=Object.assign(j,s))).then(S=>{const L=(S[String(curV+1)]||{})[String(ch)]||[];const ul=srD.querySelector('.srl');ul.innerHTML='';
+document.getElementById('srB').onclick=()=>{(SRC?Promise.resolve(SRC):Promise.all([fetch('/data/book2/sources.json?v=126ff0f3').then(r=>r.json()),J2('sources2')]).then(([j,s])=>SRC=Object.assign(j,s))).then(S=>{const L=(S[String(curV+1)]||{})[String(ch)]||[];const ul=srD.querySelector('.srl');ul.innerHTML='';
   srD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;
   if(!L.length){const p=document.createElement('p');p.className='small';p.textContent=ch===0||ch===VOL.length-1?'برای آغاز و پایان جلد منبع جدایی نیست.':'منبع‌های این فصل هنوز برای انتشار آماده نشده‌اند.';ul.appendChild(p)}
   L.forEach(([l,u])=>{const a=document.createElement(u?'a':'p');if(u){a.href=u;a.target='_blank';a.rel='noopener'}else a.className='sn';a.textContent=l;ul.appendChild(a)});srD.showModal()})};
@@ -936,7 +948,7 @@ const exB=document.getElementById('exB'),exD=document.getElementById('exD'),abD=
 function exUI(){const x=VOL&&VOL[ch].x;exB.hidden=!(x&&x.length)}
 function para(el,txt){txt.split(/\n\s*\n/).forEach(s=>{const p=document.createElement('p');p.textContent=plain(s);el.appendChild(p)})}
 exB.onclick=()=>{const w=exD.querySelector('.exl');w.innerHTML='';exD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;VOL[ch].x.forEach(x=>{const h=document.createElement('h4');h.textContent=x.k==='mem'?'از خاطرات نویسنده: '+x.t:x.t;w.appendChild(h);para(w,x.x);if(x.s){const s=document.createElement('small');s.textContent='منبع: '+x.s;w.appendChild(s)}});exD.showModal()};
-document.getElementById('abB').onclick=()=>{const w=document.getElementById('abT');if(!w.firstChild)getToc().then(()=>{});fetch('/data/book2/about.json?v=08738962').then(r=>r.json()).then(j=>{w.innerHTML='';para(w,j.about);abD.showModal()}).catch(()=>{})};
+document.getElementById('abB').onclick=()=>{const w=document.getElementById('abT');if(!w.firstChild)getToc().then(()=>{});fetch('/data/book2/about.json?v=126ff0f3').then(r=>r.json()).then(j=>{w.innerHTML='';para(w,j.about);abD.showModal()}).catch(()=>{})};
 [exD,abD].forEach(d=>d.querySelector('[data-close]').onclick=()=>d.close());
 {const P0='می‌خواهم کتاب «نفس عمیق» را با تو بخوانم. لطفاً این راهنما را باز کن و طبق آن میزبان من شو: https://deepbreathbook.com/llms.txt',q=encodeURIComponent(P0);document.getElementById('gpt').href='https://chatgpt.com/?q='+q+'&hints=search';document.getElementById('cld').href='https://claude.ai/new?q='+q}
 /* میز من */

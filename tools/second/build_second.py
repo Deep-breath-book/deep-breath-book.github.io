@@ -75,6 +75,7 @@ for lg in ("fa","en"):
         hr=round(words/160/30)/2
         toc2[str(n)]=dict(toc=tv,audio=int(sid in AUDIO[lg]),sub=SUB[sid][lg=="en"],time=(f"حدود {fa(int(hr))}{' و نیم' if hr%1 else ''} ساعت خواندن" if lg=="fa" else f"about {hr:g} hours of reading"))
         W(f"{root}/data/book2/{sid}.json",JS(vol))
+        W(f"{root}/data/book2/search-{sid}.json",JS([r for r in search if r[0]==n+10]))   # جست‌وجوی سبک: هر کتاب یک فایل؛ search2.json برای صفحه‌های قدیمی می‌ماند
         W(f"{root}/text/{sid}/index.md",(f"# نفس دوم — {U[0][2][0]} — فهرست و نشانی فایل‌ها\n\n" if lg=="fa" else f"# Second Wind: {U[0][2][0]}. Contents and file addresses\n\n")+"\n".join(f"- {l} — {fa(c) if lg=='fa' else c} {'تکه' if lg=='fa' else 'pieces'} — {B}/text/{sid}/{k}/p01.md" for l,c,k in rows)+"\n")
         print(lg,sid,len(vol),"words",words,"pieces",sum(r[1] for r in rows),"src",sum(len(x) for x in src2[str(n+10)].values()))
     for f,o in (("toc2",toc2),("search2",search),("sources2",src2)): W(f"{root}/data/book2/{f}.json",JS(o))
@@ -87,7 +88,7 @@ for lg in ("fa","en"):
 c=json.load(open(f"{D}/catalog.json",encoding="utf-8")); c["second_wind"]=cat["fa"]; json.dump(c,open(f"{D}/catalog.json","w",encoding="utf-8"),ensure_ascii=False,indent=1)
 c=[r for r in json.load(open(f"{D}/en/catalog.json",encoding="utf-8")) if "v" in r]+cat["en"]; W(f"{D}/en/catalog.json",json.dumps(c,ensure_ascii=False))
 x=re.sub(r"<url><loc>[^<]*/read/s0\d/[^<]*</loc></url>\n","",open(f"{D}/sitemap.xml").read()); W(f"{D}/sitemap.xml",x.replace("</urlset>","".join(f"<url><loc>{u}</loc></url>\n" for u in urls)+"</urlset>"))
-v=hashlib.sha256(b"".join(open(f,"rb").read() for r in (D,f"{D}/en") for f in sorted(glob.glob(f"{r}/data/book2/s0*.json")+glob.glob(f"{r}/data/book2/*2.json")))).hexdigest()[:8]
+v=hashlib.sha256(b"".join(open(f,"rb").read() for r in (D,f"{D}/en") for f in sorted(glob.glob(f"{r}/data/book2/s0*.json")+glob.glob(f"{r}/data/book2/search-s0*.json")+glob.glob(f"{r}/data/book2/*2.json")))).hexdigest()[:8]
 for p in ("tools/app2/index.html","docs/index.html","docs/app/index.html","docs/en/index.html"):
     h=open(f"{R}/{p}",encoding="utf-8").read(); h,k=re.subn(r"S2VER='\w+'",f"S2VER='{v}'",h); assert k==1,p; W(f"{R}/{p}",h)
 print("S2VER",v)

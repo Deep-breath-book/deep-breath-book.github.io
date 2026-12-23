@@ -2,7 +2,7 @@
 """طرح تازهٔ سایت (کتاب نفیس) را روی خروجی build_all.py می‌گذارد.
 
 usage: python3 tools/build_app2.py <src: v01..v10/*.md> <out: خروجی build_all.py>
-می‌سازد: data/book2/{v01..v10,toc,gloss,search,sources,about}.json، app/table.jpg، صفحهٔ اول و app/index.html.
+می‌سازد: data/book2/{v01..v10,toc,gloss,search,search-v01..v10,sources,about}.json، app/table.jpg، صفحهٔ اول و app/index.html.
 خوانندهٔ قدیم در app/r.html می‌ماند تا نشانی‌های قبلی کار کنند.
 """
 import json, os, re, sys, hashlib, shutil
@@ -75,6 +75,7 @@ for g in J(f"{A2}/gloss.json"):
     if hit is None: lost.append(g[0]); continue
     gloss.append(g[:5] + [hit])
 W("toc", toc); W("gloss", gloss); W("search", search); W("sources", J(f"{A2}/sources.json"))
+for v in range(1, 11): W(f"search-v{v:02d}", [r for r in search if r[0] == v])   # جست‌وجوی سبک: هر جلد یک فایل. search.json برای صفحه‌های قدیمیِ در حافظه می‌ماند
 W("about", dict(about=J(f"{OUT}/data/v01/index.json")["about"]))
 ver = hashlib.sha256(b"".join(open(f"{D}/{f}", "rb").read() for f in sorted(os.listdir(D)))).hexdigest()[:8]
 h = open(f"{A2}/index.html", encoding="utf-8").read().replace("__PLAYER__", open(f"{A2}/player.js", encoding="utf-8").read()).replace("__VER__", ver)
