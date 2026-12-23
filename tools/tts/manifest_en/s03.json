@@ -1,0 +1,37 @@
+{
+"s03-c01-p01-andrew": {
+"bytes": 875808,
+"chars": 2027,
+"file": "s03-c01-p01-andrew.mp3",
+"h": "97685c57bb30f154",
+"vol": "s03"
+},
+"s03-c01-p02-andrew": {
+"bytes": 1294992,
+"chars": 3023,
+"file": "s03-c01-p02-andrew.mp3",
+"h": "65c86d8bd44b524c",
+"vol": "s03"
+},
+"s03-c01-p03-andrew": {
+"bytes": 1423440,
+"chars": 3355,
+"file": "s03-c01-p03-andrew.mp3",
+"h": "4e5b18852a5dc92d",
+"vol": "s03"
+},
+"s03-c01-p04-andrew": {
+"bytes": 1486800,
+"chars": 3620,
+"file": "s03-c01-p04-andrew.mp3",
+"h": "2cdea74137270dcf",
+"vol": "s03"
+},
+"s03-c01-p05-andrew": {
+"bytes": 819936,
+"chars": 1875,
+"file": "s03-c01-p05-andrew.mp3",
+"h": "4238f39603bb7e06",
+"vol": "s03"
+}
+}
