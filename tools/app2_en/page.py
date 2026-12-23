@@ -39,7 +39,7 @@ def build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE):
     h = h.replace("'nafas-", "'dben-").replace("startsWith('nafas')", "startsWith('dben')").replace("NAFAS1:", "DEEPBREATH1:").replace("slice(7)", "slice(12)")
     rep("https://nafas-amigh'+'.netlify.app", "https://nafas-amigh'+'.netlify.app")
     # صدا
-    rep("-farid.mp3'", f"-{VOICE}.mp3'"); rep("refs/audio/fa-", "refs/audio/en-")
+    rep("-farid.mp3'", f"-{VOICE}.mp3'"); rep("refs/audio/fa-", "refs/audio/en-"); rep("AUB+'audio-'+vv", "AUB+'audio-en-'+vv", 1)
     # جهت ورق زدن
     rep("turn(dx>0?1:-1)", "turn(dx<0?1:-1)", 1); rep("if(e.key==='ArrowLeft')turn(1);if(e.key==='ArrowRight')turn(-1)", "if(e.key==='ArrowRight')turn(1);if(e.key==='ArrowLeft')turn(-1)", 1)
     rep("turn(x<w*.3?1:-1)", "turn(x<w*.3?-1:1)", 1); rep("drawPage(d>0?'l':'r')", "drawPage(d>0?'r':'l')", 1); rep("drawPage('l')", "drawPage('r')", 1)
