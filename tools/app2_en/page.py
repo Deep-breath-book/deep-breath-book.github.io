@@ -30,7 +30,7 @@ def build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE):
     rep('<html lang="fa" dir="rtl">', '<html lang="en" dir="ltr">')
     rep('<link rel="alternate" hreflang="en" href="https://deepbreathbook.com/en/">', '<link rel="alternate" hreflang="fa" href="https://deepbreathbook.com/">')
     h = re.sub(r'<div class="note">.*?</div>', '<div class="note"><a href="/" lang="fa" hreflang="fa" style="color:var(--gold2)">فارسی</a></div>', h, count=1)
-    rep("https://deepbreathbook.com/app/img/share-en-1.jpg", "https://deepbreathbook.com/app/img/share-en-1.jpg")
+    rep("https://deepbreathbook.com/app/img/share-fa-1.jpg", "https://deepbreathbook.com/app/img/share-en-1.jpg")
     rep("https://nafas-amigh.netlify.app/llms.txt", f"{BASE}/llms.txt")
     rep("/data/book2/", "/en/data/book2/"); rep('href="/llms.txt"', 'href="/en/llms.txt"'); rep("/read/v01/start.html", "/en/text/v01/start.md")
     rep("/app/manifest.webmanifest", "/en/manifest.webmanifest"); rep("'/sw.js',{scope:'/'}", "'/en/sw.js',{scope:'/en/'}")
