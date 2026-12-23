@@ -628,7 +628,7 @@ const V=[["Inhale", "Foundations: how to think", 10, "about 9 hours", 0], ["Thre
 const ORD=[1,2,3,4,5,6,7,8,9,10];
 const LEATHER=['#1b2f61','#1d4636','#1c1a20','#2c2046','#6f1b1c','#17474c','#5e3a14','#4a1522','#454020','#0f1736'];
 const ACC=['#1d3460','#1f4d3b','#2b2a30','#3a2a5c','#7c2421','#1c5257','#6a4316','#5a1a29','#4d4822','#16214a'];
-const S2=['Did God Create Humans, or Did Humans Create God?','Did It Come from Heaven, or from Earth?','Is She Right, or Is He?','Do the People Own Power, or Does Power Own the People?','Did We Keep Our Language, or Did It Keep Us?','Did We Lose the Road, or Was It Blocked?'],S2VER='480cc27f';S2.forEach((t,i)=>{V[10+i]=[t,'',0,'',0];ORD[10+i]=ORD[i];ACC[10+i]=['#1b2f61','#5e3a14','#5a1a29','#4d4822','#1c5257','#1f4d3b'][i]});
+const S2=['Did God Create Humans, or Did Humans Create God?','Did It Come from Heaven, or from Earth?','Is She Right, or Is He?','Do the People Own Power, or Does Power Own the People?','Did We Keep Our Language, or Did It Keep Us?','Did We Lose the Road, or Was It Blocked?'],S2VER='5e5a911a';S2.forEach((t,i)=>{V[10+i]=[t,'',0,'',0];ORD[10+i]=ORD[i];ACC[10+i]=['#1b2f61','#5e3a14','#5a1a29','#4d4822','#1c5257','#1f4d3b'][i]});
 const NA=i=>i>9&&!(TOC&&TOC.au&&TOC.au[i]),HV=i=>i>9?'s'+(i-9):'v'+(i+1),J2=f=>fetch('/en/data/book2/'+f+'.json?v='+S2VER).then(r=>r.ok?r.json():{}).catch(()=>({}));
 const star=(n,k,r,rot=0)=>{const p=[];for(let i=0;i<n;i++){const a=(rot+i*360/n)*Math.PI/180;p.push([r*Math.sin(a),-r*Math.cos(a)])}let d='',seen=new Set();for(let s=0;s<n;s++){if(seen.has(s))continue;let i=s;d+=`M${p[i][0].toFixed(1)} ${p[i][1].toFixed(1)}`;do{seen.add(i);i=(i+k)%n;d+=`L${p[i][0].toFixed(1)} ${p[i][1].toFixed(1)}`}while(i!==s);d+='Z'}return d};
 const EMBLEM=[

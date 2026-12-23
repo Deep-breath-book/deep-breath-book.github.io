@@ -1,0 +1,24 @@
+# Second Wind: Did It Come from Heaven, or from Earth?. Contents and file addresses
+
+- Opening — 2 pieces — https://deepbreathbook.com/en/text/s02/start/p01.md
+- Chapter 1: How Is a Religion Born? — 8 pieces — https://deepbreathbook.com/en/text/s02/c01/p01.md
+- Chapter 2: Fire and Sun? — 8 pieces — https://deepbreathbook.com/en/text/s02/c02/p01.md
+- Chapter 3: Wheel or Road? — 7 pieces — https://deepbreathbook.com/en/text/s02/c03/p01.md
+- Chapter 4: Who Wrote the Book? — 4 pieces — https://deepbreathbook.com/en/text/s02/c04/p01.md
+- Chapter 5: Did the Sea Split? — 6 pieces — https://deepbreathbook.com/en/text/s02/c05/p01.md
+- Chapter 6: Does God Have a Son? — 5 pieces — https://deepbreathbook.com/en/text/s02/c06/p01.md
+- Chapter 7: Only My Religion? — 4 pieces — https://deepbreathbook.com/en/text/s02/c07/p01.md
+- Chapter 8: The House of Idols? — 5 pieces — https://deepbreathbook.com/en/text/s02/c08/p01.md
+- Chapter 9: How Do We Know Muhammad? — 4 pieces — https://deepbreathbook.com/en/text/s02/c09/p01.md
+- Chapter 10: How Did the Quran Become a Book? — 5 pieces — https://deepbreathbook.com/en/text/s02/c10/p01.md
+- Chapter 11: Does God's Math Add Up? — 5 pieces — https://deepbreathbook.com/en/text/s02/c11/p01.md
+- Chapter 12: God in the Prophet's House? — 5 pieces — https://deepbreathbook.com/en/text/s02/c12/p01.md
+- Chapter 13: Is a Woman Half a Man? — 5 pieces — https://deepbreathbook.com/en/text/s02/c13/p01.md
+- Chapter 14: Who Freed the Slave? — 5 pieces — https://deepbreathbook.com/en/text/s02/c14/p01.md
+- Chapter 15: Invitation or Sword? — 4 pieces — https://deepbreathbook.com/en/text/s02/c15/p01.md
+- Chapter 16: How Did Iranians Become Muslim? — 5 pieces — https://deepbreathbook.com/en/text/s02/c16/p01.md
+- Chapter 17: Where Is the Imam? — 5 pieces — https://deepbreathbook.com/en/text/s02/c17/p01.md
+- Chapter 18: A Miracle in the Verses? — 7 pieces — https://deepbreathbook.com/en/text/s02/c18/p01.md
+- Chapter 19: Is Reason Allowed? — 7 pieces — https://deepbreathbook.com/en/text/s02/c19/p01.md
+- Chapter 20: Islam or Islams? — 4 pieces — https://deepbreathbook.com/en/text/s02/c20/p01.md
+- Ending — 3 pieces — https://deepbreathbook.com/en/text/s02/end/p01.md

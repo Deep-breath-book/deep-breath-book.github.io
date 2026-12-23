@@ -2770,6 +2770,226 @@
    "full": "https://deepbreathbook.com/text/s01/end.md"
   },
   {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "start",
+   "title": "آغاز جلد",
+   "pieces": 2,
+   "first": "https://deepbreathbook.com/text/s02/start/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/start.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c01",
+   "title": "دین چطور به دنیا آمد؟",
+   "pieces": 7,
+   "first": "https://deepbreathbook.com/text/s02/c01/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c01.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c02",
+   "title": "آتش و خورشید؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s02/c02/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c02.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c03",
+   "title": "چرخ یا راه؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s02/c03/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c03.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c04",
+   "title": "کتاب را چه کسی نوشت؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s02/c04/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c04.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c05",
+   "title": "دریا شکافت؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s02/c05/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c05.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c06",
+   "title": "خدا پسر دارد؟",
+   "pieces": 3,
+   "first": "https://deepbreathbook.com/text/s02/c06/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c06.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c07",
+   "title": "فقط دین من؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s02/c07/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c07.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c08",
+   "title": "خانهٔ بت‌ها؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s02/c08/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c08.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c09",
+   "title": "محمد را از کجا می‌شناسیم؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s02/c09/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c09.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c10",
+   "title": "قرآن چطور کتاب شد؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s02/c10/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c10.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c11",
+   "title": "حساب خدا درست است؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s02/c11/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c11.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c12",
+   "title": "خدا در خانهٔ پیامبر؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s02/c12/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c12.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c13",
+   "title": "زن، نصف مرد؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s02/c13/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c13.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c14",
+   "title": "برده را چه کسی آزاد کرد؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s02/c14/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c14.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c15",
+   "title": "دعوت یا شمشیر؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s02/c15/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c15.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c16",
+   "title": "ایرانی چطور مسلمان شد؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s02/c16/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c16.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c17",
+   "title": "امام کجاست؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s02/c17/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c17.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c18",
+   "title": "معجزه در آیه‌ها؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s02/c18/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c18.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c19",
+   "title": "عقل اجازه دارد؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s02/c19/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c19.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "c20",
+   "title": "اسلام یا اسلام‌ها؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s02/c20/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/c20.md"
+  },
+  {
+   "book": "s02",
+   "series": "Second Wind",
+   "book_title": "از آسمان آمد، یا از زمین؟",
+   "key": "end",
+   "title": "پایان جلد",
+   "pieces": 3,
+   "first": "https://deepbreathbook.com/text/s02/end/p01.md",
+   "full": "https://deepbreathbook.com/text/s02/end.md"
+  },
+  {
    "book": "s05",
    "series": "Second Wind",
    "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
