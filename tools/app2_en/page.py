@@ -39,7 +39,7 @@ def build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE):
     rep("/app/img/second-fa.webp", "/app/img/second-en.webp"); rep("+'-fa.webp'", "+'-en.webp'"); rep("second-${i-9}-fa.webp", "second-${i-9}-en.webp", 1); rep('class="engr"', 'class="engr en"')
     rep("/app/img/shelf-06.webp", "/en/img/shelf-en.webp"); rep("/app/img/cvt-", "/en/img/cover-")
     h = h.replace("'nafas-", "'dben-").replace("startsWith('nafas')", "startsWith('dben')").replace("NAFAS1:", "DEEPBREATH1:").replace("slice(7)", "slice(12)")
-    rep("https://nafas-amigh'+'.netlify.app", "https://nafas-amigh'+'.netlify.app")
+    rep("https://nafas-amigh'+'.netlify.app", "https://nafas-amigh'+'.netlify.app"); rep("'fbDraft'", "'dben-fbDraft'", 3)   # پیش‌نویس نظر هر زبان جدا
     # صدا
     rep("-farid.mp3'", f"-{VOICE}.mp3'"); rep("refs/audio/fa-", "refs/audio/en-"); rep("AUB+'audio-'+vv", "AUB+'audio-en-'+vv", 1)
     # جهت ورق زدن
