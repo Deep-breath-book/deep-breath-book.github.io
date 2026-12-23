@@ -697,7 +697,7 @@ addEventListener('hashchange',route);
 function openBook(i){curV=i;const v=V[i];setView('book');document.documentElement.style.setProperty('--acc',ACC[i]);
   const b=bookV.querySelector('.book');b.classList.remove('open');b.querySelector('.front').innerHTML=coverSVG(i);
   const tp=document.getElementById('tocpage');tp.innerHTML='<p class="wait">…</p>';
-  document.getElementById('lsBk').hidden=NA(i);getToc().then(T=>{document.getElementById('lsBk').hidden=NA(i);const t=T[i];if(!t){location.hash='shelf';return}tp.innerHTML='';
+  document.getElementById('lsBk').hidden=NA(i);document.getElementById('lsBk').textContent=i>9?'این کتاب را گوش کن':'این جلد را گوش کن';getToc().then(T=>{document.getElementById('lsBk').hidden=NA(i);const t=T[i];if(!t){location.hash='shelf';return}tp.innerHTML='';
     const add=(tag,c,x)=>{const e=document.createElement(tag);if(c)e.className=c;if(x!=null)e.textContent=x;tp.appendChild(e);return e};
     add('p','tk',i>9?'نفس دوم · کتاب '+ORD[i]:'نفس عمیق · جلد '+ORD[i]+' · '+(i<5?'سمت دم':'سمت بازدم'));add('h2','',v[0]);add('p','ts',v[1]);
     add('p','tm',fa(t.length-2)+' فصل · '+v[3]);add('i','orn');
