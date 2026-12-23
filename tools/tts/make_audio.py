@@ -120,7 +120,7 @@ def synth(text, voice, rate):
     raise SystemExit("Azure جواب نداد")
 
 def pieces(only):
-    for f in sorted(TEXT.glob("v[0-9][0-9]/*/p[0-9][0-9].md")):
+    for f in sorted(TEXT.glob("[vs][0-9][0-9]/*/p[0-9][0-9].md")):
         vol, part, p = f.parts[-3], f.parts[-2], f.stem
         pid = f"{vol}-{part}-{p}"
         if only and not any(pid.startswith(o) for o in only):

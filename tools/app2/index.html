@@ -615,8 +615,8 @@ const ORD=['یکم','دوم','سوم','چهارم','پنجم','ششم','هفتم
 const LEATHER=['#1b2f61','#1d4636','#1c1a20','#2c2046','#6f1b1c','#17474c','#5e3a14','#4a1522','#454020','#0f1736'];
 const ACC=['#1d3460','#1f4d3b','#2b2a30','#3a2a5c','#7c2421','#1c5257','#6a4316','#5a1a29','#4d4822','#16214a'];
 /* «نفس دوم»: کتاب‌های جدا؛ شمارهٔ درونی ۱۰ تا ۱۵، نشانی #s1 تا #s6. آنچه در toc2.json است خواندنی است */
-const S2=['خدا انسان را آفرید، یا انسان خدا را؟','از آسمان آمد، یا از زمین؟','حق با زن است، یا با مرد؟','قدرت مال مردم است، یا مردم مال قدرت؟','ما زبان را نگه داشتیم، یا زبان ما را؟','راه را گم کردیم، یا راه را بستند؟'],S2VER='18ad31f6';S2.forEach((t,i)=>{V[10+i]=[t,'',0,'',0];ORD[10+i]=ORD[i];ACC[10+i]=['#1b2f61','#5e3a14','#5a1a29','#4d4822','#1c5257','#1f4d3b'][i]});
-const HV=i=>i>9?'s'+(i-9):'v'+(i+1),J2=f=>fetch('/data/book2/'+f+'.json?v='+S2VER).then(r=>r.ok?r.json():{}).catch(()=>({}));
+const S2=['خدا انسان را آفرید، یا انسان خدا را؟','از آسمان آمد، یا از زمین؟','حق با زن است، یا با مرد؟','قدرت مال مردم است، یا مردم مال قدرت؟','ما زبان را نگه داشتیم، یا زبان ما را؟','راه را گم کردیم، یا راه را بستند؟'],S2VER='40c2598f';S2.forEach((t,i)=>{V[10+i]=[t,'',0,'',0];ORD[10+i]=ORD[i];ACC[10+i]=['#1b2f61','#5e3a14','#5a1a29','#4d4822','#1c5257','#1f4d3b'][i]});
+const NA=i=>i>9&&!(TOC&&TOC.au&&TOC.au[i]),HV=i=>i>9?'s'+(i-9):'v'+(i+1),J2=f=>fetch('/data/book2/'+f+'.json?v='+S2VER).then(r=>r.ok?r.json():{}).catch(()=>({}));
 const star=(n,k,r,rot=0)=>{const p=[];for(let i=0;i<n;i++){const a=(rot+i*360/n)*Math.PI/180;p.push([r*Math.sin(a),-r*Math.cos(a)])}let d='',seen=new Set();for(let s=0;s<n;s++){if(seen.has(s))continue;let i=s;d+=`M${p[i][0].toFixed(1)} ${p[i][1].toFixed(1)}`;do{seen.add(i);i=(i+k)%n;d+=`L${p[i][0].toFixed(1)} ${p[i][1].toFixed(1)}`}while(i!==s);d+='Z'}return d};
 const EMBLEM=[
  ()=>`<path d="${star(10,3,46)}"/><path d="${star(10,4,46)}" opacity=".5"/><circle r="16"/><circle r="52" stroke-dasharray="1 4"/>`,
@@ -681,7 +681,7 @@ V.slice(0,10).forEach((v,i)=>{const b=document.createElement('a');b.href='#'+HV(
 
 /* نمایش‌ها */
 const home=document.getElementById('homeView'),bookV=document.getElementById('bookView'),readV=document.getElementById('readView');
-let TOC=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):Promise.all([fetch('/data/book2/toc.json?v=__VER__').then(r=>r.json()),J2('toc2')]).then(([j,s])=>{for(const k in s){const i=+k+9;j[i]=s[k].toc;V[i][1]=s[k].sub;V[i][3]=s[k].time}return TOC=j});
+let TOC=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):Promise.all([fetch('/data/book2/toc.json?v=__VER__').then(r=>r.json()),J2('toc2')]).then(([j,s])=>{for(const k in s){const i=+k+9;(j.au=j.au||{})[i]=s[k].audio;j[i]=s[k].toc;V[i][1]=s[k].sub;V[i][3]=s[k].time}return TOC=j});
 const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/data/book2/'+(n>10?'s'+String(n-10).padStart(2,'0')+'.json?v='+S2VER:'v'+String(n).padStart(2,'0')+'.json?v=__VER__')).then(r=>r.json()).then(j=>TEXT[n]=j);
 let curV=0;
 function setView(x){home.hidden=x!=='home';bookV.hidden=x!=='book';readV.hidden=x!=='read';document.body.dataset.view=x;scrollTo(0,0)}
@@ -695,7 +695,7 @@ addEventListener('hashchange',route);
 function openBook(i){curV=i;const v=V[i];setView('book');document.documentElement.style.setProperty('--acc',ACC[i]);
   const b=bookV.querySelector('.book');b.classList.remove('open');b.querySelector('.front').innerHTML=coverSVG(i);
   const tp=document.getElementById('tocpage');tp.innerHTML='<p class="wait">…</p>';
-  document.getElementById('lsBk').hidden=i>9;getToc().then(T=>{const t=T[i];if(!t){location.hash='shelf';return}tp.innerHTML='';
+  document.getElementById('lsBk').hidden=NA(i);getToc().then(T=>{document.getElementById('lsBk').hidden=NA(i);const t=T[i];if(!t){location.hash='shelf';return}tp.innerHTML='';
     const add=(tag,c,x)=>{const e=document.createElement(tag);if(c)e.className=c;if(x!=null)e.textContent=x;tp.appendChild(e);return e};
     add('p','tk',i>9?'نفس دوم · کتاب '+ORD[i]:'نفس عمیق · جلد '+ORD[i]+' · '+(i<5?'سمت دم':'سمت بازدم'));add('h2','',v[0]);add('p','ts',v[1]);
     add('p','tm',fa(t.length-2)+' فصل · '+v[3]);add('i','orn');
@@ -743,7 +743,7 @@ function drawPage(dir){const C=VOL[ch],pg=document.getElementById('pg');pg.class
   glossMark(body);bmUI();sayUI();exUI();const rv=document.getElementById('revB');if(rv)rv.hidden=!(pi===pages.length-1&&takeaways().length)}
 let pendLast=false;
 function turn(d){const n=pi+d;if(n<0){if(ch>0){pendLast=true;location.hash=HV(curV)+'-r'+(ch-1)}return}if(n>=pages.length){if(ch<VOL.length-1)location.hash=HV(curV)+'-r'+(ch+1);return}pi=n;drawPage(d>0?'l':'r')}
-function openReader(i,k,jb){curV=i;sayB.hidden=i>9;setView('read');document.documentElement.style.setProperty('--acc',ACC[i]);
+function openReader(i,k,jb){curV=i;sayB.hidden=NA(i);getToc().then(()=>{sayB.hidden=NA(curV)});setView('read');document.documentElement.style.setProperty('--acc',ACC[i]);
   document.getElementById('pbody').innerHTML='<p class="wait">در حال باز کردن کتاب…</p>';document.getElementById('toToc').href='#'+HV(i);
   getVol(i+1).then(vol=>{VOL=vol;ch=Math.min(k,vol.length-1);try{localStorage.setItem('nafas-last',JSON.stringify({v:i,c:ch}))}catch(e){}if(i<10&&TOC&&ch>0&&ch<vol.length-1)setTable(i,ch);
     requestAnimationFrame(()=>{paginate();pi=0;

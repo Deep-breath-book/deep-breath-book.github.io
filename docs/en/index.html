@@ -628,8 +628,8 @@ const V=[["Inhale", "Foundations: how to think", 10, "about 9 hours", 0], ["Thre
 const ORD=[1,2,3,4,5,6,7,8,9,10];
 const LEATHER=['#1b2f61','#1d4636','#1c1a20','#2c2046','#6f1b1c','#17474c','#5e3a14','#4a1522','#454020','#0f1736'];
 const ACC=['#1d3460','#1f4d3b','#2b2a30','#3a2a5c','#7c2421','#1c5257','#6a4316','#5a1a29','#4d4822','#16214a'];
-const S2=['Did God Create Humans, or Did Humans Create God?','Did It Come from Heaven, or from Earth?','Is She Right, or Is He?','Do the People Own Power, or Does Power Own the People?','Did We Keep Our Language, or Did It Keep Us?','Did We Lose the Road, or Was It Blocked?'],S2VER='18ad31f6';S2.forEach((t,i)=>{V[10+i]=[t,'',0,'',0];ORD[10+i]=ORD[i];ACC[10+i]=['#1b2f61','#5e3a14','#5a1a29','#4d4822','#1c5257','#1f4d3b'][i]});
-const HV=i=>i>9?'s'+(i-9):'v'+(i+1),J2=f=>fetch('/en/data/book2/'+f+'.json?v='+S2VER).then(r=>r.ok?r.json():{}).catch(()=>({}));
+const S2=['Did God Create Humans, or Did Humans Create God?','Did It Come from Heaven, or from Earth?','Is She Right, or Is He?','Do the People Own Power, or Does Power Own the People?','Did We Keep Our Language, or Did It Keep Us?','Did We Lose the Road, or Was It Blocked?'],S2VER='40c2598f';S2.forEach((t,i)=>{V[10+i]=[t,'',0,'',0];ORD[10+i]=ORD[i];ACC[10+i]=['#1b2f61','#5e3a14','#5a1a29','#4d4822','#1c5257','#1f4d3b'][i]});
+const NA=i=>i>9&&!(TOC&&TOC.au&&TOC.au[i]),HV=i=>i>9?'s'+(i-9):'v'+(i+1),J2=f=>fetch('/en/data/book2/'+f+'.json?v='+S2VER).then(r=>r.ok?r.json():{}).catch(()=>({}));
 const star=(n,k,r,rot=0)=>{const p=[];for(let i=0;i<n;i++){const a=(rot+i*360/n)*Math.PI/180;p.push([r*Math.sin(a),-r*Math.cos(a)])}let d='',seen=new Set();for(let s=0;s<n;s++){if(seen.has(s))continue;let i=s;d+=`M${p[i][0].toFixed(1)} ${p[i][1].toFixed(1)}`;do{seen.add(i);i=(i+k)%n;d+=`L${p[i][0].toFixed(1)} ${p[i][1].toFixed(1)}`}while(i!==s);d+='Z'}return d};
 const EMBLEM=[
  ()=>`<path d="${star(10,3,46)}"/><path d="${star(10,4,46)}" opacity=".5"/><circle r="16"/><circle r="52" stroke-dasharray="1 4"/>`,
@@ -660,7 +660,7 @@ V.slice(0,10).forEach((v,i)=>{const b=document.createElement('a');b.href='#'+HV(
 
 
 const home=document.getElementById('homeView'),bookV=document.getElementById('bookView'),readV=document.getElementById('readView');
-let TOC=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):Promise.all([fetch('/en/data/book2/toc.json?v=60baad59').then(r=>r.json()),J2('toc2')]).then(([j,s])=>{for(const k in s){const i=+k+9;j[i]=s[k].toc;V[i][1]=s[k].sub;V[i][3]=s[k].time}return TOC=j});
+let TOC=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):Promise.all([fetch('/en/data/book2/toc.json?v=60baad59').then(r=>r.json()),J2('toc2')]).then(([j,s])=>{for(const k in s){const i=+k+9;(j.au=j.au||{})[i]=s[k].audio;j[i]=s[k].toc;V[i][1]=s[k].sub;V[i][3]=s[k].time}return TOC=j});
 const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/en/data/book2/'+(n>10?'s'+String(n-10).padStart(2,'0')+'.json?v='+S2VER:'v'+String(n).padStart(2,'0')+'.json?v=60baad59')).then(r=>r.json()).then(j=>TEXT[n]=j);
 let curV=0;
 function setView(x){home.hidden=x!=='home';bookV.hidden=x!=='book';readV.hidden=x!=='read';document.body.dataset.view=x;scrollTo(0,0)}
@@ -674,7 +674,7 @@ addEventListener('hashchange',route);
 function openBook(i){curV=i;const v=V[i];setView('book');document.documentElement.style.setProperty('--acc',ACC[i]);
   const b=bookV.querySelector('.book');b.classList.remove('open');b.querySelector('.front').innerHTML=coverSVG(i);
   const tp=document.getElementById('tocpage');tp.innerHTML='<p class="wait">…</p>';
-  document.getElementById('lsBk').hidden=i>9;getToc().then(T=>{const t=T[i];if(!t){location.hash='shelf';return}tp.innerHTML='';
+  document.getElementById('lsBk').hidden=NA(i);getToc().then(T=>{document.getElementById('lsBk').hidden=NA(i);const t=T[i];if(!t){location.hash='shelf';return}tp.innerHTML='';
     const add=(tag,c,x)=>{const e=document.createElement(tag);if(c)e.className=c;if(x!=null)e.textContent=x;tp.appendChild(e);return e};
     add('p','tk',i>9?'Second Wind · Book '+ORD[i]:'Deep Breath · Volume '+ORD[i]+' · '+(i<5?'the Inhale side':'the Exhale side'));add('h2','',v[0]);add('p','ts',v[1]);
     add('p','tm',fa(t.length-2)+' chapters · '+v[3]);add('i','orn');
@@ -722,7 +722,7 @@ function drawPage(dir){const C=VOL[ch],pg=document.getElementById('pg');pg.class
   glossMark(body);bmUI();sayUI();exUI();const rv=document.getElementById('revB');if(rv)rv.hidden=!(pi===pages.length-1&&takeaways().length)}
 let pendLast=false;
 function turn(d){const n=pi+d;if(n<0){if(ch>0){pendLast=true;location.hash=HV(curV)+'-r'+(ch-1)}return}if(n>=pages.length){if(ch<VOL.length-1)location.hash=HV(curV)+'-r'+(ch+1);return}pi=n;drawPage(d>0?'r':'l')}
-function openReader(i,k,jb){curV=i;sayB.hidden=i>9;setView('read');document.documentElement.style.setProperty('--acc',ACC[i]);
+function openReader(i,k,jb){curV=i;sayB.hidden=NA(i);getToc().then(()=>{sayB.hidden=NA(curV)});setView('read');document.documentElement.style.setProperty('--acc',ACC[i]);
   document.getElementById('pbody').innerHTML='<p class="wait">Opening the book…</p>';document.getElementById('toToc').href='#'+HV(i);
   getVol(i+1).then(vol=>{VOL=vol;ch=Math.min(k,vol.length-1);try{localStorage.setItem('dben-last',JSON.stringify({v:i,c:ch}))}catch(e){}if(i<10&&TOC&&ch>0&&ch<vol.length-1)setTable(i,ch);
     requestAnimationFrame(()=>{paginate();pi=0;
@@ -760,7 +760,7 @@ const plain=s=>s.replace(/\*\*/g,'').replace(/\*(.+?)\*/g,'$1');
 function offs(C){if(C._o)return C._o;let s=0;C._o=C.b.map(b=>{const x=s;s+=plain(b[1]).length;return x});C._o.push(s);return C._o}
 function crange(C,k){const o=offs(C);return[o[C.a[k]],k+1<C.a.length?o[C.a[k+1]]:o[o.length-1]]}
 const sameCh=()=>AP&&VOL&&!readV.hidden&&AP.v===curV&&AP.c===ch;
-const auName=(v,key,k)=>{const vv='v'+String(v+1).padStart(2,'0');return[vv,vv+'-'+key+'-p'+String(k+1).padStart(2,'0')+'-andrew.mp3']};
+const auName=(v,key,k)=>{const vv=v>9?'s0'+(v-9):'v'+String(v+1).padStart(2,'0');return[vv,vv+'-'+key+'-p'+String(k+1).padStart(2,'0')+'-andrew.mp3']};
 function auLoad(v,c,k,frac,t){getVol(v+1).then(vol=>{const C=vol[c];if(!C||!C.a||k>=C.a.length)return;AP={v,c,k,pg:null,C,n:vol.length};auTry=0;seekTo=t!=null?{t}:frac?{f:frac}:null;
     const [vv,f]=auName(v,C.k,k);au.src=auU(false,vv,f);au.defaultPlaybackRate=au.playbackRate=+ST.sp||1;const p=au.play();if(p)p.catch(()=>{});
     document.body.classList.toggle('nb',!!document.querySelector('body>iframe,iframe[title*=etlify]'));if(plB.hidden){plB.hidden=false;document.body.classList.add('pl');repag()}
@@ -791,7 +791,7 @@ au.addEventListener('error',()=>{if(!AP||!au.getAttribute('src'))return;if(auTry
   const keep=au.currentTime;if(!seekTo&&keep)seekTo={t:keep};au.src=auU(true,vv,f);auRate();au.play().catch(()=>{})});
 function sayUI(){const on=sameCh()&&!au.paused;sayB.setAttribute('aria-pressed',on?'true':'false');sayB.textContent=on?'Pause':'Listen'}
 function auFromPage(){const C=VOL[ch],o=PO[pi]||0;let k=0;C.a.forEach((_,i)=>{if(crange(C,i)[0]<=o+1)k=i});const [a,b]=crange(C,k),f=(o-a)/(b-a);auLoad(curV,ch,k,f>.02?f:0)}
-sayB.onclick=()=>{if(!VOL||curV>9)return;if(sameCh()&&!au.paused){au.pause();return}if(sameCh()&&AP.pg===pi){au.play();return}auFromPage()};
+sayB.onclick=()=>{if(!VOL||NA(curV))return;if(sameCh()&&!au.paused){au.pause();return}if(sameCh()&&AP.pg===pi){au.play();return}auFromPage()};
 plP.onclick=()=>{if(au.paused)au.play().catch(()=>{});else au.pause()};
 document.getElementById('plB').onclick=()=>auJump(-10);document.getElementById('plF').onclick=()=>auJump(10);
 document.getElementById('plX').onclick=()=>{au.pause();auSave();AP=null;au.removeAttribute('src');au.load();plB.hidden=true;document.body.classList.remove('pl');sayUI();repag();deskUp()};
