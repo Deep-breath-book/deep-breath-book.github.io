@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>نفس عمیق — نگرش‌های رقیب دور یک میز</title>
 <meta name="description" content="کتاب «نفس عمیق»: نگرش‌های رقیب دور یک میز، هر کدام با قوی‌ترین حرفش. ده جلد، رایگان. بخوان، گوش کن، یا با هوش مصنوعی خودت دربارهٔ آن حرف بزن.">
-<meta name="theme-color" content="#0c111c">
+<meta name="theme-color" content="#030a1b">
 <link rel="manifest" href="/app/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/app/icon-180.png?v=2">
 <link rel="icon" href="/app/icon-192.png?v=2">
@@ -235,15 +235,26 @@ body.breathe #dim{opacity:.8}body.breathe.inhale #dim{opacity:.18}
 .hot2:hover,.hot2:focus-visible,.hot2.pull{box-shadow:0 0 0 2px #e3c587,0 0 30px rgba(227,197,135,.55);background:rgba(255,225,160,.1)}
 #s2D{text-align:center}#s2D img{display:block;width:min(64vw,270px);height:auto;margin:0 auto 1rem;border-radius:5px;box-shadow:0 14px 40px rgba(0,0,0,.7)}
 @media (prefers-reduced-motion:reduce){.engr::before{opacity:.5}}
+/* بالای صفحه: خود قفسه، هم‌رنگ شبِ پشتش */
+body[data-view=home] .note{position:absolute;z-index:45;top:calc(8px + env(safe-area-inset-top));left:10px;padding:0;border:0}
+body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;padding:0 .9rem;border-radius:20px;border:1px solid var(--line);background:rgba(10,14,24,.85);font-weight:700;font-size:.85rem;text-decoration:none}
+#homeView{padding-top:0}
+#shelf{--nt:#030a1b;margin-inline:calc(50% - 50vw);padding:calc(54px + env(safe-area-inset-top)) calc(50vw - 50%) 3.2rem;background:linear-gradient(var(--nt) calc(100% - 7rem),transparent);position:relative}
+#shelf>.sh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#shelf .shelfimg>img{-webkit-mask:linear-gradient(transparent,#000 3%,#000 95%,transparent);mask:linear-gradient(transparent,#000 3%,#000 95%,transparent)}
+#shelf .stats{display:flex;justify-content:center;align-items:center;gap:0;width:min(100%,25rem);margin:.2rem auto .7rem;padding:1.2rem 4rem 1.75rem;border:0;background:url(/app/img/plate-01.webp) center/100% 100% no-repeat;color:#f6dea0;text-shadow:0 1px 2px #000}
+#shelf .stats span{flex:1 1 auto;padding:0;border:0;font-size:.7rem;white-space:nowrap;color:#e3c587}#shelf .stats b{font-size:1.05rem;color:#f6dea0;white-space:nowrap}
+#shelf .sub{max-width:21rem;margin:0 auto;text-align:center;font-size:.92rem;line-height:1.9;color:#cdbd97}
+.sh2{margin-top:1.6rem}
 </style>
 <main class="wrap">
 
 
   <section class="blk" id="shelf">
     <h2 class="sh">کتابخانه</h2>
-    <div class="stats"><span><b>۱۰</b>جلد</span><span><b>۱۲۵</b>فصل</span><span><b>حدود ۶۸</b>ساعت شنیدن</span></div>
-    <p class="sub">هر کتاب را لمس کن تا بازش کنی. نام حکاکی‌شدهٔ بالای قفسه را که لمس کنی، یک دقیقه با هم نفس می‌کشیم.</p>
     <div class="shelfimg"><img src="/app/img/shelf-06.webp" alt="قفسهٔ چوبی منبت «نفس عمیق» با ده کتاب چرمی تذهیب‌شده، پنج در هر طبقه" width="941" height="1672"><i class="lglow"></i><button class="engr" id="emb" type="button" aria-pressed="false" aria-label="نفس عمیق: لمس کن تا دم و بازدم را با هم برویم"></button><div class="bpill" id="bpill" hidden><b id="embtxt"></b><p class="ehint" id="embhint"></p><div class="bdots" id="bdots"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><label class="hap" aria-hidden="true"><input type="checkbox" id="hap" switch tabindex="-1"></label><div id="shelfHot"></div></div>
+    <div class="stats"><span><b>۱۰</b>جلد</span><span><b>۱۲۵</b>فصل</span><span><b>حدود ۶۸</b>ساعت شنیدن</span></div>
+    <p class="sub">هر کتاب را لمس کن تا باز شود. نام بالای قفسه را لمس کن تا یک دقیقه با هم نفس بکشیم.</p>
     <div class="shelfimg sh2" id="shelf2"><img src="/app/img/second-fa.webp" alt="قفسهٔ «نفس دوم» با شش کتاب خوابیده روی هم" width="941" height="1672" loading="lazy"></div>
   </section>
   <section class="blk" id="miz">
