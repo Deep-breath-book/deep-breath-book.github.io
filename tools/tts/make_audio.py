@@ -158,7 +158,10 @@ def main():
                 print(f"به سقف این اجرا رسیدیم ({spent} حرف). بقیه در اجرای بعد."); break
             if a.dry:
                 spent += len(text); made += 1; continue
-            audio = b"".join(synth(c, v, a.rate) for c in chunks(text))
+            try:
+                audio = b"".join(synth(c, v, a.rate) for c in chunks(text))
+            except (SystemExit, OSError) as e:  # مثلاً تمام شدن اعتبار: آنچه ساخته شده بماند و ثبت شود
+                print(f"⛔ ایستاد در {k}: {e}"); break
             name = f"{k}.mp3"
             (OUT / vol).mkdir(exist_ok=True)
             (OUT / vol / name).write_bytes(audio)
