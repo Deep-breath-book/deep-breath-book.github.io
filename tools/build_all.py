@@ -202,7 +202,10 @@ def md2html(blocks):
     return "\n".join(o)
 seq = [(v, u) for v in range(1, 11) for u in vols[v]["units"]]
 for k, (v, u) in enumerate(seq):
-    if v == 1 and not (u["key"] == "end"): continue
+    if v == 1:   # برچسب قدیم «نسخهٔ آزمایشی» در همهٔ صفحه‌های جلد ۱ در netlify-original مانده
+        p = f"{OUT}/read/v01/{u['key']}.html"; t = open(p, encoding="utf-8").read()
+        open(p, "w", encoding="utf-8").write(t.replace('<footer class="foot">نسخهٔ آزمایشی · ', '<footer class="foot">'))
+        if u["key"] != "end": continue
     prev = seq[k - 1] if k else None; nxt = seq[k + 1] if k + 1 < len(seq) else None
     def lk(x, arrow_next):
         xv, xu = x
@@ -213,8 +216,6 @@ for k, (v, u) in enumerate(seq):
     if v == 1:  # only refresh the nav of volume 1's last page
         p = f"{OUT}/read/v01/end.html"; t = open(p, encoding="utf-8").read()
         t = re.sub(r'<nav class="pn">.*?</nav>', nav, t, flags=re.S); open(p, "w", encoding="utf-8").write(t)
-        p = f"{OUT}/read/v01/{u['key']}.html"; t = open(p, encoding="utf-8").read()  # برچسب قدیم در netlify-original مانده
-        open(p, "w", encoding="utf-8").write(t.replace('<footer class="foot">نسخهٔ آزمایشی · ', '<footer class="foot">'))
         continue
     body = f"""<header class="top"><a href="/">🌬️ نفس عمیق</a><span>جلد {fa(v)} · {html.escape(vols[v]['name'])}</span></header>
 <main class="book">

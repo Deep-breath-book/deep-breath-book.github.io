@@ -15,7 +15,7 @@ function auLoad(v,c,k,frac,t){getVol(v+1).then(vol=>{const C=vol[c];if(!C||!C.a|
     document.body.classList.toggle('nb',!!document.querySelector('body>iframe,iframe[title*=etlify]'));if(plB.hidden){plB.hidden=false;document.body.classList.add('pl');repag()}
     plT.textContent=V[v][0]+' · '+C.t;auMeta();auSave()})}
 function auMeta(){if(!('mediaSession' in navigator)||!AP)return;const M=navigator.mediaSession;
-  try{M.metadata=new MediaMetadata({title:AP.C.t,artist:'نفس عمیق',album:'جلد '+ORD[AP.v]+': '+V[AP.v][0],artwork:[{src:'/app/icon-512.png',sizes:'512x512',type:'image/png'}]});
+  try{M.metadata=new MediaMetadata({title:AP.C.t,artist:'نفس عمیق',album:'جلد '+ORD[AP.v]+': '+V[AP.v][0],artwork:[{src:'/app/icon-512.png?v=2',sizes:'512x512',type:'image/png'}]});
     M.setActionHandler('play',()=>au.play());M.setActionHandler('pause',()=>au.pause());
     M.setActionHandler('seekbackward',()=>auJump(-10));M.setActionHandler('seekforward',()=>auJump(10))}catch(e){}}
 function auJump(d){if(!AP||!isFinite(au.duration))return;const t=au.currentTime+d;if(t<0&&AP.k>0){auLoad(AP.v,AP.c,AP.k-1,.985);return}if(t>=au.duration){auNext();return}au.currentTime=Math.max(0,t)}

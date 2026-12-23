@@ -20,3 +20,34 @@
 
 ### صدا: هر بار یک جلد و یک زبان
 چند ساخت هم‌زمان به سقف درخواست گیت‌هاب می‌خورد (۲۳ دسامبر ۲۰۲۶: هشت صدای ساخته‌شده از دست رفت). بعدی را فقط وقتی شروع کنید که قبلی در `refs/audio/<lang>-<vol>` باشد. فایل‌های هر ساخت ۱۴ روز در artifact همان اجرا (`mp3-<vol>`) می‌ماند.
+
+## ساخت کامل: آنچه باید بدانی
+ساخت از صفر حالا همان `docs/` را می‌دهد که در مخزن است (آزمایش‌شده، بی هیچ تفاوت). ولی `to_github.py` اول کل `docs/` را پاک می‌کند، و `build_en2.py` و `build_second.py` فقط در `docs/` همین مخزن می‌نویسند. پس **همیشه در یک کپی بساز، مقایسه کن، بعد فقط فایل‌های لازم را بیاور.**
+
+```
+R=$(pwd); T=$(mktemp -d)
+cp -r tools netlify-original src-en src-second docs $T/ && cd $T
+cp -r docs/text _text                 # متن فارسی ده جلد: docs/text/vXX/*.md همان منبع است
+python3 tools/build_all.py _text netlify-original _out
+python3 tools/build_app2.py _text _out
+python3 tools/to_github.py _out docs
+python3 tools/build_en2.py
+python3 tools/second/build_second.py
+diff -rq docs $R/docs                 # باید فقط همان چیزی را نشان بدهد که خودت عوض کرده‌ای
+```
+ترتیب را عوض نکن؛ هر قدم روی خروجی قدم قبل کار می‌کند.
+
+چه چیزی از کجا می‌آید (شش جایی که قبلاً با دست در `docs/` درست شده بود و ساخت خرابش می‌کرد):
+- **`docs/app/img/`** (تصویر، قلم، موسیقی): از `tools/app2/img/`، با `build_app2.py`. فایل تازه را آنجا بگذار، نه در `docs/`.
+- **نشانی‌های `/en/` در `sitemap.xml`**: `build_en2.py` اضافه می‌کند. ردیف‌های نفس دوم را `build_second.py`.
+- **`?v=2` کنار نشان‌ها (icon)**: در `tools/app/r.html`، `tools/app2/index.html`، `tools/app2/player.js` و (برای manifest) در `build_app2.py`. نشان را که عوض کردی، عدد را در هر چهار جا بالا ببر. manifest انگلیسی در `tools/app2_en/page.py` است.
+- **«نسخهٔ آزمایشی» در `read/v01/`**: در `netlify-original` هنوز هست؛ `build_all.py` از هر دوازده صفحه برمی‌دارد.
+- **شمارهٔ کلمه‌ها در `catalog.json`**: از روی متن شمرده می‌شود. اگر متن فصلی را با دست در `docs/text` عوض کردی، `catalog.json` هم باید از ساخت بیاید، وگرنه عدد کهنه می‌ماند.
+- **صفحهٔ انگلیسی `docs/en/index.html`**: فقط از `tools/app2/index.html` + `tools/app2_en/ui.tsv` + `page.py` ساخته می‌شود. **هیچ‌وقت `docs/en/index.html` را با دست وصله نکن**؛ هر جملهٔ فارسی تازه در طرح، یک ردیف در `ui.tsv` می‌خواهد. ته خروجی `build_en2.py` باید بگوید `Persian left in page: 0`.
+
+چیزهایی که عمداً همین‌طور می‌مانند:
+- شمارهٔ نسخهٔ داده (`?v=…` در صفحه‌ها و `dben-…` در `en/sw.js`) از روی خود داده حساب می‌شود؛ با هر تغییر `data/book2` عوض می‌شود و باید همراهش بیاید.
+- `build_en2.py` می‌نویسد `ui strings not found: […]` (پنج ردیف کهنه در `ui.tsv` که دیگر در طرح نیستند) و `lost ['fallacy']` (یک واژه‌نامه که در متن انگلیسی پیدا نمی‌شود). هر دو از قبل بوده و بی‌ضررند. اگر ردیف تازه‌ای به این فهرست اضافه شد، همان را درست کن.
+- `patch_page.py` یک بار اجرا شده؛ دوباره لازم نیست (می‌نویسد `already`).
+- صدا جزو این ساخت نیست (در `refs/audio/…`، با workflow جدا).
+- صندلی‌های دور میز: قاعده در `tools/seat_rule.py`، استثناها در `tools/app2/seat_skip.json`، نام‌ها در `tools/app2/seatnames_vXX.json`.

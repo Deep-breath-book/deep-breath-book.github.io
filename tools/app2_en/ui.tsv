@@ -168,7 +168,7 @@ k===0?'آغاز':k===t.length-1?'پایان':fa(k)	k===0?'Start':k===t.length-1?
 'نگرش مخالف','نگرش مقابل این تکه چه می‌گوید؟ منصفانه و در قوی‌ترین شکلش.'	'The opposite view','What does the view opposite this passage say? Fairly, and in its strongest form.'
 'از من بپرس','دربارهٔ این تکه یک سؤال کوتاه از من بپرس تا ببینم فهمیده‌ام.'	'Quiz me','Ask me one short question about this passage so I can see whether I understood it.'
 'بلند برایم بخوان','این تکه را عیناً و آرام برایم بخوان، بعد بپرس ادامه بدهیم یا نه.'	'Read it aloud','Read this passage to me word for word, calmly, then ask whether we should go on.'
-'کتاب «نفس عمیق»، جلد '+ORD[curV]+' «'+V[curV][0]+'»، فصل «'+VOL[ch].t+'». راهنمای میزبانی کتاب: 	'The book “Deep Breath,” Volume '+ORD[curV]+' (“'+V[curV][0]+'”), “'+VOL[ch].t+'”. Guide for hosting the book: 
+'+V[curV][0]+'»، فصل «':'کتاب «نفس عمیق»، جلد '+ORD[curV]+' «'+V[curV][0]+'»، فصل «')+VOL[ch].t+'». راهنمای میزبانی کتاب: 	'+V[curV][0]+'”, “':'The book “Deep Breath,” Volume '+ORD[curV]+' (“'+V[curV][0]+'”), “')+VOL[ch].t+'”. Guide for hosting the book: 
 این تکه از متن کتاب است:\n«'+cut+'»	This is a passage from the book:\n“'+cut+'”
 'راوی · فصل '+fa(tc)+' از جلد '+ORD[tv]	'Narrator · Volume '+ORD[tv]+', Chapter '+fa(tc)
 این فصل را بخوان	Read this chapter

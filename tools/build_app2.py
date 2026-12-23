@@ -81,7 +81,10 @@ h = open(f"{A2}/index.html", encoding="utf-8").read().replace("__PLAYER__", open
 assert "__" not in re.sub(r"__proto__", "", h) or not re.search(r"__[A-Z]+__", h)
 for f in ("index.html", "app/index.html"): open(f"{OUT}/{f}", "w", encoding="utf-8").write(h)
 shutil.copyfile(f"{A2}/table.jpg", f"{OUT}/app/table.jpg")
-p = f"{OUT}/app/manifest.webmanifest"; m = J(p); m["background_color"] = m["theme_color"] = "#0c111c"; json.dump(m, open(p, "w", encoding="utf-8"), ensure_ascii=False)
+shutil.copytree(f"{A2}/img", f"{OUT}/app/img", dirs_exist_ok=True)   # تصویرها، قلم و موسیقی طرح تازه
+p = f"{OUT}/app/manifest.webmanifest"; m = J(p); m["background_color"] = m["theme_color"] = "#0c111c"
+for i in m["icons"]: i["src"] = i["src"].split("?")[0] + "?v=2"   # نشان تازه (۲۲ دسامبر)؛ ?v=2 تا نشان قدیمی از حافظهٔ مرورگر نیاید
+json.dump(m, open(p, "w", encoding="utf-8"), ensure_ascii=False)
 for f in ("sw.js", "app/sw.js"): shutil.copyfile(f"{A2}/sw.js", f"{OUT}/{f}")   # /app/sw.js برای نصب‌های قدیمی
 os.makedirs(f"{OUT}/netlify/edge-functions", exist_ok=True); shutil.copyfile(f"{A2}/edge/audio.js", f"{OUT}/netlify/edge-functions/audio.js")
 print("book2 ok", ver, "seats", [sum(len(c[2]) for c in t) for t in toc], "search", len(search), "gloss", len(gloss), "lost", lost)

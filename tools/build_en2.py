@@ -90,5 +90,8 @@ for g in J(f"{FA}/gloss.json"):
 W("toc", toc); W("gloss", gloss); W("search", search); W("sources", X.sources(J(f"{FA}/sources.json"))); W("about", dict(about=X.ABOUT))
 T("catalog.json", json.dumps(cat, ensure_ascii=False))
 print("text ok", sum(c["pieces"] for c in cat), "pieces; gloss", len(gloss), "lost", lost, "seats", [sum(len(c[2]) for c in t) for t in toc])
+# نقشهٔ سایت فارسی (که to_github از نو ساخته) دو نشانی انگلیسی را هم دارد
+p = f"{ROOT}/docs/sitemap.xml"; x = open(p, encoding="utf-8").read(); u = "".join(f"<url><loc>{BASE}{z}</loc></url>\n" for z in ("/", "/llms.txt"))
+if u not in x: assert "</urlset>" in x; open(p, "w", encoding="utf-8").write(x.replace("</urlset>", u + "</urlset>"))
 if os.path.exists(f"{AE}/page.py"):
     import page; page.build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE)
