@@ -671,6 +671,8 @@ function coverSVG_old(i){const c=LEATHER[i],id='c'+i,st=i%3,t=V[i][0],big=t.leng
 
 /* حافظهٔ خواننده، فقط روی همین گوشی */
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+/* one-time: a heading stopped being a seat in four chapters; shift saved choices down by one */
+(function(){const F='nafas-views-fix1';if(LS.get(F,0))return;const W=LS.get('nafas-views',null);if(W){['3-5','3-16','4-5','7-2'].forEach(p=>{for(let k=0;k<4;k++){const v=W[p+'-'+k];delete W[p+'-'+k];if(k>0&&v)W[p+'-'+(k-1)]=v}});LS.set('nafas-views',W)}LS.set(F,1)})();
 /* قفسه */
 const shelfHot=document.getElementById('shelfHot');
 V.slice(0,10).forEach((v,i)=>{const b=document.createElement('a');b.href='#'+HV(i);b.className='hot';const col=4-i%5,top=i<5;

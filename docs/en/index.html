@@ -662,6 +662,8 @@ const rosette=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="9" fill="cu
 const four=f=>`<g transform="translate(27 27)">${f()}</g><g transform="translate(273 27) scale(-1 1)">${f()}</g><g transform="translate(27 393) scale(1 -1)">${f()}</g><g transform="translate(273 393) scale(-1 -1)">${f()}</g>`;
 function coverSVG(i){const t=V[i][0];if(i>9)return `<div class="cvimg" role="img" aria-label="${t}"><img src="/app/img/second-${i-9}-en.webp" alt=""></div>`;return `<div class="cvimg" role="img" aria-label="Volume ${ORD[i]}: ${t}"><img src="/en/img/cover-${String(i+1).padStart(2,'0')}.webp" alt=""></div>`}
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+/* one-time: a heading stopped being a seat in four chapters; shift saved choices down by one */
+(function(){const F='dben-views-fix1';if(LS.get(F,0))return;const W=LS.get('dben-views',null);if(W){['3-5','3-16','4-5','7-2'].forEach(p=>{for(let k=0;k<4;k++){const v=W[p+'-'+k];delete W[p+'-'+k];if(k>0&&v)W[p+'-'+(k-1)]=v}});LS.set('dben-views',W)}LS.set(F,1)})();
 
 const shelfHot=document.getElementById('shelfHot');
 V.slice(0,10).forEach((v,i)=>{const b=document.createElement('a');b.href='#'+HV(i);b.className='hot';const col=i%5,top=i<5;
