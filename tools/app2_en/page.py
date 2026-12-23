@@ -26,6 +26,7 @@ def build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE):
         if x not in h: miss.append(x); continue
         h = h.replace(x, y)
     if miss: print("ui strings not found:", miss)
+    rep("' first results':' results'", "' first results':n===1?' result':' results'", 1); rep("fa(n)+' results'+'. '", "fa(n)+(n===1?' result':' results')+'. '", 1)   # «1 result»
     h = h.replace("__HOURS__", str(round(sum(dur) / 60)))
     # زبان، جهت، نشانی‌ها
     rep('<html lang="fa" dir="rtl">', '<html lang="en" dir="ltr">')
