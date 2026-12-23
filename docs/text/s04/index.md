@@ -1,0 +1,22 @@
+# نفس دوم — قدرت مال مردم است، یا مردم مال قدرت؟ — فهرست و نشانی فایل‌ها
+
+- آغاز جلد — ۲ تکه — https://deepbreathbook.com/text/s04/start/p01.md
+- فصل ۱: راست و چپ از کجا آمد؟ — ۷ تکه — https://deepbreathbook.com/text/s04/c01/p01.md
+- فصل ۲: رأی دادیم، تمام؟ — ۶ تکه — https://deepbreathbook.com/text/s04/c02/p01.md
+- فصل ۳: اکثریت حق دارد؟ — ۶ تکه — https://deepbreathbook.com/text/s04/c03/p01.md
+- فصل ۴: آزادی تا کجا؟ — ۶ تکه — https://deepbreathbook.com/text/s04/c04/p01.md
+- فصل ۵: سنت را چه کسی نگه دارد؟ — ۶ تکه — https://deepbreathbook.com/text/s04/c05/p01.md
+- فصل ۶: دیکتاتور را چه کسی می‌سازد؟ — ۶ تکه — https://deepbreathbook.com/text/s04/c06/p01.md
+- فصل ۷: فقط دستور اجرا کردند؟ — ۵ تکه — https://deepbreathbook.com/text/s04/c07/p01.md
+- فصل ۸: کمونیسم را بد اجرا کردند؟ — ۶ تکه — https://deepbreathbook.com/text/s04/c08/p01.md
+- فصل ۹: خدا رأی می‌دهد؟ — ۶ تکه — https://deepbreathbook.com/text/s04/c09/p01.md
+- فصل ۱۰: مرز را چه کسی کشید؟ — ۵ تکه — https://deepbreathbook.com/text/s04/c10/p01.md
+- فصل ۱۱: نقد یا دشمنی؟ — ۵ تکه — https://deepbreathbook.com/text/s04/c11/p01.md
+- فصل ۱۲: دروغ بزرگ چطور راست می‌شود؟ — ۶ تکه — https://deepbreathbook.com/text/s04/c12/p01.md
+- فصل ۱۳: غرب، دشمن یا آینه؟ — ۶ تکه — https://deepbreathbook.com/text/s04/c13/p01.md
+- فصل ۱۴: جنگ را چه کسی شروع کرد؟ — ۷ تکه — https://deepbreathbook.com/text/s04/c14/p01.md
+- فصل ۱۵: بمب، صلح می‌آورد؟ — ۶ تکه — https://deepbreathbook.com/text/s04/c15/p01.md
+- فصل ۱۶: باج بدهیم یا بجنگیم؟ — ۶ تکه — https://deepbreathbook.com/text/s04/c16/p01.md
+- فصل ۱۷: پلیس دنیا؟ — ۶ تکه — https://deepbreathbook.com/text/s04/c17/p01.md
+- فصل ۱۸: این زمین مال کیست؟ — ۷ تکه — https://deepbreathbook.com/text/s04/c18/p01.md
+- پایان جلد — ۳ تکه — https://deepbreathbook.com/text/s04/end/p01.md

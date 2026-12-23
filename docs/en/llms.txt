@@ -283,6 +283,8 @@ Companion books beside the ten volumes of "Deep Breath". They have their own rul
 
 - Did God Create Humans, or Did Humans Create God? — opening: https://deepbreathbook.com/en/text/s01/start/p01.md — contents: https://deepbreathbook.com/en/text/s01/index.md
 - Did It Come from Heaven, or from Earth? — opening: https://deepbreathbook.com/en/text/s02/start/p01.md — contents: https://deepbreathbook.com/en/text/s02/index.md
+- Is She Right, or Is He? — opening: https://deepbreathbook.com/en/text/s03/start/p01.md — contents: https://deepbreathbook.com/en/text/s03/index.md
+- Do the People Own Power, or Does Power Own the People? — opening: https://deepbreathbook.com/en/text/s04/start/p01.md — contents: https://deepbreathbook.com/en/text/s04/index.md
 - Did We Keep Our Language, or Did It Keep Us? — opening: https://deepbreathbook.com/en/text/s05/start/p01.md — contents: https://deepbreathbook.com/en/text/s05/index.md
 - Did We Lose the Road, or Was It Blocked? — opening: https://deepbreathbook.com/en/text/s06/start/p01.md — contents: https://deepbreathbook.com/en/text/s06/index.md
 <!-- /second-wind -->

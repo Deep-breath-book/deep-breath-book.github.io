@@ -1,0 +1,22 @@
+# Second Wind: Is She Right, or Is He?. Contents and file addresses
+
+- Opening — 2 pieces — https://deepbreathbook.com/en/text/s03/start/p01.md
+- Chapter 1: What Is a Woman? — 7 pieces — https://deepbreathbook.com/en/text/s03/c01/p01.md
+- Chapter 2: Does the Body Decide? — 7 pieces — https://deepbreathbook.com/en/text/s03/c02/p01.md
+- Chapter 3: Who Gave Her the Right? — 7 pieces — https://deepbreathbook.com/en/text/s03/c03/p01.md
+- Chapter 4: Feminism, or Feminisms? — 7 pieces — https://deepbreathbook.com/en/text/s03/c04/p01.md
+- Chapter 5: Is There a Patriarchy? — 7 pieces — https://deepbreathbook.com/en/text/s03/c05/p01.md
+- Chapter 6: Same Work, Same Pay? — 6 pieces — https://deepbreathbook.com/en/text/s03/c06/p01.md
+- Chapter 7: Who Stays Home? — 8 pieces — https://deepbreathbook.com/en/text/s03/c07/p01.md
+- Chapter 8: The Red Pill: Medicine or Poison? — 7 pieces — https://deepbreathbook.com/en/text/s03/c08/p01.md
+- Chapter 9: Bear or Man? — 7 pieces — https://deepbreathbook.com/en/text/s03/c09/p01.md
+- Chapter 10: Who Has to Serve? — 6 pieces — https://deepbreathbook.com/en/text/s03/c10/p01.md
+- Chapter 11: Eighty Percent After Twenty? — 7 pieces — https://deepbreathbook.com/en/text/s03/c11/p01.md
+- Chapter 12: Does Her Past Matter? — 6 pieces — https://deepbreathbook.com/en/text/s03/c12/p01.md
+- Chapter 13: Is Marriage Still Worth It? — 6 pieces — https://deepbreathbook.com/en/text/s03/c13/p01.md
+- Chapter 14: A Nine-Year-Old Bride? — 6 pieces — https://deepbreathbook.com/en/text/s03/c14/p01.md
+- Chapter 15: A Cloth, or a Flag? — 7 pieces — https://deepbreathbook.com/en/text/s03/c15/p01.md
+- Chapter 16: Whose Body Is It? — 7 pieces — https://deepbreathbook.com/en/text/s03/c16/p01.md
+- Chapter 17: Selling the Body: Is That Freedom? — 7 pieces — https://deepbreathbook.com/en/text/s03/c17/p01.md
+- Chapter 18: Or Neither? — 7 pieces — https://deepbreathbook.com/en/text/s03/c18/p01.md
+- Ending — 3 pieces — https://deepbreathbook.com/en/text/s03/end/p01.md

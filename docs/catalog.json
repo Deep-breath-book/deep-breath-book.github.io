@@ -2990,6 +2990,406 @@
    "full": "https://deepbreathbook.com/text/s02/end.md"
   },
   {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "start",
+   "title": "آغاز جلد",
+   "pieces": 2,
+   "first": "https://deepbreathbook.com/text/s03/start/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/start.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c01",
+   "title": "زن یعنی چه؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s03/c01/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c01.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c02",
+   "title": "بدن تصمیم می‌گیرد؟",
+   "pieces": 7,
+   "first": "https://deepbreathbook.com/text/s03/c02/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c02.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c03",
+   "title": "حق را چه کسی داد؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s03/c03/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c03.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c04",
+   "title": "فمینیسم یا فمینیسم‌ها؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s03/c04/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c04.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c05",
+   "title": "پدرسالاری هست؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s03/c05/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c05.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c06",
+   "title": "همان کار، همان پول؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s03/c06/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c06.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c07",
+   "title": "چه کسی خانه بماند؟",
+   "pieces": 7,
+   "first": "https://deepbreathbook.com/text/s03/c07/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c07.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c08",
+   "title": "قرص قرمز، دارو یا زهر؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s03/c08/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c08.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c09",
+   "title": "خرس یا مرد؟",
+   "pieces": 7,
+   "first": "https://deepbreathbook.com/text/s03/c09/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c09.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c10",
+   "title": "سربازی مال کیست؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s03/c10/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c10.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c11",
+   "title": "هشتاد درصد دنبال بیست درصد؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s03/c11/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c11.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c12",
+   "title": "گذشته‌اش مهم است؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s03/c12/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c12.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c13",
+   "title": "ازدواج هنوز می‌ارزد؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s03/c13/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c13.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c14",
+   "title": "عروس نُه‌ساله؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s03/c14/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c14.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c15",
+   "title": "پارچه یا پرچم؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s03/c15/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c15.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c16",
+   "title": "تن مال کیست؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s03/c16/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c16.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c17",
+   "title": "فروختن تن، آزادی است؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s03/c17/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c17.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "c18",
+   "title": "یا هیچ‌کدام؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s03/c18/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/c18.md"
+  },
+  {
+   "book": "s03",
+   "series": "Second Wind",
+   "book_title": "حق با زن است، یا با مرد؟",
+   "key": "end",
+   "title": "پایان جلد",
+   "pieces": 2,
+   "first": "https://deepbreathbook.com/text/s03/end/p01.md",
+   "full": "https://deepbreathbook.com/text/s03/end.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "start",
+   "title": "آغاز جلد",
+   "pieces": 2,
+   "first": "https://deepbreathbook.com/text/s04/start/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/start.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c01",
+   "title": "راست و چپ از کجا آمد؟",
+   "pieces": 7,
+   "first": "https://deepbreathbook.com/text/s04/c01/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c01.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c02",
+   "title": "رأی دادیم، تمام؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s04/c02/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c02.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c03",
+   "title": "اکثریت حق دارد؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s04/c03/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c03.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c04",
+   "title": "آزادی تا کجا؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s04/c04/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c04.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c05",
+   "title": "سنت را چه کسی نگه دارد؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s04/c05/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c05.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c06",
+   "title": "دیکتاتور را چه کسی می‌سازد؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s04/c06/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c06.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c07",
+   "title": "فقط دستور اجرا کردند؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s04/c07/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c07.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c08",
+   "title": "کمونیسم را بد اجرا کردند؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s04/c08/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c08.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c09",
+   "title": "خدا رأی می‌دهد؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s04/c09/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c09.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c10",
+   "title": "مرز را چه کسی کشید؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s04/c10/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c10.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c11",
+   "title": "نقد یا دشمنی؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s04/c11/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c11.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c12",
+   "title": "دروغ بزرگ چطور راست می‌شود؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s04/c12/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c12.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c13",
+   "title": "غرب، دشمن یا آینه؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s04/c13/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c13.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c14",
+   "title": "جنگ را چه کسی شروع کرد؟",
+   "pieces": 7,
+   "first": "https://deepbreathbook.com/text/s04/c14/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c14.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c15",
+   "title": "بمب، صلح می‌آورد؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s04/c15/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c15.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c16",
+   "title": "باج بدهیم یا بجنگیم؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s04/c16/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c16.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c17",
+   "title": "پلیس دنیا؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s04/c17/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c17.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "c18",
+   "title": "این زمین مال کیست؟",
+   "pieces": 7,
+   "first": "https://deepbreathbook.com/text/s04/c18/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/c18.md"
+  },
+  {
+   "book": "s04",
+   "series": "Second Wind",
+   "book_title": "قدرت مال مردم است، یا مردم مال قدرت؟",
+   "key": "end",
+   "title": "پایان جلد",
+   "pieces": 3,
+   "first": "https://deepbreathbook.com/text/s04/end/p01.md",
+   "full": "https://deepbreathbook.com/text/s04/end.md"
+  },
+  {
    "book": "s05",
    "series": "Second Wind",
    "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",

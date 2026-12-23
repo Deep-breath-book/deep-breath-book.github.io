@@ -1,0 +1,22 @@
+# Second Wind: Do the People Own Power, or Does Power Own the People?. Contents and file addresses
+
+- Opening — 2 pieces — https://deepbreathbook.com/en/text/s04/start/p01.md
+- Chapter 1: Where Did Right and Left Come From? — 7 pieces — https://deepbreathbook.com/en/text/s04/c01/p01.md
+- Chapter 2: We Voted, Is That It? — 7 pieces — https://deepbreathbook.com/en/text/s04/c02/p01.md
+- Chapter 3: Is the Majority Right? — 6 pieces — https://deepbreathbook.com/en/text/s04/c03/p01.md
+- Chapter 4: How Far Does Freedom Go? — 7 pieces — https://deepbreathbook.com/en/text/s04/c04/p01.md
+- Chapter 5: Who Should Keep Tradition? — 7 pieces — https://deepbreathbook.com/en/text/s04/c05/p01.md
+- Chapter 6: Who Makes a Dictator? — 7 pieces — https://deepbreathbook.com/en/text/s04/c06/p01.md
+- Chapter 7: Were They Just Following Orders? — 7 pieces — https://deepbreathbook.com/en/text/s04/c07/p01.md
+- Chapter 8: Was Communism Just Done Badly? — 6 pieces — https://deepbreathbook.com/en/text/s04/c08/p01.md
+- Chapter 9: Does God Vote? — 6 pieces — https://deepbreathbook.com/en/text/s04/c09/p01.md
+- Chapter 10: Who Drew the Border? — 7 pieces — https://deepbreathbook.com/en/text/s04/c10/p01.md
+- Chapter 11: Criticism or Enmity? — 7 pieces — https://deepbreathbook.com/en/text/s04/c11/p01.md
+- Chapter 12: How Does a Big Lie Come True? — 6 pieces — https://deepbreathbook.com/en/text/s04/c12/p01.md
+- Chapter 13: The West, Enemy or Mirror? — 7 pieces — https://deepbreathbook.com/en/text/s04/c13/p01.md
+- Chapter 14: Who Started the War? — 7 pieces — https://deepbreathbook.com/en/text/s04/c14/p01.md
+- Chapter 15: Does the Bomb Bring Peace? — 7 pieces — https://deepbreathbook.com/en/text/s04/c15/p01.md
+- Chapter 16: Pay Him Off, or Fight? — 6 pieces — https://deepbreathbook.com/en/text/s04/c16/p01.md
+- Chapter 17: The World's Policeman? — 7 pieces — https://deepbreathbook.com/en/text/s04/c17/p01.md
+- Chapter 18: Whose Land Is This? — 8 pieces — https://deepbreathbook.com/en/text/s04/c18/p01.md
+- Ending — 3 pieces — https://deepbreathbook.com/en/text/s04/end/p01.md

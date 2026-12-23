@@ -153,6 +153,8 @@ If you cannot open links in this conversation: say so plainly. Never recite or r
 
 - خدا انسان را آفرید، یا انسان خدا را؟ — آغاز: https://deepbreathbook.com/text/s01/start/p01.md — فهرست: https://deepbreathbook.com/text/s01/index.md
 - از آسمان آمد، یا از زمین؟ — آغاز: https://deepbreathbook.com/text/s02/start/p01.md — فهرست: https://deepbreathbook.com/text/s02/index.md
+- حق با زن است، یا با مرد؟ — آغاز: https://deepbreathbook.com/text/s03/start/p01.md — فهرست: https://deepbreathbook.com/text/s03/index.md
+- قدرت مال مردم است، یا مردم مال قدرت؟ — آغاز: https://deepbreathbook.com/text/s04/start/p01.md — فهرست: https://deepbreathbook.com/text/s04/index.md
 - ما زبان را نگه داشتیم، یا زبان ما را؟ — آغاز: https://deepbreathbook.com/text/s05/start/p01.md — فهرست: https://deepbreathbook.com/text/s05/index.md
 - راه را گم کردیم، یا راه را بستند؟ — آغاز: https://deepbreathbook.com/text/s06/start/p01.md — فهرست: https://deepbreathbook.com/text/s06/index.md
 <!-- /second-wind -->
