@@ -12,7 +12,7 @@ SUB={"s01":("خدا؛ از نخستین ترس تا «اگر نباشد»","God,
  "s03":("زن و مرد؛ از یک کلمه تا یک عکس","Women and men, from one word to one photograph"),
  "s04":("سیاست؛ از صندلی تا سرزمین","Politics, from a chair to a homeland"),
  "s05":("زبان و شعر فارسی","Persian, its language and its poetry")}
-AUDIO=()   # کتاب‌هایی که صدای هر دو زبانشان ساخته و کپی شده
+AUDIO=("s01",)   # کتاب‌هایی که صدای هر دو زبانشان ساخته و کپی شده
 def parse(p):
     raw=open(p,encoding="utf-8").read().replace("\r\n","\n").strip(); L=[l.strip() for l in raw.split("\n") if l.strip()]
     book,lab=L[0][2:].split(" — ",1); t,b=None,[]
