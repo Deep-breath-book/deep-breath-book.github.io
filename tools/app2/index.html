@@ -261,7 +261,7 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
     <h2 class="sh">دور میز</h2>
     <p class="sub">نگرش‌های هر فصل سر میز می‌نشینند. راوی وسط میز است، و صندلی جلو جای خود توست.</p>
     <div class="pick"><label>جلد<select id="selV"></select></label><label>فصل<select id="selC"></select></label></div>
-    <div class="table" id="t3"><img src="/app/table.jpg" alt="میز گرد منبت با ده صندلی کنده‌کاری‌شده، زیر نور یک چراغ مسی" width="941" height="1672"><i class="lamp"></i><div class="seats" id="seats"></div><div class="med" id="med" aria-live="polite"><div class="mi" id="mi"></div></div></div>
+    <div class="table" id="t3"><img src="/app/table.jpg" alt="میز گرد منبت با ده صندلی کنده‌کاری‌شده، زیر نور یک چراغ مسی" width="941" height="1672" loading="lazy" decoding="async"><i class="lamp"></i><div class="seats" id="seats"></div><div class="med" id="med" aria-live="polite"><div class="mi" id="mi"></div></div></div>
   </section>
 
 
@@ -683,7 +683,7 @@ V.slice(0,10).forEach((v,i)=>{const b=document.createElement('a');b.href='#'+HV(
 
 /* نمایش‌ها */
 const home=document.getElementById('homeView'),bookV=document.getElementById('bookView'),readV=document.getElementById('readView');
-let TOC=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):Promise.all([fetch('/data/book2/toc.json?v=__VER__').then(r=>r.json()),J2('toc2')]).then(([j,s])=>{for(const k in s){const i=+k+9;(j.au=j.au||{})[i]=s[k].audio;j[i]=s[k].toc;V[i][1]=s[k].sub;V[i][3]=s[k].time}return TOC=j});
+let TOC=null,TOCP=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):TOCP||(TOCP=Promise.all([fetch('/data/book2/toc.json?v=__VER__').then(r=>r.json()),J2('toc2')]).then(([j,s])=>{for(const k in s){const i=+k+9;(j.au=j.au||{})[i]=s[k].audio;j[i]=s[k].toc;V[i][1]=s[k].sub;V[i][3]=s[k].time}return TOC=j}).catch(e=>{TOCP=null;throw e}));
 const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/data/book2/'+(n>10?'s'+String(n-10).padStart(2,'0')+'.json?v='+S2VER:'v'+String(n).padStart(2,'0')+'.json?v=__VER__')).then(r=>r.json()).then(j=>TEXT[n]=j);
 let curV=0;
 function setView(x){home.hidden=x!=='home';bookV.hidden=x!=='book';readV.hidden=x!=='read';document.body.dataset.view=x;scrollTo(0,0)}
