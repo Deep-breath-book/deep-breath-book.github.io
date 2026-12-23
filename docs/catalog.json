@@ -2768,6 +2768,366 @@
    "pieces": 2,
    "first": "https://deepbreathbook.com/text/s01/end/p01.md",
    "full": "https://deepbreathbook.com/text/s01/end.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "start",
+   "title": "آغاز جلد",
+   "pieces": 2,
+   "first": "https://deepbreathbook.com/text/s05/start/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/start.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "c01",
+   "title": "ایرانی بودن ارث است یا انتخاب؟",
+   "pieces": 7,
+   "first": "https://deepbreathbook.com/text/s05/c01/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/c01.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "c02",
+   "title": "این خاک از کجا شروع می‌شود؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s05/c02/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/c02.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "c03",
+   "title": "شکست خوردیم یا عوض شدیم؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s05/c03/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/c03.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "c04",
+   "title": "فارسی چطور زنده ماند؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s05/c04/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/c04.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "c05",
+   "title": "فردوسی چه چیز را نجات داد؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s05/c05/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/c05.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "c06",
+   "title": "این بیت مال فردوسی است؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s05/c06/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/c06.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "c07",
+   "title": "رستم قهرمان بود؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s05/c07/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/c07.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "c08",
+   "title": "کیخسرو چرا تاج را گذاشت؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s05/c08/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/c08.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "c09",
+   "title": "سعدی معلم اخلاق بود؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s05/c09/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/c09.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "c10",
+   "title": "حافظ، رند یا مؤمن؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s05/c10/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/c10.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "c11",
+   "title": "بهار، شاعر یا سیاستمدار؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s05/c11/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/c11.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "c12",
+   "title": "موسیقی را چه کسی ساکت کرد؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s05/c12/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/c12.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "c13",
+   "title": "یک ملت، چند زبان؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s05/c13/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/c13.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "c14",
+   "title": "خرافه یا رسم؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s05/c14/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/c14.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "c15",
+   "title": "مهمان یا صاحب‌خانه؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s05/c15/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/c15.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "c16",
+   "title": "با هم بگوییم، یا با هم فکر کنیم؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s05/c16/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/c16.md"
+  },
+  {
+   "book": "s05",
+   "series": "Second Wind",
+   "book_title": "ما زبان را نگه داشتیم، یا زبان ما را؟",
+   "key": "end",
+   "title": "پایان جلد",
+   "pieces": 2,
+   "first": "https://deepbreathbook.com/text/s05/end/p01.md",
+   "full": "https://deepbreathbook.com/text/s05/end.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "start",
+   "title": "آغاز جلد",
+   "pieces": 2,
+   "first": "https://deepbreathbook.com/text/s06/start/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/start.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "c01",
+   "title": "قاجار فقط بی‌عرضه بود؟",
+   "pieces": 7,
+   "first": "https://deepbreathbook.com/text/s06/c01/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/c01.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "c02",
+   "title": "یک روزنامه چقدر می‌ارزد؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s06/c02/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/c02.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "c03",
+   "title": "مشروطه را چه کسی می‌خواست؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s06/c03/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/c03.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "c04",
+   "title": "مجلس را چرا به توپ بستند؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s06/c04/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/c04.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "c05",
+   "title": "فاتحان تهران چه کردند؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s06/c05/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/c05.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "c06",
+   "title": "فروختند یا نجات دادند؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s06/c06/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/c06.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "c07",
+   "title": "رضاشاه ساخت یا شکست؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s06/c07/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/c07.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "c08",
+   "title": "بی‌طرف بودیم؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s06/c08/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/c08.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "c09",
+   "title": "کودتا یا برکناری؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s06/c09/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/c09.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "c10",
+   "title": "شاه کجا اشتباه کرد؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s06/c10/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/c10.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "c11",
+   "title": "انقلاب را چه کسی برد؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s06/c11/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/c11.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "c12",
+   "title": "وعده‌ها کجا رفت؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s06/c12/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/c12.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "c13",
+   "title": "جنگ چرا هشت سال شد؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s06/c13/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/c13.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "c14",
+   "title": "اصلاح شد، یا فقط طول کشید؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s06/c14/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/c14.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "c15",
+   "title": "خیابان چه گفت؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s06/c15/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/c15.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "c16",
+   "title": "فردایش چه؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s06/c16/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/c16.md"
+  },
+  {
+   "book": "s06",
+   "series": "Second Wind",
+   "book_title": "راه را گم کردیم، یا راه را بستند؟",
+   "key": "end",
+   "title": "پایان جلد",
+   "pieces": 2,
+   "first": "https://deepbreathbook.com/text/s06/end/p01.md",
+   "full": "https://deepbreathbook.com/text/s06/end.md"
   }
  ]
 }

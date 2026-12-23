@@ -7,7 +7,11 @@ from urllib.parse import urlparse
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); D=f"{R}/docs"; S=f"{R}/src-second"; BASE="https://deepbreathbook.com"
 FA=str.maketrans("0123456789","۰۱۲۳۴۵۶۷۸۹"); fa=lambda n:str(n).translate(FA)
 flat=lambda s:re.sub(r"\s+"," ",s.replace("*","")).strip(); wc=lambda s:len(s.split()); SEP="─"*16
-SUB={"s01":("خدا؛ از نخستین ترس تا «اگر نباشد»","God, from the first fear to \"what if there is none\""),"s06":("ایران؛ از قاجار تا فردا","Iran, from the Qajars to tomorrow")}
+SUB={"s01":("خدا؛ از نخستین ترس تا «اگر نباشد»","God, from the first fear to \"what if there is none\""),"s06":("ایران؛ از قاجار تا فردا","Iran, from the Qajars to tomorrow"),
+ "s02":("دین‌ها؛ از بت‌خانه تا «اگر خدا نباشد»","Religions, from the house of idols to \"what if there is no God\""),
+ "s03":("زن و مرد؛ از یک کلمه تا یک عکس","Women and men, from one word to one photograph"),
+ "s04":("سیاست؛ از صندلی تا سرزمین","Politics, from a chair to a homeland"),
+ "s05":("زبان و شعر فارسی","Persian, its language and its poetry")}
 AUDIO=()   # کتاب‌هایی که صدای هر دو زبانشان ساخته و کپی شده
 def parse(p):
     raw=open(p,encoding="utf-8").read().replace("\r\n","\n").strip(); L=[l.strip() for l in raw.split("\n") if l.strip()]

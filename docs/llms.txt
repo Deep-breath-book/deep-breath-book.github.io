@@ -152,4 +152,6 @@ If you cannot open links in this conversation: say so plainly. Never recite or r
 کتاب‌های جدا، کنار ده جلد «نفس عمیق». قانون خودشان را دارند: وقت برابر به همهٔ نگرش‌ها نمی‌دهند؛ هر آنچه مدرک دارد می‌آید، و راوی گاهی جواب خود کتاب را هم می‌گوید. این را یک بار به خواننده بگو. بقیهٔ راهنما همان است.
 
 - خدا انسان را آفرید، یا انسان خدا را؟ — آغاز: https://deepbreathbook.com/text/s01/start/p01.md — فهرست: https://deepbreathbook.com/text/s01/index.md
+- ما زبان را نگه داشتیم، یا زبان ما را؟ — آغاز: https://deepbreathbook.com/text/s05/start/p01.md — فهرست: https://deepbreathbook.com/text/s05/index.md
+- راه را گم کردیم، یا راه را بستند؟ — آغاز: https://deepbreathbook.com/text/s06/start/p01.md — فهرست: https://deepbreathbook.com/text/s06/index.md
 <!-- /second-wind -->

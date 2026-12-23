@@ -282,4 +282,6 @@ Persian original and its guide: https://deepbreathbook.com/ and https://deepbrea
 Companion books beside the ten volumes of "Deep Breath". They have their own rule: the views do not get equal time. Whatever has evidence is included, and the narrator sometimes gives the book's own answer. Tell the reader this once. The rest of the guide applies.
 
 - Did God Create Humans, or Did Humans Create God? — opening: https://deepbreathbook.com/en/text/s01/start/p01.md — contents: https://deepbreathbook.com/en/text/s01/index.md
+- Did We Keep Our Language, or Did It Keep Us? — opening: https://deepbreathbook.com/en/text/s05/start/p01.md — contents: https://deepbreathbook.com/en/text/s05/index.md
+- Did We Lose the Road, or Was It Blocked? — opening: https://deepbreathbook.com/en/text/s06/start/p01.md — contents: https://deepbreathbook.com/en/text/s06/index.md
 <!-- /second-wind -->
