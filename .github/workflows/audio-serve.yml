@@ -23,6 +23,7 @@ concurrency:
 
 jobs:
   copy:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
@@ -44,6 +45,11 @@ jobs:
           if [ "$WANT" != both ] && [ "$WANT" != "$L" ]; then exit 0; fi
           if [ "$L" = en ]; then tag="audio-en-$VOL"; voice=andrew; else tag="audio-$VOL"; voice=farid; fi
           case "$VOL" in s0*) gh release view "$tag" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || exit 0;; esac
+          # خودکار فقط جلدی که در سه ساعت گذشته صدای تازه گرفته؛ گرفتن همهٔ جلدها سقف درخواست گیت‌هاب را پر می‌کند
+          if [ "$GITHUB_EVENT_NAME" = workflow_run ]; then
+            t=$(gh release view "$tag" -R "$GITHUB_REPOSITORY" --json assets --jq '[.assets[].updatedAt]|max')
+            [ $(( $(date +%s) - $(date -d "$t" +%s) )) -lt 10800 ] || { echo "تازه نیست"; exit 0; }
+          fi
           mkdir a && cd a
           gh release download "$tag" -R "$GITHUB_REPOSITORY" -p "*-$voice.mp3"
           n=$(ls *.mp3 | wc -l); echo "$n files"; test "$n" -gt 0

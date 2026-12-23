@@ -59,13 +59,24 @@ jobs:
       - name: ساخت
         if: steps.want.outputs.go
         run: python3 tools/tts/make_audio.py --lang en --voices "${{ inputs.voice }}" --only "${{ matrix.vol }}" --max-chars 9999999
+      - name: نگه داشتن فایل‌ها، پیش از هر کار دیگر
+        if: always() && steps.want.outputs.go
+        uses: actions/upload-artifact@v4
+        with:
+          name: mp3-${{ matrix.vol }}
+          path: audio_out/
+          if-no-files-found: ignore
+          retention-days: 14
       - name: گذاشتن در Release
         if: steps.want.outputs.go
         run: |
           tag="audio-en-${{ matrix.vol }}"
           ls audio_out/${{ matrix.vol }}/*.mp3 >/dev/null 2>&1 || { echo "چیز تازه‌ای ساخته نشد"; exit 0; }
-          gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "Deep Breath audio (English) · ${{ matrix.vol }}" --notes "فایل‌های صوتی ساخته‌شده با Azure Speech" --latest=false
-          gh release upload "$tag" audio_out/${{ matrix.vol }}/*.mp3 --clobber
+          put() {
+            gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "Deep Breath audio (English) · ${{ matrix.vol }}" --notes "فایل‌های صوتی ساخته‌شده با Azure Speech" --latest=false || return 1
+            gh release upload "$tag" audio_out/${{ matrix.vol }}/*.mp3 --clobber
+          }
+          for i in $(seq 1 14); do put && exit 0; echo "گیت‌هاب نپذیرفت، دوباره بعد از ۵ دقیقه"; sleep 300; done; exit 1
       - name: ثبت اثر انگشت‌ها
         if: steps.want.outputs.go
         run: |

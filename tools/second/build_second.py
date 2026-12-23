@@ -12,7 +12,7 @@ SUB={"s01":("خدا؛ از نخستین ترس تا «اگر نباشد»","God,
  "s03":("زن و مرد؛ از یک کلمه تا یک عکس","Women and men, from one word to one photograph"),
  "s04":("سیاست؛ از صندلی تا سرزمین","Politics, from a chair to a homeland"),
  "s05":("زبان و شعر فارسی","Persian, its language and its poetry")}
-AUDIO=("s01",)   # کتاب‌هایی که صدای هر دو زبانشان ساخته و کپی شده
+AUDIO={"fa":("s01","s05","s06"),"en":("s01",)}   # کتاب‌هایی که صدایشان ساخته و در refs/audio کپی شده
 def parse(p):
     raw=open(p,encoding="utf-8").read().replace("\r\n","\n").strip(); L=[l.strip() for l in raw.split("\n") if l.strip()]
     book,lab=L[0][2:].split(" — ",1); t,b=None,[]
@@ -73,7 +73,7 @@ for lg in ("fa","en"):
                 H="\n".join(f"<{'h3' if k=='h2' else 'h4' if k=='h3' else 'p'}>{inl(x)}</{'h3' if k=='h2' else 'h4' if k=='h3' else 'p'}>" for k,x in b)
                 W(f"{D}/read/{sid}/{key}.html",re.sub(r"<title>.*?</title>",f"<title>{html.escape(t)} — نفس دوم</title>",tpl)+f'<header class="top"><a href="/">🌬️ نفس دوم</a><span>{html.escape(book)}</span></header>\n<main class="book">\n<p class="kicker">{html.escape(lab.split(":")[0])}</p>\n<h2>{html.escape(t)}</h2>\n{H}\n<nav class="pn">{nav}</nav>\n</main>\n<footer class="foot"><a href="/">فهرست</a></footer>\n</body>\n</html>\n'); urls.append(f"{BASE}/read/{sid}/{key}.html")
         hr=round(words/160/30)/2
-        toc2[str(n)]=dict(toc=tv,audio=int(sid in AUDIO),sub=SUB[sid][lg=="en"],time=(f"حدود {fa(int(hr))}{' و نیم' if hr%1 else ''} ساعت خواندن" if lg=="fa" else f"about {hr:g} hours of reading"))
+        toc2[str(n)]=dict(toc=tv,audio=int(sid in AUDIO[lg]),sub=SUB[sid][lg=="en"],time=(f"حدود {fa(int(hr))}{' و نیم' if hr%1 else ''} ساعت خواندن" if lg=="fa" else f"about {hr:g} hours of reading"))
         W(f"{root}/data/book2/{sid}.json",JS(vol))
         W(f"{root}/text/{sid}/index.md",(f"# نفس دوم — {U[0][2][0]} — فهرست و نشانی فایل‌ها\n\n" if lg=="fa" else f"# Second Wind: {U[0][2][0]}. Contents and file addresses\n\n")+"\n".join(f"- {l} — {fa(c) if lg=='fa' else c} {'تکه' if lg=='fa' else 'pieces'} — {B}/text/{sid}/{k}/p01.md" for l,c,k in rows)+"\n")
         print(lg,sid,len(vol),"words",words,"pieces",sum(r[1] for r in rows),"src",sum(len(x) for x in src2[str(n+10)].values()))
