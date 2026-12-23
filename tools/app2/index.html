@@ -109,7 +109,7 @@ section.blk{padding:2.6rem 0 .8rem}
 .pick label{display:flex;flex-direction:column;font-size:.78rem;color:var(--soft)}
 .pick select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:8px;min-height:46px;padding:0 .6rem;margin-top:.2rem}
 .seats{position:absolute;inset:0}
-.seat{position:absolute;translate:-50% -50%;width:max-content;max-width:30%;min-width:0;padding:.5rem 1.15rem;border-radius:0;border:0;background:url(/app/img/plate-01.webp) center/100% 100% no-repeat;color:#f6dea0;text-shadow:0 1px 2px #000;font:700 clamp(.58rem,2.4vw,.74rem)/1.5 "Noto Naskh Arabic",Vazirmatn,serif;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,.6);transition:scale .25s,background .25s}
+.seat{position:absolute;translate:-50% -50%;max-width:30%;min-width:0;padding:.5rem 1.15rem;border-radius:0;border:0;background:url(/app/img/plate-01.webp) center/100% 100% no-repeat;color:#f6dea0;text-shadow:0 1px 2px #000;font:700 clamp(.58rem,2.4vw,.74rem)/1.5 "Noto Naskh Arabic",Vazirmatn,serif;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,.6);transition:scale .25s,background .25s}
 .seat::before{content:"";position:absolute;inset:-8px}
 .seat span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .seat[aria-pressed=true]{scale:1.12;filter:brightness(1.3) drop-shadow(0 0 8px rgba(227,197,135,.7))}
@@ -792,7 +792,10 @@ function seatTable(){const [n,q,S]=TOC[tv][tc];seatsEl.innerHTML='';const pos=MA
     b.onclick=()=>{seatsEl.querySelectorAll('.seat').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');fn()};seatsEl.appendChild(b);return b};
   S.slice(0,8).forEach(([qt,sm,lab],k)=>mk(pos[k],lab||qt.replace(/[«»]/g,''),'',()=>tfill(()=>{tEl('p','k',(lab?lab+' · ':'')+'نگرش '+fa(k+1)+' از '+fa(S.length));tEl('b','',qt);tEl('p','',sm);viewBtns(tv+'-'+tc+'-'+k);const a=tEl('a','','حرفش را کامل بخوان');a.href='#'+HV(tv)+'-r'+tc}),'نگرش '+fa(k+1)+': '+qt));
   mk(5,'جای تو','you',()=>tfill(()=>{tEl('p','k','جای تو');tEl('b','','داوری با خود توست');tEl('p','','حرف همه را بشنو، مدرک‌ها را ببین، و با دلیل جایی بایست.');const a=tEl('a','','شروع کن');a.href='#'+HV(tv)+'-r'+tc}),'جای تو');
-  narr()}
+  seatFit();narr()}
+/* نامی که در پلاک کناری جا نشده و بریده می‌شود: همان پلاک به اندازهٔ نوشته‌اش باز می‌شود (سقف max-width سر جایش است)؛ بقیهٔ پلاک‌ها دست نمی‌خورند */
+function seatFit(){seatsEl.querySelectorAll('.seat').forEach(b=>{b.style.width='';const s=b.firstChild;if(s&&s.scrollHeight>s.clientHeight+1)b.style.width='max-content'})}
+if(window.ResizeObserver)new ResizeObserver(seatFit).observe(seatsEl);if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',seatFit);
 selV.onchange=()=>{tv=+selV.value;tc=1;fillC();seatTable()};selC.onchange=()=>{tc=+selC.value;seatTable()};
 function setTable(v,c){tv=v;tc=c;selV.value=v;fillC();seatTable()}
 getToc().then(()=>{let v=0,c=1;try{const p=JSON.parse(localStorage.getItem('nafas-last')||'null');if(p&&p.v<10){v=p.v;c=Math.max(1,Math.min(TOC[p.v].length-2,p.c))}}catch(e){}setTable(v,c)});
