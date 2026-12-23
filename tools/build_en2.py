@@ -58,6 +58,11 @@ for v in range(1, 11):
             if v == 1:
                 L = X.SEATS1[key]; assert len(L) == len(seats), (key, [s[0] for s in seats])
                 seats = [s + [l] for s, l in zip(seats, L)]
+            elif os.path.exists(f"{A2}/seatnames_{vv}.json"):   # جلد ۲ تا ۱۰: همان فایل نام‌های فارسی، ستون دوم
+                L = J(f"{A2}/seatnames_{vv}.json").get(key)
+                if L:
+                    assert len(L) == len(seats), (vv, key, len(L), len(seats))
+                    seats = [s + [l[1]] for s, l in zip(seats, L)]
         tv.append([t, q, seats])
         search += [[v, ci, i, flat(s)] for i, (tg, s) in enumerate(b) if tg == "p" and len(s) > 20]
         texts[v, ci] = b

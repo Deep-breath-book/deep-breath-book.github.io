@@ -1,0 +1,14 @@
+{
+"c01": [["شکاک", "Skeptic"], ["آفرینش‌باور", "Creation believer"], ["طبیعت‌گرا", "Naturalist"]],
+"c02": [["ساعت‌باور", "Clock believer"], ["نسبی‌گرا", "Relativist"], ["همه‌زمان‌بین", "All of time"]],
+"c03": [["ذهن‌باور", "Mind believer"], ["واقع‌باور", "Realist"], ["عمل‌گرا", "Pragmatist"]],
+"c04": [["نشانه‌خوان", "Reader of signs"], ["خبردار", "In the know"], ["تسلیم", "Fatalist"]],
+"c05": [["خودجوش", "Self-starter"], ["مایه‌زن", "Believer in a hand"], ["مسافر", "Traveler"]],
+"c06": [["زورباور", "Fighter"], ["خانواده‌بین", "Kin-finder"], ["نوک‌نشین", "Treetopper"]],
+"c07": [["مقصریاب", "Fault-finder"], ["حکمت‌بین", "Purpose-seer"], ["ادامه‌بین", "Thread-follower"]],
+"c08": [["خون‌باور", "Believer in blood"], ["تربیت‌باور", "Believer in upbringing"], ["زخم‌خوان", "Wound reader"]],
+"c09": [["خالص‌باور", "Purist"], ["یکی‌بین", "Uniter"], ["مرکزنشین", "Host"]],
+"c10": [["زمین‌باور", "Believer in soil"], ["فراوانی‌ترس", "Fears plenty"], ["آدم‌باور", "Believer in people"]],
+"c11": [["طبیعت‌گرا", "Naturalist"], ["بدبین", "Pessimist"], ["فناوری‌باور", "Believer in technology"]],
+"c12": [["پوچ‌گرا", "Nihilist"], ["انسان‌محور", "People at the center"], ["چرخه‌باور", "Believer in cycles"]]
+}

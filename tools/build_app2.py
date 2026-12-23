@@ -13,6 +13,8 @@ J = lambda p: json.load(open(p, encoding="utf-8"))
 def W(name, o): json.dump(o, open(f"{D}/{name}.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 flat = lambda s: re.sub(r"\s+", " ", s.replace("*", "")).strip()
 seats1 = J(f"{A2}/seats_v01.json")           # خلاصه و نام صندلی‌های جلد ۱ (نوشتهٔ جدا)
+# نام کوتاه صندلی‌های جلد ۲ تا ۱۰: {"c01": [["فارسی", "English"], …]}، به ترتیب نگرش‌ها در متن. فصلی که نباشد بی‌نام می‌ماند.
+names = {v: J(p) for v in range(2, 11) for p in [f"{A2}/seatnames_v{v:02d}.json"] if os.path.exists(p)}
 toc, search, texts = [], [], {}
 for v in range(1, 11):
     vv = "v%02d" % v; d = f"{SRC}/{vv}"
@@ -58,6 +60,10 @@ for v in range(1, 11):
                             if s2.startswith("**") and s2.endswith("**"): sm = flat(s2); break
                         seats.append([s, sm])
                 assert seats and all(z[1] for z in seats), (vv, key, seats)
+                nm = names.get(v, {}).get(key)
+                if nm:
+                    assert len(nm) == len(seats), (vv, key, len(nm), len(seats))
+                    seats = [z + [n[0]] for z, n in zip(seats, nm)]
         tv.append([t, q, seats])
         search += [[v, ci, i, flat(s)] for i, (tg, s) in enumerate(b) if tg == "p" and len(s) > 20]
         texts[v, ci] = b

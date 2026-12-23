@@ -1,0 +1,13 @@
+{
+"c01": [["دل‌به‌دریا", "Heart-First"], ["بالانشین", "High Horse"], ["نخ‌بین", "String-Spotter"]],
+"c02": [["چهره‌خوان", "Face Reader"], ["هراسان", "Worrier"], ["نمره‌بده", "Grader"]],
+"c03": [["خاطره‌باز", "Nostalgic"], ["گواه", "Witness"], ["دیرباور", "Doubter"]],
+"c04": [["بی‌اختیار", "Can’t-Help-It"], ["خودساخته", "Self-Master"], ["سوپاپ", "Steam Valve"]],
+"c05": [["برچسب‌زن", "Labeler"], ["ذات‌بین", "Born-That-Way"], ["خودساز", "Self-Builder"]],
+"c06": [["بدبین", "Skeptic"], ["علم‌باور", "Science Believer"], ["سنگ صبور", "Patient Stone"]],
+"c07": [["امیدوار", "Hopeful"], ["برچسب‌دار", "Labeled"], ["مغزباور", "Brain Believer"]],
+"c08": [["علم‌باور", "Science Believer"], ["روح‌باور", "Soul Believer"], ["همه‌جان‌پندار", "All-Awake"]],
+"c09": [["تقدیرباور", "Fate Believer"], ["جبرگرا", "Brain-Did-It"], ["اختیارباور", "Free-Will Believer"]],
+"c14": [["نقشه‌بین", "Plot-Seer"], ["خوش‌خیال", "Easy Mind"], ["پرده‌شناس", "Curtain-Watcher"]],
+"c15": [["پرهیزکننده", "Avoider"], ["پوچ‌گرا", "So-What"], ["مؤمن", "Believer"]]
+}

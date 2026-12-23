@@ -1,0 +1,15 @@
+{
+"c01": [["اهل آزمایش", "Experimenter"], ["اهل مقاله", "Paper Reader"], ["شکاک", "Skeptic"]],
+"c02": [["خسته", "The Weary One"], ["بدبین", "The Suspicious One"], ["خوش‌بین", "The Optimist"]],
+"c03": [["علم‌گرا", "Believer in Science"], ["بی‌اعتماد", "The Distrustful One"], ["آشتی‌جو", "Peacemaker"]],
+"c04": [["سنتی", "The Traditional One"], ["رازباور", "Mystery Lover"], ["مسخره‌کننده", "The Mocker"]],
+"c05": [["خاک‌باور", "The Dirt Believer"], ["راوی‌باور", "The Witness Believer"], ["شکاک", "The Skeptic"]],
+"c06": [["بدبین به فاتح", "The Victor’s Critic"], ["زخم‌خورده", "The Wounded One"], ["مطمئن", "The Certain One"]],
+"c07": [["امروزی", "The One Who Lives in Today"], ["چرخه‌باور", "The Cycle Believer"], ["جبرگرا", "The Determinist"]],
+"c08": [["قهرمان‌ساز", "The Hero Maker"], ["بدبین", "The Suspicious One"], ["بی‌طرف", "The Neutral One"]],
+"c09": [["عمل‌گرا", "The Pragmatist"], ["ایمان‌نگهدار", "The Keeper of the Faith"], ["نسبی‌گرا", "The Relativist"]],
+"c10": [["تجربه‌گرا", "The Empiricist"], ["شکاک", "The Skeptic"], ["منطقی", "The Logician"]],
+"c11": [["پست‌مدرن", "The Postmodernist"], ["خردگرا", "The Rationalist"], ["جناحی", "The Partisan"]],
+"c12": [["شیفته", "The Enchanted One"], ["بدگمان", "The Mistrustful One"], ["دلبسته", "The Attached One"]],
+"c13": [["متخصص", "The Specialist"], ["آشتی‌دهنده", "The Peacemaker"], ["فاتح", "The Conqueror"]]
+}
