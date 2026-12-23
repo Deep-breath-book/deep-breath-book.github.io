@@ -7,15 +7,15 @@
 <meta name="description" content="Deep Breath: rival views at one table, each in its strongest form. Ten volumes, free. Read it, listen to it, or talk it over with your own AI.">
 <meta name="theme-color" content="#0c111c">
 <link rel="manifest" href="/en/manifest.webmanifest">
-<link rel="apple-touch-icon" href="/app/icon-180.png">
-<link rel="icon" href="/app/icon-192.png">
+<link rel="apple-touch-icon" href="/app/icon-180.png?v=2">
+<link rel="icon" href="/app/icon-192.png?v=2">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Deep Breath">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <link rel="alternate" type="text/plain" href="/en/llms.txt" title="Guide for AI">
 <link rel="alternate" hreflang="fa" href="https://deepbreathbook.com/">
-<meta property="og:title" content="Deep Breath"><meta property="og:description" content="Rival views at one table. The verdict is yours."><meta property="og:image" content="https://deepbreathbook.com/app/icon-512.png">
+<meta property="og:title" content="Deep Breath"><meta property="og:description" content="Rival views at one table. The verdict is yours."><meta property="og:image" content="https://deepbreathbook.com/app/img/share-en-1.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 
 <style>
 @font-face{font-family:Cormorant;src:url(/en/img/cormorant.woff2) format("woff2");font-weight:300 700;font-display:swap}@font-face{font-family:"EB Garamond";src:url(/en/img/garamond.woff2) format("woff2");font-weight:400 800;font-display:swap}@font-face{font-family:Inter;src:url(/en/img/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
@@ -685,7 +685,7 @@ function auLoad(v,c,k,frac,t){getVol(v+1).then(vol=>{const C=vol[c];if(!C||!C.a|
     document.body.classList.toggle('nb',!!document.querySelector('body>iframe,iframe[title*=etlify]'));if(plB.hidden){plB.hidden=false;document.body.classList.add('pl');repag()}
     plT.textContent=V[v][0]+' · '+C.t;auMeta();auSave()})}
 function auMeta(){if(!('mediaSession' in navigator)||!AP)return;const M=navigator.mediaSession;
-  try{M.metadata=new MediaMetadata({title:AP.C.t,artist:'Deep Breath',album:'Volume '+ORD[AP.v]+': '+V[AP.v][0],artwork:[{src:'/app/icon-512.png',sizes:'512x512',type:'image/png'}]});
+  try{M.metadata=new MediaMetadata({title:AP.C.t,artist:'Deep Breath',album:'Volume '+ORD[AP.v]+': '+V[AP.v][0],artwork:[{src:'/app/icon-512.png?v=2',sizes:'512x512',type:'image/png'}]});
     M.setActionHandler('play',()=>au.play());M.setActionHandler('pause',()=>au.pause());
     M.setActionHandler('seekbackward',()=>auJump(-10));M.setActionHandler('seekforward',()=>auJump(10))}catch(e){}}
 function auJump(d){if(!AP||!isFinite(au.duration))return;const t=au.currentTime+d;if(t<0&&AP.k>0){auLoad(AP.v,AP.c,AP.k-1,.985);return}if(t>=au.duration){auNext();return}au.currentTime=Math.max(0,t)}
