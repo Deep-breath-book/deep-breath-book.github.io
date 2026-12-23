@@ -6,6 +6,7 @@ usage: python3 tools/build_app2.py <src: v01..v10/*.md> <out: خروجی build_a
 خوانندهٔ قدیم در app/r.html می‌ماند تا نشانی‌های قبلی کار کنند.
 """
 import json, os, re, sys, hashlib, shutil
+from seat_rule import seat_idx
 SRC, OUT = sys.argv[1], sys.argv[2]
 HERE = os.path.dirname(os.path.abspath(__file__)); A2 = os.path.join(HERE, "app2")
 D = f"{OUT}/data/book2"; os.makedirs(D, exist_ok=True)
@@ -52,13 +53,12 @@ for v in range(1, 11):
         if key[0] == "c":
             if v == 1: seats = seats1[key]
             else:
-                for i, (tg, s) in enumerate(b):
-                    if tg == "h2" and s.startswith("«"):
-                        sm = ""
-                        for tg2, s2 in b[i + 1:]:
-                            if tg2 != "p": break
-                            if s2.startswith("**") and s2.endswith("**"): sm = flat(s2); break
-                        seats.append([s, sm])
+                for i in seat_idx(vv, key, b):   # فقط عنوان‌هایی که نگرش‌اند، نه سؤالِ یک بخش
+                    sm = ""
+                    for tg2, s2 in b[i + 1:]:
+                        if tg2 != "p": break
+                        if s2.startswith("**") and s2.endswith("**"): sm = flat(s2); break
+                    seats.append([b[i][1], sm])
                 assert seats and all(z[1] for z in seats), (vv, key, seats)
                 nm = names.get(v, {}).get(key)
                 if nm:

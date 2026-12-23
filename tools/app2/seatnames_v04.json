@@ -3,6 +3,7 @@
 "c02": [["خداباور", "Theist"], ["همه‌خداباور", "Pantheist"], ["ندانم‌گرا", "Agnostic"]],
 "c03": [["برهان‌باور", "Reasoner"], ["اهل دل", "Heart-Goer"], ["ایمان‌گرا", "Leaper"]],
 "c04": [["دل‌شکسته", "Brokenhearted"], ["طبیعت‌گرا", "Naturalist"], ["تناقض‌یاب", "Contradiction Finder"]],
+"c05": [["خداباور", "Believer"], ["ناباور", "Nonbeliever"], ["تفکیک‌گرا", "Sorter"]],
 "c06": [["حکمت‌باور", "Believer in Wisdom"], ["معترض", "Protester"], ["همراه", "Companion"]],
 "c07": [["اهل شهود", "Mystic"], ["طبیعت‌گرا", "Naturalist"], ["اهل شریعت", "Man of the Law"]],
 "c08": [["معجزه‌باور", "Believer in Miracles"], ["احتمال‌گرا", "Odds Counter"], ["نشانه‌بین", "Reader of Signs"]],
@@ -13,5 +14,6 @@
 "c13": [["کارمایی", "Believer in Karma"], ["رهاکننده", "One Who Lets Go"], ["یک‌بارگرا", "One-Timer"]],
 "c14": [["خردگرا", "Rationalist"], ["نقل‌گرا", "Traditionalist"], ["اهل شهود", "Mystic"]],
 "c15": [["ضددین", "Antitheist"], ["مؤمن منتقد", "Critical Believer"], ["ناباور آرام", "Quiet Nonbeliever"]],
+"c16": [["انرژی‌باور", "Energy Believer"], ["بدبین", "Cynic"], ["شگفت‌زده", "Wonderstruck"]],
 "c17": [["رستاخیزباور", "Believer in Resurrection"], ["پایان‌باور", "Believer in an Ending"], ["ماندگارباور", "Believer in What Remains"]]
 }

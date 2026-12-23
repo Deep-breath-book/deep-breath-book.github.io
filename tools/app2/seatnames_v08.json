@@ -1,5 +1,6 @@
 {
 "c01": [["برابری‌خواه", "Egalitarian"], ["بازارخواه", "Free-marketeer"], ["میانه‌رو", "Moderate"]],
+"c02": [["مردم‌باور", "Populist"], ["نخبه‌گرا", "Elitist"], ["سرخورده", "Disillusioned"]],
 "c03": [["آزادی‌خواه", "Freedom-lover"], ["جمع‌گرا", "Collectivist"], ["زورباور", "Force-believer"]],
 "c04": [["محافظه‌کار", "Conservative"], ["پیشرو", "Progressive"], ["گذشته‌گرا", "Nostalgic"]],
 "c05": [["نظم‌خواه", "Order-seeker"], ["آزادی‌خواه", "Freedom-seeker"], ["اهل سازش", "Go-along"]],
