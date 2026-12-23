@@ -190,7 +190,7 @@ k===0?'آغاز':k===t.length-1?'پایان':fa(k)	k===0?'Start':k===t.length-1?
 'با هم نفس عمیق','پیش از شروع، این نشان را لمس کن: یک دقیقه با هم آرام نفس می‌کشیم.'	'A deep breath together','Before you start, tap this emblem: one minute of calm breathing together.'
 'کتابخانه','ده جلد کتاب. هر کدام را لمس کن تا جلدش، فهرستش و متنش باز شود.'	'The library','Ten volumes. Tap any one to open its cover, contents and text.'
 'دور میز','جلد و فصل را انتخاب کن تا ببینی کدام نگرش‌ها سر میز نشسته‌اند. صندلی جلو جای خود توست.'	'At the table','Pick a volume and a chapter to see which views are sitting at the table. The front seat is yours.'
-'از کتاب بپرس','هر سؤالی داری بنویس: در متن کتاب می‌گردیم، یا هوش مصنوعی خودت از روی کتاب جواب می‌دهد.'	'Ask the book','Type any question: we search the text, or your own AI answers from the book.'
+'از کتاب بپرس','زیر دکمهٔ «بیشتر»: هر سؤالی داری بنویس. در متن کتاب می‌گردیم، یا هوش مصنوعی خودت از روی کتاب جواب می‌دهد.'	'Ask the book','Under the “More” button: type any question. We search the text, or your own AI answers from the book.'
 'موسیقی و صدا','موسیقی را از این دکمه عوض یا خاموش کن. در صفحهٔ کتاب، متن را می‌شود شنید.'	'Music and sound','Change the music or turn it off here. On a book page you can listen to the text.'
 fa(ti+1)+' از '+fa(TOUR.length)	fa(ti+1)+' of '+fa(TOUR.length)
 'شروع کنیم':'بعدی'	'Let’s begin':'Next'

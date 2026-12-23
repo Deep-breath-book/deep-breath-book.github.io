@@ -91,7 +91,7 @@ body:not([data-view=home]) .moreB{display:none}
 .more{position:fixed;inset:0;z-index:70;overflow:auto;background:rgba(8,11,19,.97);padding:0 1.3rem 3rem;overscroll-behavior:contain}
 .mhd{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:.9rem 0;background:rgba(8,11,19,.97);color:var(--gold2);z-index:1}
 .mintro{text-align:center;padding-top:.5rem}.mintro h1{font-size:2.2rem;margin:.2rem 0}
-body.mopen{overflow:hidden}
+body.mopen{overflow:hidden}body.mopen #tour{z-index:80}
 
 </style>
 <div class="note"><a href="https://deepbreathbook.com/en/" lang="en" style="color:var(--gold2)">English</a></div>
@@ -842,13 +842,14 @@ fbD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const
 fbD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>fbD.close());
 
 /* راهنمای ورود برای بار اول */
-const TOUR=[['emb','با هم نفس عمیق','نام «نفس عمیق» را بالای قفسه لمس کن: یک دقیقه با هم آرام نفس می‌کشیم.'],['shelf','کتابخانه','ده جلد کتاب. هر کدام را لمس کن تا جلدش، فهرستش و متنش باز شود.'],['miz','دور میز','جلد و فصل را انتخاب کن تا ببینی کدام نگرش‌ها سر میز نشسته‌اند. صندلی جلو جای خود توست.'],['ask','از کتاب بپرس','هر سؤالی داری بنویس: در متن کتاب می‌گردیم، یا هوش مصنوعی خودت از روی کتاب جواب می‌دهد.'],['sndBtn','موسیقی و صدا','موسیقی را از این دکمه عوض یا خاموش کن. در صفحهٔ کتاب، متن را می‌شود شنید.']];
-const tour=document.getElementById('tour');let ti=0;
-function tourShow(){const [id,h,t]=TOUR[ti];const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth',block:'center'});
+const TOUR=[['emb','با هم نفس عمیق','نام «نفس عمیق» را بالای قفسه لمس کن: یک دقیقه با هم آرام نفس می‌کشیم.'],['shelf','کتابخانه','ده جلد کتاب. هر کدام را لمس کن تا جلدش، فهرستش و متنش باز شود.'],['miz','دور میز','جلد و فصل را انتخاب کن تا ببینی کدام نگرش‌ها سر میز نشسته‌اند. صندلی جلو جای خود توست.'],['ask','از کتاب بپرس','زیر دکمهٔ «بیشتر»: هر سؤالی داری بنویس. در متن کتاب می‌گردیم، یا هوش مصنوعی خودت از روی کتاب جواب می‌دهد.'],['sndBtn','موسیقی و صدا','موسیقی را از این دکمه عوض یا خاموش کن. در صفحهٔ کتاب، متن را می‌شود شنید.']];
+const tour=document.getElementById('tour');let ti=0,tourM=0;
+const tourMenu=o=>{if(o===!!tourM||!window.__more)return;tourM=o?1:0;window.__more(o)};
+function tourShow(){const [id,h,t]=TOUR[ti];const el=document.getElementById(id),mn=document.getElementById('more');tourMenu(!!(el&&mn.contains(el)&&(tourM||mn.hidden)));if(el)el.scrollIntoView({behavior:'smooth',block:'center'});
   document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));if(el)el.classList.add('tourhl');
   tour.querySelector('h3').textContent=h;tour.querySelector('p').textContent=t;tour.querySelector('.tn').textContent=fa(ti+1)+' از '+fa(TOUR.length);
   tour.querySelector('#tNext').textContent=ti===TOUR.length-1?'شروع کنیم':'بعدی';tour.hidden=false}
-function tourEnd(){tour.hidden=true;document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));try{localStorage.setItem('nafas-tour','1')}catch(e){}scrollTo({top:0,behavior:'smooth'})}
+function tourEnd(){tour.hidden=true;tourMenu(false);document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));try{localStorage.setItem('nafas-tour','1')}catch(e){}scrollTo({top:0,behavior:'smooth'})}
 document.getElementById('tNext').onclick=()=>{ti++;ti<TOUR.length?tourShow():tourEnd()};document.getElementById('tSkip').onclick=tourEnd;
 document.getElementById('tourBtn').onclick=()=>{ti=0;tourShow()};
 let seen=null;try{seen=localStorage.getItem('nafas-tour')}catch(e){}
@@ -1047,7 +1048,7 @@ if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWo
 
 (()=>{const b=document.getElementById('moreB'),m=document.getElementById('more'),x=document.getElementById('moreX');
 const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o);document.body.classList.toggle('mopen',o);if(o)x.focus();else b.focus()};
-b.addEventListener('click',()=>set(true));x.addEventListener('click',()=>set(false));
+window.__more=set;b.addEventListener('click',()=>set(true));x.addEventListener('click',()=>set(false));
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden)set(false)});
 m.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a)set(false)});})();
 (()=>{const mq=matchMedia('(orientation:landscape) and (max-height:560px)');let t0=0,x0=0;
