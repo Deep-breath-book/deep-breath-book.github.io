@@ -97,16 +97,6 @@ body.mopen{overflow:hidden}
 <div class="note"><a href="https://deepbreathbook.com/en/" lang="en" style="color:var(--gold2)">English</a></div>
 <noscript><p class="wrap">این صفحه جاوااسکریپت می‌خواهد. متن ساده: <a href="/read/v01/start.html" style="color:#e3c587">از اینجا بخوان</a></p></noscript>
 <div id="homeView">
-<header class="hero">
-  <div class="wrap">
-    <p class="invite">با هم نفس عمیق را تجربه کنیم</p>
-    <button class="emb" id="emb" type="button" aria-pressed="false" aria-label="نفس عمیق: لمس کن تا دم و بازدم را با هم برویم">
-      <img class="bimg" src="/app/img/breath-02.webp" alt="" width="720" height="720">
-      <b id="embtxt">نفس عمیق</b>
-    </button>
-    <p class="ehint" id="embhint">لمس کن · یک دقیقه، شش نفس آرام</p><div class="bdots" id="bdots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-  </div>
-</header>
 
 <style>
 section.blk{padding:2.6rem 0 .8rem}
@@ -225,14 +215,36 @@ body.inhale .lamp{opacity:1}
 .stack{display:grid;gap:.6rem;margin-top:.9rem}
 ol{margin:0;padding-inline-start:1.3rem}
 </style>
+<style>
+/* نفس با نام حکاکی‌شده: چراغ و صفحه با دم روشن و با بازدم تاریک می‌شوند */
+#homeView{padding-top:.4rem}
+.engr{position:absolute;left:27%;width:46%;top:3.6%;height:12.4%;padding:0;border:0;background:none;border-radius:40%;z-index:42}
+.engr::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(closest-side,rgba(255,206,120,.55),transparent);mix-blend-mode:screen;animation:engr 4s ease-in-out infinite alternate}
+@keyframes engr{from{opacity:.12}to{opacity:.7}}
+.engr.en{left:22%;width:56%;top:3%;height:26%;border-radius:20%}.shelfimg:has(.engr.en) .lglow{top:8%}.shelfimg:has(.engr.en) .bpill{top:31%}
+body.breathe .engr::before{animation:none;opacity:.25}
+.lglow{position:absolute;left:26%;width:47%;top:14%;height:20%;border-radius:50%;pointer-events:none;z-index:41;mix-blend-mode:screen;opacity:0;transform:scale(.5);background:radial-gradient(closest-side,rgba(255,202,104,.85),rgba(232,128,42,.38) 45%,transparent);transition:opacity 5s cubic-bezier(.37,0,.63,1),transform 5s cubic-bezier(.37,0,.63,1)}
+body.breathe .lglow{opacity:.22}body.breathe.inhale .lglow{opacity:1;transform:scale(1.75)}
+#dim{position:fixed;inset:0;z-index:40;pointer-events:none;background:#01030a;opacity:0;transition:opacity 5s cubic-bezier(.37,0,.63,1)}
+body.breathe #dim{opacity:.8}body.breathe.inhale #dim{opacity:.18}
+.bpill{position:absolute;z-index:42;left:0;right:0;top:33.5%;width:max-content;max-width:80%;margin:auto;padding:.35rem 1.5rem .7rem;text-align:center;border-radius:1.6rem;border:1px solid var(--line);background:rgba(8,11,19,.86);pointer-events:none}
+.bpill b{display:block;color:var(--gold2);font-size:1.3rem;line-height:1.7}.bpill b small{font-size:.8em;margin-inline-start:.5em;font-weight:400}
+.bpill .ehint{margin:0;min-height:0;line-height:1.7}
+.hap{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;pointer-events:none}
+.sh2{margin-top:2rem}.hot2{position:absolute;left:16.2%;width:67%;padding:0;border:0;background:none;border-radius:8px;transition:box-shadow .3s,background .3s}
+.hot2:hover,.hot2:focus-visible,.hot2.pull{box-shadow:0 0 0 2px #e3c587,0 0 30px rgba(227,197,135,.55);background:rgba(255,225,160,.1)}
+#s2D{text-align:center}#s2D img{display:block;width:min(64vw,270px);height:auto;margin:0 auto 1rem;border-radius:5px;box-shadow:0 14px 40px rgba(0,0,0,.7)}
+@media (prefers-reduced-motion:reduce){.engr::before{opacity:.5}}
+</style>
 <main class="wrap">
 
 
   <section class="blk" id="shelf">
     <h2 class="sh">کتابخانه</h2>
     <div class="stats"><span><b>۱۰</b>جلد</span><span><b>۱۲۵</b>فصل</span><span><b>حدود ۶۸</b>ساعت شنیدن</span></div>
-    <p class="sub">هر کتاب را لمس کن تا بازش کنی.</p>
-    <div class="shelfimg"><img src="/app/img/shelf-06.webp" alt="قفسهٔ چوبی منبت «نفس عمیق» با ده کتاب چرمی تذهیب‌شده، پنج در هر طبقه" width="941" height="1672"><div id="shelfHot"></div></div>
+    <p class="sub">هر کتاب را لمس کن تا بازش کنی. نام حکاکی‌شدهٔ بالای قفسه را که لمس کنی، یک دقیقه با هم نفس می‌کشیم.</p>
+    <div class="shelfimg"><img src="/app/img/shelf-06.webp" alt="قفسهٔ چوبی منبت «نفس عمیق» با ده کتاب چرمی تذهیب‌شده، پنج در هر طبقه" width="941" height="1672"><i class="lglow"></i><button class="engr" id="emb" type="button" aria-pressed="false" aria-label="نفس عمیق: لمس کن تا دم و بازدم را با هم برویم"></button><div class="bpill" id="bpill" hidden><b id="embtxt"></b><p class="ehint" id="embhint"></p><div class="bdots" id="bdots"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><label class="hap" aria-hidden="true"><input type="checkbox" id="hap" switch tabindex="-1"></label><div id="shelfHot"></div></div>
+    <div class="shelfimg sh2" id="shelf2"><img src="/app/img/second-fa.webp" alt="قفسهٔ «نفس دوم» با شش کتاب خوابیده روی هم" width="941" height="1672" loading="lazy"></div>
   </section>
   <section class="blk" id="miz">
     <h2 class="sh">دور میز</h2>
@@ -459,6 +471,7 @@ body.pl .ctl{padding-bottom:100px}body.pl .foot,body.pl #tocpage{margin-bottom:1
 <dialog id="srD"><h3>منبع‌های این فصل</h3><p class="small ctx"></p><div class="srl"></div><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
 <dialog id="rvD"><h3></h3><p class="small rvn"></p><p class="rvt"></p><div class="row2"><button type="button" class="btn line" data-close>بستن</button><button type="button" class="btn" id="rvN">بعدی</button></div></dialog>
 <dialog id="exD"><h3>مثال بیشتر</h3><p class="small ctx"></p><div class="exl"></div><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
+<dialog id="s2D"><img alt="" width="760" height="1013"><h3></h3><p class="small">در حال نوشتن است و به‌زودی همین‌جا باز می‌شود.</p><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
 <dialog id="abD"><h3>دربارهٔ نویسنده</h3><div class="exl" id="abT"></div><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
 <audio id="au" preload="metadata"></audio>
 <div id="pl" hidden role="region" aria-label="پخش صدای کتاب">
@@ -785,7 +798,7 @@ fbD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const
 fbD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>fbD.close());
 
 /* راهنمای ورود برای بار اول */
-const TOUR=[['emb','با هم نفس عمیق','پیش از شروع، این نشان را لمس کن: یک دقیقه با هم آرام نفس می‌کشیم.'],['shelf','کتابخانه','ده جلد کتاب. هر کدام را لمس کن تا جلدش، فهرستش و متنش باز شود.'],['miz','دور میز','جلد و فصل را انتخاب کن تا ببینی کدام نگرش‌ها سر میز نشسته‌اند. صندلی جلو جای خود توست.'],['ask','از کتاب بپرس','هر سؤالی داری بنویس: در متن کتاب می‌گردیم، یا هوش مصنوعی خودت از روی کتاب جواب می‌دهد.'],['sndBtn','موسیقی و صدا','موسیقی را از این دکمه عوض یا خاموش کن. در صفحهٔ کتاب، متن را می‌شود شنید.']];
+const TOUR=[['emb','با هم نفس عمیق','نام «نفس عمیق» را بالای قفسه لمس کن: یک دقیقه با هم آرام نفس می‌کشیم.'],['shelf','کتابخانه','ده جلد کتاب. هر کدام را لمس کن تا جلدش، فهرستش و متنش باز شود.'],['miz','دور میز','جلد و فصل را انتخاب کن تا ببینی کدام نگرش‌ها سر میز نشسته‌اند. صندلی جلو جای خود توست.'],['ask','از کتاب بپرس','هر سؤالی داری بنویس: در متن کتاب می‌گردیم، یا هوش مصنوعی خودت از روی کتاب جواب می‌دهد.'],['sndBtn','موسیقی و صدا','موسیقی را از این دکمه عوض یا خاموش کن. در صفحهٔ کتاب، متن را می‌شود شنید.']];
 const tour=document.getElementById('tour');let ti=0;
 function tourShow(){const [id,h,t]=TOUR[ti];const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth',block:'center'});
   document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));if(el)el.classList.add('tourhl');
@@ -964,17 +977,26 @@ document.addEventListener('click',e=>{if(!sp.hidden&&!e.target.closest('.snd'))s
 try{const c=ac();if(c&&c.state==='running')begin()}catch(e){}
 ['pointerdown','keydown','touchend'].forEach(ev=>addEventListener(ev,()=>{if(ctx&&ctx.state==='suspended')ctx.resume();begin()},{once:true,capture:true}));
 /* نشان نفس: ۵ ثانیه دم، ۵ ثانیه بازدم (تنفس هم‌نوا، حدود ۶ نفس در دقیقه)، شش دور */
-const emb=document.getElementById('emb'),et=document.getElementById('embtxt'),eh=document.getElementById('embhint'),bd=document.getElementById('bdots');
-let tick1=null;
-function stopGuide(done){clearInterval(guide);clearInterval(tick1);guide=tick1=null;emb.classList.remove('in');document.body.classList.remove('inhale');emb.setAttribute('aria-pressed','false');
-  et.innerHTML='نفس عمیق';et.classList.remove('ph');eh.textContent=done?'آرام‌تر شدی؟ هر وقت خواستی، دوباره لمس کن.':'لمس کن · یک دقیقه، شش نفس آرام';
-  bd.classList.toggle('on',!!done);windOff();if(mus)fade(mus,1,1)}
-function startGuide(){emb.setAttribute('aria-pressed','true');let n=0,sec=5,cur=true;bd.classList.add('on');[...bd.children].forEach(x=>x.classList.remove('f'));
+const emb=document.getElementById('emb'),et=document.getElementById('embtxt'),eh=document.getElementById('embhint'),bd=document.getElementById('bdots'),bp=document.getElementById('bpill'),bc=document.body.classList;
+const dimE=document.createElement('div');dimE.id='dim';document.body.appendChild(dimE);
+/* لرزش: اندروید با vibrate، آیفون با کلید switch پنهان (هر جا سافاری اجازه بدهد) */
+const haptic=p=>{try{if(navigator.vibrate)navigator.vibrate(p);else document.getElementById('hap').parentNode.click()}catch(e){}};
+let tick1=null,byeT=0;
+function stopGuide(done){clearInterval(guide);clearInterval(tick1);guide=tick1=null;bc.remove('inhale','breathe');emb.setAttribute('aria-pressed','false');
+  if(navigator.vibrate)navigator.vibrate(0);
+  if(done){et.textContent='نفس عمیق';eh.textContent='آرام‌تر شدی؟ هر وقت خواستی، دوباره لمس کن.';byeT=setTimeout(()=>bp.hidden=true,5000)}else bp.hidden=true;
+  windOff();if(mus)fade(mus,1,1)}
+function startGuide(){clearTimeout(byeT);emb.setAttribute('aria-pressed','true');bp.hidden=false;bc.add('breathe');let n=0,sec=5,cur=true;bd.classList.add('on');[...bd.children].forEach(x=>x.classList.remove('f'));
   const show=()=>{et.innerHTML=(cur?'دَم':'بازدم')+'<small>'+fa(sec)+'</small>'};
-  const say=()=>{if(n>=12){stopGuide(true);return}const d=n%2===0;cur=d;emb.classList.toggle('in',d);document.body.classList.toggle('inhale',d);sec=5;show();et.classList.add('ph');
+  const say=()=>{if(n>=12){stopGuide(true);return}const d=n%2===0;cur=d;bc.toggle('inhale',d);sec=5;show();haptic(d?[25,900,25,900,35,900,45]:[60]);
     eh.textContent=d?'آرام از بینی، تا پایین شکم':'آهسته رها کن، شانه‌ها پایین';if(!d)bd.children[Math.floor(n/2)].classList.add('f');n++};
   say();guide=setInterval(say,5000);tick1=setInterval(()=>{sec=Math.max(1,sec-1);show()},1000);windOn();if(mus)fade(mus,.55,1)}
 emb.addEventListener('click',()=>guide?stopGuide():startGuide());
+addEventListener('hashchange',()=>{if(guide)stopGuide()});document.addEventListener('visibilitychange',()=>{if(document.hidden&&guide)stopGuide()});
+const S2=['خدا انسان را آفرید، یا انسان خدا را؟','از آسمان آمد، یا از زمین؟','حق با زن است، یا با مرد؟','قدرت مال مردم است، یا مردم مال قدرت؟','ما زبان را نگه داشتیم، یا زبان ما را؟','راه را گم کردیم، یا راه را بستند؟'],s2D=document.getElementById('s2D');
+[[37,7.9],[45.7,7.9],[54.4,8],[63.1,8],[71.8,7.6],[80,7.7]].forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.className='hot2';b.style.top=p[0]+'%';b.style.height=p[1]+'%';b.setAttribute('aria-label',S2[i]);
+ b.onclick=()=>{b.classList.add('pull');setTimeout(()=>{b.classList.remove('pull');s2D.querySelector('img').src='/app/img/second-'+(i+1)+'-fa.webp';s2D.querySelector('h3').textContent=S2[i];s2D.showModal()},300)};document.getElementById('shelf2').appendChild(b)});
+s2D.querySelector('[data-close]').onclick=()=>s2D.close();
 if(/netlify\.app$/.test(location.hostname))document.body.classList.add('nb');
 route();sndUI();plP.innerHTML=ICO.play;
 if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js',{scope:'/'}).catch(()=>{});navigator.serviceWorker.ready.then(g=>g.active&&g.active.postMessage({keep:['/'].concat(performance.getEntriesByType('resource').map(x=>x.name).filter(n=>n.indexOf(location.origin+'/')===0))})).catch(()=>{})});
