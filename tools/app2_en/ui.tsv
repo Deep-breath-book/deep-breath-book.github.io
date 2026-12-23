@@ -130,9 +130,9 @@ aria-label="پخش صدای کتاب"	aria-label="Book audio player"
 aria-label="راهنمای سایت"	aria-label="Site tour"
 >راهنمای سایت<	>Site tour<
 >رد شو<	>Skip<
-data-fb="نظر"	data-fb="Comment"
-kind||'نظر'	kind||'Comment'
-openFb('نظر'	openFb('Comment'
+data-fb="نظر"	data-fb="Feedback"
+kind||'نظر'	kind||'Feedback'
+openFb('نظر'	openFb('Feedback'
 نفس عمیق<br>صدای کتاب با ماشین ساخته شده است (Azure، صدای فرید).	Deep Breath<br>Translated from Persian with AI help. The narration is a computer voice (Azure).
 >متن ساده<	>Plain text<
 موسیقی پس‌زمینه	Background music

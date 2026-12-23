@@ -476,6 +476,70 @@ body.pl[data-view=read] #sheet{height:calc(100svh - 330px)}
 body.pl .ctl{padding-bottom:100px}body.pl .foot,body.pl #tocpage{margin-bottom:110px}body.pl #tour{bottom:calc(118px + env(safe-area-inset-bottom))}
 .exl{max-height:60vh;overflow:auto;font:400 1rem/2 "Noto Naskh Arabic",serif}.exl h4{margin:.8rem 0 .2rem;color:var(--gold2);font:700 .95rem Vazirmatn}.exl p{margin:0 0 .6rem}.exl small{color:var(--soft)}
 </style>
+<style id="wood">
+/* یک ساختار برای همهٔ کادرها: چوب قفسه، قاب برنجی، گوشهٔ گل‌دار */
+:root{--bg:#050a18;--bg2:#0a1020;--soft:#b3a583;
+--fp:url(/app/img/fr-panel.webp) 62 fill/31px/0 stretch;--fw:url(/app/img/fr-wood.webp) 30 fill/15px/0 stretch;--fg:url(/app/img/fr-gold.webp) 30 fill/15px/0 stretch;--fi:url(/app/img/fr-field.webp) 30 fill/15px/0 stretch;
+--pw:url(/app/img/pl-wood.webp) 0 150 fill/0 48px/0 stretch;--pg:url(/app/img/pl-gold.webp) 0 150 fill/0 48px/0 stretch}
+body::before{background-image:url(/app/img/bg-03.webp)}
+/* عنوان هر بخش، وسط و میان دو خط */
+.sh{justify-content:center;text-align:center;gap:.7rem;font-size:1.35rem;margin-bottom:.4rem;color:#f0d08a;text-shadow:0 2px 3px #000}
+.sh::before,.sh::after{content:"";flex:1;width:auto;height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-9 -9 18 18'%3E%3Cg fill='%23d9ab5c' stroke='%235b3512' stroke-width='.4'%3E%3Cellipse rx='2.1' ry='4' cy='-4'/%3E%3Cellipse rx='2.1' ry='4' cy='-4' transform='rotate(60)'/%3E%3Cellipse rx='2.1' ry='4' cy='-4' transform='rotate(120)'/%3E%3Cellipse rx='2.1' ry='4' cy='-4' transform='rotate(180)'/%3E%3Cellipse rx='2.1' ry='4' cy='-4' transform='rotate(240)'/%3E%3Cellipse rx='2.1' ry='4' cy='-4' transform='rotate(300)'/%3E%3Ccircle r='2' fill='%23ffe7a6'/%3E%3C/g%3E%3C/svg%3E") no-repeat,linear-gradient(#b98238,#b98238) no-repeat}
+[dir=rtl] .sh::before,[dir=ltr] .sh::after{background-position:left center,right center;background-size:18px 18px,calc(100% - 26px) 1px;-webkit-mask:linear-gradient(90deg,#000 45%,transparent);mask:linear-gradient(90deg,#000 45%,transparent)}
+[dir=rtl] .sh::after,[dir=ltr] .sh::before{background-position:right center,left center;background-size:18px 18px,calc(100% - 26px) 1px;-webkit-mask:linear-gradient(270deg,#000 45%,transparent);mask:linear-gradient(270deg,#000 45%,transparent)}
+.sub{text-align:center;max-width:24rem;margin-inline:auto;margin-bottom:1rem;font-size:.95rem;line-height:1.95}
+.dh{text-align:center;color:#e3c587;margin:1.6rem 0 .7rem}
+#dBm,#dNt,#dMap{text-align:center}#dBm>:not(.small),#dNt>:not(.small){text-align:start}#dBm .small,#dNt .small{text-align:center}
+/* دکمهٔ بزرگ: پلاک گل‌دار، برنجی یا چوبی */
+.btn,.btn.line{background:none;box-shadow:none;border:1px solid transparent;border-radius:0;min-height:62px;padding:0 3.1rem 4px;text-align:center;line-height:1.5;filter:drop-shadow(0 6px 8px rgba(0,0,0,.55))}
+.btn{border-image:var(--pg);color:#2a1505;text-shadow:0 1px 0 rgba(255,236,180,.45)}
+.btn.line{border-image:var(--pw);color:#f6dea0;text-shadow:0 1px 2px #000}
+.btn:active{filter:brightness(1.12)}
+/* دکمهٔ کوچک: همان قاب، بی گل */
+.askf .btn,.askai .btn,.dtools .btn,.row2 .btn,.edge .btn,.bact .btn:not(#lsBk){border-image:var(--fg);padding:0 .9rem;min-height:52px}
+.askai .btn,.dtools .btn,.row2 .btn.line,.edge .btn.line,.bact .btn.line:not(#lsBk){border-image:var(--fw)}
+.dtools .btn{padding:0 .5rem}.bact #lsBk{max-width:22rem;margin-inline:auto}
+.moreB,body[data-view=home] .note a,.snd>button,.fbline button,#tour .tb button,.ctl .r1 button,.ctl .r2 a,.ctl .r2 button,.chips a,.mhd .lnk,.vw button{border:1px solid transparent;border-radius:0;background:none;border-image:var(--fw);color:#f0d08a;text-shadow:0 1px 2px #000;text-decoration:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.moreB,body[data-view=home] .note a,.mhd .lnk{min-height:42px;padding:0 1.05rem;font-weight:700;font-size:.85rem}
+.chips a{min-height:42px;padding:0 1.05rem}.fbline button{min-height:46px;padding:0 1.2rem}
+.ctl .r1 #nxt,.ctl .r2 #say,#tour #tNext,.vw button[aria-pressed=true],.ctl .r2 button[aria-pressed=true]{background:none;border-image:var(--fg);color:#2a1505;text-shadow:0 1px 0 rgba(255,236,180,.45)}
+/* خانه‌های نوشتن و انتخاب */
+.pick select,.askf input,dialog input:not([type=hidden]),dialog select,dialog textarea,#dCode{border:1px solid transparent;border-radius:0;background:none;border-image:var(--fi);color:#f4e6c4;min-height:52px;padding:0 1.05rem}
+dialog textarea,#dCode{padding:.8rem 1.05rem}
+.askf input{min-height:54px}.askf .btn{min-height:54px;padding:0 1.3rem}.askf input::placeholder,dialog ::placeholder{color:#9c8f70}
+.pick{gap:.7rem}.pick label{text-align:center;color:#d9ab5c}
+.pick select,dialog select{-webkit-appearance:none;appearance:none;padding-inline-end:2.1rem;text-overflow:ellipsis}
+.pick label,dialog label:has(select){position:relative}
+.pick label::after,dialog label:has(select)::after{content:"";position:absolute;inset-inline-end:17px;bottom:23px;width:8px;height:8px;border:solid #e9c376;border-width:0 2px 2px 0;transform:rotate(45deg);pointer-events:none}
+.pick option,dialog option{background:#120b08;color:#f4e6c4}
+.askf input:focus-visible,.pick select:focus-visible,dialog input:focus-visible,dialog textarea:focus-visible{outline:0;filter:brightness(1.3)}
+/* قاب بزرگ: پنجره‌ها و تابلوها */
+.panel,dialog,#tour,#sndPanel,.sets{border:1px solid transparent;border-radius:0;background:none;border-image:var(--fp);backdrop-filter:none;-webkit-backdrop-filter:none;padding:2.1rem 1.6rem 1.9rem}
+.panel::before{display:none}
+dialog,#tour,#sndPanel{box-shadow:none;filter:drop-shadow(0 22px 30px rgba(0,0,0,.75))}
+#sndPanel{width:min(84vw,310px);bottom:58px}#tour{padding:1.7rem 1.6rem 1.5rem}
+dialog h3,#tour h3{text-align:center;color:#f0d08a;font-size:1.15rem}
+/* ردیف‌ها */
+.hit,.drow a,.mp,.gll button{border:1px solid transparent;background:none;border-image:var(--fw);padding:.85rem 1.1rem}
+.drow button{border:1px solid transparent;border-image:var(--fw);color:#e3c587;width:46px}
+.mp span{border-color:rgba(217,171,92,.55)}
+.gll{gap:.45rem}
+.seg{border:1px solid transparent;border-radius:0;border-image:var(--fi);padding:3px 6px;overflow:visible}.seg button{border-radius:3px}.seg button+button{border-inline-start:1px solid rgba(217,171,92,.25)}
+.seg button[aria-pressed=true]{background:linear-gradient(#ecca7f,#b98238);color:#2a1505}
+/* مدال‌های ده جلد */
+.ring{background:conic-gradient(#ffe2a0 calc(var(--p)*1%),transparent 0),linear-gradient(#e9c376,#8a5a24);box-shadow:0 0 0 1px #2a1606,0 5px 9px rgba(0,0,0,.6)}
+.ring i{inset:5px;background:radial-gradient(circle at 50% 28%,rgba(255,235,190,.22),transparent 55%),var(--lc);box-shadow:inset 0 0 0 1px #2a1606,inset 0 0 0 2px rgba(217,171,92,.6),inset 0 -8px 14px rgba(0,0,0,.45)}
+.ring b{color:#f6dea0;text-shadow:0 1px 2px #000}
+/* منوی بیشتر */
+.more{background:#050a18 url(/app/img/bg-03.webp) center/cover;padding-bottom:4rem}
+.mhd{margin:0 -1.3rem;padding:calc(.7rem + env(safe-area-inset-top)) 1.3rem .7rem;background:#050a18;box-shadow:0 1px 0 rgba(217,171,92,.45),0 10px 18px rgba(0,0,0,.6);z-index:3}
+.more:has(#dGo:not([hidden])) #goB{display:none}
+/* پخش صدا */
+#pl{background:#0d0806;border-top:2px solid #b98238}
+#pl .p2 button{border:0;background:linear-gradient(#2c1a0e,#130a05);box-shadow:0 0 0 2px #b98238,0 0 0 3px #2a1606}
+#pl .p2 #plP{background:linear-gradient(#ecca7f,#b07b36);color:#2a1505}
+.bpill{border:1px solid transparent;border-radius:0;background:none;border-image:var(--fw);padding:.7rem 1.7rem .9rem}
+</style>
 <dialog id="glD"><h3></h3><p class="small en" dir="ltr" style="margin:0"></p><p class="ctx" style="font-family:'Noto Naskh Arabic',serif;line-height:2"></p><a href="#"></a><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
 <dialog id="glL"><h3>واژه‌نامهٔ کتاب</h3><p class="small">اصطلاح‌هایی که کتاب با معادل انگلیسی‌شان آورده.</p><div class="gll"></div><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
 <dialog id="ntD"><form><h3>یادداشت</h3><p class="small ctx"></p><textarea placeholder="هر چه به ذهنت رسید. فقط روی همین گوشی می‌ماند."></textarea><div class="row2"><button type="button" class="btn line" data-close>بستن</button><button type="submit" class="btn">نگه دار</button></div></form></dialog>
