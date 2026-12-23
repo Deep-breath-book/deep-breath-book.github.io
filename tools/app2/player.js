@@ -20,8 +20,8 @@ function auMeta(){if(!('mediaSession' in navigator)||!AP)return;const M=navigato
     M.setActionHandler('seekbackward',()=>auJump(-10));M.setActionHandler('seekforward',()=>auJump(10))}catch(e){}}
 function auJump(d){if(!AP||!isFinite(au.duration))return;const t=au.currentTime+d;if(t<0&&AP.k>0){auLoad(AP.v,AP.c,AP.k-1,.985);return}if(t>=au.duration){auNext();return}au.currentTime=Math.max(0,t)}
 function auNext(){if(!AP)return;const follow=sameCh();if(AP.k+1<AP.C.a.length){auLoad(AP.v,AP.c,AP.k+1);return}
-  if(AP.c+1<AP.n){const v=AP.v,c=AP.c+1;auLoad(v,c,0);if(follow)location.hash='v'+(v+1)+'-r'+c;return}
-  if(AP.v<9){const v=AP.v+1;auLoad(v,0,0);if(follow)location.hash='v'+(v+1)+'-r0'}}
+  if(AP.c+1<AP.n){const v=AP.v,c=AP.c+1;auLoad(v,c,0);if(follow)location.hash=HV(v)+'-r'+c;return}
+  if(AP.v<9){const v=AP.v+1;auLoad(v,0,0);if(follow)location.hash=HV(v)+'-r0'}}
 const auSave=()=>{if(AP)LS.set('nafas-aud',{v:AP.v,c:AP.c,k:AP.k,t:Math.floor(au.currentTime||0)})};
 const mmss=s=>{s=Math.max(0,Math.floor(s||0));return fa(Math.floor(s/60))+':'+fa(String(s%60).padStart(2,'0'))};
 /* صفحه همراه صدا ورق می‌خورد؛ اگر خواننده خودش جای دیگری رفته باشد، کاری به او نداریم */
@@ -40,11 +40,11 @@ au.addEventListener('error',()=>{if(!AP||!au.getAttribute('src'))return;if(auTry
   const keep=au.currentTime;if(!seekTo&&keep)seekTo={t:keep};au.src=auU(true,vv,f);auRate();au.play().catch(()=>{})});
 function sayUI(){const on=sameCh()&&!au.paused;sayB.setAttribute('aria-pressed',on?'true':'false');sayB.textContent=on?'مکث صدا':'گوش کن'}
 function auFromPage(){const C=VOL[ch],o=PO[pi]||0;let k=0;C.a.forEach((_,i)=>{if(crange(C,i)[0]<=o+1)k=i});const [a,b]=crange(C,k),f=(o-a)/(b-a);auLoad(curV,ch,k,f>.02?f:0)}
-sayB.onclick=()=>{if(!VOL)return;if(sameCh()&&!au.paused){au.pause();return}if(sameCh()&&AP.pg===pi){au.play();return}auFromPage()};
+sayB.onclick=()=>{if(!VOL||curV>9)return;if(sameCh()&&!au.paused){au.pause();return}if(sameCh()&&AP.pg===pi){au.play();return}auFromPage()};
 plP.onclick=()=>{if(au.paused)au.play().catch(()=>{});else au.pause()};
 document.getElementById('plB').onclick=()=>auJump(-10);document.getElementById('plF').onclick=()=>auJump(10);
 document.getElementById('plX').onclick=()=>{au.pause();auSave();AP=null;au.removeAttribute('src');au.load();plB.hidden=true;document.body.classList.remove('pl');sayUI();repag();deskUp()};
-plT.onclick=()=>{if(!AP)return;const h='v'+(AP.v+1)+'-r'+AP.c;if(location.hash.slice(1)!==h)location.hash=h;AP.pg=null;auFollow()};
+plT.onclick=()=>{if(!AP)return;const h=HV(AP.v)+'-r'+AP.c;if(location.hash.slice(1)!==h)location.hash=h;AP.pg=null;auFollow()};
 plS.addEventListener('input',()=>{if(isFinite(au.duration))au.currentTime=plS.value/1000*au.duration});
 function auRate(){au.defaultPlaybackRate=au.playbackRate=+ST.sp||1}
 addEventListener('pagehide',auSave);

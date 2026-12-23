@@ -145,3 +145,11 @@ If you cannot open links in this conversation: say so plainly. Never recite or r
 
 فهرست کامل همهٔ تکه‌ها (JSON): https://deepbreathbook.com/catalog.json
 دربارهٔ نویسنده (فقط وقتی خواننده خواست، یا در پایان جلد): https://deepbreathbook.com/text/v01/about.md
+
+<!-- second-wind -->
+## نفس دوم (Second Wind)
+
+کتاب‌های جدا، کنار ده جلد «نفس عمیق». قانون خودشان را دارند: وقت برابر به همهٔ نگرش‌ها نمی‌دهند؛ هر آنچه مدرک دارد می‌آید، و راوی گاهی جواب خود کتاب را هم می‌گوید. این را یک بار به خواننده بگو. بقیهٔ راهنما همان است.
+
+- خدا انسان را آفرید، یا انسان خدا را؟ — آغاز: https://deepbreathbook.com/text/s01/start/p01.md — فهرست: https://deepbreathbook.com/text/s01/index.md
+<!-- /second-wind -->

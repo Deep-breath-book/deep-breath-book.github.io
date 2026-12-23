@@ -275,3 +275,11 @@ Full list of all pieces (JSON): https://deepbreathbook.com/en/catalog.json
 Sources of each chapter (JSON): https://deepbreathbook.com/en/data/book2/sources.json
 About the author (only when the reader asks, or at the end of a volume): https://deepbreathbook.com/en/text/v01/about.md
 Persian original and its guide: https://deepbreathbook.com/ and https://deepbreathbook.com/llms.txt
+
+<!-- second-wind -->
+## Second Wind
+
+Companion books beside the ten volumes of "Deep Breath". They have their own rule: the views do not get equal time. Whatever has evidence is included, and the narrator sometimes gives the book's own answer. Tell the reader this once. The rest of the guide applies.
+
+- Did God Create Humans, or Did Humans Create God? — opening: https://deepbreathbook.com/en/text/s01/start/p01.md — contents: https://deepbreathbook.com/en/text/s01/index.md
+<!-- /second-wind -->

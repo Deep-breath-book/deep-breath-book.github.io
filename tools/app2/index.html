@@ -614,6 +614,9 @@ const V=[
 const ORD=['یکم','دوم','سوم','چهارم','پنجم','ششم','هفتم','هشتم','نهم','دهم'];
 const LEATHER=['#1b2f61','#1d4636','#1c1a20','#2c2046','#6f1b1c','#17474c','#5e3a14','#4a1522','#454020','#0f1736'];
 const ACC=['#1d3460','#1f4d3b','#2b2a30','#3a2a5c','#7c2421','#1c5257','#6a4316','#5a1a29','#4d4822','#16214a'];
+/* «نفس دوم»: کتاب‌های جدا؛ شمارهٔ درونی ۱۰ تا ۱۵، نشانی #s1 تا #s6. آنچه در toc2.json است خواندنی است */
+const S2=['خدا انسان را آفرید، یا انسان خدا را؟','از آسمان آمد، یا از زمین؟','حق با زن است، یا با مرد؟','قدرت مال مردم است، یا مردم مال قدرت؟','ما زبان را نگه داشتیم، یا زبان ما را؟','راه را گم کردیم، یا راه را بستند؟'],S2VER='18ad31f6';S2.forEach((t,i)=>{V[10+i]=[t,'',0,'',0];ORD[10+i]=ORD[i];ACC[10+i]=['#1b2f61','#5e3a14','#5a1a29','#4d4822','#1c5257','#1f4d3b'][i]});
+const HV=i=>i>9?'s'+(i-9):'v'+(i+1),J2=f=>fetch('/data/book2/'+f+'.json?v='+S2VER).then(r=>r.ok?r.json():{}).catch(()=>({}));
 const star=(n,k,r,rot=0)=>{const p=[];for(let i=0;i<n;i++){const a=(rot+i*360/n)*Math.PI/180;p.push([r*Math.sin(a),-r*Math.cos(a)])}let d='',seen=new Set();for(let s=0;s<n;s++){if(seen.has(s))continue;let i=s;d+=`M${p[i][0].toFixed(1)} ${p[i][1].toFixed(1)}`;do{seen.add(i);i=(i+k)%n;d+=`L${p[i][0].toFixed(1)} ${p[i][1].toFixed(1)}`}while(i!==s);d+='Z'}return d};
 const EMBLEM=[
  ()=>`<path d="${star(10,3,46)}"/><path d="${star(10,4,46)}" opacity=".5"/><circle r="16"/><circle r="52" stroke-dasharray="1 4"/>`,
@@ -632,7 +635,7 @@ const corner=()=>`<path d="M0 0 H70 Q52 8 46 22 Q34 18 26 26 Q18 34 22 46 Q8 52 
 const flour=()=>`<path d="M0 0 C 14 2 22 10 24 24 M0 0 C 2 14 10 22 24 24"/><path d="M8 4 q10 -2 14 8 M4 8 q-2 10 8 14"/><circle cx="24" cy="24" r="3" fill="currentColor"/><path d="M28 6 q6 4 2 10 M6 28 q4 6 10 2"/>`;
 const rosette=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="9" fill="currentColor" fill-opacity=".2"/>${[0,45,90,135,180,225,270,315].map(a=>`<ellipse cy="-6" rx="2.4" ry="5" transform="rotate(${a})" fill="currentColor" fill-opacity=".55" stroke="none"/>`).join('')}<circle r="2.4" fill="currentColor"/></g>`;
 const four=f=>`<g transform="translate(27 27)">${f()}</g><g transform="translate(273 27) scale(-1 1)">${f()}</g><g transform="translate(27 393) scale(1 -1)">${f()}</g><g transform="translate(273 393) scale(-1 -1)">${f()}</g>`;
-function coverSVG(i){const t=V[i][0];return `<div class="cvimg" role="img" aria-label="جلد ${ORD[i]}: ${t}"><img src="/app/img/cvt-${String(i+1).padStart(2,'0')}.webp" alt=""></div>`}
+function coverSVG(i){const t=V[i][0];if(i>9)return `<div class="cvimg" role="img" aria-label="${t}"><img src="/app/img/second-${i-9}-fa.webp" alt=""></div>`;return `<div class="cvimg" role="img" aria-label="جلد ${ORD[i]}: ${t}"><img src="/app/img/cvt-${String(i+1).padStart(2,'0')}.webp" alt=""></div>`}
 function coverSVG_old(i){const c=LEATHER[i],id='c'+i,st=i%3,t=V[i][0],big=t.length>10;
  let inner='',title='';
  if(st===0){ /* ترنج و لچک */
@@ -670,36 +673,38 @@ function coverSVG_old(i){const c=LEATHER[i],id='c'+i,st=i%3,t=V[i][0],big=t.leng
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 /* قفسه */
 const shelfHot=document.getElementById('shelfHot');
-V.forEach((v,i)=>{const b=document.createElement('a');b.href='#v'+(i+1);b.className='hot';const col=4-i%5,top=i<5;
+V.slice(0,10).forEach((v,i)=>{const b=document.createElement('a');b.href='#'+HV(i);b.className='hot';const col=4-i%5,top=i<5;
  b.style.left=(23.4+13.15*col)+'%';b.style.top=(top?44.3:73.2)+'%';b.setAttribute('aria-label','جلد '+ORD[i]+': '+v[0]);
  
- b.addEventListener('click',e=>{e.preventDefault();b.classList.add('pull');setTimeout(()=>{location.hash='v'+(i+1);b.classList.remove('pull')},420)});
+ b.addEventListener('click',e=>{e.preventDefault();b.classList.add('pull');setTimeout(()=>{location.hash=HV(i);b.classList.remove('pull')},420)});
  shelfHot.appendChild(b)});
 
 /* نمایش‌ها */
 const home=document.getElementById('homeView'),bookV=document.getElementById('bookView'),readV=document.getElementById('readView');
-let TOC=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):fetch('/data/book2/toc.json?v=__VER__').then(r=>r.json()).then(j=>TOC=j);
-const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/data/book2/v'+String(n).padStart(2,'0')+'.json?v=__VER__').then(r=>r.json()).then(j=>TEXT[n]=j);
+let TOC=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):Promise.all([fetch('/data/book2/toc.json?v=__VER__').then(r=>r.json()),J2('toc2')]).then(([j,s])=>{for(const k in s){const i=+k+9;j[i]=s[k].toc;V[i][1]=s[k].sub;V[i][3]=s[k].time}return TOC=j});
+const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/data/book2/'+(n>10?'s'+String(n-10).padStart(2,'0')+'.json?v='+S2VER:'v'+String(n).padStart(2,'0')+'.json?v=__VER__')).then(r=>r.json()).then(j=>TEXT[n]=j);
 let curV=0;
 function setView(x){home.hidden=x!=='home';bookV.hidden=x!=='book';readV.hidden=x!=='read';document.body.dataset.view=x;scrollTo(0,0)}
 function route(){const h=location.hash.slice(1);let m;
   if((m=h.match(/^v(\d+)-r(\d+)(?:-b(\d+))?$/))&&+m[1]>=1&&+m[1]<=10){openReader(+m[1]-1,+m[2],m[3]!=null?+m[3]:null);return}
+  if((m=h.match(/^s([1-6])-r(\d+)(?:-b(\d+))?$/))){openReader(+m[1]+9,+m[2],m[3]!=null?+m[3]:null);return}
+  if((m=h.match(/^s([1-6])$/))){openBook(+m[1]+9);return}
   if((m=h.match(/^v(\d+)$/))&&+m[1]>=1&&+m[1]<=10){openBook(+m[1]-1);return}
   setView('home');if(h==='shelf')document.getElementById('shelf').scrollIntoView()}
 addEventListener('hashchange',route);
 function openBook(i){curV=i;const v=V[i];setView('book');document.documentElement.style.setProperty('--acc',ACC[i]);
   const b=bookV.querySelector('.book');b.classList.remove('open');b.querySelector('.front').innerHTML=coverSVG(i);
   const tp=document.getElementById('tocpage');tp.innerHTML='<p class="wait">…</p>';
-  getToc().then(T=>{const t=T[i];tp.innerHTML='';
+  document.getElementById('lsBk').hidden=i>9;getToc().then(T=>{const t=T[i];if(!t){location.hash='shelf';return}tp.innerHTML='';
     const add=(tag,c,x)=>{const e=document.createElement(tag);if(c)e.className=c;if(x!=null)e.textContent=x;tp.appendChild(e);return e};
-    add('p','tk','نفس عمیق · جلد '+ORD[i]+' · '+(i<5?'سمت دم':'سمت بازدم'));add('h2','',v[0]);add('p','ts',v[1]);
+    add('p','tk',i>9?'نفس دوم · کتاب '+ORD[i]:'نفس عمیق · جلد '+ORD[i]+' · '+(i<5?'سمت دم':'سمت بازدم'));add('h2','',v[0]);add('p','ts',v[1]);
     add('p','tm',fa(t.length-2)+' فصل · '+v[3]);add('i','orn');
     const ul=add('div','tl');
-    t.forEach(([n,q],k)=>{const a=document.createElement('a');a.href='#v'+(i+1)+'-r'+k;a.className='tr';
+    t.forEach(([n,q],k)=>{const a=document.createElement('a');a.href='#'+HV(i)+'-r'+k;a.className='tr';
       const no=document.createElement('span');no.className='no';no.textContent=k===0?'آغاز':k===t.length-1?'پایان':fa(k);
       const w=document.createElement('span');w.className='tw';const tt=document.createElement('b');tt.textContent=n;const qq=document.createElement('small');qq.textContent=q;w.append(tt,qq);
       a.append(no,w);ul.appendChild(a)})})}
-document.getElementById('openBk').onclick=()=>{bookV.querySelector('.book').classList.add('open');setTimeout(()=>{let k=0;try{const p=JSON.parse(localStorage.getItem('nafas-pos-'+curV)||'null');if(p)k=p.ch}catch(e){}location.hash='v'+(curV+1)+'-r'+k},850)};
+document.getElementById('openBk').onclick=()=>{bookV.querySelector('.book').classList.add('open');setTimeout(()=>{let k=0;try{const p=JSON.parse(localStorage.getItem('nafas-pos-'+curV)||'null');if(p)k=p.ch}catch(e){}location.hash=HV(curV)+'-r'+k},850)};
 
 document.getElementById('lsBk').onclick=()=>{const s=LS.get('nafas-aud',null);if(s&&s.v===curV)auLoad(s.v,s.c,s.k,0,s.t);else auLoad(curV,0,0)};
 /* صفحه‌بندی */
@@ -737,10 +742,10 @@ function drawPage(dir){const C=VOL[ch],pg=document.getElementById('pg');pg.class
   if(pi===pages.length-1){const D=LS.get('nafas-done',{});const k=String(curV+1);D[k]=D[k]||[];if(!D[k].includes(ch)){D[k].push(ch);LS.set('nafas-done',D)}}
   glossMark(body);bmUI();sayUI();exUI();const rv=document.getElementById('revB');if(rv)rv.hidden=!(pi===pages.length-1&&takeaways().length)}
 let pendLast=false;
-function turn(d){const n=pi+d;if(n<0){if(ch>0){pendLast=true;location.hash='v'+(curV+1)+'-r'+(ch-1)}return}if(n>=pages.length){if(ch<VOL.length-1)location.hash='v'+(curV+1)+'-r'+(ch+1);return}pi=n;drawPage(d>0?'l':'r')}
-function openReader(i,k,jb){curV=i;setView('read');document.documentElement.style.setProperty('--acc',ACC[i]);
-  document.getElementById('pbody').innerHTML='<p class="wait">در حال باز کردن کتاب…</p>';document.getElementById('toToc').href='#v'+(i+1);
-  getVol(i+1).then(vol=>{VOL=vol;ch=Math.min(k,vol.length-1);try{localStorage.setItem('nafas-last',JSON.stringify({v:i,c:ch}))}catch(e){}if(TOC&&ch>0&&ch<vol.length-1)setTable(i,ch);
+function turn(d){const n=pi+d;if(n<0){if(ch>0){pendLast=true;location.hash=HV(curV)+'-r'+(ch-1)}return}if(n>=pages.length){if(ch<VOL.length-1)location.hash=HV(curV)+'-r'+(ch+1);return}pi=n;drawPage(d>0?'l':'r')}
+function openReader(i,k,jb){curV=i;sayB.hidden=i>9;setView('read');document.documentElement.style.setProperty('--acc',ACC[i]);
+  document.getElementById('pbody').innerHTML='<p class="wait">در حال باز کردن کتاب…</p>';document.getElementById('toToc').href='#'+HV(i);
+  getVol(i+1).then(vol=>{VOL=vol;ch=Math.min(k,vol.length-1);try{localStorage.setItem('nafas-last',JSON.stringify({v:i,c:ch}))}catch(e){}if(i<10&&TOC&&ch>0&&ch<vol.length-1)setTable(i,ch);
     requestAnimationFrame(()=>{paginate();pi=0;
       if(jb!=null){const f=pages.findIndex(p=>p.some(x=>x.includes('data-b="'+jb+'"')));pi=f<0?0:f}else if(pendLast){pi=pages.length-1;pendLast=false}else{try{const p=JSON.parse(localStorage.getItem('nafas-pos-'+i)||'null');if(p&&p.ch===ch&&p.pi<pages.length)pi=p.pi}catch(e){}}
       drawPage()})}).catch(()=>{document.getElementById('pbody').textContent='متن باز نشد. صفحه را تازه کن.'})}
@@ -763,7 +768,7 @@ document.getElementById('musB').onclick=e=>{e.stopPropagation();document.getElem
 const ASK=[['ساده‌تر بگو','این تکه را ساده‌تر و کوتاه‌تر برایم توضیح بده.'],['یک مثال بزن','برای این تکه یک مثال از زندگی روزمره بزن.'],['نگرش مخالف','نگرش مقابل این تکه چه می‌گوید؟ منصفانه و در قوی‌ترین شکلش.'],['از من بپرس','دربارهٔ این تکه یک سؤال کوتاه از من بپرس تا ببینم فهمیده‌ام.'],['بلند برایم بخوان','این تکه را عیناً و آرام برایم بخوان، بعد بپرس ادامه بدهیم یا نه.']];
 function pageText(){const d=document.createElement('div');d.innerHTML=(pages[pi]||[]).join(' ');return d.textContent.replace(/\s+/g,' ').trim()}
 function chipsUp(){const c=document.getElementById('chips');if(!c||!VOL)return;c.innerHTML='';const t=pageText(),cut=t.length>650?t.slice(0,650)+'…':t;
-  ASK.forEach(([n,q])=>{const p='کتاب «نفس عمیق»، جلد '+ORD[curV]+' «'+V[curV][0]+'»، فصل «'+VOL[ch].t+'». راهنمای میزبانی کتاب: https://nafas-amigh.netlify.app/llms.txt\n\nاین تکه از متن کتاب است:\n«'+cut+'»\n\n'+q;
+  ASK.forEach(([n,q])=>{const p=(curV>9?'از «نفس دوم»، کتاب‌های جدای «نفس عمیق»: «'+V[curV][0]+'»، فصل «':'کتاب «نفس عمیق»، جلد '+ORD[curV]+' «'+V[curV][0]+'»، فصل «')+VOL[ch].t+'». راهنمای میزبانی کتاب: https://nafas-amigh.netlify.app/llms.txt\n\nاین تکه از متن کتاب است:\n«'+cut+'»\n\n'+q;
     const a=document.createElement('a');a.textContent=n;a.target='_blank';a.rel='noopener';a.href=ST.ai==='c'?'https://claude.ai/new?q='+encodeURIComponent(p):'https://chatgpt.com/?q='+encodeURIComponent(p);c.appendChild(a)})}
 __PLAYER__
 function alertMsg(t){const w=document.getElementById('where');const o=w.textContent;w.textContent=t;w.style.whiteSpace='normal';setTimeout(()=>{w.textContent=o;w.style.whiteSpace=''},4500)}
@@ -773,22 +778,22 @@ let rz;let rz2;const reflow=()=>{clearTimeout(rz);clearTimeout(rz2);rz=setTimeou
 const P=[[50,33.5],[72,34.5],[87,41],[87,52.5],[81,62.5],[50,66.5],[19,62.5],[13,52.5],[13,41],[28,34.5]];
 const MAP={1:[0],2:[3,7],3:[0,3,7],4:[1,9,3,7],5:[0,2,8,4,6],6:[1,9,3,7,4,6],7:[0,1,9,3,7,4,6],8:[0,1,9,2,8,3,7,4]};
 const selV=document.getElementById('selV'),selC=document.getElementById('selC'),seatsEl=document.getElementById('seats'),tmed=document.getElementById('med'),tmi=document.getElementById('mi');
-V.forEach((v,i)=>{const o=document.createElement('option');o.value=i;o.textContent=fa(i+1)+' · '+v[0];selV.appendChild(o)});
+V.slice(0,10).forEach((v,i)=>{const o=document.createElement('option');o.value=i;o.textContent=fa(i+1)+' · '+v[0];selV.appendChild(o)});
 let tv=0,tc=1;
 function fillC(){selC.innerHTML='';TOC[tv].forEach(([n],k)=>{if(k===0||k===TOC[tv].length-1)return;const o=document.createElement('option');o.value=k;o.textContent=fa(k)+' · '+n;selC.appendChild(o)});selC.value=tc}
 function tfill(f){tmed.classList.add('swap');setTimeout(()=>{tmi.innerHTML='';f();tmed.classList.remove('swap')},200)}
 function tEl(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;tmi.appendChild(e);return e}
-function narr(){const [n,q]=TOC[tv][tc];tfill(()=>{tEl('p','k','راوی · فصل '+fa(tc)+' از جلد '+ORD[tv]);tEl('b','',n);tEl('p','',q);const a=tEl('a','','این فصل را بخوان');a.href='#v'+(tv+1)+'-r'+tc})}
+function narr(){const [n,q]=TOC[tv][tc];tfill(()=>{tEl('p','k','راوی · فصل '+fa(tc)+' از جلد '+ORD[tv]);tEl('b','',n);tEl('p','',q);const a=tEl('a','','این فصل را بخوان');a.href='#'+HV(tv)+'-r'+tc})}
 function seatTable(){const [n,q,S]=TOC[tv][tc];seatsEl.innerHTML='';const pos=MAP[Math.min(8,S.length)]||[];
   const mk=(i,txt,cls,fn,label)=>{const b=document.createElement('button');b.type='button';b.className='seat'+(cls?' '+cls:'');const sp=document.createElement('span');sp.textContent=txt;b.appendChild(sp);
     b.style.left=Math.min(84,Math.max(16,P[i][0]))+'%';b.style.top=(P[i][1]-2.6)+'%';b.setAttribute('aria-label',label);b.setAttribute('aria-pressed','false');
     b.onclick=()=>{seatsEl.querySelectorAll('.seat').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');fn()};seatsEl.appendChild(b);return b};
-  S.slice(0,8).forEach(([qt,sm,lab],k)=>mk(pos[k],lab||qt.replace(/[«»]/g,''),'',()=>tfill(()=>{tEl('p','k',(lab?lab+' · ':'')+'نگرش '+fa(k+1)+' از '+fa(S.length));tEl('b','',qt);tEl('p','',sm);viewBtns(tv+'-'+tc+'-'+k);const a=tEl('a','','حرفش را کامل بخوان');a.href='#v'+(tv+1)+'-r'+tc}),'نگرش '+fa(k+1)+': '+qt));
-  mk(5,'جای تو','you',()=>tfill(()=>{tEl('p','k','جای تو');tEl('b','','داوری با خود توست');tEl('p','','حرف همه را بشنو، مدرک‌ها را ببین، و با دلیل جایی بایست.');const a=tEl('a','','شروع کن');a.href='#v'+(tv+1)+'-r'+tc}),'جای تو');
+  S.slice(0,8).forEach(([qt,sm,lab],k)=>mk(pos[k],lab||qt.replace(/[«»]/g,''),'',()=>tfill(()=>{tEl('p','k',(lab?lab+' · ':'')+'نگرش '+fa(k+1)+' از '+fa(S.length));tEl('b','',qt);tEl('p','',sm);viewBtns(tv+'-'+tc+'-'+k);const a=tEl('a','','حرفش را کامل بخوان');a.href='#'+HV(tv)+'-r'+tc}),'نگرش '+fa(k+1)+': '+qt));
+  mk(5,'جای تو','you',()=>tfill(()=>{tEl('p','k','جای تو');tEl('b','','داوری با خود توست');tEl('p','','حرف همه را بشنو، مدرک‌ها را ببین، و با دلیل جایی بایست.');const a=tEl('a','','شروع کن');a.href='#'+HV(tv)+'-r'+tc}),'جای تو');
   narr()}
 selV.onchange=()=>{tv=+selV.value;tc=1;fillC();seatTable()};selC.onchange=()=>{tc=+selC.value;seatTable()};
 function setTable(v,c){tv=v;tc=c;selV.value=v;fillC();seatTable()}
-getToc().then(()=>{let v=0,c=1;try{const p=JSON.parse(localStorage.getItem('nafas-last')||'null');if(p){v=p.v;c=Math.max(1,Math.min(TOC[p.v].length-2,p.c))}}catch(e){}setTable(v,c)});
+getToc().then(()=>{let v=0,c=1;try{const p=JSON.parse(localStorage.getItem('nafas-last')||'null');if(p&&p.v<10){v=p.v;c=Math.max(1,Math.min(TOC[p.v].length-2,p.c))}}catch(e){}setTable(v,c)});
 /* از کتاب بپرس: جست‌وجوی کلمه‌ای و پرسیدن از هوش مصنوعی خود خواننده */
 let IDX=null;const norm=t=>t.replace(/[ي]/g,'ی').replace(/[ك]/g,'ک').replace(/[\u064B-\u0652\u0670]/g,'').replace(/\u200c/g,' ').replace(/[أإآ]/g,'ا').replace(/ۀ/g,'ه').toLowerCase();
 const qIn=document.getElementById('askQ'),res=document.getElementById('askRes');
@@ -798,12 +803,12 @@ function askAI(which){const q=qIn.value.trim();if(!q){qIn.focus();return}
 document.getElementById('askG').onclick=()=>askAI('g');document.getElementById('askC').onclick=()=>askAI('c');
 function search(){const q=norm(qIn.value.trim());if(q.length<2){res.innerHTML='';return}
   res.innerHTML='<p class="small">در حال گشتن در ده جلد…</p>';
-  (IDX?Promise.resolve(IDX):fetch('/data/book2/search.json?v=__VER__').then(r=>r.json()).then(j=>IDX=j.map(x=>x.concat([norm(x[3])])))).then(()=>getToc()).then(()=>{
+  (IDX?Promise.resolve(IDX):Promise.all([fetch('/data/book2/search.json?v=__VER__').then(r=>r.json()),J2('search2')]).then(([j,s])=>IDX=j.concat(Array.isArray(s)?s:[]).map(x=>x.concat([norm(x[3])])))).then(()=>getToc()).then(()=>{
     const words=q.split(/\s+/).filter(Boolean),hits=[];
     for(const x of IDX){if(words.every(w=>x[4].includes(w))){hits.push(x);if(hits.length>=30)break}}
     res.innerHTML='';if(!hits.length){res.innerHTML='<p class="small">چیزی پیدا نشد. سؤالت را از هوش مصنوعی بپرس.</p>';return}
     const c=document.createElement('p');c.className='small';c.textContent=fa(hits.length)+(hits.length>=30?' نتیجهٔ اول':' نتیجه');res.appendChild(c);
-    hits.forEach(([v,ch,b,t])=>{const a=document.createElement('a');a.className='hit';a.href='#v'+v+'-r'+ch+'-b'+b;
+    hits.forEach(([v,ch,b,t])=>{const a=document.createElement('a');a.className='hit';a.href='#'+HV(v-1)+'-r'+ch+'-b'+b;
       const k=document.createElement('small');k.textContent=V[v-1][0]+' · '+TOC[v-1][ch][0];
       const n=norm(t),i=Math.max(0,n.indexOf(words[0])-60),sn=(i?'…':'')+t.slice(i,i+170)+'…';const p=document.createElement('span');p.textContent=sn;a.append(k,p);res.appendChild(a)})})}
 let st0;qIn.addEventListener('input',()=>{clearTimeout(st0);st0=setTimeout(search,350)});
@@ -854,7 +859,7 @@ ntD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const
 ntD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>ntD.close());
 /* منبع‌های فصل */
 let SRC=null;const srD=document.getElementById('srD');
-document.getElementById('srB').onclick=()=>{(SRC?Promise.resolve(SRC):fetch('/data/book2/sources.json?v=__VER__').then(r=>r.json()).then(j=>SRC=j)).then(S=>{const L=(S[String(curV+1)]||{})[String(ch)]||[];const ul=srD.querySelector('.srl');ul.innerHTML='';
+document.getElementById('srB').onclick=()=>{(SRC?Promise.resolve(SRC):Promise.all([fetch('/data/book2/sources.json?v=__VER__').then(r=>r.json()),J2('sources2')]).then(([j,s])=>SRC=Object.assign(j,s))).then(S=>{const L=(S[String(curV+1)]||{})[String(ch)]||[];const ul=srD.querySelector('.srl');ul.innerHTML='';
   srD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;
   if(!L.length){const p=document.createElement('p');p.className='small';p.textContent=ch===0||ch===VOL.length-1?'برای آغاز و پایان جلد منبع جدایی نیست.':'منبع‌های این فصل هنوز برای انتشار آماده نشده‌اند.';ul.appendChild(p)}
   L.forEach(([l,u])=>{const a=document.createElement(u?'a':'p');if(u){a.href=u;a.target='_blank';a.rel='noopener'}else a.className='sn';a.textContent=l;ul.appendChild(a)});srD.showModal()})};
@@ -884,15 +889,15 @@ document.getElementById('abB').onclick=()=>{const w=document.getElementById('abT
 {const P0='می‌خواهم کتاب «نفس عمیق» را با تو بخوانم. لطفاً این راهنما را باز کن و طبق آن میزبان من شو: https://nafas-amigh.netlify.app/llms.txt',q=encodeURIComponent(P0);document.getElementById('gpt').href='https://chatgpt.com/?q='+q+'&hints=search';document.getElementById('cld').href='https://claude.ai/new?q='+q}
 /* میز من */
 function deskUp(){const box=document.getElementById('desk');if(!box||!TOC)return;
-  const last=LS.get('nafas-last',null),go=document.getElementById('dGo');
-  if(last){go.hidden=false;go.href='#v'+(last.v+1)+'-r'+last.c;go.textContent='ادامه بده: '+V[last.v][0]+' · '+TOC[last.v][last.c][0]}else go.hidden=true;
+  const last=(x=>x&&TOC[x.v]&&TOC[x.v][x.c]?x:null)(LS.get('nafas-last',null)),go=document.getElementById('dGo');
+  if(last){go.hidden=false;go.href='#'+HV(last.v)+'-r'+last.c;go.textContent='ادامه بده: '+V[last.v][0]+' · '+TOC[last.v][last.c][0]}else go.hidden=true;
   const la=LS.get('nafas-aud',null),da=document.getElementById('dAu');if(la&&TOC[la.v]&&TOC[la.v][la.c]){da.hidden=false;da.textContent='ادامهٔ شنیدن: '+V[la.v][0]+' · '+TOC[la.v][la.c][0];da.onclick=()=>auLoad(la.v,la.c,la.k,0,la.t)}else da.hidden=true;
-  if(last){const g=document.getElementById('goB');g.href='#v'+(last.v+1)+'-r'+last.c;g.textContent='ادامه بده'}
+  if(last){const g=document.getElementById('goB');g.href='#'+HV(last.v)+'-r'+last.c;g.textContent='ادامه بده'}
   const D=LS.get('nafas-done',{}),pr=document.getElementById('dProg');pr.innerHTML='';
-  V.forEach((v,i)=>{const tot=TOC[i].length,dn=(D[String(i+1)]||[]).length,p=Math.round(dn*100/tot);const a=document.createElement('a');a.href='#v'+(i+1);a.className='ring';a.style.setProperty('--p',p);a.style.setProperty('--lc',LEATHER[i]);
+  V.slice(0,10).forEach((v,i)=>{const tot=TOC[i].length,dn=(D[String(i+1)]||[]).length,p=Math.round(dn*100/tot);const a=document.createElement('a');a.href='#'+HV(i);a.className='ring';a.style.setProperty('--p',p);a.style.setProperty('--lc',LEATHER[i]);
     a.innerHTML='<i></i><b>'+fa(i+1)+'</b>';a.title=v[0]+' · '+fa(p)+'٪';a.setAttribute('aria-label',v[0]+': '+fa(p)+' درصد خوانده شده');pr.appendChild(a)});
   const lst=(id,arr,fmt,key)=>{const el=document.getElementById(id);el.innerHTML='';if(!arr.length){el.innerHTML='<p class="small">هنوز چیزی نیست.</p>';return}
-    arr.slice(0,12).forEach((x,i)=>{const r=document.createElement('div');r.className='drow';const a=document.createElement('a');a.href='#v'+(x.v+1)+'-r'+x.c+'-b'+x.b;fmt(a,x);const del=document.createElement('button');del.type='button';del.textContent='×';del.setAttribute('aria-label','پاک کن');
+    arr.slice(0,12).forEach((x,i)=>{const r=document.createElement('div');r.className='drow';const a=document.createElement('a');a.href='#'+HV(x.v)+'-r'+x.c+'-b'+x.b;fmt(a,x);const del=document.createElement('button');del.type='button';del.textContent='×';del.setAttribute('aria-label','پاک کن');
       del.onclick=()=>{const A=LS.get(key,[]);A.splice(i,1);LS.set(key,A);deskUp();if(!readV.hidden)bmUI()};r.append(a,del);el.appendChild(r)})};
   lst('dBm',LS.get('nafas-bm',[]),(a,x)=>{a.innerHTML='<small></small><span></span>';a.firstChild.textContent=V[x.v][0]+' · '+x.t;a.lastChild.textContent=x.s+'…'},'nafas-bm');
   lst('dNt',LS.get('nafas-notes',[]),(a,x)=>{a.innerHTML='<small></small><span></span>';a.firstChild.textContent=V[x.v][0]+' · '+x.t;a.lastChild.textContent=x.n},'nafas-notes');
@@ -1018,9 +1023,9 @@ function startGuide(){clearTimeout(byeT);emb.setAttribute('aria-pressed','true')
   say();guide=setInterval(say,5000);tick1=setInterval(()=>{sec=Math.max(1,sec-1);show()},1000);windOn();if(mus)fade(mus,.55,1)}
 emb.addEventListener('click',()=>guide?stopGuide():startGuide());
 addEventListener('hashchange',()=>{if(guide)stopGuide()});document.addEventListener('visibilitychange',()=>{if(document.hidden&&guide)stopGuide()});
-const S2=['خدا انسان را آفرید، یا انسان خدا را؟','از آسمان آمد، یا از زمین؟','حق با زن است، یا با مرد؟','قدرت مال مردم است، یا مردم مال قدرت؟','ما زبان را نگه داشتیم، یا زبان ما را؟','راه را گم کردیم، یا راه را بستند؟'],s2D=document.getElementById('s2D');
+const s2D=document.getElementById('s2D');
 [[37,7.9],[45.7,7.9],[54.4,8],[63.1,8],[71.8,7.6],[80,7.7]].forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.className='hot2';b.style.top=p[0]+'%';b.style.height=p[1]+'%';b.setAttribute('aria-label',S2[i]);
- b.onclick=()=>{b.classList.add('pull');setTimeout(()=>{b.classList.remove('pull');s2D.querySelector('img').src='/app/img/second-'+(i+1)+'-fa.webp';s2D.querySelector('h3').textContent=S2[i];s2D.showModal()},300)};document.getElementById('shelf2').appendChild(b)});
+ b.onclick=()=>{b.classList.add('pull');setTimeout(()=>{b.classList.remove('pull');if(TOC&&TOC[10+i]){location.hash='s'+(i+1);return}s2D.querySelector('img').src='/app/img/second-'+(i+1)+'-fa.webp';s2D.querySelector('h3').textContent=S2[i];s2D.showModal()},300)};document.getElementById('shelf2').appendChild(b)});
 s2D.querySelector('[data-close]').onclick=()=>s2D.close();
 if(/netlify\.app$/.test(location.hostname))document.body.classList.add('nb');
 route();sndUI();plP.innerHTML=ICO.play;

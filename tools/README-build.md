@@ -12,3 +12,8 @@
 - منبع طرح: `tools/app2/` (index.html، player.js، table.jpg، sources.json، gloss.json، seats_v01.json).
 - خوانندهٔ قدیم در `/app/r.html` مانده تا نشانی‌های قبلی کار کنند.
 - فرم بازخورد: فرم Netlify به اسم `feedback`.
+
+## نفس دوم (۲۳ دسامبر ۲۰۲۶)
+- متن: `src-second/sNN/{fa,en}/*.md` و `sources.json`. ساخت: `python3 tools/second/build_second.py`. فقط اضافه می‌کند؛ فایل‌های ده جلد را عوض نمی‌کند.
+- بعد از هر ساخت کامل ده جلد دوباره اجرا شود. `patch_page.py` یک بار اجرا شده و تغییرش در `tools/app2` هست.
+- کتابی که در `src-second` نیست، با لمس هنوز «به‌زودی» نشان می‌دهد. صدا: هنوز نه؛ «گوش کن» برای s01 تا s06 پنهان است (`i>9`).

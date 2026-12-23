@@ -2587,5 +2587,187 @@
     }
    ]
   }
+ ],
+ "second_wind": [
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "start",
+   "title": "آغاز جلد",
+   "pieces": 2,
+   "first": "https://deepbreathbook.com/text/s01/start/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/start.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "c01",
+   "title": "خدا از ترس به وجود آمد؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s01/c01/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/c01.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "c02",
+   "title": "خدا شکل کیست؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s01/c02/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/c02.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "c03",
+   "title": "از میان این همه، چرا یکی؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s01/c03/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/c03.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "c04",
+   "title": "کدام خدا؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s01/c04/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/c04.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "c05",
+   "title": "چه کسی اولی را هل داد؟",
+   "pieces": 6,
+   "first": "https://deepbreathbook.com/text/s01/c05/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/c05.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "c06",
+   "title": "جهان را برای ما کوک کرده‌اند؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s01/c06/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/c06.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "c07",
+   "title": "خاک یا فرگشت؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s01/c07/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/c07.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "c08",
+   "title": "چه مدرکی کافی است؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s01/c08/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/c08.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "c09",
+   "title": "اگر مهربان است، چرا درد؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s01/c09/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/c09.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "c10",
+   "title": "چرا خودش را نشان نمی‌دهد؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s01/c10/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/c10.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "c11",
+   "title": "صدای خدا یا صدای خودم؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s01/c11/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/c11.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "c12",
+   "title": "دعا جواب می‌دهد؟",
+   "pieces": 3,
+   "first": "https://deepbreathbook.com/text/s01/c12/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/c12.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "c13",
+   "title": "انرژی، خدای تازه؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s01/c13/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/c13.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "c14",
+   "title": "بی‌خدایی هم باور است؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s01/c14/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/c14.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "c15",
+   "title": "بعد از مرگ؟",
+   "pieces": 5,
+   "first": "https://deepbreathbook.com/text/s01/c15/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/c15.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "c16",
+   "title": "اگر خدا نباشد؟",
+   "pieces": 4,
+   "first": "https://deepbreathbook.com/text/s01/c16/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/c16.md"
+  },
+  {
+   "book": "s01",
+   "series": "Second Wind",
+   "book_title": "خدا انسان را آفرید، یا انسان خدا را؟",
+   "key": "end",
+   "title": "پایان جلد",
+   "pieces": 2,
+   "first": "https://deepbreathbook.com/text/s01/end/p01.md",
+   "full": "https://deepbreathbook.com/text/s01/end.md"
+  }
  ]
 }
