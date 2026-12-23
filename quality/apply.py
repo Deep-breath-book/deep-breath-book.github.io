@@ -10,12 +10,16 @@ v = sys.argv[1]
 BASE = {"fa": f"{R}/docs/text/{v}", "en": f"{R}/docs/en/text/{v}"}
 OUT = {"fa": f"{R}/quality/fa/{v}", "en": f"{R}/quality/en/{v}"}
 log = []; tot = dict(ok=0, already=0, miss=0, ambig=0, bad=0)
-for jf in sorted(glob.glob(f"{R}/quality/edits/{v}/*.json")):
-    name = os.path.basename(jf)[:-5]
-    try:
-        E = json.load(open(jf, encoding="utf8"))
-    except Exception as e:
-        log.append(f"BADJSON {name}: {e}"); tot["bad"] += 1; continue
+names = sorted({os.path.basename(j)[:-5].split("+")[0] for j in glob.glob(f"{R}/quality/edits/{v}/*.json")})
+for name in names:
+    E = []
+    # base file first, then extra layers name+x.json in alphabetical order
+    for jf in [f"{R}/quality/edits/{v}/{name}.json"] + sorted(glob.glob(f"{R}/quality/edits/{v}/{name}+*.json")):
+        if not os.path.exists(jf): continue
+        try:
+            E += [dict(e, _src=os.path.basename(jf)) for e in json.load(open(jf, encoding="utf8"))]
+        except Exception as e:
+            log.append(f"BADJSON {os.path.basename(jf)}: {e}"); tot["bad"] += 1
     T = {}
     for l in ("fa", "en"):
         p = f"{BASE[l]}/{name}.md"
