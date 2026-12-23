@@ -1,0 +1,17 @@
+[
+{"lang": "fa", "old": "رودکی در سمرقند شعر گفت", "new": "رودکی در بخارا شعر گفت", "why": "غلط: زادهٔ نزدیکی سمرقند بود، ولی شاعر دربار بخارا", "link": "https://www.iranicaonline.org/articles/rudaki/"},
+{"lang": "en", "old": "Rudaki sang in Samarkand", "new": "Rudaki sang in Bukhara", "why": "همان", "link": "https://www.iranicaonline.org/articles/rudaki/"},
+{"lang": "fa", "old": "پنج قرن حکومت، و فقط یک نام ماند.", "new": "نزدیک پنج قرن حکومت، و فقط یک نام ماند.", "why": "هماهنگ با انگلیسی که «Nearly five centuries» دارد", "link": ""},
+{"lang": "fa", "old": "و خوارزم، که جدی است، و روایتی شبیه آن هم در تاریخ بخارا آمده است.", "new": "و خوارزم، که جدی است. تاریخ بخارا هم می‌نویسد همان سردار مردم آن شهر را واداشت نیمی از خانه‌هایشان را به عرب‌ها بدهند، اما از سوزاندن کتاب چیزی نمی‌گوید.", "why": "غلط: متن «تاریخ بخارا» (ترجمهٔ عربی) جست‌وجو شد؛ نیمی از خانه‌ها هست، کتاب‌سوزی نیست", "link": "https://raw.githubusercontent.com/OpenITI/1450AH/master/data/1450CabdMajidBadawi/1450CabdMajidBadawi.TarikhBukhara/1450CabdMajidBadawi.TarikhBukhara.Masaha004565-ara1"},
+{"lang": "en", "old": "And Khwarazm, which is serious, and there is a similar account in the history of Bukhara.", "new": "And Khwarazm, which is serious. The *History of Bukhara*, too, says that the same general made the people of that city give half of their houses to the Arabs, but it says nothing about burning books.", "why": "همان", "link": "https://raw.githubusercontent.com/OpenITI/1450AH/master/data/1450CabdMajidBadawi/1450CabdMajidBadawi.TarikhBukhara/1450CabdMajidBadawi.TarikhBukhara.Masaha004565-ara1"},
+{"lang": "fa", "old": "حدود هشتاد سال پیش کسی از تکه‌های جدا کنار هم گذاشت", "new": "در دههٔ ۱۳۲۰ خورشیدی کسی از تکه‌های جدا کنار هم گذاشت", "why": "زمان نسبی به تاریخ؛ نخستین چاپ پیداشده آذر ۱۳۲۳", "link": "https://www.goodreads.com/author_blog_posts/5902719"},
+{"lang": "en", "old": "was put together from separate pieces by somebody about eighty years ago.", "new": "was put together from separate pieces by somebody in the 1940s.", "why": "همان", "link": "https://www.goodreads.com/author_blog_posts/5902719"},
+{"lang": "fa", "old": "در تاریخ، مردم خودشان هم دست به قلم برده‌اند", "new": "خود مردم هم دست به قلم برده‌اند", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In history, the people themselves have taken up the pen too", "new": "Ordinary people have taken up the pen too", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در علم هم اسم‌ها قصه دارند.", "new": "اسم‌های علمی هم قصه دارند.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In science, names have stories too.", "new": "The names in science have stories too.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در دین، همین سؤال را از کتاب‌های مقدس هم پرسیده‌اند.", "new": "همین سؤال را از کتاب‌های مقدس هم پرسیده‌اند.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In religion, this same question has been put to the holy books as well.", "new": "This same question has been put to the holy books as well.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در سیاست، با هر حکومت تازه اسم خیابان‌ها عوض می‌شود.", "new": "وقتی حکومت عوض می‌شود، خیلی وقت‌ها اسم خیابان‌ها هم عوض می‌شود.", "why": "برچسب اول بند، قاعدهٔ ۵؛ «هر حکومت» بی‌مدرک", "link": ""},
+{"lang": "en", "old": "In politics, the names of the streets change with every new government.", "new": "When the government changes, the names of the streets often change too.", "why": "همان", "link": ""}
+]

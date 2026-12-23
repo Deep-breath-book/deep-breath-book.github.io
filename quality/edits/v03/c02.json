@@ -1,0 +1,16 @@
+[
+{"lang": "fa", "old": "پروندهٔ یک دزدی از فروشگاه را دادند دست حقوق‌دان‌های باسابقه.", "new": "پروندهٔ یک دزدی از فروشگاه را دادند دست حقوق‌دان‌هایی که تازه پایشان به دادگاه باز شده بود.", "why": "غلط قطعی: در آزمایش تاس، حقوق‌دان‌ها جوان و تازه‌کار بودند. قاضی‌های باسابقه در آزمایش دیگری از همان گروه بودند، بی تاس", "link": "https://www.hf.uni-koeln.de/data/dppsenglich/File/PDFSStudien/LawPol28.pdf"},
+{"lang": "en", "old": "“They gave a shoplifting case to experienced legal professionals.", "new": "“They gave a shoplifting case to young lawyers who had just started working in the courts.", "why": "همان", "link": "https://www.hf.uni-koeln.de/data/dppsenglich/File/PDFSStudien/LawPol28.pdf"},
+{"lang": "fa", "old": "کسانی که عدد بزرگ‌تر آوردند، حبس طولانی‌تری پیشنهاد کردند. خودشان تاس را انداخته بودند.»", "new": "کسانی که عدد بزرگ‌تر آوردند، مجازات طولانی‌تری پیشنهاد کردند. خودشان تاس را انداخته بودند. قاضی‌های باسابقه هم در آزمایشی شبیه همین، از یک عدد بی‌ربط در امان نماندند.»", "why": "حکم‌ها تعلیقی بود، نه حبس. جملهٔ آخر وزن حرف را نگه می‌دارد: سابقه اثر را کم نکرد", "link": "https://pubmed.ncbi.nlm.nih.gov/16382081/"},
+{"lang": "en", "old": "And they had rolled the dice with their own hands.”", "new": "And they had rolled the dice with their own hands. In a similar experiment, experienced judges weren’t safe from an irrelevant number either.”", "why": "همان", "link": "https://pubmed.ncbi.nlm.nih.gov/16382081/"},
+{"lang": "fa", "old": "در تاریخ، چهارصد سال پیش فرانسیس بیکن", "new": "چهارصد سال پیش فرانسیس بیکن", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In history, four hundred years ago, Francis Bacon", "new": "Four hundred years ago, Francis Bacon", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در علم، خودِ پژوهش‌ها هم از این خطاها", "new": "خودِ پژوهش‌ها هم از این خطاها", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In science, the studies themselves weren’t safe", "new": "The studies themselves weren’t safe", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در دین، غزالی نوشت که بیشتر ما", "new": "غزالی نوشت که بیشتر ما", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In religion, Ghazali, the great Muslim thinker", "new": "Ghazali, the great Muslim thinker", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "اولین ترک دیوار می‌بیند", "new": "اولین تَرَکِ دیوار می‌بیند", "why": "کلمهٔ دوپهلو برای گوش", "link": ""},
+{"lang": "fa", "old": "در سیاست، هر گروهی فهرست سوگیری‌های گروه دیگر را از حفظ است.", "new": "گروه‌های سیاسی فهرست سوگیری‌های همدیگر را از حفظ‌اند.", "why": "برچسب اول بند، قاعدهٔ ۵؛ و «هر»", "link": ""},
+{"lang": "en", "old": "In politics, every group knows the other group’s list of biases by heart.", "new": "Political groups know each other’s lists of biases by heart.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "«از کی خریدی؟»", "new": "«از چه کسی خریدی؟»", "why": "«کی» در گوش «چه وقت» شنیده می‌شود", "link": ""}
+]

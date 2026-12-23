@@ -1,0 +1,15 @@
+{
+"start": [],
+"c01": [["عمل‌گرا","Pragmatist"],["درون‌نگر","Introspector"],["ذات‌باور","Nature Believer"],["محیط‌باور","Nurture Believer"],["عارف","Mystic"],["فردگرا","Individualist"],["سنت‌گرا","Traditionalist"]],
+"c02": [["خوش‌بین","Optimist"],["مثبت‌اندیش","Positive Thinker"],["جذب‌باور","Attraction Believer"],["آینه‌باور","Mirror Believer"],["کلام‌باور","Word Believer"],["تقدیرگرا","Fatalist"],["واقعیت‌گرا","Realist"],["بدبینِ محتاط","Careful Pessimist"]],
+"c03": [["عقل‌گرا","Rationalist"],["اهل دل","Follower of the Heart"],["آموزش‌باور","Believer in Education"],["بدبین","Cynic"],["تفاوت‌باور","Believer in Difference"],["یکسان‌باور","Believer in Sameness"]],
+"c04": [["نسبی‌گرا","Relativist"],["علم‌گرا","Science-only Believer"],["ایمان‌گرا","Person of Faith"],["جزم‌اندیش","Dogmatist"],["علم‌ستیز","Science Denier"],["مدرک‌گرا","Evidentialist"]],
+"c05": [["عمل‌گرا","Pragmatist"],["ذات‌گرا","Essentialist"],["برساخت‌گرا","Constructivist"],["دیدگاه‌گرا","Perspectivist"],["ملانقطی","Nitpicker"],["قراردادگرا","Conventionalist"],["ظاهربین","Face-value Listener"],["واقع‌گرای خام","Naive Realist"]],
+"c06": [["شکاک","Skeptic"],["تجربه‌گرا","Experience Truster"],["آمارگرا","Statistics Truster"],["مچ‌گیر","Fallacy Hunter"],["زودباور","Easy Believer"],["بدبین","Cynic"],["اهل دل","Heart-first"]],
+"c07": [["زودباور","Easy Believer"],["ظاهربین","Appearance Truster"],["آمارگرا","Statistics Truster"],["بدبین","Cynic"]],
+"c08": [["همه‌فن‌حریف","Do-it-yourselfer"],["حرف‌شنو","Obedient"],["بلاتکلیف","Undecided"]],
+"c09": [["سرزنشگر","Blamer"],["گله‌مند","Complainer"],["تماشاچی","Bystander"]],
+"c10": [["ناامید","Hopeless"],["بی‌موضع","Without a position"],["منصف","Fair"],["وفادار","Loyal"]],
+"end": [],
+"_notes": {"c02": "آینه‌باور و کلام‌باور در متن اسم کوتاه ندارند؛ پیشنهاد گزارش‌اند", "c05": "چهار اسم آخر «کنار میز»اند", "c06": "سه اسم آخر «کنار میز»اند", "c07": "«ظاهربین» در ف۵ و «زودباور»، «آمارگرا»، «بدبین» در ف۶ هم آمده‌اند؛ برای سایت هر کدام با توضیح کوتاه"}
+}

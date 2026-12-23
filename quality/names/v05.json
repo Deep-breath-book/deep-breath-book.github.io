@@ -1,0 +1,14 @@
+{
+"c01": [["فطرت‌باور", "Believer"], ["طبیعت‌گرا", "Naturalist"], ["خردگرا", "Rationalist"]],
+"c02": [["نتیجه‌گرا", "Believer in results"], ["وظیفه‌گرا", "Believer in duty"], ["فضیلت‌گرا", "Believer in virtue"]],
+"c03": [["راست‌گو", "Truth-teller"], ["مصلحت‌گرا", "Comforter"], ["رازدار", "Confidant"]],
+"c04": [["نسبی‌گرا", "Relativist"], ["جهان‌شمول‌گرا", "Universalist"], ["کثرت‌گرا", "Pluralist"]],
+"c05": [["خداباور", "Believer"], ["انسان‌گرا", "Humanist"], ["جامعه‌گرا", "Sociologist"]],
+"c06": [["رنج‌محور", "Defender"], ["طبیعت‌باور", "Naturalist"], ["امانت‌دار", "Trustee"]],
+"c07": [["مأموریت‌باور", "Sent"], ["معناساز", "Meaning-maker"], ["لحظه‌باور", "In the moment"]],
+"c08": [["دین‌ستیز", "Accuser"], ["اصلاح‌گر", "Reformer"], ["گذرباور", "Moved on"]],
+"c09": [["یقین‌باور", "Certain"], ["شک‌باور", "Skeptic"], ["گفت‌وگوباور", "Listener"]],
+"c10": [["رهاساز", "Letting go"], ["حساب‌نگه‌دار", "Account keeper"], ["حقیقت‌خواه", "Truth seeker"]],
+"c11": [["ایمان‌محور", "Believer"], ["نیت‌محور", "Intentions first"], ["اثرمحور", "Results first"]],
+"end": [["بدبین", "Doubter"]]
+}

@@ -1,0 +1,19 @@
+[
+{"lang": "fa", "old": "طاقی که ترک برداشت", "new": "طاقی که تَرَک برداشت", "why": "اعراب کلمهٔ دوپهلو، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "اگر احتمال چیزی یک در میلیون باشد، در کشوری", "new": "اگر احتمال اینکه امروز چیزی برای تو پیش بیاید یک در میلیون باشد، در کشوری", "why": "بی «امروز» و «برای تو» حساب «نود نفر در روز» درنمی‌آید؛ انگلیسی درست است", "link": ""},
+{"lang": "fa", "old": "جلوی نود میلیون به یک هم می‌شود زانو زد.", "new": "جلوی یک در میلیون هم می‌شود زانو زد.", "why": "تناقض عدد: همین فصل احتمال را یک در میلیون گفته و نود میلیون شمار مردم است", "link": ""},
+{"lang": "en", "old": "You can kneel in front of ninety million to one as well.", "new": "You can kneel in front of one in a million as well.", "why": "همان", "link": ""},
+{"lang": "fa", "old": "کسی گفته بود کتابی که برای هدایت آمده", "new": "به قول آن‌ها کتابی که برای هدایت آمده", "why": "«کسی گفته بود» بی‌منبع بود؛ حرف به همان عالم‌ها برگشت", "link": ""},
+{"lang": "en", "old": "One of them said that a book that came", "new": "As they put it, a book that came", "why": "همان", "link": ""},
+{"lang": "en", "old": "And you say that such a person can't believe it?", "new": "And you say that nobody who knows genetics can believe it?", "why": "مرجع گنگ بود", "link": ""},
+{"lang": "en", "old": "I've been seeing the ones who don't have a book as well.", "new": "I've been seeing the ones who aren't in any register, too.", "why": "ترجمهٔ لفظی و گنگ", "link": ""},
+{"lang": "en", "old": "The other day she said, how much?", "new": "The other day she asked, how much longer?", "why": "ترجمهٔ لفظی و گنگ", "link": ""},
+{"lang": "fa", "old": "در تاریخ، وقتی کریستف کلمب", "new": "وقتی کریستف کلمب", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In history, when Christopher Columbus", "new": "When Christopher Columbus", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در علم، چیزهایی هستند که", "new": "چیزهایی هستند که", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In science, there are things that", "new": "There are things that", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در دین، می‌گویند به بودا", "new": "می‌گویند به بودا", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In religion, they say that somebody", "new": "They say that somebody", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در سیاست، هر حکومتی که گفت شکست‌ناپذیریم چون خدا با ماست، یک جا شکست خورد. بعد گفت امتحان بود.", "new": "خیلی از حکومت‌هایی که گفتند شکست‌ناپذیریم چون خدا با ماست، یک جا شکست خوردند. بعد گفتند امتحان بود.", "why": "«هر حکومتی» در حرف راوی، و برچسب اول بند", "link": ""},
+{"lang": "en", "old": "In politics, every government that said, we can't be beaten because God is with us, got beaten somewhere. Then it said that was a test.", "new": "Many of the governments that said, we can't be beaten because God is with us, got beaten somewhere. Then they said that was a test.", "why": "همان", "link": ""}
+]

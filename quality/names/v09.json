@@ -1,0 +1,15 @@
+{
+"start": [],
+"c01": [["معامله‌گرا", "The Trader"], ["پیوندگرا", "The Bond-Keeper"], ["زورگرا", "The Force Theorist"]],
+"c02": [["قیمت‌شنو", "The Listener"], ["پشت‌پرده‌بین", "Behind the Curtain"], ["افسارگیر", "The Rein-Holder"]],
+"c03": [["مسابقه‌گرا", "The Racer"], ["رفاقت‌گرا", "The Teammate"], ["داورگرا", "The Rule-Keeper"]],
+"c04": [["طرح‌گرا", "The Dreamer"], ["ریشه‌شناس", "The Root-Digger"], ["قدم‌گرا", "The Step-Taker"]],
+"c05": [["پول‌سفت‌کن", "The Tightener"], ["پول‌ریز", "The Pourer"], ["جنس‌بین", "The Goods Watcher"]],
+"c06": [["برابرخواه", "The Equalizer"], ["سزاوارگرا", "The Merit Man"], ["نیازبین", "The Need Spotter"]],
+"c07": [["بی‌اعتنا", "The Hand-Washer"], ["پول‌دوست", "The Money Lover"], ["زبان‌آموز", "The Language Learner"]],
+"c08": [["پول‌خواه", "The Money Seeker"], ["قانع", "The Contented One"], ["قیمت‌شناس", "The Price Reader"]],
+"c09": [["خاک‌گرا", "The Believer in Soil"], ["قانون‌گرا", "The Believer in Law"], ["آدم‌گرا", "The Believer in People"]],
+"c10": [["برداشت‌گرا", "The Digger"], ["هشداردهنده", "The Warner"], ["دفترخواه", "The Ledger-Keeper"]],
+"c11": [["بیرون‌نگر", "The One Who Looks Outside"], ["درون‌نگر", "The One Who Looks Inside"], ["بیدارگر", "The One Who Wakes People Up"]],
+"end": []
+}

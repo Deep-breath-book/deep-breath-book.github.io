@@ -1,0 +1,17 @@
+[
+{"lang": "fa", "old": "چند سال پیش در نیویورک، وکیلی با سی سال سابقه", "new": "در سال ۲۰۲۳ در نیویورک، وکیلی با سی سال سابقه", "why": "زمان نسبی", "link": "https://library.law.unc.edu/2026/06/handling-hallucinations-a-reflection/"},
+{"lang": "en", "old": "A few years ago in New York, a lawyer with thirty years of experience", "new": "In New York in 2023, a lawyer with thirty years of experience", "why": "زمان نسبی", "link": "https://library.law.unc.edu/2026/06/handling-hallucinations-a-reflection/"},
+{"lang": "en", "old": "it gave me a soft, freshly laundered answer.", "new": "it gave me a soft, polished answer.", "why": "ترجمهٔ لفظی «شسته‌رفته»؛ در انگلیسی گنگ بود", "link": ""},
+{"lang": "en", "old": "or who lives in a place where they close the books,", "new": "or who lives in a place where books are banned,", "why": "ترجمهٔ لفظی «کتاب‌ها را می‌بندند»؛ در انگلیسی گنگ بود", "link": ""},
+{"lang": "en", "old": "Let me ask.” Types gently. The answer comes:", "new": "Let me ask.” The attached one types gently. The answer comes:", "why": "جملهٔ بی‌فاعل", "link": ""},
+{"lang": "fa", "old": "در تاریخ، سقراط نگران بود", "new": "سقراط نگران بود", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In history, Socrates was worried", "new": "Socrates was worried", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "دستورالعمل پیدا کردن جادوگر را هم به همان تعداد چاپ کرد.", "new": "دستورالعمل پیدا کردن جادوگر را هم ده‌ها بار چاپ کرد.", "why": "غلط: «به همان تعداد» کتاب مقدس مدرک ندارد؛ منبع‌ها حدود سی چاپ تا ۱۶۶۹ می‌شمارند", "link": "https://scalar.usc.edu/works/the-misogyny-of-witchcraft/heinrich-kramer-1430-1505"},
+{"lang": "en", "old": "also printed the handbook for finding witches, in just as many copies.", "new": "also printed the handbook for finding witches, dozens of times over.", "why": "همان", "link": "https://historyofinformation.com/detail.php?id=1660"},
+{"lang": "fa", "old": "در علم، این ماشین‌ها کارهای بزرگی هم کرده‌اند.", "new": "این ماشین‌ها برای علم کارهای بزرگی هم کرده‌اند.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In science, these machines have done great things as well.", "new": "These machines have done great things for science as well.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در دین، کسی که پیش‌تر از روحانی محل می‌پرسید، حالا از گوشی می‌پرسد.", "new": "کسی که پیش‌تر سؤال دینی‌اش را از روحانی محل می‌پرسید، حالا از گوشی می‌پرسد.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In religion, someone who used to ask the local clergyman now asks the phone.", "new": "Someone who used to take their religious questions to the local clergyman now asks the phone.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در سیاست، دولت‌ها یکی پس از دیگری", "new": "دولت‌ها یکی پس از دیگری", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In politics, one government after another announces", "new": "One government after another announces", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""}
+]

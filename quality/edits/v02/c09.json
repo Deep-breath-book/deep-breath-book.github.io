@@ -1,0 +1,16 @@
+[
+{"lang": "fa", "old": "چند سال پیش در انگلستان کار عجیبی کردند.", "new": "در انگلستان کار عجیبی کردند.", "why": "زمان نسبی", "link": ""},
+{"lang": "en", "old": "Some years ago, people in England did something strange.", "new": "In England, people did something strange.", "why": "زمان نسبی", "link": ""},
+{"lang": "fa", "old": "در دههٔ ۳۰ گروهی از فیلسوف‌ها", "new": "در دههٔ ۱۹۳۰ گروهی از فیلسوف‌ها", "why": "دهه بی‌تقویم؛ خورشیدی شنیده می‌شد", "link": ""},
+{"lang": "fa", "old": "در تاریخ، سؤال‌های بزرگ تقریباً در یک دوره", "new": "سؤال‌های بزرگ تقریباً در یک دوره", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In history, the great questions came up", "new": "The great questions came up", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "Diogenes lived in a barrel and said", "new": "Diogenes lived in a big clay jar and said", "why": "وفاداری: فارسی «خمره» دارد", "link": ""},
+{"lang": "fa", "old": "قرن‌ها، بهترین شرح‌های ارسطو را به عربی می‌نوشتند، و اروپا ارسطو را دوباره از دست همین‌ها گرفت.", "new": "قرن‌ها، بعضی از بهترین شرح‌های ارسطو را به عربی می‌نوشتند، و اروپا وقتی دوباره سراغ ارسطو رفت، او را با شرح همین‌ها خواند.", "why": "نادقیق: بیشتر ترجمه‌های لاتین ارسطو مستقیم از یونانی بود و بعضی از عربی؛ اثر شرح‌ها، به‌ویژه ابن‌رشد، روشن است", "link": "https://www.cambridge.org/core/books/cambridge-history-of-later-medieval-philosophy/aristoteles-latinus/6C993D65FE3FEFC15C4BD3A2D415133E"},
+{"lang": "en", "old": "For centuries, the best commentaries on Aristotle were written in Arabic, and it was from the hands of these men that Europe got its Aristotle back.", "new": "For centuries, some of the best commentaries on Aristotle were written in Arabic, and when Europe went back to Aristotle, it read him with the commentaries of these men.", "why": "همان", "link": "https://plato.stanford.edu/ENTRiES/arabic-islamic-influence/"},
+{"lang": "fa", "old": "در علم، وقتی پای اندازه‌گیری به جایی نمی‌رسد", "new": "وقتی پای اندازه‌گیری به جایی نمی‌رسد", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In science, when measuring doesn’t lead anywhere", "new": "When measuring doesn’t lead anywhere", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در دین، سنت پرسیدن قدیمی است.", "new": "دین هم سنتی قدیمی از پرسیدن دارد.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In religion, the tradition of asking is an old one.", "new": "Religion, too, has an old tradition of asking.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در سیاست، فلسفه دو تهمت گرفته که با هم جور درنمی‌آیند.", "new": "حکومت‌ها به فلسفه دو تهمت زده‌اند که با هم جور درنمی‌آیند.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In politics, philosophy has been accused of two things that don’t go together.", "new": "Governments have accused philosophy of two things that don’t go together.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""}
+]

@@ -1,0 +1,14 @@
+[
+{"lang": "fa", "old": "چای به می‌خورند", "new": "چای بِه می‌خورند", "why": "بی‌اعراب «به» حرف اضافه شنیده می‌شود", "link": ""},
+{"lang": "fa", "old": "خدایی که هر کس را صادقانه صدایش بزند، همان دم جواب بدهد", "new": "خدایی که به هر کس که صادقانه صدایش بزند، همان دم جواب بدهد", "why": "جمله از نظر دستوری غلط بود؛ انگلیسی درست است", "link": ""},
+{"lang": "fa", "old": "بعدش خودش چند ماه از شک زبانش بند آمد. و بعد برگشت.", "new": "خودش هم نزدیک دو ماه به چشم و عقل خودش شک داشت. و بعد برگشت.", "why": "دو بحران غزالی یکی شده بود: شک، حدود دو ماه؛ بند آمدن زبان، سال‌ها بعد و سر رها کردن مقام", "link": "https://www.thecollector.com/al-ghazali-predicted-descartes-skepticism"},
+{"lang": "en", "old": "He himself had been struck speechless by doubt for a few months. And then he came back.", "new": "He himself had spent nearly two months doubting even his own eyes and his own reason. And then he came back.", "why": "همان", "link": "https://www.ghazali.org/ei2-al-ghazali/"},
+{"lang": "fa", "old": "در تاریخ، دو هزار و پانصد سال پیش", "new": "دو هزار و پانصد سال پیش", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In history, twenty-five hundred years ago", "new": "Twenty-five hundred years ago", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در علم، هیچ‌کس «ثابت نمی‌کند» که", "new": "هیچ دانشمندی «ثابت نمی‌کند» که", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In science, nobody \"proves\" that", "new": "No scientist \"proves\" that", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در دین، کلمهٔ «شک» همیشه فحش نبوده.", "new": "میان دین‌دارها هم کلمهٔ «شک» همیشه فحش نبوده.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In religion, the word \"doubt\" hasn't always been an insult.", "new": "Among religious people, too, the word \"doubt\" hasn't always been an insult.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در سیاست، ترازویی را دوست دارند که زبانه نداشته باشد.", "new": "سیاستمدارها ترازویی را دوست دارند که زبانه نداشته باشد.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In politics, they like a scale that has no needle.", "new": "Politicians like a scale that has no needle.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""}
+]

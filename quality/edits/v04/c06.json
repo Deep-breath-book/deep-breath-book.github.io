@@ -1,0 +1,16 @@
+[
+{"lang": "fa", "old": "بعد هم، جوی را که کشید؟", "new": "بعد هم، جوی را چه کسی کشید؟", "why": "«که» به معنای «چه کسی» در گوش گم می‌شود", "link": ""},
+{"lang": "fa", "old": "ولی ببین آن دیوانه رو به که گفت.", "new": "ولی ببین آن دیوانه رو به چه کسی گفت.", "why": "«که» به معنای «چه کسی» در گوش گم می‌شود", "link": ""},
+{"lang": "fa", "old": "هشتاد سال است سر این جمله بحث می‌کنند.", "new": "نزدیک هفتاد سال است سر این جمله بحث می‌کنند.", "why": "جمله اول بار در ۱۹۵۶ به ییدیش و ۱۹۵۸ به فرانسه چاپ شد", "link": "https://en.wikipedia.org/wiki/Night_(memoir)"},
+{"lang": "en", "old": "For eighty years people have been arguing over that sentence.", "new": "For nearly seventy years people have been arguing over that sentence.", "why": "همان", "link": "https://www.encyclopedia.com/arts/educational-magazines/night"},
+{"lang": "fa", "old": "در بودا، زنی با بچهٔ مرده‌اش در بغل آمد که زنده‌اش کن. گفت برایم", "new": "در قصه‌ای بودایی، زنی با بچهٔ مرده‌اش در بغل پیش بودا آمد که زنده‌اش کن. بودا گفت برایم", "why": "جملهٔ گنگ: معلوم نبود چه کسی «گفت»", "link": "https://sacred-texts.com/bud/btg/btg85.htm"},
+{"lang": "en", "old": "In the Buddha's story, a woman came with her dead child in her arms and said, bring my child back to life. He said, bring me", "new": "In a Buddhist story, a woman came to the Buddha with her dead child in her arms and said, bring my child back to life. The Buddha said, bring me", "why": "همان", "link": "https://sacred-texts.com/bud/btg/btg85.htm"},
+{"lang": "fa", "old": "در تاریخ، بعد از هر فاجعه‌ای", "new": "بعد از هر فاجعه‌ای", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In history, after every disaster", "new": "After every disaster", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در علم، هیچ معادله‌ای", "new": "هیچ معادله‌ای", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In science, there is no equation", "new": "There is no equation", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در دین، ایوب چهل باب", "new": "ایوب چهل باب", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In religion, Job asks why", "new": "Job asks why", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در سیاست، «حکمت خدا بود»", "new": "«حکمت خدا بود»", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In politics, \"It was God's wisdom\"", "new": "\"It was God's wisdom\"", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""}
+]

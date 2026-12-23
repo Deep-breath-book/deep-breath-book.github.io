@@ -1,0 +1,21 @@
+[
+{"lang": "fa", "old": "چند سال پیش، در چند آزمایشگاه در آمریکا و اروپا، کسانی را خواباندند", "new": "در چند آزمایشگاه در آمریکا و اروپا، کسانی را خواباندند", "why": "زمان نسبی", "link": ""},
+{"lang": "en", "old": "A few years ago, in several laboratories in America and Europe, they put people to sleep", "new": "In several laboratories in America and Europe, they put people to sleep", "why": "زمان نسبی", "link": ""},
+{"lang": "fa", "old": "همین چند سال پیش آزمودند، و جواب نه بود.", "new": "در قرن بیست و یکم آزمودند، و جواب نه بود.", "why": "زمان نسبی", "link": "https://news.mit.edu/2011/vision-problem-0411"},
+{"lang": "en", "old": "It was tested just a few years ago, and the answer was no.", "new": "It was tested only in the twenty-first century, and the answer was no.", "why": "زمان نسبی", "link": "https://news.mit.edu/2011/vision-problem-0411"},
+{"lang": "fa", "old": "بچه‌هایی را که از کودکی نابینا بودند عمل کردند. چند روز بعد از عمل،", "new": "بچه‌هایی را که از تولد نابینا بودند عمل کردند. یکی دو روز بعد از عمل،", "why": "نادقیق: هر پنج نفر نابینا به دنیا آمده بودند و آزمایش اول در یکی دو روز بعد از عمل بود", "link": "https://news.mit.edu/2011/vision-problem-0411"},
+{"lang": "en", "old": "children who had been blind from early childhood. A few days after the operation,", "new": "children who had been blind from birth. A day or two after the operation,", "why": "همان", "link": "https://www.discovermagazine.com/when-the-blind-can-suddenly-see-do-they-know-what-theyre-looking-at-2710"},
+{"lang": "en", "old": "Psychology made up a little puzzle:", "new": "A psychologist made up a little puzzle:", "why": "ترجمهٔ غلط: «روانشناسی» اینجا یعنی یک روان‌شناس (پیتر واسون)، نه علم روان‌شناسی", "link": "https://languagelog.ldc.upenn.edu/nll/?p=2449"},
+{"lang": "en", "old": "For me to be fooled, I have to exist. I am, therefore.", "new": "For me to be fooled, I have to exist. Therefore, I am.", "why": "روانی انگلیسی", "link": ""},
+{"lang": "en", "old": "That person still knows that they are.", "new": "That person still knows that they exist.", "why": "روانی انگلیسی؛ جمله ناتمام شنیده می‌شد", "link": ""},
+{"lang": "fa", "old": "آدم‌ها همیشه جهان را با پیشرفته‌ترین دستگاه زمان خودشان مقایسه کرده‌اند.", "new": "آدم‌ها بارها جهان را با پیشرفته‌ترین دستگاه زمان خودشان مقایسه کرده‌اند.", "why": "«همیشه» و «بیشتر» و «هیچ» در حرف راوی، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "People have always compared the world with the most advanced machine of their own time.", "new": "Again and again, people have compared the world with the most advanced machine of their own time.", "why": "«همیشه» و «بیشتر» و «هیچ» در حرف راوی، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در تاریخ، بیشترِ شک‌های بزرگ بعد از یک تکان بزرگ آمدند.", "new": "خیلی از شک‌های بزرگ بعد از یک تکان بزرگ آمدند.", "why": "برچسب اول بند، قاعدهٔ ۵؛ و «بیشترِ» بی‌مدرک بود", "link": ""},
+{"lang": "en", "old": "In history, most of the great doubts came after a great shock.", "new": "Many of the great doubts came after a great shock.", "why": "همان", "link": ""},
+{"lang": "fa", "old": "در علم، هیچ دانشمندی پیش از شروع کار ثابت نمی‌کند که جهان هست.", "new": "دانشمند هم پیش از شروع کار ثابت نمی‌کند که جهان هست.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In science, no scientist proves that the world exists before starting work.", "new": "Scientists don’t prove that the world exists before starting work either.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در دین، هم شک هست و هم تشبیه جهان به خواب.", "new": "دین هم با شک آشناست و هم با تشبیه جهان به خواب.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In religion there is doubt, and there is also the comparison of the world to a dream.", "new": "Religion knows doubt, and it also knows the comparison of the world to a dream.", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در سیاست، کسی که می‌خواهد بر مردم سوار شود،", "new": "کسی که می‌خواهد بر مردم سوار شود،", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In politics, someone who wants to ride on people’s backs", "new": "Someone who wants to ride on people’s backs", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""}
+]

@@ -1,0 +1,11 @@
+{
+"c01": [["همرنگ", "Conformist"], ["فردگرا", "Individualist"], ["قبیله‌گرا", "Tribalist"]],
+"c02": [["خودی‌باور", "Loyalist"], ["قانون‌باور", "Rule-keeper"], ["همیاری‌باور", "Cooperator"]],
+"c03": [["سنت‌گرا", "Traditionalist"], ["نوگرا", "Modernizer"], ["میانجی", "Go-between"]],
+"c04": [["پشتیبان دین", "Defender"], ["منتقد دین", "Critic"], ["نواندیش", "Reformer"]],
+"c05": [["امت‌باور", "Believer"], ["باستان‌گرا", "Heir"], ["تلفیق‌گرا", "Mixer"]],
+"c06": [["نژادباور", "Blood"], ["ساخت‌گرا", "Myth hunter"], ["فرهنگ‌باور", "Culture"]],
+"c07": [["جمعیت‌گرا", "Numbers"], ["مردد", "Hesitant"], ["تربیت‌باور", "Upbringing"]],
+"c08": [["اراده‌گرا", "Willpower"], ["شرایط‌گرا", "Circumstances"], ["ناامید", "Hopeless"]],
+"c09": [["معترض", "Protester"], ["آگاهی‌گرا", "Knower"], ["کناره‌گیر", "Bystander"]]
+}

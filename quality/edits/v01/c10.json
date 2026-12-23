@@ -1,0 +1,18 @@
+[
+{"lang": "fa", "old": "دکارت، فیلسوف فرانسوی، چهارصد سال پیش همین را در سفرهایش دید. میان هر مردمی که رفت، همه مطمئن بودند حق با آن‌هاست. و نوشت همان آدم،", "new": "دکارت، فیلسوف فرانسوی، چهارصد سال پیش در سفرهایش چیزی نزدیک به همین دید. خیلی از مردمی که فکرشان کاملاً برعکس او بود، به اندازهٔ هم‌وطن‌های خودش عقل داشتند، یا بیشتر. و نوشت همان آدم،", "why": "غلط: دکارت نگفته همه مطمئن بودند حق با آن‌هاست؛ گفته مردم مخالف ما وحشی نیستند و خیلی‌هایشان به اندازهٔ ما یا بیشتر عقل دارند", "link": "https://gutenberg.org/files/59/59-h/59-h.htm"},
+{"lang": "en", "old": "Four hundred years ago, the French philosopher Descartes saw just this on his travels. Whatever people he went among, they were all sure that they were right. And he wrote", "new": "Four hundred years ago, the French philosopher Descartes saw something close to this on his travels. Among people whose ideas were the very opposite of his, many had as much sense as his own countrymen, or more. And he wrote", "why": "همان", "link": "https://gutenberg.org/files/59/59-h/59-h.htm"},
+{"lang": "fa", "old": "ابزار اینجا کند می‌شود", "new": "ابزار اینجا کُند می‌شود", "why": "کلمهٔ دوپهلو برای گوش", "link": ""},
+{"lang": "fa", "old": "هر روز زیرشان را بکنی", "new": "هر روز زیرشان را بِکَنی", "why": "کلمهٔ دوپهلو برای گوش", "link": ""},
+{"lang": "fa", "old": "فرق زیادی نکرد. هر کس پژوهشی را که با نظرش جور بود، محکم‌تر دید.", "new": "فرق زیادی نکرد. باز هم معمولاً پژوهشی را که با نظرشان جور بود، محکم‌تر دیدند.", "why": "«هر کس» در حرف راوی؛ نتیجهٔ پژوهش دربارهٔ میانگین گروه است", "link": "https://pubmed.ncbi.nlm.nih.gov/6527215/"},
+{"lang": "en", "old": "Each person saw the study that agreed with their own opinion as the stronger one.", "new": "They still tended to see the study that agreed with their own opinion as the stronger one.", "why": "همان", "link": "https://pubmed.ncbi.nlm.nih.gov/6527215/"},
+{"lang": "fa", "old": "در علم، عوض کردن نظر باید کار هرروزه باشد، و باز هم آسان نیست.", "new": "عوض کردن نظر باید کار هرروزهٔ علم باشد، و باز هم آسان نیست.", "why": "برچسب «در علم،» به جملهٔ پیوسته", "link": ""},
+{"lang": "en", "old": "In science, changing your mind should be everyday work, and still it isn't easy.", "new": "Changing your mind should be the everyday work of science, and still it isn't easy.", "why": "همان", "link": ""},
+{"lang": "fa", "old": "در دین، قهرمان خیلی از داستان‌ها کسی است", "new": "قهرمان خیلی از داستان‌های دینی کسی است", "why": "برچسب «در دین،»", "link": ""},
+{"lang": "en", "old": "In religion, the hero of many stories is someone", "new": "The hero of many religious stories is someone", "why": "همان", "link": ""},
+{"lang": "fa", "old": "در سیاست، به کسی که نظرش عوض شود می‌گویند بوقلمون.", "new": "به سیاستمداری که نظرش عوض شود، می‌گویند بوقلمون.", "why": "برچسب «در سیاست،»", "link": ""},
+{"lang": "en", "old": "In politics, someone who changes their mind is called a chameleon.", "new": "A politician who changes their mind is called a chameleon.", "why": "همان", "link": ""},
+{"lang": "fa", "old": "را همه از پدر و مادرشان شنیده‌اند.", "new": "را خیلی‌ها از پدر و مادرشان شنیده‌اند.", "why": "«همه» بی‌مدرک در حرف راوی", "link": ""},
+{"lang": "en", "old": "\"I told you so\": everybody has heard that from their parents.", "new": "\"I told you so\": many people have heard that from their parents.", "why": "همان", "link": ""},
+{"lang": "fa", "old": "همین اواخر پژوهشگری سراغ", "new": "در سال ۲۰۲۵ پژوهشگری سراغ", "why": "زمان نسبی", "link": "https://gwern.net/doc/psychology/cognitive-bias/2025-kelly.pdf"},
+{"lang": "en", "old": "Just recently, a researcher went to", "new": "In 2025, a researcher went to", "why": "همان", "link": "https://gwern.net/doc/psychology/cognitive-bias/2025-kelly.pdf"}
+]

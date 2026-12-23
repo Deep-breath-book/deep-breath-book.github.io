@@ -1,0 +1,14 @@
+[
+{"lang": "fa", "old": "عدد هم از همهٔ آزمون‌های معمول آن رشته رد شد.", "new": "عدد هم از پسِ همهٔ آزمون‌های معمول آن رشته برآمد.", "why": "«از آزمون رد شد» یعنی قبول نشد؛ معنا را وارونه می‌کرد", "link": ""},
+{"lang": "fa", "old": "آن استادها را از میان ده‌ها نفر دستچین کرده بودند،", "new": "آن استادها را دستچین کرده بودند،", "why": "«ده‌ها نفر» در چکیده نیست؛ فقط انتخاب شدنشان هست. انگلیسی هم همین را می‌گوید", "link": "https://scilit.net/publications/f385157003e64851cf699ef6d655afe3"},
+{"lang": "fa", "old": "ده سال بعد، در کاری بزرگ‌تر", "new": "حدود ده سال بعد، در کاری بزرگ‌تر", "why": "اولی ۲۰۱۵ است و دومی ۲۰۲۶", "link": "https://doi.org/10.1038/s41586-025-10078-y"},
+{"lang": "en", "old": "Ten years later, in a bigger project", "new": "About ten years later, in a bigger project", "why": "همان", "link": "https://doi.org/10.1038/s41586-025-10078-y"},
+{"lang": "fa", "old": "در تاریخ، ابن‌سینا را در نظر بیاور،", "new": "ابن‌سینا را در نظر بیاور،", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In history, picture Avicenna,", "new": "Picture Avicenna,", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در علم، نخستین آزمایشگاه این رشته", "new": "نخستین آزمایشگاه این رشته", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In science, the first laboratory in this field", "new": "The first laboratory in this field", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در دین، حرف از جان است نه از ذهن،", "new": "دین از جان حرف می‌زند، نه از ذهن،", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In religion, the talk is of the soul and not of the mind,", "new": "Religion talks about the soul and not about the mind,", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "fa", "old": "در سیاست، همین یافته‌ها فروخته شده‌اند:", "new": "همین یافته‌ها خریدار هم داشته‌اند و فروخته شده‌اند:", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""},
+{"lang": "en", "old": "In politics, these same findings have been sold:", "new": "These same findings have also been sold:", "why": "برچسب اول بند، قاعدهٔ ۵", "link": ""}
+]

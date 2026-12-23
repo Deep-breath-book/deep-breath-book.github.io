@@ -1,0 +1,13 @@
+{
+"c01": [["بدن‌گرا", "Believer in the Body"], ["فرهنگ‌گرا", "Believer in Culture"], ["انسان‌گرا", "Humanist"]],
+"c02": [["ریشه‌گرا", "Believer in Roots"], ["شکاک", "Skeptic"], ["پاسخگو", "Accountable One"]],
+"c03": [["تفاوت‌باور", "Believer in Difference"], ["فردباور", "Believer in the Individual"], ["آزادی‌باور", "Believer in Freedom"]],
+"c04": [["حق‌خواه", "Believer in Rights"], ["خانه‌باور", "Believer in the Home"], ["حسابگر", "Accountant"]],
+"c05": [["پیروزی‌باور", "Winner"], ["ریشه‌بین", "Root-digger"], ["جهان‌نگر", "World-watcher"]],
+"c06": [["زیردست", "Underling"], ["کلیدبین", "Key-spotter"], ["ستون", "Pillar"]],
+"c07": [["سنت‌باور", "Traditionalist"], ["انتخاب‌باور", "Chooser"], ["قرارباور", "Deal-maker"]],
+"c09": [["نجات‌باور", "Rescuer"], ["دین‌منتقد", "Critic of Religion"], ["رضایت‌باور", "Believer in Consent"]],
+"c10": [["عاشق", "Lover"], ["قرارخوان", "Contract Reader"], ["سازنده", "Builder"]],
+"c11": [["جنین‌محور", "Defender of the Unborn"], ["اختیارمحور", "Defender of Choice"], ["پدر", "Father"]],
+"c12": [["پذیرنده", "Accepter"], ["پایبند", "Committed"], ["محتاط", "Cautious"]]
+}
