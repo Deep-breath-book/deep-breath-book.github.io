@@ -299,7 +299,7 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
   </section>
   <section class="blk" id="ask">
     <h2 class="sh">از کتاب بپرس</h2>
-    <p class="sub">یک کلمه یا یک سؤال بنویس. در متن ده جلد می‌گردیم، یا هوش مصنوعی خودت از روی کتاب خلاصه می‌دهد.</p>
+    <p class="sub">یک کلمه یا یک سؤال بنویس. در متن همهٔ کتاب‌ها می‌گردیم، یا هوش مصنوعی خودت از روی کتاب خلاصه می‌دهد.</p>
     <form id="askF" class="askf"><input id="askQ" type="search" placeholder="مثلاً: قانون جذب، کوروش، چرا باور می‌کنیم؟" autocomplete="off"><button type="submit" class="btn" style="max-width:none">بگرد</button></form>
     <div class="askai"><button type="button" class="btn line" id="askG"><img class="aiic" src="/app/img/ai-chatgpt.webp" alt="" width="96" height="96">بپرس از ChatGPT</button><button type="button" class="btn line" id="askC"><img class="aiic" src="/app/img/ai-claude.webp" alt="" width="96" height="96">بپرس از Claude</button></div>
     <div id="askRes"></div>
@@ -840,7 +840,7 @@ const SP=[],sPart=i=>SP[i]||(SP[i]=fetch('/data/book2/search-'+(i>9?'s'+String(i
 let sTok=0,sBg=0;
 function sRest(ids){if(sBg||(navigator.connection&&navigator.connection.saveData))return;sBg=1;ids.reduce((p,i)=>p.then(()=>sPart(i)),Promise.resolve()).catch(()=>{sBg=0})}
 function search(){const q=norm(qIn.value.trim()),tok=++sTok;if(q.length<2){res.innerHTML='';return}
-  res.innerHTML='<p class="small">در حال گشتن در ده جلد…</p>';const c=res.firstChild;
+  res.innerHTML='<p class="small">در حال گشتن در کتاب‌ها…</p>';const c=res.firstChild;
   getToc().then(async()=>{
     const words=q.split(/\s+/).filter(Boolean),ids=V.map((_,i)=>i).filter(i=>i<10||TOC[i]);let n=0,bad=false;
     for(let k=0;k<ids.length&&n<30;k++){
@@ -874,7 +874,7 @@ fbD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const
 fbD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>fbD.close());
 
 /* راهنمای ورود برای بار اول */
-const TOUR=[['emb','با هم نفس عمیق','نام «نفس عمیق» را بالای قفسه لمس کن: یک دقیقه با هم آرام نفس می‌کشیم.'],['shelf','کتابخانه','ده جلد کتاب. هر کدام را لمس کن تا جلدش، فهرستش و متنش باز شود.'],['miz','دور میز','جلد و فصل را انتخاب کن تا ببینی کدام نگرش‌ها سر میز نشسته‌اند. صندلی جلو جای خود توست.'],['ask','از کتاب بپرس','زیر دکمهٔ «بیشتر»: هر سؤالی داری بنویس. در متن کتاب می‌گردیم، یا هوش مصنوعی خودت از روی کتاب جواب می‌دهد.'],['sndBtn','موسیقی و صدا','موسیقی را از این دکمه عوض یا خاموش کن. در صفحهٔ کتاب، متن را می‌شود شنید.']];
+const TOUR=[['emb','با هم نفس عمیق','نام «نفس عمیق» را بالای قفسه لمس کن: یک دقیقه با هم آرام نفس می‌کشیم.'],['shelf','کتابخانه','ده جلد کتاب، و شش کتاب «نفس دوم» در قفسهٔ پایین. هر کدام را لمس کن تا جلدش، فهرستش و متنش باز شود.'],['miz','دور میز','جلد و فصل را انتخاب کن تا ببینی کدام نگرش‌ها سر میز نشسته‌اند. صندلی جلو جای خود توست.'],['ask','از کتاب بپرس','زیر دکمهٔ «بیشتر»: هر سؤالی داری بنویس. در متن کتاب می‌گردیم، یا هوش مصنوعی خودت از روی کتاب جواب می‌دهد.'],['sndBtn','موسیقی و صدا','موسیقی را از این دکمه عوض یا خاموش کن. در صفحهٔ کتاب، متن را می‌شود شنید.']];
 const tour=document.getElementById('tour');let ti=0,tourM=0;
 const tourMenu=o=>{if(o===!!tourM||!window.__more)return;tourM=o?1:0;window.__more(o)};
 function tourShow(){const [id,h,t]=TOUR[ti];const el=document.getElementById(id),mn=document.getElementById('more');tourMenu(!!(el&&mn.contains(el)&&(tourM||mn.hidden)));if(el)el.scrollIntoView({behavior:'smooth',block:'center'});
