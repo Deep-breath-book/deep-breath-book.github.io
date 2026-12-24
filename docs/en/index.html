@@ -20,9 +20,13 @@
 <style>
 @font-face{font-family:Cormorant;src:url(/en/img/cormorant.woff2) format("woff2");font-weight:300 700;font-display:swap}@font-face{font-family:"EB Garamond";src:url(/en/img/garamond.woff2) format("woff2");font-weight:400 800;font-display:swap}@font-face{font-family:Inter;src:url(/en/img/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{color-scheme:dark;
+--bg:#0c111c;--bg2:#111827;--ink:#ece3cf;--soft:#9d927c;
+--gold:#c9a45c;--gold2:#e3c587;--line:rgba(201,164,92,.35);
+--panel:rgba(20,27,42,.72);--acc:#c98b7a}
+@supports (color:light-dark(#000,#fff)){:root{
 --bg:light-dark(#f1e8d6,#0c111c);--bg2:light-dark(#e8dcc4,#111827);--ink:light-dark(#1d1710,#ece3cf);--soft:light-dark(#6b5b45,#9d927c);
 --gold:light-dark(#9a7630,#c9a45c);--gold2:light-dark(#7a5a1e,#e3c587);--line:light-dark(rgba(154,118,48,.45),rgba(201,164,92,.35));
---panel:light-dark(rgba(255,251,240,.6),rgba(20,27,42,.72));--acc:light-dark(#7c2d26,#c98b7a)}
+--panel:light-dark(rgba(255,251,240,.6),rgba(20,27,42,.72));--acc:light-dark(#7c2d26,#c98b7a)}}
 :root[data-theme=light]{color-scheme:dark}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html{background:var(--bg)}
