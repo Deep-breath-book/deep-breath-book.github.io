@@ -21,9 +21,13 @@
 <style>
 @font-face{font-family:"Noto Nastaliq Urdu";src:url(/app/img/nq700.woff2) format("woff2");font-weight:500 800;font-display:swap}
 :root{color-scheme:dark;
+--bg:#0c111c;--bg2:#111827;--ink:#ece3cf;--soft:#9d927c;
+--gold:#c9a45c;--gold2:#e3c587;--line:rgba(201,164,92,.35);
+--panel:rgba(20,27,42,.72);--acc:#c98b7a}
+@supports (color:light-dark(#000,#fff)){:root{
 --bg:light-dark(#f1e8d6,#0c111c);--bg2:light-dark(#e8dcc4,#111827);--ink:light-dark(#1d1710,#ece3cf);--soft:light-dark(#6b5b45,#9d927c);
 --gold:light-dark(#9a7630,#c9a45c);--gold2:light-dark(#7a5a1e,#e3c587);--line:light-dark(rgba(154,118,48,.45),rgba(201,164,92,.35));
---panel:light-dark(rgba(255,251,240,.6),rgba(20,27,42,.72));--acc:light-dark(#7c2d26,#c98b7a)}
+--panel:light-dark(rgba(255,251,240,.6),rgba(20,27,42,.72));--acc:light-dark(#7c2d26,#c98b7a)}}
 :root[data-theme=light]{color-scheme:dark}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html{background:var(--bg)}
