@@ -8,6 +8,10 @@
 "c07": [["امیدوار", "Hopeful"], ["برچسب‌دار", "Labeled"], ["مغزباور", "Brain Believer"]],
 "c08": [["علم‌باور", "Science Believer"], ["روح‌باور", "Soul Believer"], ["همه‌جان‌پندار", "All-Awake"]],
 "c09": [["تقدیرباور", "Fate Believer"], ["جبرگرا", "Brain-Did-It"], ["اختیارباور", "Free-Will Believer"]],
+"c10": [["امیدوار", "Hopeful"], ["اعصاب‌باور", "Nerves Believer"], ["دل‌آگاه", "Heart-Knower"]],
+"c11": [["نیاکان‌گرا", "Ancestor"], ["سبک‌بار", "Light One"], ["بدگمان", "Suspicious"]],
+"c12": [["بیماری‌نگر", "Disease Side"], ["اراده‌باور", "Willpower"], ["ریشه‌یاب", "Root Finder"]],
+"c13": [["سخت‌گیر", "Hard Liner"], ["زیستی‌نگر", "Chemistry Side"], ["بدبین به برچسب", "Label Skeptic"]],
 "c14": [["نقشه‌بین", "Plot-Seer"], ["خوش‌خیال", "Easy Mind"], ["پرده‌شناس", "Curtain-Watcher"]],
 "c15": [["پرهیزکننده", "Avoider"], ["پوچ‌گرا", "So-What"], ["مؤمن", "Believer"]]
 }
