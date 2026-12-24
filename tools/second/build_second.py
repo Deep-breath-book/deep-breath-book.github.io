@@ -92,3 +92,4 @@ v=hashlib.sha256(b"".join(open(f,"rb").read() for r in (D,f"{D}/en") for f in so
 for p in ("tools/app2/index.html","docs/index.html","docs/app/index.html","docs/en/index.html"):
     h=open(f"{R}/{p}",encoding="utf-8").read(); h,k=re.subn(r"S2VER='\w+'",f"S2VER='{v}'",h); assert k==1,p; W(f"{R}/{p}",h)
 print("S2VER",v)
+import sys; sys.path.insert(0,f"{R}/tools"); import seo; seo.run(D)   # آخرین قدم: عنوان، شرح، کارت هم‌رسانی و sitemap

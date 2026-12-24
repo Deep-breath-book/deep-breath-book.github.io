@@ -30,7 +30,8 @@ def build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE):
     h = h.replace("__HOURS__", str(round(sum(dur) / 60)))
     # زبان، جهت، نشانی‌ها
     rep('<html lang="fa" dir="rtl">', '<html lang="en" dir="ltr">')
-    rep('<link rel="alternate" hreflang="en" href="https://deepbreathbook.com/en/">', '<link rel="alternate" hreflang="fa" href="https://deepbreathbook.com/">')
+    rep('<link rel="canonical" href="https://deepbreathbook.com/">', '<link rel="canonical" href="https://deepbreathbook.com/en/">', 1); rep('og:url" content="https://deepbreathbook.com/"', 'og:url" content="https://deepbreathbook.com/en/"', 1)
+    rep('og:locale" content="fa_IR"', 'og:locale" content="en_US"', 1); rep('og:locale:alternate" content="en_US"', 'og:locale:alternate" content="fa_IR"', 1)
     h = re.sub(r'<nav class="note"[^>]*>.*?</nav>', '<nav class="note" aria-label="Language"><a href="/" lang="fa" hreflang="fa" style="color:var(--gold2)">فارسی</a></nav>', h, count=1)
     rep('<p class="small en" lang="en"', '<p class="small en" lang="fa"', 1); rep("b.lastChild.lang='en'", "b.lastChild.lang='fa'", 1)   # در صفحهٔ انگلیسی، برابر هر واژه فارسی است
     rep("https://deepbreathbook.com/app/img/share-fa-1.jpg", "https://deepbreathbook.com/app/img/share-en-1.jpg")
