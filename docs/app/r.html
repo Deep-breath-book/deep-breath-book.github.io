@@ -12,8 +12,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="نفس عمیق">
-<link rel="preconnect" href="https://cdn.jsdelivr.net">
-<link href="https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/Vazirmatn-font-face.css" rel="stylesheet">
+<style>@font-face{font-family:Vazirmatn;src:url(/app/fonts/vazirmatn-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Vazirmatn;src:url(/app/fonts/vazirmatn-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Vazirmatn;src:url(/app/fonts/vazirmatn-800.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Vazirmatn;src:url(/app/fonts/vazirmatn-900.woff2) format("woff2");font-weight:900;font-display:swap}
+</style>
 <link href="/app/app.css?v=10" rel="stylesheet">
 </head>
 <body>
@@ -27,7 +30,7 @@
   </div>
 </div>
 
-<div class="top">
+<header class="top">
   <div class="wrap">
     <div class="row">
       <a class="icon" href="/app/#miz" aria-label="برگشت به میز">🪑</a>
@@ -38,7 +41,7 @@
     </div>
   </div>
   <div class="prog"><i id="prog"></i></div>
-</div>
+</header>
 
 <main class="wrap">
   <div class="dots" id="dots" aria-hidden="true"></div>
