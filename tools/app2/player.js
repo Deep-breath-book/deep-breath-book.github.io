@@ -26,7 +26,7 @@ const auSave=()=>{if(AP)LS.set('nafas-aud',{v:AP.v,c:AP.c,k:AP.k,t:Math.floor(au
 const mmss=s=>{s=Math.max(0,Math.floor(s||0));return fa(Math.floor(s/60))+':'+fa(String(s%60).padStart(2,'0'))};
 /* صفحه همراه صدا ورق می‌خورد؛ اگر خواننده خودش جای دیگری رفته باشد، کاری به او نداریم */
 function auFollow(){if(!sameCh()||!isFinite(au.duration)||!pages.length||!PO.length)return;const [a,b]=crange(AP.C,AP.k),e=a+(b-a)*au.currentTime/au.duration;let p=0;for(let i=0;i<PO.length;i++)if(PO[i]<=e+4)p=i;
-  if(p===AP.pg)return;const with_=AP.pg==null||pi===AP.pg;AP.pg=p;if(with_&&pi!==p){pi=p;moved();drawPage('l')}}
+  if(p===AP.pg)return;const with_=AP.pg==null||pi===AP.pg;AP.pg=p;if(with_&&pi!==p){pi=p;moved();document.getElementById('where').setAttribute('aria-live','off');drawPage('l')}}
 let lastS=0;
 au.addEventListener('loadedmetadata',()=>{if(seekTo){au.currentTime=seekTo.t!=null?Math.min(seekTo.t,au.duration-1):seekTo.f*au.duration;seekTo=null}});
 au.addEventListener('timeupdate',()=>{if(isFinite(au.duration)){plS.value=au.currentTime/au.duration*1000;plC.textContent=mmss(au.currentTime)+' از '+mmss(au.duration)}auFollow();if(Math.abs(au.currentTime-lastS)>5){lastS=au.currentTime;auSave()}});

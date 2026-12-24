@@ -269,4 +269,12 @@ for d, _, fs in os.walk(OUT):
         p = os.path.join(d, f); t = open(p, encoding="utf-8").read()
         ws = (400, 700, 800, 900) if os.path.relpath(p, OUT).startswith("app") else (400, 700, 800)   # خوانندهٔ قدیم وزن ۹۰۰ هم دارد
         t, k = OLDF.subn("<style>" + "".join(map(face, ws)) + "</style>\n", t); assert k == 1 and "jsdelivr" not in t, p
+        if os.path.relpath(p, OUT).startswith("read"):   # عنوان فصل h1 و زیرعنوان‌ها h2 و h3 (شکلشان همان می‌ماند)؛ جای لمس پیوندهای کوچک ۴۴ پیکسل
+            up = lambda m: m[1] + str(int(m[2]) - 1) + m[3]
+            t = re.sub(r"(\.book h)([234])(\{)", up, t)
+            t = re.sub(r'<main class="book">.*?</main>', lambda m: re.sub(r"(</?h)([234])(>)", up, m[0]), t, flags=re.S)
+            t = t.replace("</style>\n</head>", ".top a,.foot a{position:relative}.top a::after,.foot a::after{content:\"\";position:absolute;inset:-14px -6px}\n</style>\n</head>").replace('<nav class="pn">', '<nav class="pn" aria-label="فصل بعد و قبل">')
+            a, b = t.split("<h1>", 1); t = a + "<h1>" + re.sub(r"<h1>(.*?)</h1>", r'<h2 class="t">\1</h2>', b)   # پایان جلد سه عنوان بزرگ دارد: اولی h1، بقیه h2 با همان شکل
+            t = t.replace(".book h1{", ".book h1,.book h2.t{").replace("inset:-14px -6px}\n", "inset:-14px -6px}\n.book h2.t{padding-top:0;border-top:0}\n")
+            assert t.count("<h1>") == 1 and "inset:-14px" in t, p
         open(p, "w", encoding="utf-8").write(t)

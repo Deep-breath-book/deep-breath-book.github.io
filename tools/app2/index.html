@@ -103,9 +103,9 @@ body:not([data-view=home]) .moreB{display:none}
 body.mopen{overflow:hidden}body.mopen #tour{z-index:80}
 
 </style>
-<div class="note"><a href="https://deepbreathbook.com/en/" lang="en" style="color:var(--gold2)">English</a></div>
+<nav class="note" aria-label="زبان"><a href="https://deepbreathbook.com/en/" lang="en" hreflang="en" style="color:var(--gold2)">English</a></nav>
 <noscript><p class="wrap">این صفحه جاوااسکریپت می‌خواهد. متن ساده: <a href="/read/v01/start.html" style="color:#e3c587">از اینجا بخوان</a></p></noscript>
-<div id="homeView">
+<div id="homeView" tabindex="-1">
 
 <style>
 section.blk{padding:2.6rem 0 .8rem}
@@ -259,6 +259,7 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
 .sh2{margin-top:1.6rem}#shelf .sh2>img{-webkit-mask:linear-gradient(transparent,#000 1.2%,#000 94.2%,transparent);mask:linear-gradient(transparent,#000 1.2%,#000 94.2%,transparent)}
 </style>
 <main class="wrap">
+<h1 class="vh">نفس عمیق</h1>
 
 
   <section class="blk" id="shelf">
@@ -278,9 +279,9 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
 
 
 </main>
-<button type="button" id="moreB" class="moreB" aria-expanded="false" aria-controls="more"><span aria-hidden="true">☰</span> بیشتر</button>
-<aside id="more" class="more" hidden aria-label="بیشتر">
- <div class="mhd"><b>نفس عمیق</b><button type="button" id="moreX" class="lnk" aria-label="بستن">بستن ✕</button></div>
+<nav aria-label="بیشتر" style="display:contents"><button type="button" id="moreB" class="moreB" aria-haspopup="dialog" aria-expanded="false" aria-controls="more"><span aria-hidden="true">☰</span> بیشتر</button></nav>
+<div id="more" class="more" role="dialog" aria-modal="true" hidden aria-label="بیشتر">
+ <div class="mhd"><b>نفس عمیق</b><button type="button" id="moreX" class="lnk"><span>بستن</span> <span aria-hidden="true">✕</span></button></div>
  <div class="mintro">
     <h1>نفس عمیق</h1>
     <span class="div"></span>
@@ -299,12 +300,12 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
     <h3 class="dh">نشانک‌ها</h3><div id="dBm"></div>
     <h3 class="dh">یادداشت‌ها</h3><div id="dNt"></div>
     <div class="dtools"><button type="button" class="btn line" id="dGl">واژه‌نامه</button><button type="button" class="btn line" id="dExp">ساختن کد انتقال</button><button type="button" class="btn line" id="dImp">وارد کردن کد</button></div>
-    <textarea id="dCode" hidden rows="3" aria-label="کد انتقال"></textarea><p class="small" id="dMsg" hidden></p>
+    <textarea id="dCode" hidden rows="3" aria-label="کد انتقال"></textarea><p class="small" id="dMsg" role="status" hidden></p>
   </section>
   <section class="blk" id="ask">
     <h2 class="sh">از کتاب بپرس</h2>
     <p class="sub">یک کلمه یا یک سؤال بنویس. در متن همهٔ کتاب‌ها می‌گردیم، یا هوش مصنوعی خودت از روی کتاب خلاصه می‌دهد.</p>
-    <form id="askF" class="askf"><input id="askQ" type="search" placeholder="مثلاً: قانون جذب، کوروش، چرا باور می‌کنیم؟" autocomplete="off"><button type="submit" class="btn" style="max-width:none">بگرد</button></form>
+    <form id="askF" class="askf"><input id="askQ" type="search" aria-label="از کتاب بپرس" placeholder="مثلاً: قانون جذب، کوروش، چرا باور می‌کنیم؟" autocomplete="off"><button type="submit" class="btn" style="max-width:none">بگرد</button></form>
     <div class="askai"><button type="button" class="btn line" id="askG"><img class="aiic" src="/app/img/ai-chatgpt.webp" alt="" width="96" height="96">بپرس از ChatGPT</button><button type="button" class="btn line" id="askC"><img class="aiic" src="/app/img/ai-claude.webp" alt="" width="96" height="96">بپرس از Claude</button></div>
     <div id="askRes"></div>
   </section>
@@ -324,7 +325,7 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
       <li>«Add to Home Screen» را انتخاب کن.</li>
       <li>از آن به بعد با آیکون خودش باز می‌شود، و جایت را یادش می‌ماند.</li></ol></div>
   </section>
-</aside>
+</div>
 </div>
 <style>
 #bookView,#readView{min-height:100svh}
@@ -347,18 +348,18 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
 .paper{position:relative;background:#d8c9a6;color:#3a2c1c;filter:brightness(.9) saturate(.85);border-radius:3px;box-shadow:0 26px 50px -18px rgba(0,0,0,.85),inset 0 0 60px rgba(120,80,30,.22);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .4 0 0 0 0 .25 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 50%,#ddd0b0 40%,#c4b28a 100%)}
 .paper::before{content:"";position:absolute;inset:12px;border:1px solid #9a7630;box-shadow:inset 0 0 0 3px #f3ead3,inset 0 0 0 4px var(--acc),inset 0 0 0 6px #f3ead3,inset 0 0 0 7px #9a7630;pointer-events:none}
 #tocpage{padding:2.4rem 1.8rem 2.2rem;margin-bottom:6rem;text-align:center}
-#tocpage .tk{font:600 .74rem "Noto Naskh Arabic",serif;color:#9a7630;margin:0}
+#tocpage .tk{font:600 .74rem "Noto Naskh Arabic",serif;color:#5a4012;margin:0}
 #tocpage h2{font:700 2.1rem/2.5 "Noto Nastaliq Urdu",serif;color:var(--acc);margin:-.4rem 0 .3rem}
-#tocpage .ts{font:600 1rem/1.8 "Noto Naskh Arabic",serif;margin:0}
-#tocpage .tm{font:400 .8rem Vazirmatn;color:#7a5a1e;margin:.2rem 0 0}
+#tocpage .ts{font:600 1rem/1.8 "Noto Naskh Arabic",serif;color:#2f2315;margin:0}
+#tocpage .tm{font:400 .8rem Vazirmatn;color:#5a4012;margin:.2rem 0 0}
 #tocpage .orn{display:block;height:16px;margin:.9rem auto 1rem;width:160px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-60 -8 120 16' fill='none' stroke='%23c9a45c'%3E%3Cpath d='M-60 0H-14M14 0H60' stroke-width='.8'/%3E%3Cpath d='M0.00 -7.00L4.95 4.95L-7.00 0.00L4.95 -4.95L0.00 7.00L-4.95 -4.95L7.00 -0.00L-4.95 4.95L0.00 -7.00Z' stroke-width='.9'/%3E%3C/svg%3E") center/contain no-repeat;filter:brightness(.7)}
 .tl{text-align:start}
 .tr{display:flex;gap:.8rem;align-items:flex-start;padding:.75rem 0;border-bottom:1px dashed rgba(154,118,48,.5);color:inherit;text-decoration:none}
 .tr .no{flex:none;min-width:2.3rem;height:2.3rem;padding:0 .3rem;border-radius:99px;display:grid;place-items:center;background:var(--acc);color:#f3e2b2;font:700 .8rem Vazirmatn;box-shadow:0 0 0 1.5px #f3ead3,0 0 0 2.5px #b58e45}
 .tr .tw{display:flex;flex-direction:column}
-.tr b{font:700 1.02rem/1.7 "Noto Naskh Arabic",serif;color:var(--acc)}
-.tr small{font:400 .86rem/1.85 "Noto Naskh Arabic",serif;color:#4e3d29}
-.wait{color:#9a7630;text-align:center}
+.tr b{font:700 1.02rem/1.7 "Noto Naskh Arabic",serif;color:var(--acc);color:color-mix(in srgb,var(--acc) 82%,#000)}
+.tr small{font:400 .86rem/1.85 "Noto Naskh Arabic",serif;color:#43331f}
+.wait{color:#5a4012;text-align:center}
 /* صفحهٔ کتاب */
 .rwrap{padding:.8rem .7rem 0;display:flex;flex-direction:column;align-items:center}
 #sheet:not(.night){background:url(/app/img/page-01.webp) center/100% 100% no-repeat;filter:brightness(.88) saturate(.85)}#sheet:not(.night)::before{display:none}
@@ -366,7 +367,7 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
 #pg{position:absolute;inset:48px 32px 44px}
 #pg.l{animation:pl .45s ease}#pg.r{animation:pr .45s ease}
 @keyframes pl{from{opacity:0;transform:translateX(-26px)}}@keyframes pr{from{opacity:0;transform:translateX(26px)}}
-#run{position:absolute;top:-13px;left:0;right:0;text-align:center;font:600 .72rem "Noto Naskh Arabic",serif;color:#9a7630}
+#run{position:absolute;top:-13px;left:0;right:0;text-align:center;font:600 .72rem "Noto Naskh Arabic",serif;color:#5a4012}
 #sar{margin:2px 0 14px;position:relative}
 .sarlo{display:block;width:100%;height:auto}
 #sart{position:absolute;inset:0;display:grid;place-items:center;font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;font-weight:700;font-size:clamp(.8rem,3.4vw,1.05rem);line-height:1;color:var(--acc);padding-top:2px}
@@ -381,7 +382,8 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
 #meas{position:absolute;visibility:hidden;inset:48px 32px 48px;overflow:hidden}
 #meas.first{top:calc(36px + var(--sar,118px))}
 #pbody{height:100%;overflow:hidden}#pbody.first{height:calc(100% - var(--sar,118px))}
-#pfoot{position:absolute;bottom:16px;left:0;right:0;text-align:center;font:600 .78rem "Noto Naskh Arabic",serif;color:#7a5a1e}
+#pfoot{position:absolute;bottom:16px;left:0;right:0;text-align:center;font:600 .78rem "Noto Naskh Arabic",serif;color:#5a4012}
+#sheet.night #run,#sheet.night #pfoot,#sheet.night .wait{color:#c9a45c}
 #pfoot::before,#pfoot::after{content:"—";margin:0 .5em;color:#b58e45}
 .aiask{margin-top:.7rem}.aiask>span{font-size:.78rem;color:var(--soft)}
 .chips{display:flex;gap:.4rem;overflow-x:auto;padding:.35rem 0 .2rem;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
@@ -409,14 +411,14 @@ body[data-view=read] .snd>button{display:none}body[data-view=read] #sndPanel{pos
 body[data-view=read] .snd{bottom:calc(12px + env(safe-area-inset-bottom))}
 body[data-view=read] .foot,body[data-view=book] .foot{display:none}
 </style>
-<div id="bookView" hidden>
+<div id="bookView" role="main" tabindex="-1" hidden>
   <div class="stage"><div class="book"><div class="pages"></div><div class="front"></div><i class="rib"></i></div></div>
   <div class="wrap">
     <div class="bact"><a class="btn line" href="#shelf">کتابخانه</a><button class="btn" type="button" id="openBk">کتاب را باز کن</button><button class="btn line" type="button" id="lsBk" style="grid-column:1/-1">این جلد را گوش کن</button></div>
     <div class="paper" id="tocpage"></div>
   </div>
 </div>
-<div id="readView" hidden>
+<div id="readView" role="main" tabindex="-1" hidden>
   <div class="rwrap">
     <div id="sheet" class="paper">
       <div id="pg">
@@ -426,7 +428,7 @@ body[data-view=read] .foot,body[data-view=book] .foot{display:none}
           <g fill="none" stroke="#d9b66a" stroke-width="1"><path d="M20 35 C 50 14, 80 56, 110 35 S 170 14, 200 35 S 260 56, 290 35 S 350 14, 380 35"/><path d="M20 35 C 50 56, 80 14, 110 35 S 170 56, 200 35 S 260 14, 290 35 S 350 56, 380 35" opacity=".6"/></g>
           <path id="sarov" d="M110 35 Q122 16 200 14 Q278 16 290 35 Q278 54 200 56 Q122 54 110 35Z" fill="#f3ead3" stroke="url(#sg)" stroke-width="1.6"/>
           <g fill="#c99a45"><circle cx="20" cy="35" r="3"/><circle cx="380" cy="35" r="3"/><path d="M200 2 l5 5 -5 5 -5 -5z M200 58 l5 5 -5 5 -5 -5z"/></g></svg>
-          <span id="sart"></span></div>
+          <span id="sart" role="heading" aria-level="1"></span></div>
         <div id="pbody" class="pbody"></div>
       </div>
       <div id="meas"></div>
@@ -437,7 +439,7 @@ body[data-view=read] .foot,body[data-view=book] .foot{display:none}
       <div class="aiask"><span>از هوش مصنوعی بخواه:</span><div class="chips" id="chips"></div></div>
       <div class="r2"><a id="toToc" href="#v1">فهرست</a><button type="button" id="say" aria-pressed="false">گوش کن</button><button type="button" id="bmB" aria-pressed="false">نشانک</button><button type="button" id="ntB">یادداشت</button><button type="button" id="srB">منبع</button><button type="button" id="exB" hidden>مثال بیشتر</button><button type="button" id="revB" hidden>مرور فصل</button><button type="button" id="musB">موسیقی</button><button type="button" id="fbR">نظر</button><button type="button" id="setB" aria-expanded="false">تنظیمات</button></div>
       <div class="sets" id="sets" hidden>
-        <div class="srow"><span>اندازهٔ متن</span><div class="seg"><button type="button" id="fsm" aria-label="ریزتر">آ-</button><button type="button" id="fsp" aria-label="درشت‌تر">آ+</button></div></div>
+        <div class="srow"><span>اندازهٔ متن</span><div class="seg"><button type="button" id="fsm" aria-label="آ- ریزتر">آ-</button><button type="button" id="fsp" aria-label="آ+ درشت‌تر">آ+</button></div></div>
         <p class="small" id="wpp" style="margin:-.2rem 0 .5rem"></p>
         <div class="srow"><span>فاصلهٔ خط‌ها</span><div class="seg" data-k="lh"><button type="button" data-v="1.8">کم</button><button type="button" data-v="2.05">معمولی</button><button type="button" data-v="2.35">زیاد</button></div></div>
         <div class="srow"><span>خط</span><div class="seg" data-k="ff"><button type="button" data-v="n">نسخ</button><button type="button" data-v="v">وزیر</button></div></div>
@@ -504,7 +506,7 @@ body::before{background-image:url(/app/img/bg-03.webp)}
 #dBm,#dNt,#dMap{text-align:center}#dBm>:not(.small),#dNt>:not(.small){text-align:start}#dBm .small,#dNt .small{text-align:center}
 /* دکمهٔ بزرگ: پلاک گل‌دار، برنجی یا چوبی */
 .btn,.btn.line{background:none;box-shadow:none;border:1px solid transparent;border-radius:0;min-height:62px;padding:0 3.1rem 4px;text-align:center;line-height:1.5;filter:drop-shadow(0 6px 8px rgba(0,0,0,.55))}
-.btn{border-image:var(--pg);color:#2a1505;text-shadow:0 1px 0 rgba(255,236,180,.45)}
+.btn{border-image:var(--pg);color:#1a0b02;text-shadow:0 1px 0 rgba(255,236,180,.45)}
 .btn.line{border-image:var(--pw);color:#f6dea0;text-shadow:0 1px 2px #000}
 .btn:active{filter:brightness(1.12)}
 /* دکمهٔ کوچک: همان قاب، بی گل */
@@ -514,7 +516,7 @@ body::before{background-image:url(/app/img/bg-03.webp)}
 .moreB,body[data-view=home] .note a,.snd>button,.fbline button,#tour .tb button,.ctl .r1 button,.ctl .r2 a,.ctl .r2 button,.chips a,.mhd .lnk,.vw button{border:1px solid transparent;border-radius:0;background:none;border-image:var(--fw);color:#f0d08a;text-shadow:0 1px 2px #000;text-decoration:none;backdrop-filter:none;-webkit-backdrop-filter:none}
 .moreB,body[data-view=home] .note a,.mhd .lnk{min-height:42px;padding:0 1.05rem;font-weight:700;font-size:.85rem}
 .chips a{min-height:42px;padding:0 1.05rem}.fbline button{min-height:46px;padding:0 1.2rem}
-.ctl .r1 #nxt,.ctl .r2 #say,#tour #tNext,.vw button[aria-pressed=true],.ctl .r2 button[aria-pressed=true]{background:none;border-image:var(--fg);color:#2a1505;text-shadow:0 1px 0 rgba(255,236,180,.45)}
+.ctl .r1 #nxt,.ctl .r2 #say,#tour #tNext,.vw button[aria-pressed=true],.ctl .r2 button[aria-pressed=true]{background:none;border-image:var(--fg);color:#1a0b02;text-shadow:0 1px 0 rgba(255,236,180,.45)}
 /* خانه‌های نوشتن و انتخاب */
 .pick select,.askf input,dialog input:not([type=hidden]),dialog select,dialog textarea,#dCode{border:1px solid transparent;border-radius:0;background:none;border-image:var(--fi);color:#f4e6c4;min-height:52px;padding:0 1.05rem}
 dialog textarea,#dCode{padding:.8rem 1.05rem}
@@ -548,7 +550,7 @@ dialog h3,#tour h3{text-align:center;color:#f0d08a;font-size:1.15rem}
 .mp span{border-color:rgba(217,171,92,.55)}
 .gll{gap:.45rem}
 .seg{border:1px solid transparent;border-radius:0;border-image:var(--fi);padding:3px 6px;overflow:visible}.seg button{border-radius:3px}.seg button+button{border-inline-start:1px solid rgba(217,171,92,.25)}
-.seg button[aria-pressed=true]{background:linear-gradient(#ecca7f,#b98238);color:#2a1505}
+.seg button[aria-pressed=true]{background:linear-gradient(#ecca7f,#b98238);color:#1a0b02}
 /* مدال‌های ده جلد */
 .ring{background:conic-gradient(#ffe2a0 calc(var(--p)*1%),transparent 0),linear-gradient(#e9c376,#8a5a24);box-shadow:0 0 0 1px #2a1606,0 5px 9px rgba(0,0,0,.6)}
 .ring i{inset:5px;background:radial-gradient(circle at 50% 28%,rgba(255,235,190,.22),transparent 55%),var(--lc);box-shadow:inset 0 0 0 1px #2a1606,inset 0 0 0 2px rgba(217,171,92,.6),inset 0 -8px 14px rgba(0,0,0,.45)}
@@ -560,12 +562,23 @@ dialog h3,#tour h3{text-align:center;color:#f0d08a;font-size:1.15rem}
 /* پخش صدا */
 #pl{background:#0d0806;border-top:2px solid #b98238}
 #pl .p2 button{border:0;background:linear-gradient(#2c1a0e,#130a05);box-shadow:0 0 0 2px #b98238,0 0 0 3px #2a1606}
-#pl .p2 #plP{background:linear-gradient(#ecca7f,#b07b36);color:#2a1505}
+#pl .p2 #plP{background:linear-gradient(#ecca7f,#b07b36);color:#1a0b02}
 .bpill{border:1px solid transparent;border-radius:0;background:none;border-image:var(--fw);padding:.7rem 1.7rem .9rem}
+/* دسترس‌پذیری: دیده نمی‌شود، جز خط دور دکمه وقتی با صفحه‌کلید می‌روند */
+.vh{position:absolute!important;width:1px!important;height:1px!important;margin:0!important;padding:0!important;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[tabindex="-1"]:focus{outline:0}
+.askf input:focus-visible,.pick select:focus-visible,dialog input:focus-visible,dialog select:focus-visible,dialog textarea:focus-visible,#dCode:focus-visible{outline:1.5px solid var(--gold);outline-offset:3px}
+.paper :focus-visible{outline-color:#5a1a10}#sheet.night :focus-visible{outline-color:var(--gold)}
+/* جای لمس دست‌کم ۴۴ در ۴۴، بی آنکه خود دکمه بزرگ شود */
+.ctl .r2 a,.ctl .r2 button,.chips a,.mhd .lnk,.by .lnk,.seg button,.srl a,.mi a,.foot a,#plX{position:relative}
+.moreB::after,.note a::after,.ctl .r2 a::after,.ctl .r2 button::after,.chips a::after,.mhd .lnk::after,.by .lnk::after,.seg button::after,.srl a::after,.mi a::after,.foot a::after,#plX::after{content:"";position:absolute;inset:-2px 0}
+.note a{position:relative}body:not([data-view=home]) .note a::after{inset:-8px -14px -20px}.srl a::after,.by .lnk::after{inset:-5px 0}.mi a::after{inset:-10px -4px}.foot a::after{inset:-15px 0}#plT{min-height:44px;margin:-2px 0}.hot::before{content:"";position:absolute;inset:0 -1px}
+#plS{height:44px}#sndPanel input{height:44px;margin:-5px 2px}
+@media (prefers-reduced-motion:reduce){body.breathe #dim,body.breathe.inhale #dim{opacity:.55}body.breathe .lglow,body.breathe.inhale .lglow{opacity:.45;transform:none}}
 </style>
-<dialog id="glD"><h3></h3><p class="small en" dir="ltr" style="margin:0"></p><p class="ctx" style="font-family:'Noto Naskh Arabic',serif;line-height:2"></p><a href="#"></a><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
+<dialog id="glD"><h3></h3><p class="small en" lang="en" dir="ltr" style="margin:0"></p><p class="ctx" style="font-family:'Noto Naskh Arabic',serif;line-height:2"></p><a href="#"></a><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
 <dialog id="glL"><h3>واژه‌نامهٔ کتاب</h3><p class="small">اصطلاح‌هایی که کتاب با معادل انگلیسی‌شان آورده.</p><div class="gll"></div><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
-<dialog id="ntD"><form><h3>یادداشت</h3><p class="small ctx"></p><textarea placeholder="هر چه به ذهنت رسید. فقط روی همین گوشی می‌ماند."></textarea><div class="row2"><button type="button" class="btn line" data-close>بستن</button><button type="submit" class="btn">نگه دار</button></div></form></dialog>
+<dialog id="ntD"><form><h3>یادداشت</h3><p class="small ctx"></p><textarea aria-label="یادداشت" placeholder="هر چه به ذهنت رسید. فقط روی همین گوشی می‌ماند."></textarea><div class="row2"><button type="button" class="btn line" data-close>بستن</button><button type="submit" class="btn">نگه دار</button></div></form></dialog>
 <dialog id="srD"><h3>منبع‌های این فصل</h3><p class="small ctx"></p><div class="srl"></div><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
 <dialog id="rvD"><h3></h3><p class="small rvn"></p><p class="rvt"></p><div class="row2"><button type="button" class="btn line" data-close>بستن</button><button type="button" class="btn" id="rvN">بعدی</button></div></dialog>
 <dialog id="exD"><h3>مثال بیشتر</h3><p class="small ctx"></p><div class="exl"></div><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
@@ -584,12 +597,12 @@ dialog h3,#tour h3{text-align:center;color:#f0d08a;font-size:1.15rem}
   <label>متن<textarea name="text" required placeholder="هر چه می‌خواهی بگو. اگر خلاصهٔ گفتگو با هوش مصنوعی داری، اینجا بچسبان."></textarea></label>
   <label>لینک گفتگو با هوش مصنوعی (اختیاری). در ChatGPT یا Claude دکمهٔ Share را بزن.<input name="chat" type="url" placeholder="لینک را اینجا بچسبان"></label>
   <label>ایمیل، اگر جواب می‌خواهی (اختیاری)<input name="email" type="email"></label>
-  <div class="row2"><button type="button" class="btn line" data-close>بستن</button><button type="submit" class="btn">بفرست</button></div><p class="small fberr" hidden>پیام نرسید. اینترنت را ببین و کمی بعد دوباره بزن. متنت همین‌جا می‌ماند.</p>
+  <div class="row2"><button type="button" class="btn line" data-close>بستن</button><button type="submit" class="btn">بفرست</button></div><p class="small fberr" role="alert" hidden>پیام نرسید. اینترنت را ببین و کمی بعد دوباره بزن. متنت همین‌جا می‌ماند.</p>
 </form><div class="fbok" hidden><h3>ممنون</h3><p>پیامت رسید. نویسنده آن را می‌خواند.</p><button type="button" class="btn" data-close>بستن</button></div></dialog>
-<div id="tour" hidden role="dialog" aria-label="راهنمای سایت"><h3></h3><p></p><div class="tb"><button type="button" id="tSkip">رد شو</button><span class="tn"></span><button type="button" id="tNext">بعدی</button></div></div>
+<div id="tour" hidden tabindex="-1" role="dialog" aria-label="راهنمای سایت"><h3></h3><p></p><div class="tb"><button type="button" id="tSkip">رد شو</button><span class="tn"></span><button type="button" id="tNext">بعدی</button></div></div>
 <footer class="foot"><span class="div"></span><div class="fbline"><button type="button" data-fb="نظر">نظرت را بگو</button><button type="button" id="tourBtn">راهنمای سایت</button></div><p>نفس عمیق<br>صدای کتاب با ماشین ساخته شده است (Azure، صدای فرید).</p><p><a href="/read/v01/start.html">متن ساده</a> · <a href="/llms.txt">راهنمای هوش مصنوعی</a></p></footer>
-<div class="snd">
-  <div id="sndPanel" hidden>
+<div class="snd" role="region" aria-label="موسیقی پس‌زمینه">
+  <div id="sndPanel" tabindex="-1" hidden>
     <p>موسیقی پس‌زمینه</p>
     <div class="opts">
       <button type="button" data-m="atlas">ارکستر · ایران</button>
@@ -602,8 +615,8 @@ dialog h3,#tour h3{text-align:center;color:#f0d08a;font-size:1.15rem}
     <p class="undl">وقتی گوینده می‌خواند</p>
     <div class="opts und"><button type="button" data-u="soft">موسیقی آرام زیر صدا</button><button type="button" data-u="off">موسیقی قطع شود</button></div>
   </div>
-  <button type="button" id="sndBtn" aria-expanded="false" aria-pressed="false" aria-label="موسیقی پس‌زمینه">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path class="wv" d="M4 10v4"/><path class="wv" d="M8 7v10" style="animation-delay:-.3s"/><path class="wv" d="M12 4v16" style="animation-delay:-.6s"/><path class="wv" d="M16 7v10" style="animation-delay:-.9s"/><path class="wv" d="M20 10v4" style="animation-delay:-1.2s"/></svg>
+  <button type="button" id="sndBtn" aria-expanded="false" aria-pressed="false">
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path class="wv" d="M4 10v4"/><path class="wv" d="M8 7v10" style="animation-delay:-.3s"/><path class="wv" d="M12 4v16" style="animation-delay:-.6s"/><path class="wv" d="M16 7v10" style="animation-delay:-.9s"/><path class="wv" d="M20 10v4" style="animation-delay:-1.2s"/></svg>
     <span id="sndLbl">موسیقی</span>
   </button>
 </div>
@@ -709,7 +722,9 @@ const home=document.getElementById('homeView'),bookV=document.getElementById('bo
 let TOC=null,TOCP=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):TOCP||(TOCP=Promise.all([fetch('/data/book2/toc.json?v=__VER__').then(r=>r.json()),J2('toc2')]).then(([j,s])=>{for(const k in s){const i=+k+9;(j.au=j.au||{})[i]=s[k].audio;j[i]=s[k].toc;V[i][1]=s[k].sub;V[i][3]=s[k].time}return TOC=j}).catch(e=>{TOCP=null;throw e}));
 const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/data/book2/'+(n>10?'s'+String(n-10).padStart(2,'0')+'.json?v='+S2VER:'v'+String(n).padStart(2,'0')+'.json?v=__VER__')).then(r=>r.json()).then(j=>TEXT[n]=j);
 let curV=0;
-function setView(x){home.hidden=x!=='home';bookV.hidden=x!=='book';readV.hidden=x!=='read';document.body.dataset.view=x;scrollTo(0,0)}
+/* نمای تازه: صفحه‌خوان و صفحه‌کلید هم به همان نما بروند (بار اول نه) */
+function setView(x){const old=document.body.dataset.view;home.hidden=x!=='home';bookV.hidden=x!=='book';readV.hidden=x!=='read';document.body.dataset.view=x;scrollTo(0,0);if(old&&old!==x)(x==='home'?home:x==='book'?bookV:readV).focus({preventScroll:true})}
+const smooth=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 /* پیوند زبان دیگر: همان جلد و همان فصل، از صفحهٔ یک (-b0) */
 const lnk=document.querySelector('.note a'),lnk0=lnk.getAttribute('href');
 function route(){const h=location.hash.slice(1);let m;
@@ -726,7 +741,7 @@ function openBook(i){curV=i;const v=V[i];setView('book');document.documentElemen
   const tp=document.getElementById('tocpage');tp.innerHTML='<p class="wait">…</p>';
   document.getElementById('lsBk').hidden=NA(i);document.getElementById('lsBk').textContent=i>9?'این کتاب را گوش کن':'این جلد را گوش کن';getToc().then(T=>{document.getElementById('lsBk').hidden=NA(i);const t=T[i];if(!t){location.hash='shelf';return}tp.innerHTML='';
     const add=(tag,c,x)=>{const e=document.createElement(tag);if(c)e.className=c;if(x!=null)e.textContent=x;tp.appendChild(e);return e};
-    add('p','tk',i>9?'نفس دوم · کتاب '+ORD[i]:'نفس عمیق · جلد '+ORD[i]+' · '+(i<5?'سمت دم':'سمت بازدم'));add('h2','',v[0]);add('p','ts',v[1]);
+    add('p','tk',i>9?'نفس دوم · کتاب '+ORD[i]:'نفس عمیق · جلد '+ORD[i]+' · '+(i<5?'سمت دم':'سمت بازدم'));add('h2','',v[0]).setAttribute('aria-level','1');add('p','ts',v[1]);
     add('p','tm',fa(t.length-2)+' فصل · '+v[3]);add('i','orn');
     const ul=add('div','tl');
     t.forEach(([n,q],k)=>{const a=document.createElement('a');a.href='#'+HV(i)+'-r'+k;a.className='tr';
@@ -772,7 +787,7 @@ function paginate(){const C=VOL[ch];const sar=document.getElementById('sar');sar
   if(cur.length)pages.push(cur);PO=[];let s=0;const d=document.createElement('div');for(const p of pages){PO.push(s);d.innerHTML=p.join('');s+=d.textContent.length}}
 function drawPage(dir){const C=VOL[ch],pg=document.getElementById('pg');pg.classList.remove('l','r');void pg.offsetWidth;if(dir)pg.classList.add(dir);
   document.getElementById('sar').hidden=pi!==0;
-  document.getElementById('run').textContent=pi?(V[curV][0]+' · '+C.t):'';
+  {const rn=document.getElementById('run');rn.textContent=pi?(V[curV][0]+' · '+C.t):'';if(pi){rn.setAttribute('role','heading');rn.setAttribute('aria-level','1')}else{rn.removeAttribute('role');rn.removeAttribute('aria-level')}}
   const body=document.getElementById('pbody');body.className='pbody'+(pi===0?' first':'');body.innerHTML=pages[pi].join('');
   document.getElementById('pno').textContent=fa(pi+1);
   document.getElementById('where').textContent=C.t+' · صفحهٔ '+fa(pi+1)+' از '+fa(pages.length);
@@ -781,7 +796,7 @@ function drawPage(dir){const C=VOL[ch],pg=document.getElementById('pg');pg.class
   if(pi===pages.length-1){const D=LS.get('nafas-done',{});const k=String(curV+1);D[k]=D[k]||[];if(!D[k].includes(ch)){D[k].push(ch);LS.set('nafas-done',D)}}
   glossMark(body);bmUI();sayUI();exUI();const rv=document.getElementById('revB');if(rv)rv.hidden=!(pi===pages.length-1&&takeaways().length)}
 let pendLast=false;
-function turn(d){if(!VOL||!pages.length)return;const n=pi+d;if(n<0){if(ch>0){pendLast=true;location.hash=HV(curV)+'-r'+(ch-1)}return}if(n>=pages.length){if(ch<VOL.length-1)location.hash=HV(curV)+'-r'+(ch+1);return}pi=n;moved();drawPage(d>0?'l':'r')}
+function turn(d){if(!VOL||!pages.length)return;const n=pi+d;if(n<0){if(ch>0){pendLast=true;location.hash=HV(curV)+'-r'+(ch-1)}return}if(n>=pages.length){if(ch<VOL.length-1)location.hash=HV(curV)+'-r'+(ch+1);return}pi=n;moved();document.getElementById('where').setAttribute('aria-live','polite');drawPage(d>0?'l':'r')}
 function openReader(i,k,jb,jo){const tk=++oTok;curV=i;sayB.hidden=NA(i);getToc().then(()=>{sayB.hidden=NA(curV)});setView('read');document.documentElement.style.setProperty('--acc',ACC[i]);
   document.getElementById('pbody').innerHTML='<p class="wait">در حال باز کردن کتاب…</p>';document.getElementById('toToc').href='#'+HV(i);
   getVol(i+1).then(vol=>{if(tk!==oTok)return;VOL=vol;pages=[];ch=Math.min(k,vol.length-1);try{localStorage.setItem('nafas-last',JSON.stringify({v:i,c:ch}))}catch(e){}if(i<10&&TOC&&ch>0&&ch<vol.length-1)setTable(i,ch);
@@ -831,7 +846,7 @@ function tEl(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=n
 /* کارت نگرش زیر میز: همان tEl و viewBtns، فقط مقصد عوض می‌شود */
 function tcardHide(){tcard.hidden=true;tcard.innerHTML=''}
 function tcardFill(f){tcard.innerHTML='';tT=tcard;try{f()}finally{tT=tmi}tcard.hidden=false;
-  requestAnimationFrame(()=>{const r=tcard.getBoundingClientRect();if(r.top<8||r.bottom>innerHeight-80)tcard.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:r.height>innerHeight-100?'start':'nearest'})})}
+  requestAnimationFrame(()=>{const r=tcard.getBoundingClientRect();if(r.top<8||r.bottom>innerHeight-80)tcard.scrollIntoView({behavior:smooth(),block:r.height>innerHeight-100?'start':'nearest'})})}
 function tname(lab,x){const b=tEl('b',lab?'nm':'qt',x);if(lab&&b.scrollHeight>b.clientHeight+1)b.classList.add('sm')}
 function narr(){const [n,q]=TOC[tv][tc];tfill(()=>{tEl('p','k','راوی · فصل '+fa(tc)+' از جلد '+ORD[tv]);tEl('b','',n);tEl('p','',q);const a=tEl('a','','این فصل را بخوان');a.href='#'+HV(tv)+'-r'+tc})}
 function seatTable(){const [n,q,S]=TOC[tv][tc];seatsEl.innerHTML='';tcardHide();const pos=MAP[Math.min(8,S.length)]||[];
@@ -840,7 +855,7 @@ function seatTable(){const [n,q,S]=TOC[tv][tc];seatsEl.innerHTML='';tcardHide();
     b.onclick=()=>{seatsEl.querySelectorAll('.seat').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');fn()};seatsEl.appendChild(b);return b};
   S.slice(0,8).forEach(([qt,sm,lab],k)=>{const nm=lab||qt.replace(/[«»]/g,'');mk(pos[k],nm,'',()=>{const kn='نگرش '+fa(k+1)+' از '+fa(S.length);
     tfill(()=>{tEl('p','k',kn);tname(lab,nm)});
-    tcardFill(()=>{const kp=tEl('p','k',lab?lab+' · ':'');kp.id='tcK';const ks=document.createElement('span');ks.textContent=kn;kp.appendChild(ks);tEl('b','',qt);tEl('p','',sm);viewBtns(tv+'-'+tc+'-'+k);const a=tEl('a','btn','حرفش را کامل بخوان');a.href='#'+HV(tv)+'-r'+tc})},'نگرش '+fa(k+1)+': '+qt)});
+    tcardFill(()=>{const kp=tEl('p','k',lab?lab+' · ':'');kp.id='tcK';const ks=document.createElement('span');ks.textContent=kn;kp.appendChild(ks);tEl('b','',qt);tEl('p','',sm);viewBtns(tv+'-'+tc+'-'+k);const a=tEl('a','btn','حرفش را کامل بخوان');a.href='#'+HV(tv)+'-r'+tc})},'نگرش '+fa(k+1)+': '+nm+(lab?' · '+qt:''))});
   mk(5,'جای تو','you',()=>{tcardHide();tfill(()=>{tEl('p','k','جای تو');tEl('b','','داوری با خود توست');tEl('p','','حرف همه را بشنو، مدرک‌ها را ببین، و با دلیل جایی بایست.');const a=tEl('a','','شروع کن');a.href='#'+HV(tv)+'-r'+tc})},'جای تو');
   seatFit();narr()}
 /* نامی که در پلاک کناری جا نشده و بریده می‌شود: همان پلاک به اندازهٔ نوشته‌اش باز می‌شود (سقف max-width سر جایش است)؛ بقیهٔ پلاک‌ها دست نمی‌خورند */
@@ -861,7 +876,7 @@ const SP=[],sPart=i=>SP[i]||(SP[i]=fetch('/data/book2/search-'+(i>9?'s'+String(i
 let sTok=0,sBg=0;
 function sRest(ids){if(sBg||(navigator.connection&&navigator.connection.saveData))return;sBg=1;ids.reduce((p,i)=>p.then(()=>sPart(i)),Promise.resolve()).catch(()=>{sBg=0})}
 function search(){const q=norm(qIn.value.trim()),tok=++sTok;if(q.length<2){res.innerHTML='';return}
-  res.innerHTML='<p class="small">در حال گشتن در کتاب‌ها…</p>';const c=res.firstChild;
+  res.innerHTML='<p class="small" role="status">در حال گشتن در کتاب‌ها…</p>';const c=res.firstChild;
   getToc().then(async()=>{
     const words=q.split(/\s+/).filter(Boolean),ids=V.map((_,i)=>i).filter(i=>i<10||TOC[i]);let n=0,bad=false;
     for(let k=0;k<ids.length&&n<30;k++){
@@ -891,19 +906,22 @@ fbD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const
   /* جواب Netlify خوانده می‌شود؛ «رسید» فقط وقتی است که واقعاً ثبت شده باشد */
   const HOME='https://nafas-amigh'+'.netlify.app';
   fetch(HOME+'/',{method:'POST',mode:'cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
-   .then(r=>{if(!r.ok)throw 0;try{localStorage.removeItem('fbDraft')}catch(e){}f.reset();f.hidden=true;fbD.querySelector('.fbok').hidden=false}).catch(()=>{er.hidden=false}).finally(()=>{bt.disabled=false})});
+   .then(r=>{if(!r.ok)throw 0;try{localStorage.removeItem('fbDraft')}catch(e){}f.reset();f.hidden=true;const ok=fbD.querySelector('.fbok');ok.hidden=false;ok.querySelector('button').focus()}).catch(()=>{er.hidden=false}).finally(()=>{bt.disabled=false})});
 fbD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>fbD.close());
 
+document.querySelectorAll('dialog').forEach(d=>{const h=d.querySelector('h3');h.id=d.id+'H';d.setAttribute('aria-labelledby',h.id)});
 /* راهنمای ورود برای بار اول */
 const TOUR=[['emb','با هم نفس عمیق','نام «نفس عمیق» را بالای قفسه لمس کن: یک دقیقه با هم آرام نفس می‌کشیم.'],['shelf','کتابخانه','ده جلد کتاب، و شش کتاب «نفس دوم» در قفسهٔ پایین. هر کدام را لمس کن تا جلدش، فهرستش و متنش باز شود.'],['miz','دور میز','جلد و فصل را انتخاب کن تا ببینی کدام نگرش‌ها سر میز نشسته‌اند. صندلی جلو جای خود توست.'],['ask','از کتاب بپرس','زیر دکمهٔ «بیشتر»: هر سؤالی داری بنویس. در متن کتاب می‌گردیم، یا هوش مصنوعی خودت از روی کتاب جواب می‌دهد.'],['sndBtn','موسیقی و صدا','موسیقی را از این دکمه عوض یا خاموش کن. در صفحهٔ کتاب، متن را می‌شود شنید.']];
-const tour=document.getElementById('tour');let ti=0,tourM=0;
+const tour=document.getElementById('tour');let ti=0,tourM=0,tourF=null;
 const tourMenu=o=>{if(o===!!tourM||!window.__more)return;tourM=o?1:0;window.__more(o)};
-function tourShow(){const [id,h,t]=TOUR[ti];const el=document.getElementById(id),mn=document.getElementById('more');tourMenu(!!(el&&mn.contains(el)&&(tourM||mn.hidden)));if(el)el.scrollIntoView({behavior:'smooth',block:'center'});
+function tourShow(){const [id,h,t]=TOUR[ti];const el=document.getElementById(id),mn=document.getElementById('more');tourMenu(!!(el&&mn.contains(el)&&(tourM||mn.hidden)));if(el)el.scrollIntoView({behavior:smooth(),block:'center'});
   document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));if(el)el.classList.add('tourhl');
   tour.querySelector('h3').textContent=h;tour.querySelector('p').textContent=t;tour.querySelector('.tn').textContent=fa(ti+1)+' از '+fa(TOUR.length);
-  tour.querySelector('#tNext').textContent=ti===TOUR.length-1?'شروع کنیم':'بعدی';tour.hidden=false}
-function tourEnd(){tour.hidden=true;tourMenu(false);document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));try{localStorage.setItem('nafas-tour','1')}catch(e){}scrollTo({top:0,behavior:'smooth'})}
+  tour.querySelector('#tNext').textContent=ti===TOUR.length-1?'شروع کنیم':'بعدی';if(tour.hidden)tourF=document.activeElement;tour.hidden=false;if(!tour.contains(document.activeElement))tour.focus({preventScroll:true})}
+function tourEnd(){tour.hidden=true;tourMenu(false);if(tourF&&tourF!==document.body)tourF.focus({preventScroll:true});tourF=null;document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));try{localStorage.setItem('nafas-tour','1')}catch(e){}scrollTo({top:0,behavior:smooth()})}
 document.getElementById('tNext').onclick=()=>{ti++;ti<TOUR.length?tourShow():tourEnd()};document.getElementById('tSkip').onclick=tourEnd;
+tour.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();tourEnd()}
+  if(e.key==='Tab'){const a=document.getElementById('tSkip'),z=document.getElementById('tNext'),c=document.activeElement;if(e.shiftKey?c!==z:c===z){e.preventDefault();(e.shiftKey?z:a).focus()}}});
 document.getElementById('tourBtn').onclick=()=>{ti=0;tourShow()};
 let seen=null;try{seen=localStorage.getItem('nafas-tour')}catch(e){}
 if(!seen&&!location.hash)setTimeout(()=>{ti=0;tourShow()},1200);
@@ -911,11 +929,12 @@ if(!seen&&!location.hash)setTimeout(()=>{ti=0;tourShow()},1200);
 let GL=null;fetch('/data/book2/gloss.json?v=__VER__').then(r=>r.json()).then(j=>{GL=j.sort((a,b)=>b[0].length-a[0].length)}).catch(()=>{});
 function glossMark(body){if(!GL)return;const seen=new Set();const tw=document.createTreeWalker(body,NodeFilter.SHOW_TEXT);const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
   for(const n of nodes){let t=n.nodeValue;for(const g of GL){if(seen.has(g[0]))continue;const i=t.indexOf(g[0]);if(i<0)continue;seen.add(g[0]);
-      const r=document.createRange();r.setStart(n,i);r.setEnd(n,i+g[0].length);const sp=document.createElement('span');sp.className='gl';sp.dataset.g=GL.indexOf(g);r.surroundContents(sp);break}}}
+      const r=document.createRange();r.setStart(n,i);r.setEnd(n,i+g[0].length);const sp=document.createElement('span');sp.className='gl';sp.tabIndex=0;sp.setAttribute('role','button');sp.dataset.g=GL.indexOf(g);r.surroundContents(sp);break}}}
 const glD=document.getElementById('glD');
 function showGl(i){const g=GL[i];glD.querySelector('h3').textContent=g[0];glD.querySelector('.en').textContent=g[1];glD.querySelector('.ctx').textContent=g[2];
   const a=glD.querySelector('a');a.href='#v'+g[3]+'-r'+g[4]+'-b'+g[5];a.textContent='جای این اصطلاح در کتاب: '+V[g[3]-1][0];glD.showModal()}
 document.getElementById('pbody').addEventListener('click',e=>{const g=e.target.closest('.gl');if(g){e.stopPropagation();showGl(+g.dataset.g)}});
+document.getElementById('pbody').addEventListener('keydown',e=>{if(e.target.className==='gl'&&(e.key==='Enter'||e.key===' ')){e.preventDefault();showGl(+e.target.dataset.g)}});
 glD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>glD.close());glD.querySelector('a').addEventListener('click',()=>glD.close());
 /* نشانک و یادداشت */
 const bmB=document.getElementById('bmB'),ntB=document.getElementById('ntB');
@@ -964,7 +983,7 @@ function deskUp(){const box=document.getElementById('desk');if(!box||!TOC)return
   if(last){const g=document.getElementById('goB');g.href='#'+HV(last.v)+'-r'+last.c;g.textContent='ادامه بده'}
   const D=LS.get('nafas-done',{}),pr=document.getElementById('dProg');pr.innerHTML='';
   V.slice(0,10).forEach((v,i)=>{const tot=TOC[i].length,dn=(D[String(i+1)]||[]).length,p=Math.round(dn*100/tot);const a=document.createElement('a');a.href='#'+HV(i);a.className='ring';a.style.setProperty('--p',p);a.style.setProperty('--lc',LEATHER[i]);
-    a.innerHTML='<i></i><b>'+fa(i+1)+'</b>';a.title=v[0]+' · '+fa(p)+'٪';a.setAttribute('aria-label',v[0]+': '+fa(p)+' درصد خوانده شده');pr.appendChild(a)});
+    a.innerHTML='<i></i><b>'+fa(i+1)+'</b>';a.title=v[0]+' · '+fa(p)+'٪';a.setAttribute('aria-label',fa(i+1)+' · '+v[0]+': '+fa(p)+' درصد خوانده شده');pr.appendChild(a)});
   const lst=(id,arr,fmt,key)=>{const el=document.getElementById(id);el.innerHTML='';if(!arr.length){el.innerHTML='<p class="small">هنوز چیزی نیست.</p>';return}
     arr.slice(0,12).forEach((x,i)=>{const r=document.createElement('div');r.className='drow';const a=document.createElement('a');a.href='#'+HV(x.v)+'-r'+x.c+'-b'+x.b+(x.o?'o'+x.o:'');fmt(a,x);const del=document.createElement('button');del.type='button';del.textContent='×';del.setAttribute('aria-label','پاک کن');
       del.onclick=()=>{const A=LS.get(key,[]);A.splice(i,1);LS.set(key,A);deskUp();if(!readV.hidden)bmUI()};r.append(a,del);el.appendChild(r)})};
@@ -981,7 +1000,7 @@ document.getElementById('dExp').onclick=()=>{const o={};for(let i=0;i<localStora
 document.getElementById('dImp').onclick=()=>{const t=document.getElementById('dCode');if(t.hidden||!t.value.startsWith('NAFAS1:')){t.hidden=false;t.value='';t.placeholder='کد را اینجا بچسبان و دوباره «وارد کردن کد» را بزن';t.focus();return}
   try{const o=JSON.parse(decodeURIComponent(escape(atob(t.value.slice(7)))));Object.entries(o).forEach(([k,v])=>localStorage.setItem(k,v));alertTop('همه چیز منتقل شد.');setTimeout(()=>location.reload(),900)}catch(e){alertTop('این کد درست نیست.')}};
 function alertTop(m){const x=document.getElementById('dMsg');x.textContent=m;x.hidden=false;setTimeout(()=>x.hidden=true,5000)}
-document.getElementById('dGl').onclick=()=>{const d=document.getElementById('glL');const ul=d.querySelector('.gll');ul.innerHTML='';(GL||[]).slice().sort((a,b)=>a[0].localeCompare(b[0],'fa')).forEach(g=>{const b=document.createElement('button');b.type='button';b.innerHTML='<b></b><small></small>';b.firstChild.textContent=g[0];b.lastChild.textContent=g[1];b.onclick=()=>{d.close();showGl(GL.indexOf(g))};ul.appendChild(b)});d.showModal()};
+document.getElementById('dGl').onclick=()=>{const d=document.getElementById('glL');const ul=d.querySelector('.gll');ul.innerHTML='';(GL||[]).slice().sort((a,b)=>a[0].localeCompare(b[0],'fa')).forEach(g=>{const b=document.createElement('button');b.type='button';b.innerHTML='<b></b><small></small>';b.firstChild.textContent=g[0];b.lastChild.textContent=g[1];b.lastChild.lang='en';b.onclick=()=>{d.close();showGl(GL.indexOf(g))};ul.appendChild(b)});d.showModal()};
 document.querySelectorAll('#glL [data-close]').forEach(b=>b.onclick=()=>document.getElementById('glL').close());
 getToc().then(deskUp);addEventListener('hashchange',()=>{if(!location.hash||location.hash==='#desk')deskUp()});
 
@@ -1063,16 +1082,17 @@ stopMusic=function(){if(musEl){musEl.pause()}};
 let started=false,guide=null;
 function sndUI(){document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===PREF.mode?'true':'false'));
   const on=started&&PREF.mode!=='off';sb.setAttribute('aria-pressed',on?'true':'false');
-  document.getElementById('sndLbl').textContent=PREF.mode==='off'?'بی‌صدا':(started?'موسیقی · '+NAMES[PREF.mode]:'موسیقی با اولین لمس')}
+  document.getElementById('sndLbl').textContent=PREF.mode==='off'?'بی‌صدا':(started?'موسیقی · '+NAMES[PREF.mode]:'موسیقی با اولین لمس');sb.setAttribute('aria-label','موسیقی پس‌زمینه: '+document.getElementById('sndLbl').textContent)}
 function begin(){if(started)return;started=true;if(PREF.mode!=='off')startMusic(PREF.mode);sndUI()}
 function setMode(m){PREF.mode=m;savePref();started=true;if(m==='off')stopMusic();else startMusic(m);sndUI()}
-sb.addEventListener('click',e=>{e.stopPropagation();begin();sp.hidden=!sp.hidden;sb.setAttribute('aria-expanded',sp.hidden?'false':'true')});
+sb.addEventListener('click',e=>{e.stopPropagation();begin();if(sp.hidden){spF=document.activeElement;sp.hidden=false;sp.focus({preventScroll:true})}else sp.hidden=true;sb.setAttribute('aria-expanded',sp.hidden?'false':'true')});
+let spF=null;sp.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();sp.hidden=true;sb.setAttribute('aria-expanded','false');(spF&&spF.offsetParent?spF:sb).focus({preventScroll:true})}});
 document.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
 if(PREF.under!=='off')PREF.under='soft';
 const undUI=()=>document.querySelectorAll('[data-u]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.u===PREF.under?'true':'false'));undUI();
 document.querySelectorAll('[data-u]').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();PREF.under=b.dataset.u;savePref();undUI();if(typeof duck==='function')duck()}));
 vol.value=PREF.vol;vol.addEventListener('input',()=>{PREF.vol=+vol.value;savePref();if(ctx)fade(out,PREF.vol,.1)});
-document.addEventListener('click',e=>{if(!sp.hidden&&!e.target.closest('.snd'))sp.hidden=true});
+document.addEventListener('click',e=>{if(!sp.hidden&&!e.target.closest('.snd')){sp.hidden=true;sb.setAttribute('aria-expanded','false')}});
 try{const c=ac();if(c&&c.state==='running')begin()}catch(e){}
 ['pointerdown','keydown','touchend'].forEach(ev=>addEventListener(ev,()=>{if(ctx&&ctx.state==='suspended')ctx.resume();begin()},{once:true,capture:true}));
 /* نشان نفس: ۵ ثانیه دم، ۵ ثانیه بازدم (تنفس هم‌نوا، حدود ۶ نفس در دقیقه)، شش دور */
@@ -1101,9 +1121,14 @@ route();sndUI();plP.innerHTML=ICO.play;
 if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js',{scope:'/'}).catch(()=>{});navigator.serviceWorker.ready.then(g=>g.active&&g.active.postMessage({keep:['/','/app/img/pl-gold.webp','/app/img/pl-wood.webp','/app/img/fr-panel.webp','/app/fonts/vazirmatn-300.woff2','/app/fonts/vazirmatn-400.woff2','/app/fonts/vazirmatn-700.woff2','/app/fonts/vazirmatn-800.woff2','/app/fonts/naskh-400.woff2','/app/fonts/naskh-600.woff2','/app/fonts/naskh-700.woff2'].concat(performance.getEntriesByType('resource').map(x=>x.name).filter(n=>n.indexOf(location.origin+'/')===0))})).catch(()=>{})});
 
 (()=>{const b=document.getElementById('moreB'),m=document.getElementById('more'),x=document.getElementById('moreX');
-const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o);document.body.classList.toggle('mopen',o);if(o)x.focus();else b.focus()};
+/* منو باز است: بقیهٔ صفحه از دسترس صفحه‌کلید و صفحه‌خوان بیرون می‌رود (جز پنجره‌ها و راهنما) */
+const rest=()=>[...home.children].concat([...document.body.children]).filter(x=>x!==m&&x!==home&&x.id!=='tour'&&!/^(DIALOG|SCRIPT|STYLE|AUDIO)$/.test(x.nodeName));
+const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o);document.body.classList.toggle('mopen',o);rest().forEach(x=>{x.inert=o});if(o)x.focus();else b.focus({preventScroll:true})};
 window.__more=set;b.addEventListener('click',()=>set(true));x.addEventListener('click',()=>set(false));
-addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden)set(false)});
+addEventListener('keydown',e=>{if(e.key!=='Escape'||e.defaultPrevented||document.querySelector('dialog[open]'))return;if(!m.hidden){set(false);return}
+  /* کارت نگرش: بسته می‌شود و صفحه‌کلید به همان صندلی برمی‌گردد */
+  if(!tcard.hidden&&!home.hidden&&tcard.parentNode.contains(document.activeElement)){const s=seatsEl.querySelector('.seat[aria-pressed=true]');tcardHide();narr();if(s){s.setAttribute('aria-pressed','false');s.focus({preventScroll:true})}}});
+addEventListener('hashchange',()=>{if(!m.hidden&&home.hidden)set(false)});
 m.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a)set(false)});})();
 (()=>{const mq=matchMedia('(orientation:landscape) and (max-height:560px)');let t0=0,x0=0;
 sheet.addEventListener('touchstart',e=>{t0=Date.now();x0=e.touches[0].clientX},{passive:true});

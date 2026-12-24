@@ -70,8 +70,8 @@ for lg in ("fa","en"):
             rows.append((lab,len(a),key)); cat[lg].append(dict(book=sid,series="Second Wind",book_title=book,key=key,title=t,pieces=len(a),first=f"{B}/text/{sid}/{key}/p01.md",full=f"{B}/text/{sid}/{key}.md"))
             if lg=="fa":
                 nav=(f"<a href='/read/{sid}/{keys[ci+1]}.html'>بعدی: {html.escape(U[ci+1][2][2])} ←</a>" if ci+1<len(U) else "<span></span>")+(f"<a href='/read/{sid}/{keys[ci-1]}.html'>→ قبلی: {html.escape(U[ci-1][2][2])}</a>" if ci else "<span></span>")
-                H="\n".join(f"<{'h3' if k=='h2' else 'h4' if k=='h3' else 'p'}>{inl(x)}</{'h3' if k=='h2' else 'h4' if k=='h3' else 'p'}>" for k,x in b)
-                W(f"{D}/read/{sid}/{key}.html",re.sub(r"<title>.*?</title>",f"<title>{html.escape(t)} — نفس دوم</title>",tpl)+f'<header class="top"><a href="/">🌬️ نفس دوم</a><span>{html.escape(book)}</span></header>\n<main class="book">\n<p class="kicker">{html.escape(lab.split(":")[0])}</p>\n<h2>{html.escape(t)}</h2>\n{H}\n<nav class="pn">{nav}</nav>\n</main>\n<footer class="foot"><a href="/">فهرست</a></footer>\n</body>\n</html>\n'); urls.append(f"{BASE}/read/{sid}/{key}.html")
+                H="\n".join(f"<{'h2' if k=='h2' else 'h3' if k=='h3' else 'p'}>{inl(x)}</{'h2' if k=='h2' else 'h3' if k=='h3' else 'p'}>" for k,x in b)
+                W(f"{D}/read/{sid}/{key}.html",re.sub(r"<title>.*?</title>",f"<title>{html.escape(t)} — نفس دوم</title>",tpl)+f'<header class="top"><a href="/">🌬️ نفس دوم</a><span>{html.escape(book)}</span></header>\n<main class="book">\n<p class="kicker">{html.escape(lab.split(":")[0])}</p>\n<h1>{html.escape(t)}</h1>\n{H}\n<nav class="pn" aria-label="فصل بعد و قبل">{nav}</nav>\n</main>\n<footer class="foot"><a href="/">فهرست</a></footer>\n</body>\n</html>\n'); urls.append(f"{BASE}/read/{sid}/{key}.html")
         hr=round(words/160/30)/2
         toc2[str(n)]=dict(toc=tv,audio=int(sid in AUDIO[lg]),sub=SUB[sid][lg=="en"],time=(f"حدود {fa(int(hr))}{' و نیم' if hr%1 else ''} ساعت خواندن" if lg=="fa" else f"about {hr:g} hours of reading"))
         W(f"{root}/data/book2/{sid}.json",JS(vol))

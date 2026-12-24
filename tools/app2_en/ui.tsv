@@ -70,6 +70,7 @@
 >نشانک<	>Bookmark<
 'نشانک‌شده':'نشانک'	'Bookmarked':'Bookmark'
 >یادداشت<	>Note<
+aria-label="یادداشت"	aria-label="Note"
 >منبع<	>Sources<
 >مثال بیشتر<	>More examples<
 >مرور فصل<	>Review<
@@ -79,8 +80,8 @@
 از هوش مصنوعی بخواه:	Ask your AI to:
 صفحهٔ قبل	Back
 اندازهٔ متن	Text size
-aria-label="ریزتر">آ-	aria-label="Smaller">A−
-aria-label="درشت‌تر">آ+	aria-label="Larger">A+
+aria-label="آ- ریزتر">آ-	aria-label="A− smaller">A−
+aria-label="آ+ درشت‌تر">آ+	aria-label="A+ larger">A+
 فاصلهٔ خط‌ها	Line spacing
 data-v="1.8">کم	data-v="1.45">Tight
 data-v="2.05">معمولی	data-v="1.62">Normal
@@ -229,8 +230,6 @@ Transfer code ساخته و کپی شد. در گوشی دیگر، «Enter code»
 صدا باز نشد. اینترنت را ببین و دوباره بزن.	The audio didn’t open. Check your connection and tap again.
 mmss(au.currentTime)+' از '+mmss(au.duration)	mmss(au.currentTime)+' / '+mmss(au.duration)
 'آرام از بینی، تا پایین شکم':'آهسته رها کن، شانه‌ها پایین'	'Softly through the nose, down to the belly':'Let it go slowly, shoulders down'
-بستن ✕	Close ✕
-"بستن"	"Close"
 >بستن<	>Close<
 >بعدی<	>Next<
 >شروع کن<	>Start<

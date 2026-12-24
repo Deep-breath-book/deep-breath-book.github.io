@@ -31,7 +31,8 @@ def build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE):
     # زبان، جهت، نشانی‌ها
     rep('<html lang="fa" dir="rtl">', '<html lang="en" dir="ltr">')
     rep('<link rel="alternate" hreflang="en" href="https://deepbreathbook.com/en/">', '<link rel="alternate" hreflang="fa" href="https://deepbreathbook.com/">')
-    h = re.sub(r'<div class="note">.*?</div>', '<div class="note"><a href="/" lang="fa" hreflang="fa" style="color:var(--gold2)">فارسی</a></div>', h, count=1)
+    h = re.sub(r'<nav class="note"[^>]*>.*?</nav>', '<nav class="note" aria-label="Language"><a href="/" lang="fa" hreflang="fa" style="color:var(--gold2)">فارسی</a></nav>', h, count=1)
+    rep('<p class="small en" lang="en"', '<p class="small en" lang="fa"', 1); rep("b.lastChild.lang='en'", "b.lastChild.lang='fa'", 1)   # در صفحهٔ انگلیسی، برابر هر واژه فارسی است
     rep("https://deepbreathbook.com/app/img/share-fa-1.jpg", "https://deepbreathbook.com/app/img/share-en-1.jpg")
     rep("https://nafas-amigh.netlify.app/llms.txt", f"{BASE}/llms.txt")
     rep("/data/book2/", "/en/data/book2/"); rep('href="/llms.txt"', 'href="/en/llms.txt"'); rep("/read/v01/start.html", "/en/text/v01/start.md")
