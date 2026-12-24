@@ -39,7 +39,7 @@ for i in range(10):
     m = Image.new("L", im.size, 0); m.paste(L, (int(cx - L.width / 2), int(cy - L.height / 2)))
     im.paste(Image.new("RGB", im.size, (15, 8, 0)), (1, 2), m.filter(ImageFilter.GaussianBlur(2)).point(lambda v: int(v * .9)))
     im.paste(Image.new("RGB", im.size, (243, 214, 140)), (0, 0), m)
-im.save(f"{H}/img/shelf-en.webp", "WEBP", quality=84, method=6); im.save("/tmp/shelf_en.jpg")
+im.save(f"{H}/img/shelf-en.webp", "WEBP", quality=75, method=6)  # 24 Dec: lighter; the shipped file was re-encoded with cwebp -q 75 -sharp_yuv; im.save("/tmp/shelf_en.jpg")
 o = Image.new("RGB", (5 * 300, 2 * 400))
 for i in range(10): o.paste(Image.open(f"{H}/img/cover-{i+1:02d}.webp").resize((300, 400)), (i % 5 * 300, i // 5 * 400))
 o.save("/tmp/cov_en.jpg")

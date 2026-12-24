@@ -84,7 +84,7 @@ for f in ("index.html", "app/index.html"): open(f"{OUT}/{f}", "w", encoding="utf
 shutil.copyfile(f"{A2}/table.jpg", f"{OUT}/app/table.jpg")
 shutil.copytree(f"{A2}/img", f"{OUT}/app/img", dirs_exist_ok=True)   # تصویرها، قلم و موسیقی طرح تازه
 p = f"{OUT}/app/manifest.webmanifest"; m = J(p); m["background_color"] = m["theme_color"] = "#0c111c"
-for i in m["icons"]: i["src"] = i["src"].split("?")[0] + "?v=2"   # نشان تازه (۲۲ دسامبر)؛ ?v=2 تا نشان قدیمی از حافظهٔ مرورگر نیاید
+for i in m["icons"]: i["src"] = i["src"].split("?")[0] + ("?v=3" if "icon-192" in i["src"] else "?v=2")   # نشان تازه (۲۲ دسامبر)؛ ?v=2 تا نشان قدیمی از حافظهٔ مرورگر نیاید
 json.dump(m, open(p, "w", encoding="utf-8"), ensure_ascii=False)
 for f in ("sw.js", "app/sw.js"): shutil.copyfile(f"{A2}/sw.js", f"{OUT}/{f}")   # /app/sw.js برای نصب‌های قدیمی
 os.makedirs(f"{OUT}/netlify/edge-functions", exist_ok=True); shutil.copyfile(f"{A2}/edge/audio.js", f"{OUT}/netlify/edge-functions/audio.js")

@@ -65,7 +65,7 @@ def build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE):
     open(f"{OUT}/index.html", "w", encoding="utf-8").write(h)
     for f in os.listdir(f"{AE}/img"): shutil.copyfile(f"{AE}/img/{f}", f"{OUT}/img/{f}")
     json.dump({"name": "Deep Breath", "short_name": "Deep Breath", "description": "Rival views at one table", "lang": "en", "dir": "ltr", "start_url": "/en/", "scope": "/en/", "display": "standalone", "background_color": "#0c111c", "theme_color": "#0c111c",
-      "icons": [{"src": "/app/icon-192.png?v=2", "sizes": "192x192", "type": "image/png"}, {"src": "/app/icon-512.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, open(f"{OUT}/manifest.webmanifest", "w"), ensure_ascii=False)
+      "icons": [{"src": "/app/icon-192.png?v=3", "sizes": "192x192", "type": "image/png"}, {"src": "/app/icon-512.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, open(f"{OUT}/manifest.webmanifest", "w"), ensure_ascii=False)
     open(f"{OUT}/sw.js", "w", encoding="utf-8").write(open(f"{AE}/sw.js", encoding="utf-8").read().replace("__VER__", ver))
     g = open(f"{AE}/llms.txt", encoding="utf-8").read()
     rows = []
