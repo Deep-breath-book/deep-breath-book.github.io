@@ -706,7 +706,11 @@ let TOC=null,TOCP=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):TOCP||(
 const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/data/book2/'+(n>10?'s'+String(n-10).padStart(2,'0')+'.json?v='+S2VER:'v'+String(n).padStart(2,'0')+'.json?v=__VER__')).then(r=>r.json()).then(j=>TEXT[n]=j);
 let curV=0;
 function setView(x){home.hidden=x!=='home';bookV.hidden=x!=='book';readV.hidden=x!=='read';document.body.dataset.view=x;scrollTo(0,0)}
+/* پیوند زبان دیگر: همان جلد و همان فصل، از صفحهٔ یک (-b0) */
+const lnk=document.querySelector('.note a'),lnk0=lnk.getAttribute('href');
 function route(){const h=location.hash.slice(1);let m;
+  m=h.match(/^([vs]\d+)(-r\d+)?(-b0$)?/);lnk.setAttribute('href',lnk0+(m?'#'+m[1]+(m[2]?m[2]+'-b0':''):''));
+  if(m&&m[3])history.replaceState(null,'','#'+m[1]+m[2]);   /* تا با تازه کردن صفحه، جای خواننده بماند */
   if((m=h.match(/^v(\d+)-r(\d+)(?:-b(\d+))?$/))&&+m[1]>=1&&+m[1]<=10){openReader(+m[1]-1,+m[2],m[3]!=null?+m[3]:null);return}
   if((m=h.match(/^s([1-6])-r(\d+)(?:-b(\d+))?$/))){openReader(+m[1]+9,+m[2],m[3]!=null?+m[3]:null);return}
   if((m=h.match(/^s([1-6])$/))){openBook(+m[1]+9);return}
