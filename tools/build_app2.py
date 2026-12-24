@@ -2,7 +2,7 @@
 """طرح تازهٔ سایت (کتاب نفیس) را روی خروجی build_all.py می‌گذارد.
 
 usage: python3 tools/build_app2.py <src: v01..v10/*.md> <out: خروجی build_all.py>
-می‌سازد: data/book2/{v01..v10,toc,gloss,search,search-v01..v10,sources,about}.json، app/table.jpg، صفحهٔ اول و app/index.html.
+می‌سازد: data/book2/{v01..v10,toc,gloss,search,search-v01..v10,sources,about}.json، app/table.webp (و table.jpg برای صفحه‌های مانده در حافظهٔ مرورگر)، صفحهٔ اول و app/index.html.
 خوانندهٔ قدیم در app/r.html می‌ماند تا نشانی‌های قبلی کار کنند.
 """
 import json, os, re, sys, hashlib, shutil
@@ -81,7 +81,7 @@ ver = hashlib.sha256(b"".join(open(f"{D}/{f}", "rb").read() for f in sorted(os.l
 h = open(f"{A2}/index.html", encoding="utf-8").read().replace("__PLAYER__", open(f"{A2}/player.js", encoding="utf-8").read()).replace("__VER__", ver)
 assert "__" not in re.sub(r"__proto__", "", h) or not re.search(r"__[A-Z]+__", h)
 for f in ("index.html", "app/index.html"): open(f"{OUT}/{f}", "w", encoding="utf-8").write(h)
-shutil.copyfile(f"{A2}/table.jpg", f"{OUT}/app/table.jpg")
+for t in ("table.webp", "table.jpg"): shutil.copyfile(f"{A2}/{t}", f"{OUT}/app/{t}")   # jpg: فقط برای صفحه‌های کهنهٔ مانده در حافظهٔ مرورگر
 shutil.copytree(f"{A2}/img", f"{OUT}/app/img", dirs_exist_ok=True)   # تصویرها، قلم و موسیقی طرح تازه
 shutil.copytree(f"{A2}/fonts", f"{OUT}/app/fonts", dirs_exist_ok=True)   # وزیرمتن و نسخ صفحهٔ فارسی، با مجوزشان
 p = f"{OUT}/app/manifest.webmanifest"; m = J(p); m["background_color"] = m["theme_color"] = "#0c111c"
