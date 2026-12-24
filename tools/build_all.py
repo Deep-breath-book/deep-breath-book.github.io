@@ -259,3 +259,14 @@ APPSRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "app")
 for f in os.listdir(APPSRC):
     shutil.copyfile(os.path.join(APPSRC, f), f"{OUT}/app/{f}")
 shutil.copyfile(f"{OUT}/app/index.html", f"{OUT}/index.html")
+
+# ---------- قلم‌ها: از خود سایت (/app/fonts/)، نه از jsdelivr. فایل‌ها را build_app2.py می‌گذارد ----------
+OLDF = re.compile(r'<link rel="preconnect" href="https://cdn\.jsdelivr\.net">\n<link href="https://cdn\.jsdelivr\.net/npm/vazirmatn[^>]*>\n')
+face = lambda w: f'@font-face{{font-family:Vazirmatn;src:url(/app/fonts/vazirmatn-{w}.woff2) format("woff2");font-weight:{w};font-display:swap}}\n'
+for d, _, fs in os.walk(OUT):
+    for f in fs:
+        if not f.endswith(".html"): continue
+        p = os.path.join(d, f); t = open(p, encoding="utf-8").read()
+        ws = (400, 700, 800, 900) if os.path.relpath(p, OUT).startswith("app") else (400, 700, 800)   # خوانندهٔ قدیم وزن ۹۰۰ هم دارد
+        t, k = OLDF.subn("<style>" + "".join(map(face, ws)) + "</style>\n", t); assert k == 1 and "jsdelivr" not in t, p
+        open(p, "w", encoding="utf-8").write(t)
