@@ -36,7 +36,7 @@ def build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE):
     rep('<p class="small en" lang="en"', '<p class="small en" lang="fa"', 1); rep("b.lastChild.lang='en'", "b.lastChild.lang='fa'", 1)   # در صفحهٔ انگلیسی، برابر هر واژه فارسی است
     rep("https://deepbreathbook.com/app/img/share-fa-1.jpg", "https://deepbreathbook.com/app/img/share-en-1.jpg")
     rep("https://nafas-amigh.netlify.app/llms.txt", f"{BASE}/llms.txt")
-    rep("/data/book2/", "/en/data/book2/"); rep('href="/llms.txt"', 'href="/en/llms.txt"'); rep("/read/v01/start.html", "/en/text/v01/start.md")
+    rep("/data/book2/", "/en/data/book2/"); rep('href="/llms.txt"', 'href="/en/llms.txt"'); rep("/read/v01/start.html", "/en/read/v01/start.html")
     rep("/app/manifest.webmanifest", "/en/manifest.webmanifest"); rep("'/sw.js',{scope:'/'}", "'/en/sw.js',{scope:'/en/'}"); rep("postMessage({keep:['/',", "postMessage({keep:['/en/',", 1)
     rep("/app/img/second-fa.webp", "/app/img/second-en.webp"); rep("+'-fa.webp'", "+'-en.webp'"); rep("second-${i-9}-fa.webp", "second-${i-9}-en.webp", 1)
     rep("/app/img/shelf-06.webp", "/en/img/shelf-en.webp"); rep("/app/img/cvt-", "/en/img/cover-")

@@ -78,7 +78,7 @@ for v in range(1, 11):
             nx = (f"{BASE}/text/{vv}/{key}/p{k+2:02d}.md" if k + 1 < n else f"{BASE}/text/{vv}/{fa[ci+1]['k']}/p01.md" if ci + 1 < len(fa) else f"{BASE}/text/v{v+1:02d}/start/p01.md" if v < 10 else "")
             tail = f"[Host guide · not book text] Next piece: {nx}" if nx else "[Host guide · not book text] This was the last piece of the ten volumes."
             T(f"text/{vv}/{key}/p{k+1:02d}.md", f"{head}\n{LINE}\n📖 Book text (word for word):\n\n{seg}\n\n{LINE}\n{tail}\n")
-        rows.append((lab, n, key)); cat.append(dict(v=v, key=key, title=t, pieces=n, first=f"{BASE}/text/{vv}/{key}/p01.md", full=f"{BASE}/text/{vv}/{key}.md"))
+        rows.append((lab, n, key)); cat.append(dict(v=v, key=key, title=t, pieces=n, first=f"{BASE}/text/{vv}/{key}/p01.md", full=f"{BASE}/text/{vv}/{key}.md", html=f"{BASE}/read/{vv}/{key}.html"))
     toc.append(tv); W(vv, vol)
     T(f"text/{vv}/index.md", f"# Deep Breath, Volume {v}: {NAMES[v-1]}. Contents and file addresses\n\n[Host guide] Subject: {TOPICS[v-1]}. Later pieces follow the same pattern: p02.md, p03.md and so on. Full hosting guide: {BASE}/llms.txt\n\n" +
       "\n".join(f"- {l}: {n} pieces. First piece: {BASE}/text/{vv}/{k}/p01.md . Full file: {BASE}/text/{vv}/{k}.md" for l, n, k in rows) + "\n")

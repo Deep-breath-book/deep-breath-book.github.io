@@ -15,12 +15,23 @@ def cut(s, n=150):   # تا آخر آخرین کلمه‌ای که جا می‌�
     return s if len(s) <= n else s[:n].rsplit(" ", 1)[0].rstrip(" ،,؛;:.") + "…"
 def ld(o): return '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + "</script>"
 
-def read_page(p, url):
-    t = rd(p); sid = p.split("/")[-2]; key = os.path.basename(p)[:-5]
+def read_page(p, url):   # صفحهٔ سادهٔ فارسی (/read/) یا جفت انگلیسی‌اش (/en/read/)
+    t = rd(p); sid = p.split("/")[-2]; key = os.path.basename(p)[:-5]; lg = "en" if "/en/read/" in url else "fa"; root = B + ("/en" if lg == "en" else "")
+    twin = {"fa": f"{B}/read/{sid}/{key}.html", "en": f"{B}/en/read/{sid}/{key}.html"}
     h1 = plain(re.search(r"<h1>(.*?)</h1>", t, re.S)[1]); head = plain(re.search(r'<header class="top">.*?<span>(.*?)</span></header>', t, re.S)[1])
     body = re.sub(r'<p class="kicker">.*?</p>|<nav.*?</nav>', "", re.search(r"<main.*?</main>", t, re.S)[0], flags=re.S)
     text = " ".join(plain(x) for x in re.findall(r"<p>(.*?)</p>", body, re.S)[:6])
-    if sid[0] == "v":
+    if lg == "en":
+        no = int(sid[1:]); Q = f"“{head}”"
+        if sid[0] == "v":
+            name = head.split(" · ", 1)[1]; vol = f"Volume {no}"; book = f"{vol}: {name}"; series = {"@type": "BookSeries", "name": "Deep Breath", "url": B + "/en/"}
+            title = f"Opening of {book} — Deep Breath" if key == "start" else f"{h1} (ending of {vol}) — Deep Breath, {name}" if key == "end" else f"{h1} — Deep Breath, {book}"
+            lead = f"Opening of {vol}, {name}" if key == "start" else h1
+        else:
+            name = head; series = {"@type": "BookSeries", "name": "Second Wind"}
+            title = f"Opening of {Q} — Second Wind" if key == "start" else f"{h1} — Second Wind, {Q}"; lead = f"Opening of {Q}" if key == "start" else h1
+        part = {"@type": "Book", "name": name, "position": no}
+    elif sid[0] == "v":
         vol, name = head.split(" · ", 1); book = f"{vol}: {name}"; series = {"@type": "BookSeries", "name": "نفس عمیق", "url": B + "/"}
         title = f"آغاز {book} — نفس عمیق" if key == "start" else f"{h1} (پایان {vol}) — نفس عمیق، {name}" if key == "end" else f"{h1} — نفس عمیق، {book}"
         lead = f"آغاز {vol}، {name}" if key == "start" else h1
@@ -30,14 +41,14 @@ def read_page(p, url):
         title = f"آغاز کتاب «{book}» — نفس دوم" if key == "start" else f"{h1} — نفس دوم، «{book}»"
         lead = f"آغاز کتاب «{book}»" if key == "start" else h1
         part = {"@type": "Book", "name": book, "position": int(sid[1:])}
-    sep = " " if lead[-1] in "؟!.?" else ": "; desc = cut(lead + sep + text)
-    part.update(url=f"{B}/read/{sid}/start.html", inLanguage="fa", author=AUTHOR["fa"], isPartOf=series)
-    o = {"@context": "https://schema.org", "@type": "Chapter", "name": lead if key == "start" else h1, "headline": h1, "description": desc, "inLanguage": "fa", "url": url, "isAccessibleForFree": True, "image": IMG["fa"], "author": AUTHOR["fa"], "isPartOf": part}
+    sep = " " if lead.rstrip("”")[-1] in "؟!.?" else ": "; desc = cut(lead + sep + text)
+    part.update(url=f"{root}/read/{sid}/start.html", inLanguage=lg, author=AUTHOR[lg], isPartOf=series)
+    o = {"@context": "https://schema.org", "@type": "Chapter", "name": lead if key == "start" else h1, "headline": h1, "description": desc, "inLanguage": lg, "url": url, "isAccessibleForFree": True, "image": IMG[lg], "author": AUTHOR[lg], "isPartOf": part}
     if key[0] == "c": o["position"] = int(key[1:])
     e = lambda s: html.escape(s, quote=True)
-    tags = (f'<link rel="canonical" href="{url}">\n<meta property="og:type" content="article"><meta property="og:site_name" content="نفس عمیق"><meta property="og:locale" content="fa_IR"><meta property="og:url" content="{url}">'
-            f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:image" content="{IMG["fa"]}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
-            f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{IMG["fa"]}">\n{ld(o)}\n')
+    tags = (f'<link rel="canonical" href="{url}">\n<link rel="alternate" hreflang="fa" href="{twin["fa"]}">\n<link rel="alternate" hreflang="en" href="{twin["en"]}">\n<meta property="og:type" content="article"><meta property="og:site_name" content="{"Deep Breath" if lg == "en" else "نفس عمیق"}"><meta property="og:locale" content="{"en_US" if lg == "en" else "fa_IR"}"><meta property="og:url" content="{url}">'
+            f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:image" content="{IMG[lg]}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+            f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{IMG[lg]}">\n{ld(o)}\n')
     t, k = re.subn(r"<title>.*?</title>\n<meta name=\"description\" content=\"[^\"]*\">\n", lambda m: f'<title>{e(title)}</title>\n<meta name="description" content="{e(desc)}">\n{tags}', t, count=1, flags=re.S); assert k == 1, p
     wr(p, t); return title, desc
 
@@ -49,7 +60,7 @@ def home(D, lang):
     else:
         NAMES = json.loads(re.search(r'^NAMES = (\[.*\])$', rd(f"{HERE}/build_en2.py"), re.M)[1])   # همان فهرست نام جلدها
         vols = list(enumerate(NAMES, 1)); sw = {r["book"]: r["book_title"] for r in json.load(open(f"{D}/en/catalog.json", encoding="utf-8")) if "book" in r}
-        link = lambda s: f"{B}/en/#" + s[0] + str(int(s[1:])); N, N2 = "Deep Breath", "Second Wind"
+        link = lambda s: f"{B}/en/read/{s}/start.html"; N, N2 = "Deep Breath", "Second Wind"
     base = {"inLanguage": lang, "author": AUTHOR[lang], "isAccessibleForFree": True}
     ser = lambda i, n, L: {"@type": "BookSeries", "@id": U + "#" + i, "name": n, "url": U, "image": IMG[lang], **base, "hasPart": [{"@type": "Book", "name": x, "position": k, "url": link(s), **base} for s, k, x in L]}
     G = [ser("book", N, [("v%02d" % k, k, x) for k, x in vols]), ser("second", N2, [(s, int(s[1:]), x) for s, x in sorted(sw.items())])]
@@ -59,11 +70,11 @@ def home(D, lang):
     for f in (("index.html", "app/index.html") if lang == "fa" else ("en/index.html",)):
         t = rd(f"{D}/{f}"); assert t.count("<!--LD-->") == 1, f; wr(f"{D}/{f}", t.replace("<!--LD-->", s))
 
-def pages(D): return ["/", "/en/", "/llms.txt", "/en/llms.txt"] + ["/" + os.path.relpath(p, D) for d in ("v", "s") for s in sorted(glob.glob(f"{D}/read/{d}*")) for p in sorted(glob.glob(s + "/*.html"), key=lambda x: (x.endswith("end.html"), not x.endswith("start.html"), x))]
+def pages(D): return ["/", "/en/", "/llms.txt", "/en/llms.txt"] + ["/" + os.path.relpath(p, D) for r in ("read", "en/read") for d in ("v", "s") for s in sorted(glob.glob(f"{D}/{r}/{d}*")) for p in sorted(glob.glob(s + "/*.html"), key=lambda x: (x.endswith("end.html"), not x.endswith("start.html"), x))]
 def run(D):
     seen = {}
     for u in pages(D):
-        if u.startswith("/read/"):
+        if "/read/" in u:
             r = read_page(D + u, B + u)
             for x in r: assert x not in seen, ("تکراری", u, seen[x], x); seen[x] = u
     home(D, "fa"); home(D, "en")
@@ -76,8 +87,8 @@ def dates():   # آخرین تغییر خود متن (نه قالب صفحه) ا
     def d(*p): return subprocess.check_output(["git", "log", "-1", "--format=%cs", "--", *p], cwd=ROOT, text=True).strip()
     o = {}
     for u in pages(f"{ROOT}/docs"):
-        m = re.match(r"/read/((.)\d\d)/(\w+)\.html", u)
-        o[u] = d(f"docs/text/{m[1]}/{m[3]}.md") if m and m[2] == "v" else d(f"src-second/{m[1]}/fa/{m[3]}.md") if m else d(*{"/": ["tools/app2"], "/en/": ["tools/app2", "tools/app2_en"], "/llms.txt": ["docs/llms.txt"], "/en/llms.txt": ["docs/en/llms.txt"]}[u])
+        m = re.match(r"(/en)?/read/((.)\d\d)/(\w+)\.html", u); en = m and m[1]
+        o[u] = d(f"{'src-en' if en else 'docs/text'}/{m[2]}/{m[4]}.md") if m and m[3] == "v" else d(f"src-second/{m[2]}/{'en' if en else 'fa'}/{m[4]}.md") if m else d(*{"/": ["tools/app2"], "/en/": ["tools/app2", "tools/app2_en"], "/llms.txt": ["docs/llms.txt"], "/en/llms.txt": ["docs/en/llms.txt"]}[u])
     json.dump({k: v for k, v in o.items() if v}, open(f"{HERE}/lastmod.json", "w"), indent=0); print(len(o), "dates")
 if __name__ == "__main__":
     if sys.argv[1:] == ["--dates"]: dates()

@@ -32,7 +32,7 @@ python3 tools/build_all.py _text netlify-original _out
 python3 tools/build_app2.py _text _out
 python3 tools/to_github.py _out docs
 python3 tools/build_en2.py
-python3 tools/second/build_second.py
+python3 tools/second/build_second.py       # در آخر خودش en_read.py و seo.py را هم اجرا می‌کند
 diff -rq docs $R/docs                 # باید فقط همان چیزی را نشان بدهد که خودت عوض کرده‌ای
 ```
 ترتیب را عوض نکن؛ هر قدم روی خروجی قدم قبل کار می‌کند.
@@ -48,7 +48,8 @@ diff -rq docs $R/docs                 # باید فقط همان چیزی را �
 - **صفحهٔ انگلیسی `docs/en/index.html`**: فقط از `tools/app2/index.html` + `tools/app2_en/ui.tsv` + `page.py` ساخته می‌شود. **هیچ‌وقت `docs/en/index.html` را با دست وصله نکن**؛ هر جملهٔ فارسی تازه در طرح، یک ردیف در `ui.tsv` می‌خواهد. ته خروجی `build_en2.py` باید بگوید `Persian left in page: 0`.
 
 - **قلم صفحه‌های `read/`، `404.html` و `app/r.html`**: `build_all.py` در آخر کار پیوند jsdelivr را با وزیرمتن خود سایت عوض می‌کند (وزن ۹۰۰ فقط برای `app/r.html`). همان‌جا عنوان فصل `h1` می‌شود.
-- **عنوان، شرح، کارت هم‌رسانی، دادهٔ ساختاریافته و `sitemap.xml`**: `tools/seo.py`، که `build_second.py` در آخر صدایش می‌زند. تاریخ‌ها از `tools/lastmod.json` است؛ بعد از commit تغییر متن، در خود مخزن بزن: `python3 tools/seo.py --dates`.
+- **صفحه‌های سادهٔ انگلیسی `docs/en/read/`** (جفت `docs/read/`، ۲۶۱ صفحه): `tools/en_read.py`، از همان `docs/en/data/book2` که سایت انگلیسی نشان می‌دهد. `build_second.py` در آخر صدایش می‌زند، پیش از `seo.py`. رنگ و اندازه‌ها از صفحهٔ `read/` فارسی می‌آید؛ قلم و جهت در خود `en_read.py` است. با دست وصله نکن.
+- **عنوان، شرح، کارت هم‌رسانی، `hreflang` (فارسی ↔ انگلیسی)، دادهٔ ساختاریافته و `sitemap.xml`**: `tools/seo.py`، که `build_second.py` در آخر صدایش می‌زند. تاریخ‌ها از `tools/lastmod.json` است؛ بعد از commit تغییر متن یا صفحهٔ تازه، در خود مخزن بزن: `python3 tools/seo.py --dates`، و بعد دوباره بساز.
 
 چیزهایی که عمداً همین‌طور می‌مانند:
 - جای خواننده (`nafas-pos-<جلد>` و نشانک‌ها) شمارهٔ بند و حرف است (`b` و `o`)، نه شمارهٔ صفحه. نشانی `#v3-r2-b15o244` یعنی همان حرف از بند ۱۵. مقدار قدیمی که فقط `pi` دارد هنوز خوانده می‌شود.
