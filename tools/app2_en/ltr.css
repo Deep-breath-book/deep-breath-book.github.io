@@ -35,7 +35,7 @@ h1,.mintro h1{line-height:1.1;margin:.4rem 0 .5rem;font-family:Cormorant,Georgia
 dialog h3{font:700 1.6rem/1.2 Cormorant,Georgia,serif}dialog p{line-height:1.5}#glD .ctx{font-size:1.12rem;line-height:1.5!important}
 #tour h3{font:700 1.5rem/1.2 Cormorant,Georgia,serif}
 .snd{left:auto;right:14px}#sndPanel{left:auto;right:0}.vhint{line-height:1.4}
-.srl .sn,.srl a{line-height:1.45}.drow a{line-height:1.45}
+.srl .sn,.srl a{line-height:1.45}.srl{--sg:11px;gap:11px}.drow a{line-height:1.45}
 .dtools .btn{line-height:1.25;text-align:center}
 .askf .btn{min-width:6rem}.chips a{white-space:nowrap}
 #plC{min-width:6.4rem}

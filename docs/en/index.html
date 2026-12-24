@@ -577,7 +577,7 @@ dialog h3,#tour h3{text-align:center;color:#f0d08a;font-size:1.15rem}
 
 .ctl .r2 a,.ctl .r2 button,.chips a,.mhd .lnk,.by .lnk,.seg button,.srl a,.mi a,.foot a,#plX{position:relative}
 .moreB::after,.note a::after,.ctl .r2 a::after,.ctl .r2 button::after,.chips a::after,.mhd .lnk::after,.by .lnk::after,.seg button::after,.srl a::after,.mi a::after,.foot a::after,#plX::after{content:"";position:absolute;inset:-2px 0}
-.note a{position:relative}body:not([data-view=home]) .note a::after{inset:-8px -14px -20px}.srl a::after,.by .lnk::after{inset:-5px 0}.mi a::after{inset:-10px -4px}.foot a::after{inset:-15px 0}#plT{min-height:44px;margin:-2px 0}.hot::before{content:"";position:absolute;inset:0 -1px}
+.note a{position:relative}body:not([data-view=home]) .note a::after{inset:-8px -14px -24px}body:not([data-view=home]) .note{position:relative;z-index:1}.srl{padding-block:6px;margin-block:-6px}.srl a::after{inset:calc(var(--sg,.4rem)/-2) 0}.by .lnk::after{inset:-5px 0}.mi a::after{inset:-10px -4px}.foot a::after{inset:-15px 0}#plT{min-height:44px;margin:-2px 0}.hot::before{content:"";position:absolute;inset:0 -1px}
 #plS{height:44px}#sndPanel input{display:block;height:44px;margin:-5px 2px calc(.8rem + 6px);width:calc(100% - 4px)}
 @media (prefers-reduced-motion:reduce){body.breathe #dim,body.breathe.inhale #dim{opacity:.55}body.breathe .lglow,body.breathe.inhale .lglow{opacity:.45;transform:none}}
 </style>
@@ -627,7 +627,7 @@ h1,.mintro h1{line-height:1.1;margin:.4rem 0 .5rem;font-family:Cormorant,Georgia
 dialog h3{font:700 1.6rem/1.2 Cormorant,Georgia,serif}dialog p{line-height:1.5}#glD .ctx{font-size:1.12rem;line-height:1.5!important}
 #tour h3{font:700 1.5rem/1.2 Cormorant,Georgia,serif}
 .snd{left:auto;right:14px}#sndPanel{left:auto;right:0}.vhint{line-height:1.4}
-.srl .sn,.srl a{line-height:1.45}.drow a{line-height:1.45}
+.srl .sn,.srl a{line-height:1.45}.srl{--sg:11px;gap:11px}.drow a{line-height:1.45}
 .dtools .btn{line-height:1.25;text-align:center}
 .askf .btn{min-width:6rem}.chips a{white-space:nowrap}
 #plC{min-width:6.4rem}
