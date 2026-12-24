@@ -226,7 +226,6 @@ ol{margin:0;padding-inline-start:1.3rem}
 .engr{position:absolute;left:27%;width:46%;top:3.6%;height:12.4%;padding:0;border:0;background:none;border-radius:40%;z-index:42}
 .engr::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(closest-side,rgba(255,206,120,.55),transparent);mix-blend-mode:screen;animation:engr 4s ease-in-out infinite alternate}
 @keyframes engr{from{opacity:.12}to{opacity:.7}}
-.engr.en{left:22%;width:56%;top:3%;height:26%;border-radius:20%}.shelfimg:has(.engr.en) .lglow{top:8%}.shelfimg:has(.engr.en) .bpill{top:31%}
 body.breathe .engr::before{animation:none;opacity:.25}
 .lglow{position:absolute;left:26%;width:47%;top:14%;height:20%;border-radius:50%;pointer-events:none;z-index:41;mix-blend-mode:screen;opacity:0;transform:scale(.5);background:radial-gradient(closest-side,rgba(255,202,104,.85),rgba(232,128,42,.38) 45%,transparent);transition:opacity 5s cubic-bezier(.37,0,.63,1),transform 5s cubic-bezier(.37,0,.63,1)}
 body.breathe .lglow{opacity:.22}body.breathe.inhale .lglow{opacity:1;transform:scale(1.75)}
@@ -257,7 +256,7 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
 
   <section class="blk" id="shelf">
     <h2 class="sh">Library</h2>
-    <div class="shelfimg"><img src="/en/img/shelf-en.webp" alt="Carved wooden bookcase with the ten gilded leather volumes of Deep Breath, five on each shelf" width="941" height="1672"><i class="lglow"></i><button class="engr en" id="emb" type="button" aria-pressed="false" aria-label="Deep breath: tap to breathe in and out together"></button><div class="bpill" id="bpill" hidden><b id="embtxt"></b><p class="ehint" id="embhint"></p><div class="bdots" id="bdots"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><label class="hap" aria-hidden="true"><input type="checkbox" id="hap" switch tabindex="-1"></label><div id="shelfHot"></div></div>
+    <div class="shelfimg"><img src="/en/img/shelf-en.webp" alt="Carved wooden bookcase with the ten gilded leather volumes of Deep Breath, five on each shelf" width="941" height="1672"><i class="lglow"></i><button class="engr" id="emb" type="button" aria-pressed="false" aria-label="Deep breath: tap to breathe in and out together"></button><div class="bpill" id="bpill" hidden><b id="embtxt"></b><p class="ehint" id="embhint"></p><div class="bdots" id="bdots"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><label class="hap" aria-hidden="true"><input type="checkbox" id="hap" switch tabindex="-1"></label><div id="shelfHot"></div></div>
     <div class="stats"><span><b>10</b>volumes</span><span><b>125</b>chapters</span><span><b>about 72</b>hours to listen</span></div>
     <p class="sub">Tap any book to open it. Tap the arch at the top, and we’ll breathe together for a minute.</p>
     <div class="shelfimg sh2" id="shelf2"><img src="/app/img/second-en.webp" alt="The Second Wind bookcase, with six books lying one on top of another" width="941" height="1672" loading="lazy"></div>
@@ -685,7 +684,7 @@ const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.par
 
 const shelfHot=document.getElementById('shelfHot');
 V.slice(0,10).forEach((v,i)=>{const b=document.createElement('a');b.href='#'+HV(i);b.className='hot';const col=i%5,top=i<5;
- b.style.left=(26.9+11.62*col)+'%';b.style.top=(top?39.8:71)+'%';b.setAttribute('aria-label','Volume '+ORD[i]+': '+v[0]);
+ b.style.left=(23.4+13.15*col)+'%';b.style.top=(top?44.3:73.2)+'%';b.setAttribute('aria-label','Volume '+ORD[i]+': '+v[0]);
  
  b.addEventListener('click',e=>{e.preventDefault();b.classList.add('pull');setTimeout(()=>{location.hash=HV(i);b.classList.remove('pull')},420)});
  shelfHot.appendChild(b)});

@@ -36,7 +36,7 @@ def build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE):
     rep("https://nafas-amigh.netlify.app/llms.txt", f"{BASE}/llms.txt")
     rep("/data/book2/", "/en/data/book2/"); rep('href="/llms.txt"', 'href="/en/llms.txt"'); rep("/read/v01/start.html", "/en/text/v01/start.md")
     rep("/app/manifest.webmanifest", "/en/manifest.webmanifest"); rep("'/sw.js',{scope:'/'}", "'/en/sw.js',{scope:'/en/'}"); rep("postMessage({keep:['/',", "postMessage({keep:['/en/',", 1)
-    rep("/app/img/second-fa.webp", "/app/img/second-en.webp"); rep("+'-fa.webp'", "+'-en.webp'"); rep("second-${i-9}-fa.webp", "second-${i-9}-en.webp", 1); rep('class="engr"', 'class="engr en"')
+    rep("/app/img/second-fa.webp", "/app/img/second-en.webp"); rep("+'-fa.webp'", "+'-en.webp'"); rep("second-${i-9}-fa.webp", "second-${i-9}-en.webp", 1)
     rep("/app/img/shelf-06.webp", "/en/img/shelf-en.webp"); rep("/app/img/cvt-", "/en/img/cover-")
     h = h.replace("'nafas-", "'dben-").replace("startsWith('nafas')", "startsWith('dben')").replace("NAFAS1:", "DEEPBREATH1:").replace("slice(7)", "slice(12)")
     rep("https://nafas-amigh'+'.netlify.app", "https://nafas-amigh'+'.netlify.app"); rep("'fbDraft'", "'dben-fbDraft'", 3)   # پیش‌نویس نظر هر زبان جدا
@@ -46,7 +46,6 @@ def build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE):
     rep("turn(dx>0?1:-1)", "turn(dx<0?1:-1)", 1); rep("if(e.key==='ArrowLeft')turn(1);if(e.key==='ArrowRight')turn(-1)", "if(e.key==='ArrowRight')turn(1);if(e.key==='ArrowLeft')turn(-1)", 1)
     rep("turn(x<w*.3?1:-1)", "turn(x<w*.3?-1:1)", 1); rep("drawPage(d>0?'l':'r')", "drawPage(d>0?'r':'l')", 1); rep("drawPage('l')", "drawPage('r')", 1)
     rep("const col=4-i%5,top=i<5;", "const col=i%5,top=i<5;", 1)
-    rep("(23.4+13.15*col)+'%';b.style.top=(top?44.3:73.2)+'%'", "(26.9+11.62*col)+'%';b.style.top=(top?39.8:71)+'%'", 1)
     rep("lh:'2.05'", "lh:'1.62'"); rep("var(--lh,2.05)", "var(--lh,1.62)")
     rep("localeCompare(b[0],'fa')", "localeCompare(b[0],'en')"); rep("linear-gradient(to left,var(--line)", "linear-gradient(to right,var(--line)")
     h, k = re.subn(r'@font-face\{[^}]*url\(/app/fonts/[^}]*\}\n', "", h); assert k == 7, k   # قلم‌های فارسی (tools/app2/fonts)؛ انگلیسی قلم خودش را دارد

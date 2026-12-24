@@ -39,6 +39,7 @@ diff -rq docs $R/docs                 # باید فقط همان چیزی را �
 
 چه چیزی از کجا می‌آید (شش جایی که قبلاً با دست در `docs/` درست شده بود و ساخت خرابش می‌کرد):
 - **`docs/app/img/`** (تصویر، قلم، موسیقی): از `tools/app2/img/`، با `build_app2.py`. فایل تازه را آنجا بگذار، نه در `docs/`.
+- **عکس چهار قفسه**: یک مدل‌اند و فقط نوشته‌شان فرق دارد. `img/shelf-en.webp` انگلیسی و `second-fa.webp` و `second-en.webp` از `tools/app2_en/make_shelf.py` می‌آیند (منبع: `tools/app2_en/shelf-src/`). جای لمس کتاب‌ها و نام در دو زبان یکی است.
 - **`docs/app/fonts/`** (وزیرمتن ۳۰۰، ۴۰۰، ۷۰۰، ۸۰۰ و نسخ ۴۰۰، ۶۰۰، ۷۰۰ صفحهٔ فارسی، با متن مجوز OFL): از `tools/app2/fonts/`، با `build_app2.py`. صفحهٔ فارسی دیگر از گوگل قلم نمی‌گیرد. فایل‌ها فقط حرف‌های لازم را دارند (فارسی و عربی، نیم‌فاصله، عددها، لاتین، نشانه‌ها). اگر حرف تازه‌ای لازم شد، فهرست را در `tools/make_fonts.sh` عوض کن و از بسته‌های npm به نام `@expo-google-fonts/vazirmatn` (0.4.1) و `@expo-google-fonts/noto-naskh-arabic` (0.4.5) دوباره بساز. وزن تازه را در سه جا بنویس: `@font-face` و فهرست `keep` در `tools/app2/index.html`، و شمارهٔ ۷ در `tools/app2_en/page.py` (انگلیسی این قلم‌ها را برمی‌دارد). نستعلیق هنوز `img/nq700.woff2` است.
 - **نشانی‌های `/en/` در `sitemap.xml`**: `build_en2.py` اضافه می‌کند. ردیف‌های نفس دوم را `build_second.py`.
 - **`?v=2` کنار نشان‌ها (icon)**: در `tools/app/r.html`، `tools/app2/index.html`، `tools/app2/player.js` و (برای manifest) در `build_app2.py`. نشان را که عوض کردی، عدد را در هر چهار جا بالا ببر. manifest انگلیسی در `tools/app2_en/page.py` است.
