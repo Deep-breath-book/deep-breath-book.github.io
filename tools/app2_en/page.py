@@ -49,7 +49,8 @@ def build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE):
     rep("(23.4+13.15*col)+'%';b.style.top=(top?44.3:73.2)+'%'", "(26.9+11.62*col)+'%';b.style.top=(top?39.8:71)+'%'", 1)
     rep("lh:'2.05'", "lh:'1.62'"); rep("var(--lh,2.05)", "var(--lh,1.62)")
     rep("localeCompare(b[0],'fa')", "localeCompare(b[0],'en')"); rep("linear-gradient(to left,var(--line)", "linear-gradient(to right,var(--line)")
-    h = re.sub(r'<link rel="preconnect"[^>]*>\s*<link href="https://fonts[^>]*>', "", h)
+    h, k = re.subn(r'@font-face\{[^}]*url\(/app/fonts/[^}]*\}\n', "", h); assert k == 7, k   # قلم‌های فارسی (tools/app2/fonts)؛ انگلیسی قلم خودش را دارد
+    h, k = re.subn(r",'/app/fonts/[^']*'", "", h); assert k == 7, k
     h = re.sub(r'@font-face\{font-family:"Noto Nastaliq Urdu"[^}]*\}', '@font-face{font-family:Cormorant;src:url(/en/img/cormorant.woff2) format("woff2");font-weight:300 700;font-display:swap}@font-face{font-family:"EB Garamond";src:url(/en/img/garamond.woff2) format("woff2");font-weight:400 800;font-display:swap}@font-face{font-family:Inter;src:url(/en/img/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}', h)
     for x in ('"Noto Nastaliq Urdu","Noto Naskh Arabic",serif', '"Noto Nastaliq Urdu",serif'): h = h.replace(x, 'Cormorant,"EB Garamond",Georgia,serif')
     h = h.replace('"Noto Naskh Arabic","Vazirmatn",serif', '"EB Garamond",Georgia,serif').replace('"Noto Naskh Arabic",Vazirmatn,serif', '"EB Garamond",Georgia,serif').replace('"Noto Naskh Arabic"', '"EB Garamond",Georgia').replace("'Noto Naskh Arabic'", "'EB Garamond',Georgia").replace("Vazirmatn", "Inter")

@@ -16,9 +16,14 @@
 <link rel="alternate" type="text/plain" href="/llms.txt" title="راهنمای هوش مصنوعی">
 <link rel="alternate" hreflang="en" href="https://deepbreathbook.com/en/">
 <meta property="og:title" content="نفس عمیق"><meta property="og:description" content="نگرش‌های رقیب دور یک میز. داوری با خود توست."><meta property="og:image" content="https://deepbreathbook.com/app/img/share-fa-1.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700;800&family=Noto+Nastaliq+Urdu:wght@500;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:Vazirmatn;src:url(/app/fonts/vazirmatn-300.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:Vazirmatn;src:url(/app/fonts/vazirmatn-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Vazirmatn;src:url(/app/fonts/vazirmatn-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Vazirmatn;src:url(/app/fonts/vazirmatn-800.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Noto Naskh Arabic";src:url(/app/fonts/naskh-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Noto Naskh Arabic";src:url(/app/fonts/naskh-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Noto Naskh Arabic";src:url(/app/fonts/naskh-700.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Noto Nastaliq Urdu";src:url(/app/img/nq700.woff2) format("woff2");font-weight:500 800;font-display:swap}
 :root{color-scheme:dark;
 --bg:#0c111c;--bg2:#111827;--ink:#ece3cf;--soft:#9d927c;
@@ -1080,7 +1085,7 @@ const s2D=document.getElementById('s2D');
 s2D.querySelector('[data-close]').onclick=()=>s2D.close();
 if(/netlify\.app$/.test(location.hostname))document.body.classList.add('nb');
 route();sndUI();plP.innerHTML=ICO.play;
-if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js',{scope:'/'}).catch(()=>{});navigator.serviceWorker.ready.then(g=>g.active&&g.active.postMessage({keep:['/','/app/img/pl-gold.webp','/app/img/pl-wood.webp','/app/img/fr-panel.webp'].concat(performance.getEntriesByType('resource').map(x=>x.name).filter(n=>n.indexOf(location.origin+'/')===0))})).catch(()=>{})});
+if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js',{scope:'/'}).catch(()=>{});navigator.serviceWorker.ready.then(g=>g.active&&g.active.postMessage({keep:['/','/app/img/pl-gold.webp','/app/img/pl-wood.webp','/app/img/fr-panel.webp','/app/fonts/vazirmatn-300.woff2','/app/fonts/vazirmatn-400.woff2','/app/fonts/vazirmatn-700.woff2','/app/fonts/vazirmatn-800.woff2','/app/fonts/naskh-400.woff2','/app/fonts/naskh-600.woff2','/app/fonts/naskh-700.woff2'].concat(performance.getEntriesByType('resource').map(x=>x.name).filter(n=>n.indexOf(location.origin+'/')===0))})).catch(()=>{})});
 
 (()=>{const b=document.getElementById('moreB'),m=document.getElementById('more'),x=document.getElementById('moreX');
 const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o);document.body.classList.toggle('mopen',o);if(o)x.focus();else b.focus()};

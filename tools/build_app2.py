@@ -83,6 +83,7 @@ assert "__" not in re.sub(r"__proto__", "", h) or not re.search(r"__[A-Z]+__", h
 for f in ("index.html", "app/index.html"): open(f"{OUT}/{f}", "w", encoding="utf-8").write(h)
 shutil.copyfile(f"{A2}/table.jpg", f"{OUT}/app/table.jpg")
 shutil.copytree(f"{A2}/img", f"{OUT}/app/img", dirs_exist_ok=True)   # تصویرها، قلم و موسیقی طرح تازه
+shutil.copytree(f"{A2}/fonts", f"{OUT}/app/fonts", dirs_exist_ok=True)   # وزیرمتن و نسخ صفحهٔ فارسی، با مجوزشان
 p = f"{OUT}/app/manifest.webmanifest"; m = J(p); m["background_color"] = m["theme_color"] = "#0c111c"
 for i in m["icons"]: i["src"] = i["src"].split("?")[0] + ("?v=3" if "icon-192" in i["src"] else "?v=2")   # نشان تازه (۲۲ دسامبر)؛ ?v=2 تا نشان قدیمی از حافظهٔ مرورگر نیاید
 json.dump(m, open(p, "w", encoding="utf-8"), ensure_ascii=False)
