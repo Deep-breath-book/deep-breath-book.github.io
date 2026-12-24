@@ -1,4 +1,4 @@
-var C = 'dben-e0e2d06e';
+var C = 'dben-14df330d';
 var mine = function (u) { return u.origin === location.origin && (u.pathname.indexOf('/en/') === 0 || u.pathname.indexOf('/app/') === 0); };
 var put = function (r, res) { if (res && res.status === 200) { var cp = res.clone(); return caches.open(C).then(function (c) { return c.put(r, cp); }).catch(function () {}); } };
 self.addEventListener('install', function (e) { self.skipWaiting(); });

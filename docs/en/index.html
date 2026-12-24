@@ -16,7 +16,6 @@
 <link rel="alternate" type="text/plain" href="/en/llms.txt" title="Guide for AI">
 <link rel="alternate" hreflang="fa" href="https://deepbreathbook.com/">
 <meta property="og:title" content="Deep Breath"><meta property="og:description" content="Rival views at one table. The verdict is yours."><meta property="og:image" content="https://deepbreathbook.com/app/img/share-en-1.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-
 <style>
 @font-face{font-family:Cormorant;src:url(/en/img/cormorant.woff2) format("woff2");font-weight:300 700;font-display:swap}@font-face{font-family:"EB Garamond";src:url(/en/img/garamond.woff2) format("woff2");font-weight:400 800;font-display:swap}@font-face{font-family:Inter;src:url(/en/img/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{color-scheme:dark;
@@ -108,7 +107,7 @@ section.blk{padding:2.6rem 0 .8rem}
 .sh::after{content:"";flex:1;height:1px;background:linear-gradient(to right,var(--line),transparent)}
 .sub{margin:0 0 .6rem;color:var(--soft)}
 
-.pick{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.6rem;margin:.4rem 0 0}
+.pick{display:grid;grid-template-columns:minmax(0,1fr);gap:.6rem;margin:.4rem 0 0}
 .pick label{display:flex;flex-direction:column;font-size:.78rem;color:var(--soft)}
 .pick select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:8px;min-height:46px;padding:0 .6rem;margin-top:.2rem}
 .seats{position:absolute;inset:0}
@@ -298,7 +297,7 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
   </section>
   <section class="blk" id="ask">
     <h2 class="sh">Ask the Book</h2>
-    <p class="sub">Type a word or a question. We search all ten volumes, or your own AI sums up what the book says.</p>
+    <p class="sub">Type a word or a question. We search every book, or your own AI sums up what the book says.</p>
     <form id="askF" class="askf"><input id="askQ" type="search" placeholder="For example: free will, Cyrus, why do we believe?" autocomplete="off"><button type="submit" class="btn" style="max-width:none">Search</button></form>
     <div class="askai"><button type="button" class="btn line" id="askG"><img class="aiic" src="/app/img/ai-chatgpt.webp" alt="" width="96" height="96">Ask ChatGPT</button><button type="button" class="btn line" id="askC"><img class="aiic" src="/app/img/ai-claude.webp" alt="" width="96" height="96">Ask Claude</button></div>
     <div id="askRes"></div>
@@ -625,7 +624,7 @@ dialog h3{font:700 1.6rem/1.2 Cormorant,Georgia,serif}dialog p{line-height:1.5}#
   <label>Type<select name="kind"><option>Feedback</option><option>Mistake</option><option>Question</option><option>Summary of an AI chat</option></select></label>
   <label>Where in the book<input name="where" placeholder="For example: Volume 4, Chapter 2"></label>
   <label>Message<textarea name="text" required placeholder="Say anything you like. If you have a summary of an AI chat, paste it here."></textarea></label>
-  <label>Link to an AI chat (optional)<input name="chat" type="url" placeholder="In ChatGPT or Claude tap Share and paste the link here"></label>
+  <label>Link to an AI chat (optional). In ChatGPT or Claude, tap Share.<input name="chat" type="url" placeholder="Paste the link here"></label>
   <label>Email, if you’d like a reply (optional)<input name="email" type="email"></label>
   <div class="row2"><button type="button" class="btn line" data-close>Close</button><button type="submit" class="btn">Send</button></div><p class="small fberr" hidden>The message didn’t go through. Check your connection and try again. Your text is still here.</p>
 </form><div class="fbok" hidden><h3>Thank you</h3><p>Your message was sent. The author will read it.</p><button type="button" class="btn" data-close>Close</button></div></dialog>
@@ -693,11 +692,15 @@ V.slice(0,10).forEach((v,i)=>{const b=document.createElement('a');b.href='#'+HV(
 
 
 const home=document.getElementById('homeView'),bookV=document.getElementById('bookView'),readV=document.getElementById('readView');
-let TOC=null,TOCP=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):TOCP||(TOCP=Promise.all([fetch('/en/data/book2/toc.json?v=e0e2d06e').then(r=>r.json()),J2('toc2')]).then(([j,s])=>{for(const k in s){const i=+k+9;(j.au=j.au||{})[i]=s[k].audio;j[i]=s[k].toc;V[i][1]=s[k].sub;V[i][3]=s[k].time}return TOC=j}).catch(e=>{TOCP=null;throw e}));
-const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/en/data/book2/'+(n>10?'s'+String(n-10).padStart(2,'0')+'.json?v='+S2VER:'v'+String(n).padStart(2,'0')+'.json?v=e0e2d06e')).then(r=>r.json()).then(j=>TEXT[n]=j);
+let TOC=null,TOCP=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):TOCP||(TOCP=Promise.all([fetch('/en/data/book2/toc.json?v=14df330d').then(r=>r.json()),J2('toc2')]).then(([j,s])=>{for(const k in s){const i=+k+9;(j.au=j.au||{})[i]=s[k].audio;j[i]=s[k].toc;V[i][1]=s[k].sub;V[i][3]=s[k].time}return TOC=j}).catch(e=>{TOCP=null;throw e}));
+const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/en/data/book2/'+(n>10?'s'+String(n-10).padStart(2,'0')+'.json?v='+S2VER:'v'+String(n).padStart(2,'0')+'.json?v=14df330d')).then(r=>r.json()).then(j=>TEXT[n]=j);
 let curV=0;
 function setView(x){home.hidden=x!=='home';bookV.hidden=x!=='book';readV.hidden=x!=='read';document.body.dataset.view=x;scrollTo(0,0)}
+
+const lnk=document.querySelector('.note a'),lnk0=lnk.getAttribute('href');
 function route(){const h=location.hash.slice(1);let m;
+  m=h.match(/^([vs]\d+)(-r\d+)?(-b0$)?/);lnk.setAttribute('href',lnk0+(m?'#'+m[1]+(m[2]?m[2]+'-b0':''):''));
+  if(m&&m[3])history.replaceState(null,'','#'+m[1]+m[2]);   
   if((m=h.match(/^v(\d+)-r(\d+)(?:-b(\d+))?$/))&&+m[1]>=1&&+m[1]<=10){openReader(+m[1]-1,+m[2],m[3]!=null?+m[3]:null);return}
   if((m=h.match(/^s([1-6])-r(\d+)(?:-b(\d+))?$/))){openReader(+m[1]+9,+m[2],m[3]!=null?+m[3]:null);return}
   if((m=h.match(/^s([1-6])$/))){openBook(+m[1]+9);return}
@@ -754,13 +757,16 @@ function drawPage(dir){const C=VOL[ch],pg=document.getElementById('pg');pg.class
   if(pi===pages.length-1){const D=LS.get('dben-done',{});const k=String(curV+1);D[k]=D[k]||[];if(!D[k].includes(ch)){D[k].push(ch);LS.set('dben-done',D)}}
   glossMark(body);bmUI();sayUI();exUI();const rv=document.getElementById('revB');if(rv)rv.hidden=!(pi===pages.length-1&&takeaways().length)}
 let pendLast=false;
-function turn(d){const n=pi+d;if(n<0){if(ch>0){pendLast=true;location.hash=HV(curV)+'-r'+(ch-1)}return}if(n>=pages.length){if(ch<VOL.length-1)location.hash=HV(curV)+'-r'+(ch+1);return}pi=n;drawPage(d>0?'r':'l')}
+function turn(d){if(!VOL)return;const n=pi+d;if(n<0){if(ch>0){pendLast=true;location.hash=HV(curV)+'-r'+(ch-1)}return}if(n>=pages.length){if(ch<VOL.length-1)location.hash=HV(curV)+'-r'+(ch+1);return}pi=n;drawPage(d>0?'r':'l')}
 function openReader(i,k,jb){curV=i;sayB.hidden=NA(i);getToc().then(()=>{sayB.hidden=NA(curV)});setView('read');document.documentElement.style.setProperty('--acc',ACC[i]);
   document.getElementById('pbody').innerHTML='<p class="wait">Opening the book…</p>';document.getElementById('toToc').href='#'+HV(i);
   getVol(i+1).then(vol=>{VOL=vol;ch=Math.min(k,vol.length-1);try{localStorage.setItem('dben-last',JSON.stringify({v:i,c:ch}))}catch(e){}if(i<10&&TOC&&ch>0&&ch<vol.length-1)setTable(i,ch);
     requestAnimationFrame(()=>{paginate();pi=0;
       if(jb!=null){const f=pages.findIndex(p=>p.some(x=>x.includes('data-b="'+jb+'"')));pi=f<0?0:f}else if(pendLast){pi=pages.length-1;pendLast=false}else{try{const p=JSON.parse(localStorage.getItem('dben-pos-'+i)||'null');if(p&&p.ch===ch&&p.pi<pages.length)pi=p.pi}catch(e){}}
-      drawPage()})}).catch(()=>{document.getElementById('pbody').textContent='The text didn’t open. Refresh the page.'})}
+      drawPage()})}).catch(()=>{if(curV===i)noText()})}
+
+function noText(){VOL=null;pages=[];PO=[];pi=0;const g=x=>document.getElementById(x);['where','run','pno','chips','wpp'].forEach(x=>{g(x).textContent=''});['sar','revB','exB'].forEach(x=>{g(x).hidden=true});g('nxt').textContent='Next';
+  const b=g('pbody');b.className='pbody';b.textContent=navigator.onLine===false?'This text isn’t saved on your phone yet. Open it once while you’re online.':'The text didn’t open. Refresh the page.'}
 document.getElementById('nxt').onclick=()=>turn(1);document.getElementById('prv').onclick=()=>turn(-1);
 let tx=0;sheet.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
 sheet.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>45)turn(dx<0?1:-1)});
@@ -874,11 +880,11 @@ function askAI(which){const q=qIn.value.trim();if(!q){qIn.focus();return}
   open(which==='c'?'https://claude.ai/new?q='+encodeURIComponent(p):'https://chatgpt.com/?q='+encodeURIComponent(p),'_blank','noopener')}
 document.getElementById('askG').onclick=()=>askAI('g');document.getElementById('askC').onclick=()=>askAI('c');
 
-const SP=[],sPart=i=>SP[i]||(SP[i]=fetch('/en/data/book2/search-'+(i>9?'s'+String(i-9).padStart(2,'0')+'.json?v='+S2VER:'v'+String(i+1).padStart(2,'0')+'.json?v=e0e2d06e')).then(r=>r.ok?r.json():i>9&&r.status===404?[]:Promise.reject(r.status)).then(j=>(Array.isArray(j)?j:[]).map(x=>x.concat([norm(x[3])]))).catch(e=>{SP[i]=null;throw e}));
+const SP=[],sPart=i=>SP[i]||(SP[i]=fetch('/en/data/book2/search-'+(i>9?'s'+String(i-9).padStart(2,'0')+'.json?v='+S2VER:'v'+String(i+1).padStart(2,'0')+'.json?v=14df330d')).then(r=>r.ok?r.json():i>9&&r.status===404?[]:Promise.reject(r.status)).then(j=>(Array.isArray(j)?j:[]).map(x=>x.concat([norm(x[3])]))).catch(e=>{SP[i]=null;throw e}));
 let sTok=0,sBg=0;
 function sRest(ids){if(sBg||(navigator.connection&&navigator.connection.saveData))return;sBg=1;ids.reduce((p,i)=>p.then(()=>sPart(i)),Promise.resolve()).catch(()=>{sBg=0})}
 function search(){const q=norm(qIn.value.trim()),tok=++sTok;if(q.length<2){res.innerHTML='';return}
-  res.innerHTML='<p class="small">Searching ten volumes…</p>';const c=res.firstChild;
+  res.innerHTML='<p class="small">Searching the books…</p>';const c=res.firstChild;
   getToc().then(async()=>{
     const words=q.split(/\s+/).filter(Boolean),ids=V.map((_,i)=>i).filter(i=>i<10||TOC[i]);let n=0,bad=false;
     for(let k=0;k<ids.length&&n<30;k++){
@@ -912,7 +918,7 @@ fbD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const
 fbD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>fbD.close());
 
 
-const TOUR=[['emb','A deep breath together','Tap the arch at the top of the bookcase: one minute of calm breathing together.'],['shelf','The library','Ten volumes. Tap any one to open its cover, contents and text.'],['miz','At the table','Pick a volume and a chapter to see which views are sitting at the table. The front seat is yours.'],['ask','Ask the book','Under the “More” button: type any question. We search the text, or your own AI answers from the book.'],['sndBtn','Music and sound','Change the music or turn it off here. On a book page you can listen to the text.']];
+const TOUR=[['emb','A deep breath together','Tap the arch at the top of the bookcase: one minute of calm breathing together.'],['shelf','The library','Ten volumes, and the six Second Wind books on the shelf below. Tap any one to open its cover, contents and text.'],['miz','At the table','Pick a volume and a chapter to see which views are sitting at the table. The front seat is yours.'],['ask','Ask the book','Under the “More” button: type any question. We search the text, or your own AI answers from the book.'],['sndBtn','Music and sound','Change the music or turn it off here. On a book page you can listen to the text.']];
 const tour=document.getElementById('tour');let ti=0,tourM=0;
 const tourMenu=o=>{if(o===!!tourM||!window.__more)return;tourM=o?1:0;window.__more(o)};
 function tourShow(){const [id,h,t]=TOUR[ti];const el=document.getElementById(id),mn=document.getElementById('more');tourMenu(!!(el&&mn.contains(el)&&(tourM||mn.hidden)));if(el)el.scrollIntoView({behavior:'smooth',block:'center'});
@@ -925,7 +931,7 @@ document.getElementById('tourBtn').onclick=()=>{ti=0;tourShow()};
 let seen=null;try{seen=localStorage.getItem('dben-tour')}catch(e){}
 if(!seen&&!location.hash)setTimeout(()=>{ti=0;tourShow()},1200);
 
-let GL=null;fetch('/en/data/book2/gloss.json?v=e0e2d06e').then(r=>r.json()).then(j=>{GL=j.sort((a,b)=>b[0].length-a[0].length)}).catch(()=>{});
+let GL=null;fetch('/en/data/book2/gloss.json?v=14df330d').then(r=>r.json()).then(j=>{GL=j.sort((a,b)=>b[0].length-a[0].length)}).catch(()=>{});
 function glossMark(body){if(!GL)return;const seen=new Set();const tw=document.createTreeWalker(body,NodeFilter.SHOW_TEXT);const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
   for(const n of nodes){let t=n.nodeValue;for(const g of GL){if(seen.has(g[0]))continue;const i=t.indexOf(g[0]);if(i<0)continue;seen.add(g[0]);
       const r=document.createRange();r.setStart(n,i);r.setEnd(n,i+g[0].length);const sp=document.createElement('span');sp.className='gl';sp.dataset.g=GL.indexOf(g);r.surroundContents(sp);break}}}
@@ -938,13 +944,13 @@ glD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>glD.close());glD.q
 const bmB=document.getElementById('bmB'),ntB=document.getElementById('ntB');
 const here=()=>({v:curV,c:ch,b:+((pages[pi][0]||'').match(/data-b="(\d+)"/)||[0,0])[1],t:VOL[ch].t,s:pageText().slice(0,90),d:Date.now()});
 function bmUI(){const B=LS.get('dben-bm',[]),h=here();const on=B.some(x=>x.v===h.v&&x.c===h.c&&x.b===h.b);bmB.setAttribute('aria-pressed',on?'true':'false');bmB.textContent=on?'Bookmarked':'Bookmark'}
-bmB.onclick=()=>{let B=LS.get('dben-bm',[]);const h=here();const i=B.findIndex(x=>x.v===h.v&&x.c===h.c&&x.b===h.b);if(i>=0)B.splice(i,1);else B.unshift(h);LS.set('dben-bm',B);bmUI();deskUp()};
-const ntD=document.getElementById('ntD');ntB.onclick=()=>{ntD.querySelector('textarea').value='';ntD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;ntD.showModal()};
+bmB.onclick=()=>{if(!VOL)return;let B=LS.get('dben-bm',[]);const h=here();const i=B.findIndex(x=>x.v===h.v&&x.c===h.c&&x.b===h.b);if(i>=0)B.splice(i,1);else B.unshift(h);LS.set('dben-bm',B);bmUI();deskUp()};
+const ntD=document.getElementById('ntD');ntB.onclick=()=>{if(!VOL)return;ntD.querySelector('textarea').value='';ntD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;ntD.showModal()};
 ntD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const tx=ntD.querySelector('textarea').value.trim();if(tx){const N=LS.get('dben-notes',[]);N.unshift(Object.assign(here(),{n:tx}));LS.set('dben-notes',N);deskUp()}ntD.close()});
 ntD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>ntD.close());
 
 let SRC=null;const srD=document.getElementById('srD');
-document.getElementById('srB').onclick=()=>{(SRC?Promise.resolve(SRC):Promise.all([fetch('/en/data/book2/sources.json?v=e0e2d06e').then(r=>r.json()),J2('sources2')]).then(([j,s])=>SRC=Object.assign(j,s))).then(S=>{const L=(S[String(curV+1)]||{})[String(ch)]||[];const ul=srD.querySelector('.srl');ul.innerHTML='';
+document.getElementById('srB').onclick=()=>{if(!VOL)return;(SRC?Promise.resolve(SRC):Promise.all([fetch('/en/data/book2/sources.json?v=14df330d').then(r=>r.json()),J2('sources2')]).then(([j,s])=>SRC=Object.assign(j,s))).then(S=>{const L=(S[String(curV+1)]||{})[String(ch)]||[];const ul=srD.querySelector('.srl');ul.innerHTML='';
   srD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;
   if(!L.length){const p=document.createElement('p');p.className='small';p.textContent=ch===0||ch===VOL.length-1?'The opening and ending of a volume have no separate sources.':'The sources for this chapter are not ready yet.';ul.appendChild(p)}
   L.forEach(([l,u])=>{const a=document.createElement(u?'a':'p');if(u){a.href=u;a.target='_blank';a.rel='noopener'}else a.className='sn';a.textContent=l;ul.appendChild(a)});srD.showModal()})};
@@ -969,7 +975,7 @@ const exB=document.getElementById('exB'),exD=document.getElementById('exD'),abD=
 function exUI(){const x=VOL&&VOL[ch].x;exB.hidden=!(x&&x.length)}
 function para(el,txt){txt.split(/\n\s*\n/).forEach(s=>{const p=document.createElement('p');p.textContent=plain(s);el.appendChild(p)})}
 exB.onclick=()=>{const w=exD.querySelector('.exl');w.innerHTML='';exD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;VOL[ch].x.forEach(x=>{const h=document.createElement('h4');h.textContent=x.k==='mem'?'From the author’s memories: '+x.t:x.t;w.appendChild(h);para(w,x.x);if(x.s){const s=document.createElement('small');s.textContent='Source: '+x.s;w.appendChild(s)}});exD.showModal()};
-document.getElementById('abB').onclick=()=>{const w=document.getElementById('abT');if(!w.firstChild)getToc().then(()=>{});fetch('/en/data/book2/about.json?v=e0e2d06e').then(r=>r.json()).then(j=>{w.innerHTML='';para(w,j.about);abD.showModal()}).catch(()=>{})};
+document.getElementById('abB').onclick=()=>{const w=document.getElementById('abT');if(!w.firstChild)getToc().then(()=>{});fetch('/en/data/book2/about.json?v=14df330d').then(r=>r.json()).then(j=>{w.innerHTML='';para(w,j.about);abD.showModal()}).catch(()=>{})};
 [exD,abD].forEach(d=>d.querySelector('[data-close]').onclick=()=>d.close());
 {const P0='I want to read the book “Deep Breath” with you, in English. Please open this guide and be my host as it describes: https://deepbreathbook.com/en/llms.txt',q=encodeURIComponent(P0);document.getElementById('gpt').href='https://chatgpt.com/?q='+q+'&hints=search';document.getElementById('cld').href='https://claude.ai/new?q='+q}
 
