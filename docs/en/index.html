@@ -547,6 +547,8 @@ dialog textarea,#dCode{padding:.8rem 1.05rem}
 .tcard .vw button:focus-visible,.tcard .btn:focus-visible{outline:2px solid #f3d590;outline-offset:3px}
 [dir=ltr] .tcard{line-height:1.6}[dir=ltr] .tcard b{line-height:1.4}[dir=ltr] .tcard .vw button{font-size:13px;line-height:1.15;min-height:58px}
 dialog,#tour,#sndPanel{box-shadow:none;filter:drop-shadow(0 22px 30px rgba(0,0,0,.75))}
+
+@media (max-width:780px){body[data-view=home] .snd.sm>button{width:44px;padding:0;justify-content:center}body[data-view=home] .snd.sm #sndLbl{display:none}}
 #sndPanel{width:min(84vw,310px);bottom:58px}#tour{padding:1.7rem 1.6rem 1.5rem}
 dialog h3,#tour h3{text-align:center;color:#f0d08a;font-size:1.15rem}
 
@@ -654,7 +656,7 @@ dialog h3{font:700 1.6rem/1.2 Cormorant,Georgia,serif}dialog p{line-height:1.5}#
 </form><div class="fbok" hidden><h3>Thank you</h3><p>Your message was sent. The author will read it.</p><button type="button" class="btn" data-close>Close</button></div></dialog>
 <div id="tour" hidden tabindex="-1" role="dialog" aria-label="Site tour"><h3></h3><p></p><div class="tb"><button type="button" id="tSkip">Skip</button><span class="tn"></span><button type="button" id="tNext">Next</button></div></div>
 <footer class="foot"><span class="div"></span><div class="fbline"><button type="button" data-fb="Feedback">Give feedback</button><button type="button" id="tourBtn">Site tour</button></div><p>Deep Breath<br>Translated from Persian with AI help. The narration is a computer voice (Azure).</p><p><a href="/en/read/v01/start.html">Plain text</a> · <a href="/en/llms.txt">Guide for AI</a></p></footer>
-<div class="snd" role="region" aria-label="Background music">
+<div class="snd sm" role="region" aria-label="Background music">
   <div id="sndPanel" tabindex="-1" hidden>
     <p>Background music</p>
     <div class="opts">
@@ -1079,6 +1081,8 @@ function windOff(){clearInterval(wTimer);if(windG){windG.gain.cancelScheduledVal
 
 const sb=document.getElementById('sndBtn'),sp=document.getElementById('sndPanel'),vol=document.getElementById('vol'),NAMES={atlas:'Orchestra',ney:'Ney',flute:'Flute',off:'Silent'};
 if(!NAMES[PREF.mode])PREF.mode='atlas';
+
+new IntersectionObserver(e=>sb.parentNode.classList.toggle('sm',e[e.length-1].isIntersecting),{rootMargin:'-80% 0px 0px 0px'}).observe(document.getElementById('shelf'));
 
 const MUS={atlas:'/app/img/music/atlas.mp3',ney:'/app/img/music/ney.mp3',flute:'/app/img/music/flute.mp3'};let musEl=null,musSrc=null,duckG=null;const DUCK_SOFT=.45;const duckLevel=()=>PREF.under==='off'?0:DUCK_SOFT;
 const isNarr=()=>{const a=document.getElementById('au');return !!(a&&!a.paused&&!a.ended)};

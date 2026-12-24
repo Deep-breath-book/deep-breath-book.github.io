@@ -554,6 +554,8 @@ dialog textarea,#dCode{padding:.8rem 1.05rem}
 .tcard .vw button:focus-visible,.tcard .btn:focus-visible{outline:2px solid #f3d590;outline-offset:3px}
 [dir=ltr] .tcard{line-height:1.6}[dir=ltr] .tcard b{line-height:1.4}[dir=ltr] .tcard .vw button{font-size:13px;line-height:1.15;min-height:58px}
 dialog,#tour,#sndPanel{box-shadow:none;filter:drop-shadow(0 22px 30px rgba(0,0,0,.75))}
+/* روی گوشی، تا قفسه‌ها زیر دکمهٔ موسیقی‌اند فقط نشانش می‌ماند، تا پلاک شماره‌ها و کتاب‌ها پیدا باشند؛ نوشته‌اش پایین‌تر از قفسه‌ها برمی‌گردد */
+@media (max-width:780px){body[data-view=home] .snd.sm>button{width:44px;padding:0;justify-content:center}body[data-view=home] .snd.sm #sndLbl{display:none}}
 #sndPanel{width:min(84vw,310px);bottom:58px}#tour{padding:1.7rem 1.6rem 1.5rem}
 dialog h3,#tour h3{text-align:center;color:#f0d08a;font-size:1.15rem}
 /* ردیف‌ها */
@@ -613,7 +615,7 @@ dialog h3,#tour h3{text-align:center;color:#f0d08a;font-size:1.15rem}
 </form><div class="fbok" hidden><h3>ممنون</h3><p>پیامت رسید. نویسنده آن را می‌خواند.</p><button type="button" class="btn" data-close>بستن</button></div></dialog>
 <div id="tour" hidden tabindex="-1" role="dialog" aria-label="راهنمای سایت"><h3></h3><p></p><div class="tb"><button type="button" id="tSkip">رد شو</button><span class="tn"></span><button type="button" id="tNext">بعدی</button></div></div>
 <footer class="foot"><span class="div"></span><div class="fbline"><button type="button" data-fb="نظر">نظرت را بگو</button><button type="button" id="tourBtn">راهنمای سایت</button></div><p>نفس عمیق<br>صدای کتاب با ماشین ساخته شده است (Azure، صدای فرید).</p><p><a href="/read/v01/start.html">متن ساده</a> · <a href="/llms.txt">راهنمای هوش مصنوعی</a></p></footer>
-<div class="snd" role="region" aria-label="موسیقی پس‌زمینه">
+<div class="snd sm" role="region" aria-label="موسیقی پس‌زمینه">
   <div id="sndPanel" tabindex="-1" hidden>
     <p>موسیقی پس‌زمینه</p>
     <div class="opts">
@@ -1137,6 +1139,8 @@ function windOff(){clearInterval(wTimer);if(windG){windG.gain.cancelScheduledVal
 /* کنترل */
 const sb=document.getElementById('sndBtn'),sp=document.getElementById('sndPanel'),vol=document.getElementById('vol'),NAMES={atlas:'ارکستر',ney:'نی',flute:'فلوت',off:'بی‌صدا'};
 if(!NAMES[PREF.mode])PREF.mode='atlas';
+/* .sm: قفسه‌ها در یک‌پنجم پایین صفحه‌اند، همان‌جا که دکمه شناور است */
+new IntersectionObserver(e=>sb.parentNode.classList.toggle('sm',e[e.length-1].isIntersecting),{rootMargin:'-80% 0px 0px 0px'}).observe(document.getElementById('shelf'));
 /* موسیقی: سه آهنگ آماده (Pixabay، مجوز رایگان)؛ از راه همان گره صدا تا بلندی و آرام شدن هنگام نفس کار کند */
 const MUS={atlas:'/app/img/music/atlas.mp3',ney:'/app/img/music/ney.mp3',flute:'/app/img/music/flute.mp3'};let musEl=null,musSrc=null,duckG=null;const DUCK_SOFT=.45;const duckLevel=()=>PREF.under==='off'?0:DUCK_SOFT;
 const isNarr=()=>{const a=document.getElementById('au');return !!(a&&!a.paused&&!a.ended)};
