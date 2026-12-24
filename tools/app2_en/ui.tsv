@@ -124,8 +124,8 @@ aria-label="پخش صدای کتاب"	aria-label="Book audio player"
 مثلاً جلد ۴، فصل ۲	For example: Volume 4, Chapter 2
 <label>متن<	<label>Message<
 هر چه می‌خواهی بگو. اگر خلاصهٔ گفتگو با هوش مصنوعی داری، اینجا بچسبان.	Say anything you like. If you have a summary of an AI chat, paste it here.
-لینک گفتگو با هوش مصنوعی (اختیاری)	Link to an AI chat (optional)
-در ChatGPT یا Claude دکمهٔ Share را بزن و لینک را اینجا بچسبان	In ChatGPT or Claude tap Share and paste the link here
+لینک گفتگو با هوش مصنوعی (اختیاری). در ChatGPT یا Claude دکمهٔ Share را بزن.	Link to an AI chat (optional). In ChatGPT or Claude, tap Share.
+"لینک را اینجا بچسبان"	"Paste the link here"
 ایمیل، اگر جواب می‌خواهی (اختیاری)	Email, if you’d like a reply (optional)
 >بفرست<	>Send<
 پیام نرسید. اینترنت را ببین و کمی بعد دوباره بزن. متنت همین‌جا می‌ماند.	The message didn’t go through. Check your connection and try again. Your text is still here.
