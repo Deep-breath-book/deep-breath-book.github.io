@@ -10,7 +10,7 @@ import os, subprocess, sys, tempfile
 import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from fontTools.ttLib import TTFont
-from scipy.ndimage import distance_transform_edt as edt, gaussian_filter as gf, shift as ndshift
+from scipy.ndimage import distance_transform_edt as edt, gaussian_filter as gf, gaussian_filter1d, shift as ndshift
 H = os.path.dirname(os.path.abspath(__file__)); S0 = os.path.join(H, "..", "app2", "img"); TMP = tempfile.mkdtemp(); rng = np.random.default_rng(7)
 N = ["Inhale", "Three Lenses", "The Black Box", "The Depths\nWithin", "The Red Line", "Exhale", "The Human\nHive", "The Chess\nof Power", "Give and Take", "A Speck in\nthe Galaxy"]
 O = "One Two Three Four Five Six Seven Eight Nine Ten".split()
@@ -118,11 +118,122 @@ def save(im, name, home):
     out = os.path.join(sys.argv[1] if len(sys.argv) > 1 else home, name); im.save(f"{TMP}/o.png"); subprocess.run(["cwebp", "-quiet", "-q", "75", "-sharp_yuv", f"{TMP}/o.png", "-o", out], check=True); print(out, im.size, os.path.getsize(out))
 save(im, "shelf-en.webp", f"{H}/img")
 
-# ---------- ۴. دو قفسهٔ «نفس دوم»: همان تاجِ قفسهٔ اول ----------
+# ---------- ۴. دو قفسهٔ «نفس دوم»: تاج بلند، همان تاجِ قفسهٔ اول (پایهٔ بخش ۵) ----------
 # برگ کوچکِ پایین راست، که فقط قفسهٔ اول داشت، به هر دو می‌رود؛ انگلیسی به جای ساقه‌های بیضی خودش همان ساقه و برگ‌های سه قفسهٔ دیگر را می‌گیرد و «Second Wind» با همان دستور و همان بلندی «Deep Breath» کنده می‌شود.
 def poly(P): return cv2.fillPoly(np.zeros((HH, WW), np.uint8), [np.array(P)], 1) > 0
 sprig = poly([[537, 226], [541, 214], [545, 186], [566, 178], [579, 188], [574, 206], [556, 222]])
 second_fa = borrow(reg["second-fa"], fa, sprig, wood(reg["second-fa"]) & wood(fa)); bare = borrow(fa2, fa, sprig, wood(fa2) & wood(fa))
-for k, new, m in (("second-fa", second_fa, dil(sprig, 4)), ("second-en", engrave(bare, "Second Wind", 465.5, 174.5, 42, 233, 700, .3), box(312, 82, 628, 226))):
+TALL = os.environ.get("TALL") == "1"
+
+# ---------- ۵. تاج کوتاه و فانوس ----------
+# قفسهٔ دوم زیر قفسهٔ اول می‌ایستد: تاجش تیری کوتاه و صاف است و چراغش فانوس مشبک قفسهٔ قدیم (shelf-src/lantern.webp). هیچ نقش تازه‌ای ساخته نمی‌شود:
+# ابزار بالا = لبهٔ بیرونی تاج بلند، بازشده روی خط راست؛ ابزار پایین = ابزار سر ستون‌ها، ادامه‌داده؛ تخته = چوب پشت نام؛ شاخه و گل و نام = همان‌ها، چرخیده و یکنواخت کوچک‌شده.
+# ستون‌ها، کتاب‌ها و پایه دست نمی‌خورند. تاج بلند پیشین: TALL=1 python3 tools/app2_en/make_shelf.py پوشه
+YT, YB, Y0 = 246, 394, 224; COR = 27                   # سر و ته تیر، برش بالای عکس (مضرب ۱۶، هم‌تراز با خانه‌های webp)، بلندی ابزار بالا
+def wmask(im): return im[..., 0] > im[..., 2] + 12
+def samp(im, x, y): return cv2.remap(im.astype(np.float32), np.float32(x), np.float32(y), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE).astype(np.float64)
+def low2(im, v, a, b):                                # مثل low، ولی جای خالی بزرگ را با محوی پهن‌تر پر می‌کند
+    c = np.clip(gf(v.astype(float), a) * 2.5, 0, 1)[..., None]; c = c * c * (3 - 2 * c); return low(im, v, a) * c + low(im, v, b) * (1 - c)
+def g1(a, s, ax): return gaussian_filter1d(a, s, axis=ax, mode="nearest")
+def unroll(t):                                        # ابزار لبهٔ بیرونی تاج بلند، بازشده روی خط راست: (ردیف، طول)
+    x = np.arange(48, 890); m = wmask(gf(t, (.6, .6, 0))); top = m.argmax(0)[x].astype(float); segs = []
+    for a, b in ((172, 268), (300, 440), (496, 636), (668, 764)):
+        xs = np.arange(a, b); ys = g1(top[xs - 48], 5, 0); L = np.r_[0, np.cumsum(np.hypot(np.diff(xs), np.diff(ys)))]; s = np.arange(0, L[-1], 1.)
+        px, py = np.interp(s, L, xs), np.interp(s, L, ys); dx, dy = g1(np.gradient(px), 6, 0), g1(np.gradient(py), 6, 0); q = np.hypot(dx, dy); nx, ny = -dy / q, dx / q; r = np.arange(COR)[:, None] - .5
+        S = samp(t, px + r * nx, py + r * ny); off = np.zeros(len(s))
+        for _ in range(3):                            # ردیف‌ها دقیق روی هم: موج ریز خط لبه گرفته می‌شود
+            ref = g1(S, 25, 1).mean(-1); c = np.arange(-2.5, 2.6, .25); E = np.stack([np.abs(samp(t, px + (r + off + q_) * nx, py + (r + off + q_) * ny).mean(-1) - ref)[1:].mean(0) for q_ in c]); off = off + g1(c[g1(E, 3, 1).argmin(0)], 3, 0); S = samp(t, px + (r + off) * nx, py + (r + off) * ny)
+        segs.append((S, np.abs(dy / dx)))
+    return segs
+def run(segs, n, F=22):                               # رگه‌ها (نسبت به نیم‌رخ) پشت هم، با محوشدن در هم؛ کشیده نمی‌شود
+    out = None
+    for S in segs:
+        l_ = S.mean(-1, keepdims=True); R = np.clip((l_ + 12) / (g1(l_, 16, 1) + 12), .75, 1.3); R = g1(R, 1.4, 1)[:, 6:-6]
+        if out is None: out = R; continue
+        w = np.linspace(0, 1, F)[None, :, None]; out = np.concatenate([out[:, :-F], out[:, -F:] * (1 - w) + R[:, :F] * w, R[:, F:]], 1)
+    while out.shape[1] < n:
+        R = out[:, ::-1]; w = np.linspace(0, 1, F)[None, :, None]; out = np.concatenate([out[:, :-F], out[:, -F:] * (1 - w) + R[:, :F] * w, R[:, F:]], 1)
+    return out[:, :n]
+def poly1(P): return cv2.fillPoly(np.zeros((HH, WW), np.uint8), [np.array(P, np.int32)], 1) > 0
+VL = [[92, 350], [96, 330], [112, 296], [128, 262], [150, 248], [170, 240], [178, 240], [186, 228], [196, 220], [212, 216], [228, 219], [231, 228], [240, 236], [243, 226], [262, 224], [284, 220], [297, 212], [306, 208], [314, 214], [316, 220], [324, 218], [330, 222], [326, 240], [300, 252], [292, 276], [272, 276], [256, 292], [234, 292], [212, 292], [196, 304], [172, 318], [158, 338], [146, 360], [134, 369], [106, 366], [82, 362], [82, 346]]
+FL = [[203, 192], [246, 165], [276, 154], [304, 166], [312, 190], [304, 216], [276, 223], [250, 212], [236, 207], [206, 210]]
+def carve(t, P, ang, sc, src, dst, B, shade):          # یک تکه نقش: برش، چرخش و کوچک‌شدن یکنواخت، نشاندن روی تختهٔ تازه با سایهٔ خودش
+    pm = poly1(P); ex = np.maximum(gf(t, (.5, .5, 0)) - low(t, (t[..., 0] < 112) & wmask(t), 9), 0); br = (ex[..., 0] > 42) & (ex[..., 1] > TG) & pm & ~np.any([poly1(p) for p in SPOT], 0); br = cv2.morphologyEx(br.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8)) > 0; br = comps_big(br, 14, pm & ~cv2.erode(pm.astype(np.uint8), np.ones((3, 3))).astype(bool)); v = (t[..., 0] < 112) & wmask(t)
+    lo = low(t, v & ~dil(br, 3), 9); a = gf(dil(br, 4).astype(float), 1.3) * gf(dil(pm, 3).astype(float), 1); a = np.clip(a, 0, 1)
+    M = cv2.getRotationMatrix2D(src, ang, sc); M[:, 2] += np.array(dst) - np.array(src); wa = lambda z: cv2.warpAffine(z, M, (WW, HH), flags=cv2.INTER_AREA if sc < .7 else cv2.INTER_CUBIC, borderMode=cv2.BORDER_CONSTANT)
+    hi = gf(dil(br, 1).astype(float), .7)[..., None]; d0 = t - lo; d = wa(d0 * hi + np.minimum(d0, 0) * (1 - hi)); A = np.clip(wa(a), 0, 1)[..., None]; f = np.clip(shade, 0, 1)[..., None]
+    return B * (1 - A) + (lowB * f + d * (.35 + .65 * f)) * A
+TG = 42; SPOT = [[[749, 246], [762, 246], [762, 266], [752, 262]], [[805, 265], [814, 265], [813, 280], [806, 283]], [[722, 219], [735, 219], [734, 227], [725, 231]]]    # لکه‌های روشن تخته، نه نقش
+def comps_big(m, n, rim):                             # تکه‌های ابزار که به لبهٔ برش چسبیده‌اند دور ریخته می‌شوند
+    k, l, s, c = cv2.connectedComponentsWithStats(m.astype(np.uint8), connectivity=8); return np.isin(l, [i for i in range(1, k) if s[i][4] >= n and (s[i][4] > 700 or not (rim & (l == i)).any())])
+def flat(t, plate, D, sc, cx, cy, dcx, dcy):
+    global lowB
+    yy, xx = np.mgrid[0:HH, 0:WW].astype(float); o = t.copy()
+    # زمینهٔ سرمه‌ای
+    nv = ~dil((t.max(-1) > 48) | (t[..., 0] > t[..., 2]), 4) & ((xx < 60) | (xx > 875) | (yy < 330)); bg = low2(t, nv, 26, 130); bg[:60] = bg[60]
+    # تخته: چوبِ بی‌نوشتهٔ پشت نام، آینه‌وار دنبال هم
+    T0 = plate[112:192, 372:538]; T0 = T0 / (gf(T0, (14, 14, 0)) + 1); T0 = np.clip(T0, .75, 1.3); tw = T0.shape[1]; th = T0.shape[0]
+    ix = (np.arange(WW) - 372) % (2 * tw); ix = np.where(ix >= tw, 2 * tw - 1 - ix, ix); iy = (np.arange(HH) - (YT + COR)) % (2 * th); iy = np.where(iy >= th, 2 * th - 1 - iy, iy)
+    base = np.array([82., 38., 19.]); lowB = np.broadcast_to(base, (HH, WW, 3)); top, bot = YT + COR, 371
+    sh = 1 - .62 * np.exp(-np.clip(yy - top, 0, 99) / 6.5) - .22 * np.exp(-np.clip(bot - yy, 0, 99) / 3.5); xl, xr = 67., 868.
+    e = np.minimum(xx - xl, xr - xx); sh = sh * (1 - .5 * np.exp(-np.clip(e, 0, 99) / 5)); B = base * T0[iy][:, ix] * np.clip(sh, 0, 1)[..., None]
+    for P, a, s, sp, dp in CARVE(t): B = carve(t, P, a, s, sp, dp, B, sh)
+    M = np.array([[sc, 0, dcx - sc * cx], [0, sc, dcy - sc * cy]]); B += cv2.warpAffine(D, M, (WW, HH), flags=cv2.INTER_AREA)
+    def put(o, im, a): a = np.clip(a, 0, 1)[..., None]; return o * (1 - a) + im * a
+    o = put(o, bg, (yy < 371).astype(float) * 1.); o = put(o, B, np.clip(e + .5, 0, 1) * ((yy >= top - 2) & (yy < 372)))
+    o = put(o, bg, gf(((yy >= 371) & (yy < 384) & ((xx < 67) | (xx > 868)) & (t[..., 0] < 46) & ((xx < 62) | (xx > 873) | (yy < 377))).astype(float), .6))
+    # دیوار پشت: چراغ برداشته، روشنایی تازه، فانوس
+    o = lantern(o, t, xx, yy)
+    # ابزار پایین: همان ابزار سر ستون‌ها، یکسره
+    segs = unroll(t); R = run([s for s, _ in segs], 900)
+    pl, pr = t[371:YB, 112:142].mean(1), t[371:YB, 797:825].mean(1); n = YB - 371; xs = np.arange(118, 818); w = ((xs - 118) / 699.)[None, :, None]
+    prof = pl[:, None] * (1 - w) + pr[:, None] * w; Rb = R[2:2 + n, ::-1][:, 60:60 + len(xs)]; strip = prof * (1 + (Rb - 1) * .8)
+    a = np.clip(np.minimum(xs - 118, 817 - xs) / 22., 0, 1)[None, :, None]; o[371:YB, 118:818] = o[371:YB, 118:818] * (1 - a) + strip * a
+    # ابزار بالا: نیم‌رخ لبهٔ بیرونی تاج بلند
+    P = np.mean([np.average(s, axis=1, weights=np.exp(-(k / .5) ** 2)) for s, k in segs], 0); C = P[:, None] * R[:, 20:20 + 860]
+    r = np.arange(COR); ov = np.interp(r, [0, 3, 8, 13, 16, 19, 23, 26], [4, 0, 1.5, 7, 9, 8, 12, 16]); xc0, xc1 = 48., 887.
+    for j in r:
+        x = np.arange(WW, dtype=float); L, Rr = xc0 + ov[j], xc1 - ov[j]; e2 = np.minimum(x - L, Rr - x); al = np.clip(e2 + .5, 0, 1)[:, None]; sd = (1 - .55 * np.exp(-np.clip(e2, 0, 99) / 3.5))[:, None]
+        row = np.zeros((WW, 3)); row[40:900] = C[j]; y = YT + j; o[y] = o[y] * (1 - al) + row * sd * al
+    return o[Y0:]
+def CARVE(t):
+    mir = lambda P: [[935 - x, y] for x, y in P]
+    L = [(VL, -27, .92, (200, 290), (193, 331)), (FL, 0, .92, (276, 193), (328, 321))]
+    return L + [(mir(P), -a, s, (935 - p[0], p[1]), (935 - d[0], d[1])) for P, a, s, p, d in L]
+LS, LT, LC = .78, 172, 469.6                          # بزرگی فانوس، ردیفی از عکس کهنه که پشت تیر می‌رود، محور
+def matte(im):
+    x0, y0, x1, y1 = 380, 140, 562, 420; k = 4; c = cv2.resize(im[y0:y1, x0:x1].astype(np.float32), None, fx=k, fy=k, interpolation=cv2.INTER_CUBIC)
+    R = np.array([[480, 30], [535, 30], [545, 16], [560, 27], [585, 27], [600, 25], [618, 27], [640, 31], [655, 45], [678, 74], [688, 87], [702, 88], [718, 84], [730, 74], [745, 78], [770, 95], [790, 130], [800, 142], [815, 163], [840, 200], [880, 224], [925, 233], [960, 226], [990, 206], [1020, 172], [1045, 128], [1060, 105], [1080, 98], [1095, 84], [1110, 68], [1125, 52], [1135, 41], [1150, 42], [1165, 37], [1178, 24], [1186, 15], [1200, 20], [1215, 23], [1228, 17], [1240, 7], [1246, 0]], float)
+    h, w = c.shape[:2]; yy, xx = np.mgrid[0:h, 0:w]; r = np.interp(yy[:, 0], (R[:, 0] - 430) / 3 * k, R[:, 1] / 3 * k, right=-99)[:, None]; dx = np.abs(xx - (LC - x0) * k)
+    s = r - dx; band = np.interp(yy[:, 0] / k + y0, [195, 215, 260, 265], [2, 6, 6, 6])[:, None]
+    g = np.where(s > band, 1, np.where(s < -band, 0, np.where(s > 0, 3, 2))).astype(np.uint8)
+    cv2.setRNGSeed(1); cv2.grabCut(np.clip(c, 0, 255).astype(np.uint8), g, None, np.zeros((1, 65)), np.zeros((1, 65)), 6, cv2.GC_INIT_WITH_MASK)
+    m = ((g == 1) | (g == 3)).astype(np.uint8); m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)); m = gf(m.astype(float), 4) > .56
+    a = np.zeros(im.shape[:2]); a[y0:y1, x0:x1] = cv2.resize(gf(m.astype(np.float64), 1.4), (x1 - x0, y1 - y0), interpolation=cv2.INTER_AREA); return a
+def lantern(o, t, xx, yy):
+    old = np.asarray(Image.open(f"{H}/shelf-src/lantern.webp").convert("RGB")).astype(np.float64); al = matte(old)
+    old = np.pad(old, ((0, HH - old.shape[0]), (0, 0), (0, 0)), mode="edge"); al = np.pad(al, ((0, HH - al.shape[0]), (0, 0)))
+    X0, X1, Yb = 163, 772, 611
+    lamp = dil(poly1([[455, 246], [481, 246], [481, 290], [502, 335], [548, 372], [562, 402], [550, 430], [512, 452], [484, 472], [484, 508], [452, 508], [452, 472], [422, 452], [386, 430], [374, 402], [386, 372], [432, 335], [455, 290]]), 9)
+    reg_ = np.zeros((HH, WW), bool); reg_[393:Yb, X0:X1] = True; v = np.zeros((HH, WW), bool); v[400:606, X0 + 6:X1 - 6] = True; v &= ~lamp
+    F = low2(t, v, 12, 34); G = (t + 3) / (low(t, v, 5) + 3)
+    G[~v] = 1; sx = slice(370, 566); src = G[510:600, sx]; k = np.arange(393, 510); j = (509 - k) % 180; j = np.where(j >= 90, 179 - j, j); fill = src[j]
+    m = gf(dil(lamp, 3).astype(float), 1.5)[393:510, sx, None]; G[393:510, sx] = G[393:510, sx] * (1 - m) + fill * m
+    # روشنایی: همان هالهٔ چراغ پیشین، پایین‌تر و به اندازهٔ فانوس
+    F2 = samp(F, 467 + (xx - 467) / .92, np.clip(yy - 48, 404, 604)); wx = np.clip(1 - (np.abs(xx - 467) - 190) / 95, 0, 1); wx = wx * wx * (3 - 2 * wx)
+    f = (F * (1 - wx[..., None]) + F2 * wx[..., None]); foot = np.interp(yy, [585, 611], [1, .55]); wall = (f * foot[..., None] ** wx[..., None] + 3) * G - 3
+    wall *= (1 - .5 * np.exp(-((xx - 467) / 75) ** 2) * np.exp(-(np.clip(yy - 394, 0, 999) / 42) ** 2))[..., None] * ((1 - .6 * np.exp(-np.clip(yy - 394, 0, 999) / 11)) * (.5 + .5 * np.clip((yy - 394) / 85, 0, 1) ** .8))[..., None]
+    e = np.clip(np.minimum(xx - X0, X1 - xx) / 26, 0, 1) * np.clip((Yb - yy) / 6, 0, 1) * (yy >= 393); up_ = np.clip((430 - yy) / 30, 0, 1); e = np.maximum(e, np.clip(np.minimum(xx - X0 + 12, X1 + 12 - xx) / 12, 0, 1) * up_ * (yy >= 393)); e = e * e * (3 - 2 * e)
+    o = o * (1 - e[..., None]) + wall * e[..., None]
+    M = np.array([[LS, 0, 467 - LS * LC], [0, LS, 393 - LS * LT]]); w = lambda z: cv2.warpAffine(z, M, (WW, HH), flags=cv2.INTER_AREA, borderMode=cv2.BORDER_REPLICATE)
+    cv = al > .97; near_ = low(old, cv, 1.2); old = np.where(cv[..., None], old, near_)      # رنگ لبه از خود فانوس، نه از دیوار کهنه
+    A = np.clip(w(al), 0, 1) * (yy >= 393); im = w(old) * (1 - .6 * np.exp(-np.clip(yy - 394, 0, 999) / 9))[..., None]
+    return o * (1 - A[..., None]) + im * A[..., None]
+
+yy_, xx_ = np.mgrid[0:HH, 0:WW]; T_KEEP = gf((dil(T2, 8) & ~(((xx_ > 566) & (yy_ < 116) | (yy_ > 206) & (xx_ > 440)) & ~dil(T2, 2))).astype(float), .7)[..., None]    # فقط حرف و سایه‌اش، نه ساقه‌های کنارش
+en_txt = engrave(bare, "Second Wind", 465.5, 174.5, 42, 233, 700, .3)
+for k, new, m, D, sc, c in (("second-fa", second_fa, dil(sprig, 4), (reg["second-fa"] - fa2) * T_KEEP, .76, (472, 158)), ("second-en", en_txt if TALL else bare, box(312, 82, 628, 226), en_txt - bare, .80, (465.5, 155))):
     A = np.array(W[k]); back = lambda a: cv2.warpAffine(a, A, (WW, HH), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE); a = np.clip(back(gf(m.astype(float), 1.5)), 0, 1)[..., None]
-    save(Image.fromarray(np.clip(load(k) * (1 - a) + back(new) * a + .5, 0, 255).astype(np.uint8)), k + ".webp", S0)
+    t = load(k) * (1 - a) + back(new) * a
+    if not TALL: t = flat(t, bare, D, sc, *c, 467, 320)
+    save(Image.fromarray(np.clip(t + .5, 0, 255).astype(np.uint8)), k + ".webp", S0)
