@@ -164,6 +164,7 @@ k===0?'آغاز':k===t.length-1?'پایان':fa(k)	k===0?'Start':k===t.length-1?
 صفحهٔ بعد	Next
 در حال باز کردن کتاب…	Opening the book…
 متن باز نشد. صفحه را تازه کن.	The text didn’t open. Refresh the page.
+این متن هنوز روی گوشی‌ات نیست. یک بار با اینترنت بازش کن.	This text isn’t saved on your phone yet. Open it once while you’re online.
 'ساده‌تر بگو','این تکه را ساده‌تر و کوتاه‌تر برایم توضیح بده.'	'Make it simpler','Explain this passage to me in simpler, shorter words.'
 'یک مثال بزن','برای این تکه یک مثال از زندگی روزمره بزن.'	'Give an example','Give me an example from everyday life for this passage.'
 'نگرش مخالف','نگرش مقابل این تکه چه می‌گوید؟ منصفانه و در قوی‌ترین شکلش.'	'The opposite view','What does the view opposite this passage say? Fairly, and in its strongest form.'
