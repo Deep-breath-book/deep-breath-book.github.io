@@ -499,6 +499,8 @@ body.nb #pl{padding-bottom:calc(60px + env(safe-area-inset-bottom))}body.nb.pl .
 body.pl .snd{bottom:calc(118px + env(safe-area-inset-bottom))}
 body.pl[data-view=read] #sheet{height:calc(100svh - 330px)}
 body.pl .ctl{padding-bottom:100px}body.pl .foot,body.pl #tocpage{margin-bottom:110px}body.pl #tour{bottom:calc(118px + env(safe-area-inset-bottom))}
+/* قدم موسیقی: پنجرهٔ راهنما بالای همان دکمه می‌نشیند، نه روی آن */
+#tour.abv,body.nb:not(.pl) #tour.abv{bottom:calc(82px + env(safe-area-inset-bottom))}body.pl #tour.abv{bottom:calc(186px + env(safe-area-inset-bottom))}body.nb.pl #tour.abv{bottom:calc(244px + env(safe-area-inset-bottom))!important}
 .exl{max-height:60vh;overflow:auto;font:400 1rem/2 "Noto Naskh Arabic",serif}.exl h4{margin:.8rem 0 .2rem;color:var(--gold2);font:700 .95rem Vazirmatn}.exl p{margin:0 0 .6rem}.exl small{color:var(--soft)}
 </style>
 <style id="wood">
@@ -940,7 +942,7 @@ const TOUR=[['emb','با هم نفس عمیق','نام «نفس عمیق» را 
 const tour=document.getElementById('tour');let ti=0,tourM=0,tourF=null;
 const tourMenu=o=>{if(o===!!tourM||!window.__more)return;tourM=o?1:0;window.__more(o)};
 function tourShow(){const [id,h,t]=TOUR[ti];const el=document.getElementById(id),mn=document.getElementById('more');tourMenu(!!(el&&mn.contains(el)&&(tourM||mn.hidden)));if(el)el.scrollIntoView({behavior:smooth(),block:'center'});
-  document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));if(el)el.classList.add('tourhl');
+  document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));if(el)el.classList.add('tourhl');tour.classList.toggle('abv',id==='sndBtn');
   tour.querySelector('h3').textContent=h;tour.querySelector('p').textContent=t;tour.querySelector('.tn').textContent=fa(ti+1)+' از '+fa(TOUR.length);
   tour.querySelector('#tNext').textContent=ti===TOUR.length-1?'شروع کنیم':'بعدی';if(tour.hidden)tourF=document.activeElement;tour.hidden=false;if(!tour.contains(document.activeElement))tour.focus({preventScroll:true})}
 function tourEnd(){tour.hidden=true;tourMenu(false);if(tourF&&tourF!==document.body)tourF.focus({preventScroll:true});tourF=null;document.querySelectorAll('.tourhl').forEach(x=>x.classList.remove('tourhl'));try{localStorage.setItem('nafas-tour','1')}catch(e){}scrollTo({top:0,behavior:smooth()})}
