@@ -210,8 +210,8 @@ for k, (v, u) in enumerate(seq):
     def lk(x, arrow_next):
         xv, xu = x
         nm = xu["title"] if xv == v else f"جلد {fa(xv)}، {xu['title']}"
-        return (f"<a href='/read/{vdir(xv)}/{xu['key']}'>بعدی: {html.escape(nm)} ←</a>" if arrow_next
-                else f"<a href='/read/{vdir(xv)}/{xu['key']}'>→ قبلی: {html.escape(nm)}</a>")
+        return (f"<a href='/read/{vdir(xv)}/{xu['key']}.html'>بعدی: {html.escape(nm)} ←</a>" if arrow_next
+                else f"<a href='/read/{vdir(xv)}/{xu['key']}.html'>→ قبلی: {html.escape(nm)}</a>")
     nav = '<nav class="pn">' + (lk(nxt, True) if nxt else "<span></span>") + (lk(prev, False) if prev else "<span></span>") + "</nav>"
     if v == 1:  # only refresh the nav of volume 1's last page
         p = f"{OUT}/read/v01/end.html"; t = open(p, encoding="utf-8").read()
@@ -269,6 +269,7 @@ for d, _, fs in os.walk(OUT):
         p = os.path.join(d, f); t = open(p, encoding="utf-8").read()
         ws = (400, 700, 800, 900) if os.path.relpath(p, OUT).startswith("app") else (400, 700, 800)   # خوانندهٔ قدیم وزن ۹۰۰ هم دارد
         t, k = OLDF.subn("<style>" + "".join(map(face, ws)) + "</style>\n", t); assert k == 1 and "jsdelivr" not in t, p
+        t = re.sub(r"""(href=(['"]))(/read/v\d\d/\w+)\2""", lambda m: m[1] + m[3] + (".html" if os.path.exists(f"{OUT}{m[3]}.html") else "") + m[2], t)   # جلد ۱ در netlify-original: پیوندها با .html، تا به مسیریابی میزبان وابسته نباشند
         if os.path.relpath(p, OUT).startswith("read"):   # عنوان فصل h1 و زیرعنوان‌ها h2 و h3 (شکلشان همان می‌ماند)؛ جای لمس پیوندهای کوچک ۴۴ پیکسل
             up = lambda m: m[1] + str(int(m[2]) - 1) + m[3]
             t = re.sub(r"(\.book h)([234])(\{)", up, t)
