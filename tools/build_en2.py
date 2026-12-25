@@ -6,7 +6,7 @@ usage: python3 tools/build_en2.py
 بعد از هر build_all.py + build_app2.py + to_github.py باید دوباره اجرا شود، چون docs از نو ساخته می‌شود.
 """
 import json, os, re, sys, hashlib, shutil, glob
-from seat_rule import seat_idx
+from seat_rule import seat_idx, seat_sum
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 SRC, FA, OUT = f"{ROOT}/src-en", f"{ROOT}/docs/data/book2", f"{ROOT}/docs/en"
 A2, AE = f"{HERE}/app2", f"{HERE}/app2_en"
@@ -49,7 +49,8 @@ for v in range(1, 11):
         vol.append(c); seats = []
         if key[0] == "c":
             idx = seat_idx(vv, key, f["b"])   # همان قاعدهٔ فارسی، روی بندهای فارسی
-            for i in idx:
+            for k, i in enumerate(idx):
+                if v > 1: seats.append([b[i][1], seat_sum(vv, key, k, f["b"], i, b)]); continue   # جلد ۱: نخستین جملهٔ پررنگ، جفت نوشتهٔ seats_v01.json
                 near = []
                 for tg, s in b[i + 1:]:
                     if tg != "p": break
