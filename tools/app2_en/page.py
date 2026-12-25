@@ -18,7 +18,7 @@ def build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE):
         assert x in h, ("missing", x[:90]); assert n is None or h.count(x) == n, (x[:60], h.count(x)); h = h.replace(x, y)
     h, k = re.subn(r"\.replace\(/[^/\n]*[\u0600-\u06FF][^/\n]*/g,'[^']*'\)", "", h); print("normalizers dropped:", k)
     rep("const norm=t=>t.", "const norm=t=>t.replace(/[\u2018\u2019]/g,\"'\").replace(/[\u201C\u201D]/g,'\"').", 1)   # جست‌وجوی انگلیسی: آپاستروف و گیومهٔ خمیده و صاف یکی حساب شوند
-    rep("[name=where]').value=ctxt||''", "[name=where]').value=ctxt||'English site'")
+    rep("new URLSearchParams(new FormData(f)).toString()", "(d=>{d.set('where',[d.get('where'),'English site'].filter(Boolean).join(' · '));return new URLSearchParams(d).toString()})(new FormData(f))", 1)   # نویسنده بداند از کدام زبان آمده؛ خانهٔ «کجای کتاب» خالی می‌ماند تا راهنمایش دیده شود
     miss = []
     for l in open(f"{AE}/ui.tsv", encoding="utf-8"):
         if "\t" not in l: continue
@@ -27,6 +27,7 @@ def build(A2, AE, OUT, D, NAMES, TOPICS, toc, cat, BASE):
         h = h.replace(x, y)
     if miss: print("ui strings not found:", miss)
     rep("' first results':' results'", "' first results':n===1?' result':' results'", 1); rep("fa(n)+' results'+'. '", "fa(n)+(n===1?' result':' results')+'. '", 1)   # «1 result»
+    rep("fa(n)+(n>=30?' first results':n===1?' result':' results')", "(n>=30?'First '+fa(n)+' results':fa(n)+(n===1?' result':' results'))", 1)
     h = h.replace("__HOURS__", str(round(sum(dur) / 60)))
     # زبان، جهت، نشانی‌ها
     rep('<html lang="fa" dir="rtl">', '<html lang="en" dir="ltr">')

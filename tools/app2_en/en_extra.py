@@ -2,16 +2,16 @@
 """نوشته‌های جدای سایت انگلیسی: نام صندلی‌های جلد ۱، مثال‌ها و خاطره‌ها، دربارهٔ نویسنده، برچسب منبع‌ها. ترجمهٔ Sia Agent."""
 import os, re
 SEATS1 = {
- "c01": ["the pragmatist", "the self-assured", "the nature believer", "the nurture believer", "the mystic", "self-maker and traditionalist"],
- "c02": ["the outlook believer", "the positive thinker", "the law-of-attraction believer", "the introspector", "the believer in words", "the fatalist"],
- "c03": ["the rationalist", "the heart-follower", "the confident graduate", "the believer in his-and-hers minds"],
- "c04": ["the relativist", "the science believer", "the person of faith"],
- "c05": ["the get-to-the-pointer", "the one-true-meaning view", "the power watcher", "the perspective seer", "the common-definition view"],
- "c06": ["the proof seeker", "the eyewitness", "number lover, number hater", "the fallacy spotter"],
- "c07": ["the everybody-says-so view", "the video believer", "the statistics believer"],
- "c08": ["the self-taught researcher", "the expert believer", "the expert skeptic"],
- "c09": ["the responsibility view", "the circumstances view", "the not-my-fault view", "the problem solver"],
- "c10": ["the debate avoider", "the skeptic", "the listener", "the undoubting"]}
+ "c01": ["Pragmatist", "Self-assured", "Nature believer", "Nurture believer", "Mystic", "Self-maker and traditionalist"],
+ "c02": ["Outlook believer", "Positive thinker", "Law-of-attraction believer", "Introspector", "Believer in words", "Fatalist"],
+ "c03": ["Rationalist", "Heart-follower", "Confident graduate", "Believer in his-and-hers minds"],
+ "c04": ["Relativist", "Science believer", "Person of faith"],
+ "c05": ["Get-to-the-pointer", "One-true-meaning view", "Power watcher", "Perspective seer", "Common-definition view"],
+ "c06": ["Proof seeker", "Eyewitness", "Number lover, number hater", "Fallacy spotter"],
+ "c07": ["Everybody-says-so view", "Video believer", "Statistics believer"],
+ "c08": ["Self-taught researcher", "Expert believer", "Expert skeptic"],
+ "c09": ["Responsibility view", "Circumstances view", "Not-my-fault view", "Problem solver"],
+ "c10": ["Debate avoider", "Skeptic", "Listener", "Undoubting"]}
 E = lambda t, x, s="": dict(t=t, x=x, s=s)
 EXTRA = {
  "c01": [E("The bees", "When our own Sia had just learned to walk, he stuck his finger into the beehive in the yard every single day. He got stung, ran to his mother for a kiss, and went back the next day. Until his father took the hive away. Now he says, “I don't look at pain as an enemy. I look at it as a teacher.” He says only the bees have changed. Some of them are people, some are circumstances, and some are his own hard decisions. Which of your bees are you running from, even though you know it taught you something?")],
