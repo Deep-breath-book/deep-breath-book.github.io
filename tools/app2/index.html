@@ -521,6 +521,7 @@ body.pl .ctl{padding-bottom:100px}body.pl .foot,body.pl #tocpage{margin-bottom:1
 .btn{border-image:var(--pg);color:#1a0b02;text-shadow:0 1px 0 rgba(255,236,180,.45)}
 .btn.line{border-image:var(--pw);color:#f6dea0;text-shadow:0 1px 2px #000}
 .btn:active{filter:brightness(1.12)}
+#dGo,#dAu{padding-block:17px 19px;text-wrap:balance}#dGo.lg,#dAu.lg{padding-block:24px 26px}   /* نام بلند فصل: پلاک با نوشته بلند می‌شود؛ یک‌سطری همان ۶۲ پیکسل است */
 /* دکمهٔ کوچک: همان قاب، بی گل */
 .askf .btn,.askai .btn,.dtools .btn,.row2 .btn,.edge .btn,.bact .btn:not(#lsBk),.tcard .btn{border-image:var(--fg);padding:0 .9rem;min-height:52px}
 .askai .btn,.dtools .btn,.row2 .btn.line,.edge .btn.line,.bact .btn.line:not(#lsBk){border-image:var(--fw)}
@@ -1008,8 +1009,8 @@ document.getElementById('abB').onclick=()=>{const w=document.getElementById('abT
 /* میز من */
 function deskUp(){const box=document.getElementById('desk');if(!box||!TOC)return;
   const last=(x=>x&&TOC[x.v]&&TOC[x.v][x.c]?x:null)(LS.get('nafas-last',null)),go=document.getElementById('dGo');
-  if(last){go.hidden=false;go.href='#'+HV(last.v)+'-r'+last.c;go.textContent='ادامه بده: '+V[last.v][0]+' · '+TOC[last.v][last.c][0]}else go.hidden=true;
-  const la=LS.get('nafas-aud',null),da=document.getElementById('dAu');if(la&&TOC[la.v]&&TOC[la.v][la.c]){da.hidden=false;da.textContent='ادامهٔ شنیدن: '+V[la.v][0]+' · '+TOC[la.v][la.c][0];da.onclick=()=>auLoad(la.v,la.c,la.k,0,la.t)}else da.hidden=true;
+  if(last){go.hidden=false;go.href='#'+HV(last.v)+'-r'+last.c;go.textContent='ادامه بده: '+V[last.v][0]+' · '+TOC[last.v][last.c][0];go.classList.toggle('lg',go.textContent.length>48)}else go.hidden=true;
+  const la=LS.get('nafas-aud',null),da=document.getElementById('dAu');if(la&&TOC[la.v]&&TOC[la.v][la.c]){da.hidden=false;da.textContent='ادامهٔ شنیدن: '+V[la.v][0]+' · '+TOC[la.v][la.c][0];da.classList.toggle('lg',da.textContent.length>48);da.onclick=()=>auLoad(la.v,la.c,la.k,0,la.t)}else da.hidden=true;
   if(last){const g=document.getElementById('goB');g.href='#'+HV(last.v)+'-r'+last.c;g.textContent='ادامه بده'}
   const D=LS.get('nafas-done',{}),pr=document.getElementById('dProg');pr.innerHTML='';
   V.slice(0,10).forEach((v,i)=>{const tot=TOC[i].length,dn=(D[String(i+1)]||[]).length,p=Math.round(dn*100/tot);const a=document.createElement('a');a.href='#'+HV(i);a.className='ring';a.style.setProperty('--p',p);a.style.setProperty('--lc',LEATHER[i]);
