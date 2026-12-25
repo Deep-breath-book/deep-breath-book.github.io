@@ -779,7 +779,11 @@ const moved=()=>{keepPos();const h=location.hash.replace(/-b\d+(o\d+)?$/,'');if(
 const settle=()=>{if(pages.length&&!readV.hidden&&(AN.p!=null||AN.e)){keepPos();savePos()}};
 const pgKey=()=>[curV,ch,sheet.clientWidth,sheet.clientHeight,meas.clientWidth,ST.fz,ST.lh,ST.ff,(document.fonts?[...document.fonts]:[]).filter(x=>x.status==='loaded').length].join();
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
-const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'$1');
+/* نشانه‌های متن (**پررنگ** و *تأکید*) پیش از بریدن صفحه، با همان درازا، به نشانهٔ خصوصی بدل می‌شوند؛ پس جمله‌ای که میان دو صفحه نصف شود در هر دو نیمه درست بسته و باز می‌شود و شمارهٔ حرف‌ها (o) همان شمارهٔ متن خام می‌ماند */
+const mark=s=>s.replace(/\*\*(.+?)\*\*/g,'\uE000\uE000$1\uE001\uE001').replace(/\*(.+?)\*/g,'\uE002$1\uE002');
+const mOpen=(m,o)=>{const i=m.lastIndexOf('\uE000',o-1);return o>0&&i>=0&&m.lastIndexOf('\uE001',o-1)<i};
+const mSeg=(m,a,z)=>((mOpen(m,a)?'<b>':'')+esc(m.slice(a,z)).replace(/\uE000\uE000/g,'<b>').replace(/\uE001\uE001/g,'</b>').replace(/\uE002/g,'')+(mOpen(m,z)?'</b>':'')).replace(/<b><\/b>/g,'');
+const inl=s=>{const m=mark(s);return mSeg(m,0,m.length)};
 function blockEl(b,bi){const tag={p:'p',h2:'h2',h3:'h3',q:'blockquote',li:'p'}[b[0]]||'p';const e=document.createElement(tag);if(b[0]==='li')e.className='li';e.innerHTML=inl(b[1]);if(bi!=null)e.dataset.b=bi;return e}
 /* عنوان بلند: اول بیضی قاب پهن می‌شود، بعد اگر لازم بود حرف کمی ریز */
 function fitSar(){const t=document.getElementById('sart'),o=document.getElementById('sarov'),W=document.getElementById('sar').offsetWidth;t.style.whiteSpace='nowrap';t.style.paddingInline='0';t.style.fontSize='';o.removeAttribute('transform');if(!W)return;
@@ -793,12 +797,12 @@ function paginate(){const C=VOL[ch];const sar=document.getElementById('sar');sar
   for(const [bi,b] of C.b.entries()){let e=blockEl(b,bi);meas.appendChild(e);if(fits()){put(bi,0,e.outerHTML);continue}
     meas.removeChild(e);
     if(b[0]==='h2'||b[0]==='h3'){if(cur.length)flush();meas.appendChild(e);put(bi,0,e.outerHTML);continue}
-    let words=b[1].split(' '),off=0;
+    const m=mark(b[1]);let words=m.split(' '),off=0;const seg=n=>mSeg(m,off,off+words.slice(0,n).join(' ').length);
     while(words.length){const e2=blockEl([b[0],''],bi);meas.appendChild(e2);let lo=0,hi=words.length;
-      while(lo<hi){const mid=Math.ceil((lo+hi)/2);e2.innerHTML=inl(words.slice(0,mid).join(' '));if(fits())lo=mid;else hi=mid-1}
+      while(lo<hi){const mid=Math.ceil((lo+hi)/2);e2.innerHTML=seg(mid);if(fits())lo=mid;else hi=mid-1}
       if(lo===0){meas.removeChild(e2);if(cur.length){flush();continue}lo=1}
-      e2.innerHTML=inl(words.slice(0,lo).join(' '));if(lo<words.length)e2.classList.add('cont');put(bi,off,e2.outerHTML);off+=words.slice(0,lo).join(' ').length+1;words=words.slice(lo);if(words.length)flush()}}
-  if(cur.length)pages.push(cur);PO=[];let s=0;const d=document.createElement('div');for(const p of pages){PO.push(s);d.innerHTML=p.join('');s+=d.textContent.length}}
+      e2.innerHTML=seg(lo);if(lo<words.length)e2.classList.add('cont');put(bi,off,e2.outerHTML);off+=words.slice(0,lo).join(' ').length+1;words=words.slice(lo);if(words.length)flush()}}
+  if(cur.length)pages.push(cur);const O=offs(C);PO=PA.map(([b,o])=>O[b]+mark(C.b[b][1]).slice(0,o).replace(/[\uE000-\uE002]/g,'').length)}
 function drawPage(dir){const C=VOL[ch],pg=document.getElementById('pg');pg.classList.remove('l','r');void pg.offsetWidth;if(dir)pg.classList.add(dir);
   document.getElementById('sar').hidden=pi!==0;
   {const rn=document.getElementById('run');rn.textContent=pi?(V[curV][0]+' · '+C.t):'';if(pi){rn.setAttribute('role','heading');rn.setAttribute('aria-level','1')}else{rn.removeAttribute('role');rn.removeAttribute('aria-level')}}
