@@ -796,7 +796,8 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitSar);
 if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',fitSar);
 function paginate(){const C=VOL[ch];const sar=document.getElementById('sar');sar.hidden=false;document.getElementById('sart').textContent=C.t;fitSar();sheet.style.setProperty('--sar',(sar.offsetHeight+16)+'px');
   meas.innerHTML='';meas.className='pbody first';pages=[];PA=[];FK=pgKey();let cur=[];const put=(b,o,h)=>{if(!cur.length)PA.push([b,o]);cur.push(h)};const fits=()=>meas.scrollHeight<=meas.clientHeight+1;
-  const flush=()=>{pages.push(cur);cur=[];meas.innerHTML='';meas.className='pbody'};
+  /* عنوانی که ته صفحه تنها می‌ماند با متنش به صفحهٔ بعد می‌رود */
+  const flush=()=>{let k=cur.length;while(k&&/^<h/.test(cur[k-1]))k--;if(!k)k=cur.length;const h=cur.slice(k);pages.push(cur.slice(0,k));cur=[];meas.innerHTML=h.join('');meas.className='pbody';h.forEach(x=>put(+/data-b="(\d+)"/.exec(x)[1],0,x))};
   for(const [bi,b] of C.b.entries()){let e=blockEl(b,bi);meas.appendChild(e);if(fits()){put(bi,0,e.outerHTML);continue}
     meas.removeChild(e);
     if(b[0]==='h2'||b[0]==='h3'){if(cur.length)flush();meas.appendChild(e);put(bi,0,e.outerHTML);continue}
