@@ -373,7 +373,7 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
 .wait{color:#5a4012;text-align:center}
 /* صفحهٔ کتاب */
 .rwrap{padding:.8rem .7rem 0;display:flex;flex-direction:column;align-items:center}
-#sheet:not(.night){background:url(/app/img/page-01.webp) center/100% 100% no-repeat;filter:brightness(.88) saturate(.85)}#sheet:not(.night)::before{display:none}
+#sheet:not(.night){background:#dccda9 url(/app/img/page-01.webp) center/100% 100% no-repeat;filter:brightness(.88) saturate(.85)}#sheet:not(.night)::before{display:none}
 #sheet{width:min(100%,34rem);height:calc(100svh - 240px);min-height:440px;overflow:hidden}
 #pg{position:absolute;inset:48px 32px 44px}
 #pg.l{animation:pl .45s ease}#pg.r{animation:pr .45s ease}
@@ -1143,7 +1143,7 @@ const s2D=document.getElementById('s2D');
 s2D.querySelector('[data-close]').onclick=()=>s2D.close();
 if(/netlify\.app$/.test(location.hostname))document.body.classList.add('nb');
 route();sndUI();plP.innerHTML=ICO.play;
-if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js',{scope:'/'}).catch(()=>{});navigator.serviceWorker.ready.then(g=>g.active&&g.active.postMessage({keep:['/','/app/img/shelf-06.webp','/app/img/second-fa.webp?v=2','/app/table.webp','/app/img/ai-chatgpt.webp','/app/img/ai-claude.webp','/app/img/pl-gold.webp','/app/img/pl-wood.webp','/app/img/fr-panel.webp','/app/fonts/vazirmatn-300.woff2','/app/fonts/vazirmatn-400.woff2','/app/fonts/vazirmatn-700.woff2','/app/fonts/vazirmatn-800.woff2','/app/fonts/naskh-400.woff2','/app/fonts/naskh-600.woff2','/app/fonts/naskh-700.woff2'].concat(performance.getEntriesByType('resource').map(x=>x.name).filter(n=>n.indexOf(location.origin+'/')===0))})).catch(()=>{})});
+if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js',{scope:'/'}).catch(()=>{});navigator.serviceWorker.ready.then(g=>g.active&&g.active.postMessage({keep:['/','/app/img/shelf-06.webp','/app/img/second-fa.webp?v=2','/app/table.webp','/app/img/ai-chatgpt.webp','/app/img/ai-claude.webp','/app/img/pl-gold.webp','/app/img/pl-wood.webp','/app/img/fr-panel.webp','/app/img/page-01.webp','/app/img/fr-gold.webp','/app/img/fr-wood.webp','/app/img/fr-field.webp','/app/fonts/vazirmatn-300.woff2','/app/fonts/vazirmatn-400.woff2','/app/fonts/vazirmatn-700.woff2','/app/fonts/vazirmatn-800.woff2','/app/fonts/naskh-400.woff2','/app/fonts/naskh-600.woff2','/app/fonts/naskh-700.woff2'].concat(performance.getEntriesByType('resource').map(x=>x.name).filter(n=>n.indexOf(location.origin+'/')===0))})).catch(()=>{})});
 
 (()=>{const b=document.getElementById('moreB'),m=document.getElementById('more'),x=document.getElementById('moreX');
 /* منو باز است: بقیهٔ صفحه از دسترس صفحه‌کلید و صفحه‌خوان بیرون می‌رود (جز پنجره‌ها و راهنما) */
