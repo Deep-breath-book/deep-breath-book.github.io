@@ -44,21 +44,52 @@ def lexicon():
                 rules.append((a.strip(), b.strip()))
     return rules
 
-def apply_lex(text, rules):
+# حرف‌ها و اِعراب فارسی و عربی؛ نشانه‌های ، ؛ ؟ و رقم‌ها عمداً بیرون‌اند تا «کج،» و «کج؟» هم کلمهٔ کامل حساب شوند.
+LET = "\u0620-\u065F\u066E-\u06D3\u06D5\u06FA-\u06FF\u0670"
+EDGE = LET + "\u200cA-Za-z"   # لبهٔ سخت: نیم‌فاصله و حرف لاتین هم جزو کلمه است
+_LEXC = {}
+
+def _edged(key):
+    """الگوی «همین متن، ولی نه وسط کلمه‌ای بلندتر» (لبه‌ای که نشانه‌گذاری باشد آزاد است)."""
+    pre = f"(?<![{EDGE}])" if re.match(f"[{EDGE}]", key[0]) else ""
+    post = f"(?![{EDGE}])" if re.match(f"[{EDGE}]", key[-1]) else ""
+    return pre + re.escape(key) + post
+
+def _compile(rules):
+    """قاعده‌ها را یک بار آماده می‌کند: اول عبارت‌ها (بلندتر جلوتر، همه در یک گذر)، بعد کلمه‌ها به ترتیب فایل."""
+    phrases = {a: b for a, b in rules if " " in a and not a.startswith("|")}
+    ph = None
+    if phrases:
+        keys = sorted(phrases, key=lambda k: (-len(k), k))
+        ph = (re.compile("|".join(_edged(k) for k in keys)), phrases)
+    words = []
     for a, b in rules:
-        if a.startswith("|"):  # فقط خود کلمه، نه وقتی بخشی از کلمهٔ دیگر است (کج، نه کجا)
-            text = re.sub(r"(?<![\u0600-\u06FF])" + re.escape(a[1:]) + r"(?![\u0600-\u06FF])", b, text)
-        else:
-            text = text.replace(a, b)
+        if a.startswith("||"):    # کلمهٔ کامل، و نه چسبیده با نیم‌فاصله به چیزی (دی، نه دی‌ان‌ای)
+            words.append((re.compile(_edged(a[2:])), b))
+        elif a.startswith("|"):   # فقط خود کلمه، نه وقتی بخشی از کلمهٔ دیگر است (کج، نه کجا)؛ نیم‌فاصله مرز است
+            words.append((re.compile(f"(?<![{LET}])" + re.escape(a[1:]) + f"(?![{LET}])"), b))
+        elif " " not in a:
+            words.append((a, b))
+    return ph, words
+
+def apply_lex(text, rules):
+    key = id(rules)
+    if key not in _LEXC or _LEXC[key][0] is not rules:
+        _LEXC[key] = (rules, _compile(rules))
+    ph, words = _LEXC[key][1]
+    if ph:  # قاعده‌های بافتی: عبارت دو تا چند کلمه‌ای، عیناً مثل متن
+        text = ph[0].sub(lambda m: ph[1][m.group(0)], text)
+    for a, b in words:
+        text = a.sub(lambda m, b=b: b, text) if hasattr(a, "sub") else text.replace(a, b)
     return text
 
 def speakable(text):
     """آماده کردن متن برای گوش: نام‌های لاتین داخل پرانتز (که فارسی‌شان پیش از آن آمده) حذف،
-    سه‌نقطه و خط فاصله و / به مکث یا «یا» تبدیل."""
+    سه‌نقطه و خط فاصله و / (مرز دو مصراع) به مکث تبدیل."""
     for _ in range(3):
         text = re.sub(r"\s*\([^()]*[A-Za-z][^()]*\)", "", text)
     text = text.replace("DNA", "دی‌اِن‌اِی")
-    text = re.sub(r"\s/\s", " یا ", text)
+    text = re.sub(r"\s/\s", "، ", text)  # در این کتاب «/» مرز دو مصراع شعر است؛ مکث، نه «یا»
     return text
 
 def speakable_en(text):
@@ -127,8 +158,63 @@ def pieces(only):
             continue
         yield vol, pid, f
 
+# ───── خودآزمایی فهرست تلفظ:  python3 tools/tts/make_audio.py --selftest ─────
+_OLD_RULES = [("هوس", "هَوَس"), ("خلأ", "خَلَأ"), ("|کج", "کَج"), ("|مفت", "مُفت")]
+
+def _legacy_spoken(text):
+    """متن گفتاری به روش پیش از قاعده‌های بافتی (چهار قاعدهٔ قدیمی و «/» = «یا»)، برای مقایسه."""
+    for a, b in _OLD_RULES:
+        if a.startswith("|"):
+            text = re.sub(r"(?<![\u0600-\u06FF])" + re.escape(a[1:]) + r"(?![\u0600-\u06FF])", b, text)
+        else:
+            text = text.replace(a, b)
+    for _ in range(3):
+        text = re.sub(r"\s*\([^()]*[A-Za-z][^()]*\)", "", text)
+    text = text.replace("DNA", "دی‌اِن‌اِی")
+    return re.sub(r"\s/\s", " یا ", text)
+
+def selftest():
+    ok = True
+    def check(name, got, want):
+        nonlocal ok
+        good = got == want; ok = ok and good
+        print(("✓ " if good else "✗ ") + name + ("" if good else f"\n    شد:   {got}\n    باید: {want}"))
+    old = list(_OLD_RULES)
+    # ۱) قاعده‌های قدیمی مثل قبل
+    check("قاعده‌های قدیمی مثل قبل", apply_lex("هوس کرد. خلأ بود. کج نشست و کجا رفت؟ مفت نیست، مفتی هم نیست.", old),
+          "هَوَس کرد. خَلَأ بود. کَج نشست و کجا رفت؟ مُفت نیست، مفتی هم نیست.")
+    check("کلمهٔ کامل پیش از ، و ؟ هم می‌گیرد (ایراد قدیمی)", apply_lex("کج، کج؟ کج‌تر. کجا", old), "کَج، کَج؟ کَج‌تر. کجا")
+    # ۲) قاعدهٔ بافتی بر قاعدهٔ کلمه‌ای مقدم است
+    r = [("|مرد", "مَرد"), ("پدرم مرد", "پدرم مُرد"), ("پدرم مرد خوبی", "پدرم مَردِ خوبی")]
+    check("قاعدهٔ بافتی جلوتر از قاعدهٔ کلمه", apply_lex("پدرم مرد. آن مرد آمد.", r), "پدرم مُرد. آن مَرد آمد.")
+    check("عبارت بلندتر جلوتر از کوتاه‌تر", apply_lex("پدرم مرد خوبی بود.", r), "پدرم مَردِ خوبی بود.")
+    check("نشانه‌گذاری کنار عبارت مانع نیست", apply_lex("«پدرم مرد،» گفت.", r), "«پدرم مُرد،» گفت.")
+    # ۳) هیچ قاعده‌ای وسط کلمهٔ بلندتر نمی‌گیرد
+    r = [("|کرم", "کِرم"), ("در گل", "در گِل"), ("||دی", "دِی")]
+    check("«کرم» در «مکرم» و «کرمان» نمی‌گیرد", apply_lex("مکرم از کرمان کرم آورد", r), "مکرم از کرمان کِرم آورد")
+    check("عبارت وسط کلمه نمی‌گیرد", apply_lex("مادر گل خرید؛ در گل‌ها گشت؛ در گلدان؛ در گل ماند.", r), "مادر گل خرید؛ در گل‌ها گشت؛ در گلدان؛ در گِل ماند.")
+    check("«||» با نیم‌فاصله نمی‌گیرد", apply_lex("دی آمد. دی‌ان‌ای. دیروز.", r), "دِی آمد. دی‌ان‌ای. دیروز.")
+    check("«/» میان دو مصراع مکث است، نه «یا»", speakable("توانا بود هر که دانا بود / ز دانش دل پیر برنا بود"), "توانا بود هر که دانا بود، ز دانش دل پیر برنا بود")
+    # ۴) همهٔ کتاب: تکه‌ای که هیچ کلیدی ندارد باید بایت به بایت مثل قبل بماند
+    rules = lexicon()
+    keys = [a.lstrip("|") for a, b in rules]
+    same = changed = wrong = 0; chars = 0
+    for vol, pid, f in pieces([]):
+        t = book_text(f.read_text(encoding="utf-8"))
+        new, was = speakable(apply_lex(t, rules)), _legacy_spoken(t)
+        if new == was: same += 1; continue
+        changed += 1; chars += len(new)
+        if not (any(k in t for k in keys) or re.search(r"\s/\s", t) or re.search(r"(?:کج|مفت)[،؛؟]", t)):
+            wrong += 1; print("✗ بی هیچ کلیدی عوض شده:", pid)
+    ok = ok and wrong == 0
+    print(("✓ " if wrong == 0 else "✗ ") + f"همهٔ کتاب: {same} تکه بایت به بایت مثل قبل، {changed} تکه عوض‌شده ({chars} حرف)، {wrong} تکه بی‌دلیل عوض‌شده")
+    print("خودآزمایی درست بود." if ok else "خودآزمایی ایراد دارد.")
+    return 0 if ok else 1
+
 def main():
     global LANG, TEXT, MANDIR
+    if "--selftest" in sys.argv:
+        raise SystemExit(selftest())
     ap = argparse.ArgumentParser()
     ap.add_argument("--voices", default="farid")
     ap.add_argument("--rate", default="-5%")
