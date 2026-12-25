@@ -246,3 +246,4 @@ mmss(au.currentTime)+' از '+mmss(au.duration)	mmss(au.currentTime)+' / '+mmss(
 'جلد '+ORD	'Volume '+ORD
 "جلد ${ORD[i]}	"Volume ${ORD[i]}
 نفس عمیق	Deep Breath
+'سؤال این فصل'	'This chapter asks'

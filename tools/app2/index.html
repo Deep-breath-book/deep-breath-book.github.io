@@ -887,10 +887,12 @@ function tfill(f){tmed.classList.add('swap');setTimeout(()=>{tmi.innerHTML='';f(
 function tEl(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;tT.appendChild(e);return e}
 /* کارت نگرش زیر میز: همان tEl و viewBtns، فقط مقصد عوض می‌شود */
 function tcardHide(){tcard.hidden=true;tcard.innerHTML=''}
-function tcardFill(f){tcard.innerHTML='';tT=tcard;try{f()}finally{tT=tmi}tcard.hidden=false;
+function tcardFill(f,still){tcard.innerHTML='';tT=tcard;try{f()}finally{tT=tmi}tcard.hidden=false;if(still)return;   /* راوی: کارت سؤال فصل از اول آنجاست، صفحه نمی‌لغزد */
   requestAnimationFrame(()=>{const r=tcard.getBoundingClientRect();if(r.top<8||r.bottom>innerHeight-80)tcard.scrollIntoView({behavior:smooth(),block:r.height>innerHeight-100?'start':'nearest'})})}
 function tname(lab,x){const b=tEl('b',lab?'nm':'qt',x);if(lab&&b.scrollHeight>b.clientHeight+1)b.classList.add('sm')}
-function narr(){const [n,q]=TOC[tv][tc];tfill(()=>{tEl('p','k','راوی · فصل '+fa(tc)+' از جلد '+ORD[tv]);tEl('b','',n);tEl('p','',q);const a=tEl('a','','این فصل را بخوان');a.href='#'+HV(tv)+'-r'+tc})}
+/* راوی مثل نگرش‌هاست: نام در بیضی، حرف کامل (سؤال فصل) در کارت زیر میز */
+function narr(){const [n,q]=TOC[tv][tc];tfill(()=>{tEl('p','k','راوی · فصل '+fa(tc)+' از جلد '+ORD[tv]);tname(1,n);const a=tEl('a','','این فصل را بخوان');a.href='#'+HV(tv)+'-r'+tc});
+  tcardFill(()=>{tEl('p','k','سؤال این فصل').id='tcK';tEl('p','',q)},1)}
 function seatTable(){const [n,q,S]=TOC[tv][tc];seatsEl.innerHTML='';tcardHide();const pos=MAP[Math.min(8,S.length)]||[];
   const mk=(i,txt,cls,fn,label)=>{const b=document.createElement('button');b.type='button';b.className='seat'+(cls?' '+cls:'');const sp=document.createElement('span');sp.textContent=txt;b.appendChild(sp);
     b.style.left=Math.min(84,Math.max(16,P[i][0]))+'%';b.style.top=(P[i][1]-2.6)+'%';b.setAttribute('aria-label',label);b.setAttribute('aria-pressed','false');if(!cls)b.setAttribute('aria-controls','tcard');
@@ -1181,7 +1183,7 @@ const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o);document.body.classL
 window.__more=set;b.addEventListener('click',()=>set(true));x.addEventListener('click',()=>set(false));
 addEventListener('keydown',e=>{if(e.key!=='Escape'||e.defaultPrevented||document.querySelector('dialog[open]'))return;if(!m.hidden){set(false);return}
   /* کارت نگرش: بسته می‌شود و صفحه‌کلید به همان صندلی برمی‌گردد */
-  if(!tcard.hidden&&!home.hidden&&tcard.parentNode.contains(document.activeElement)){const s=seatsEl.querySelector('.seat[aria-pressed=true]');tcardHide();narr();if(s){s.setAttribute('aria-pressed','false');s.focus({preventScroll:true})}}});
+  if(!tcard.hidden&&!home.hidden&&tcard.parentNode.contains(document.activeElement)){const s=seatsEl.querySelector('.seat[aria-pressed=true]');if(s){tcardHide();narr();s.setAttribute('aria-pressed','false');s.focus({preventScroll:true})}}});
 addEventListener('hashchange',()=>{if(!m.hidden&&home.hidden)set(false)});
 m.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a)set(false)});})();
 (()=>{const mq=matchMedia('(orientation:landscape) and (max-height:560px)');let t0=0,x0=0;
