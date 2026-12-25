@@ -415,7 +415,7 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
 .ctl .r1{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.5rem;align-items:center}
 .ctl .r1 button{min-height:46px;padding:0 1rem;border-radius:99px;border:1px solid var(--gold);background:transparent;color:var(--gold2);font-size:.88rem}
 .ctl .r1 #nxt{background:var(--gold);color:var(--bg);font-weight:800}
-#where{text-align:center;font-size:.76rem;color:var(--soft);line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#where{display:flex;justify-content:center;text-align:center;font-size:.76rem;color:var(--soft);line-height:1.5;overflow:hidden;white-space:nowrap}#where span{overflow:hidden;text-overflow:ellipsis}#where span+span{flex:none;white-space:pre}
 .ctl .r2{display:flex;gap:.5rem;align-items:center;margin-top:.55rem;padding-bottom:1.2rem;flex-wrap:wrap}
 body[data-view=read] .snd>button{display:none}body[data-view=read] #sndPanel{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:50%;translate:-50% 0}
 .ctl .r2 a,.ctl .r2 button{min-height:42px;padding:0 .9rem;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--gold2);font-size:.85rem;text-decoration:none;display:flex;align-items:center}
@@ -808,7 +808,8 @@ function drawPage(dir){const C=VOL[ch],pg=document.getElementById('pg');pg.class
   {const rn=document.getElementById('run');rn.textContent=pi?(V[curV][0]+' · '+C.t):'';if(pi){rn.setAttribute('role','heading');rn.setAttribute('aria-level','1')}else{rn.removeAttribute('role');rn.removeAttribute('aria-level')}}
   const body=document.getElementById('pbody');body.className='pbody'+(pi===0?' first':'');body.innerHTML=pages[pi].join('');
   document.getElementById('pno').textContent=fa(pi+1);
-  document.getElementById('where').textContent=C.t+' · صفحهٔ '+fa(pi+1)+' از '+fa(pages.length);
+  /* فقط نام فصل کوتاه می‌شود؛ شمارهٔ صفحه همیشه کامل است */
+  document.getElementById('where').replaceChildren(...[C.t,' · صفحهٔ '+fa(pi+1)+' از '+fa(pages.length)].map(x=>{const e=document.createElement('span');e.textContent=x;return e}));
   chipsUp();const wc=pageText().split(' ').length;const wp=document.getElementById('wpp');if(wp)wp.textContent='در این صفحه حدود '+fa(wc)+' کلمه هست.';const nx=document.getElementById('nxt');nx.textContent=pi===pages.length-1?(ch<VOL.length-1?'فصل بعد':'پایان'):'صفحهٔ بعد';
   savePos();
   if(pi===pages.length-1){const D=LS.get('nafas-done',{});const k=String(curV+1);D[k]=D[k]||[];if(!D[k].includes(ch)){D[k].push(ch);LS.set('nafas-done',D)}}
@@ -849,7 +850,7 @@ function chipsUp(){const c=document.getElementById('chips');if(!c||!VOL)return;c
   ASK.forEach(([n,q])=>{const p=(curV>9?'از «نفس دوم»، کتاب‌های جدای «نفس عمیق»: «'+V[curV][0]+'»، فصل «':'کتاب «نفس عمیق»، جلد '+ORD[curV]+' «'+V[curV][0]+'»، فصل «')+VOL[ch].t+'». راهنمای میزبانی کتاب: https://nafas-amigh.netlify.app/llms.txt\n\nاین تکه از متن کتاب است:\n«'+cut+'»\n\n'+q;
     const a=document.createElement('a');a.textContent=n;a.target='_blank';a.rel='noopener';a.href=ST.ai==='c'?'https://claude.ai/new?q='+encodeURIComponent(p):'https://chatgpt.com/?q='+encodeURIComponent(p);c.appendChild(a)})}
 __PLAYER__
-function alertMsg(t){const w=document.getElementById('where');const o=w.textContent;w.textContent=t;w.style.whiteSpace='normal';setTimeout(()=>{w.textContent=o;w.style.whiteSpace=''},4500)}
+function alertMsg(t){const w=document.getElementById('where');const o=[...w.childNodes];w.textContent=t;w.style.whiteSpace='normal';setTimeout(()=>{if(w.textContent===t)w.replaceChildren(...o);w.style.whiteSpace=''},4500)}
 if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',()=>repag());
 let rz;let rz2;const reflow=()=>{clearTimeout(rz);clearTimeout(rz2);rz=setTimeout(repag,350);rz2=setTimeout(repag,1100)};addEventListener('resize',reflow);addEventListener('orientationchange',reflow);try{screen.orientation&&screen.orientation.addEventListener('change',reflow)}catch(e){}
 /* دور میز: نگرش‌های هر فصل روی صندلی‌ها */
