@@ -51,7 +51,7 @@
 وارد کردن کد	Enter code
 کد انتقال	Transfer code
 یک کلمه یا یک سؤال بنویس. در متن همهٔ کتاب‌ها می‌گردیم، یا هوش مصنوعی خودت از روی کتاب خلاصه می‌دهد.	Type a word or a question. We search every book, or your own AI sums up what the book says.
-مثلاً: قانون جذب، کوروش، چرا باور می‌کنیم؟	For example: free will, Cyrus, why do we believe?
+مثلاً: قانون جذب، کوروش	Try: free will, Cyrus
 >بگرد<	>Search<
 بپرس از ChatGPT	Ask ChatGPT
 بپرس از Claude	Ask Claude
@@ -127,7 +127,7 @@ aria-label="پخش صدای کتاب"	aria-label="Book audio player"
 کجای کتاب<	Where in the book<
 مثلاً جلد ۴، فصل ۲	For example: Volume 4, Chapter 2
 <label>متن<	<label>Message<
-هر چه می‌خواهی بگو. اگر خلاصهٔ گفتگو با هوش مصنوعی داری، اینجا بچسبان.	Say anything you like. If you have a summary of an AI chat, paste it here.
+حرفت، یا خلاصهٔ گفتگویت با هوش مصنوعی	Your thoughts, or a summary of an AI chat
 لینک گفتگو با هوش مصنوعی (اختیاری). در ChatGPT یا Claude دکمهٔ Share را بزن.	Link to an AI chat (optional). In ChatGPT or Claude, tap Share.
 "لینک را اینجا بچسبان"	"Paste the link here"
 ایمیل، اگر جواب می‌خواهی (اختیاری)	Email, if you’d like a reply (optional)

@@ -318,7 +318,7 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
   <section class="blk" id="ask">
     <h2 class="sh">از کتاب بپرس</h2>
     <p class="sub">یک کلمه یا یک سؤال بنویس. در متن همهٔ کتاب‌ها می‌گردیم، یا هوش مصنوعی خودت از روی کتاب خلاصه می‌دهد.</p>
-    <form id="askF" class="askf"><input id="askQ" type="search" aria-label="از کتاب بپرس" placeholder="مثلاً: قانون جذب، کوروش، چرا باور می‌کنیم؟" autocomplete="off"><button type="submit" class="btn" style="max-width:none">بگرد</button></form>
+    <form id="askF" class="askf"><input id="askQ" type="search" aria-label="از کتاب بپرس" placeholder="مثلاً: قانون جذب، کوروش" autocomplete="off"><button type="submit" class="btn" style="max-width:none">بگرد</button></form>
     <div class="askai"><button type="button" class="btn line" id="askG"><img class="aiic" src="/app/img/ai-chatgpt.webp" alt="" width="96" height="96" loading="lazy">بپرس از ChatGPT</button><button type="button" class="btn line" id="askC"><img class="aiic" src="/app/img/ai-claude.webp" alt="" width="96" height="96" loading="lazy">بپرس از Claude</button></div>
     <div id="askRes"></div>
   </section>
@@ -622,7 +622,7 @@ dialog h3,#tour h3{text-align:center;color:#f0d08a;font-size:1.15rem}
   <input type="hidden" name="form-name" value="feedback"><p hidden><input name="website" tabindex="-1" autocomplete="off"></p>
   <label>نوعش<select name="kind"><option>نظر</option><option>اشتباه</option><option>سؤال</option><option>خلاصهٔ گفتگو با هوش مصنوعی</option></select></label>
   <label>کجای کتاب<input name="where" placeholder="مثلاً جلد ۴، فصل ۲"></label>
-  <label>متن<textarea name="text" required placeholder="هر چه می‌خواهی بگو. اگر خلاصهٔ گفتگو با هوش مصنوعی داری، اینجا بچسبان."></textarea></label>
+  <label>متن<textarea name="text" required placeholder="حرفت، یا خلاصهٔ گفتگویت با هوش مصنوعی"></textarea></label>
   <label>لینک گفتگو با هوش مصنوعی (اختیاری). در ChatGPT یا Claude دکمهٔ Share را بزن.<input name="chat" type="url" placeholder="لینک را اینجا بچسبان"></label>
   <label>ایمیل، اگر جواب می‌خواهی (اختیاری)<input name="email" type="email"></label>
   <div class="row2"><button type="button" class="btn line" data-close>بستن</button><button type="submit" class="btn">بفرست</button></div><p class="small fberr" role="alert" hidden>پیام نرسید. اینترنت را ببین و کمی بعد دوباره بزن. متنت همین‌جا می‌ماند.</p>
