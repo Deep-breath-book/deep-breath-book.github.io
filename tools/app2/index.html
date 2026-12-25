@@ -981,7 +981,7 @@ function getGL(){return GLP||(GLP=fetch('/data/book2/gloss.json?v=__VER__').then
 /* واژه فقط وقتی خط می‌گیرد که خودش باشد، نه تکه‌ای از کلمهٔ دیگر («قیاس» در «مقیاس»، «کارما» در «کارمان»). پسوندهای ساده (ی، ت، ش، م، ست؛ s و es) و پسوند با نیم‌فاصله آزادند */
 const glAt=(t,w)=>{for(let i=t.indexOf(w);i>=0;i=t.indexOf(w,i+1))if(!/[\p{L}\u200c]$/u.test(t.slice(0,i))&&/^(?:\u0633\u062a|\u06cc\u06cc|[\u06cc\u062a\u0634\u0645]|e?s)?(?!\p{L})/u.test(t.slice(i+w.length)))return i;return -1};
 function glossMark(body){if(!GL)return;const seen=new Set();const tw=document.createTreeWalker(body,NodeFilter.SHOW_TEXT);const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
-  for(const n of nodes){let t=n.nodeValue;for(const g of GL){if(seen.has(g[0])||g[6]&&curV!==g[3]-1)continue;const i=glAt(t,g[0]);if(i<0)continue;seen.add(g[0]);
+  for(const n of nodes){let t=n.nodeValue;for(const g of GL){if(seen.has(g[0])||g[6]&&(curV!==g[3]-1||g[6]>1&&ch!==g[4]))continue;const i=glAt(t,g[0]);if(i<0)continue;seen.add(g[0]);
       const r=document.createRange();r.setStart(n,i);r.setEnd(n,i+g[0].length);const sp=document.createElement('span');sp.className='gl';sp.tabIndex=0;sp.setAttribute('role','button');sp.dataset.g=GL.indexOf(g);r.surroundContents(sp);break}}}
 const glD=document.getElementById('glD');
 function showGl(i){const g=GL[i];glD.querySelector('h3').textContent=g[0];glD.querySelector('.en').textContent=g[1];glD.querySelector('.ctx').textContent=g[2];

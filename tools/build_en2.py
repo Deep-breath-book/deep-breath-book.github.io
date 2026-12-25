@@ -87,7 +87,7 @@ gloss, lost = [], []
 for g in J(f"{FA}/gloss.json"):
     s = texts[g[3], g[4]][g[5]][1]; m = re.search(re.escape(g[1]), s, re.I)
     if not m: lost.append(g[1]); continue
-    sn = next((z for z in re.split(r"(?<=[.?!])[\"”]?\s+(?=[A-Z\"“])", flat(s)) if m[0].lower() in z.lower()), flat(s)); gloss.append([m[0], g[0], sn, *g[3:6]])
+    sn = next((z for z in re.split(r"(?<=[.?!])[\"”]?\s+(?=[A-Z\"“])", flat(s)) if m[0].lower() in z.lower()), flat(s)); gloss.append([m[0], g[0], sn, *g[3:]])
 W("toc", toc); W("gloss", gloss); W("search", search); [W(f"search-v{v:02d}", [r for r in search if r[0] == v]) for v in range(1, 11)]; W("sources", X.sources(J(f"{FA}/sources.json"))); W("about", dict(about=X.ABOUT))
 import summ_data; summ_data.write(A2, W, toc, 1)   # خلاصهٔ فصل‌ها و راهنمای شروع، ستون انگلیسی
 T("catalog.json", json.dumps(cat, ensure_ascii=False))
