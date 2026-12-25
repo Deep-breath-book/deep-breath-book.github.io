@@ -192,7 +192,7 @@ tpl = open(f"{OUT}/read/v01/c01.html", encoding="utf-8").read()
 HEAD = tpl.split("<body>")[0] + "<body>\n"
 def inline(s):
     s = html.escape(s, quote=False)
-    return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+    return re.sub(r"\*(.+?)\*", r"<em>\1</em>", re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s))
 def md2html(blocks):
     o = []
     for b in blocks:

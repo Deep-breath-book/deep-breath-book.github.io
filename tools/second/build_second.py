@@ -38,7 +38,7 @@ def W(p,s): os.makedirs(os.path.dirname(p),exist_ok=True); open(p,"w",encoding="
 JS=lambda o:json.dumps(o,ensure_ascii=False,separators=(",",":"))
 books=sorted(os.path.basename(p) for p in glob.glob(f"{S}/s0*")); cat={"fa":[],"en":[]}; urls=[]
 tpl=open(f"{D}/read/v02/c01.html",encoding="utf-8").read().split("<body>")[0]+"<body>\n"
-def inl(s): return re.sub(r"\*\*(.+?)\*\*",r"<strong>\1</strong>",html.escape(s,quote=False))
+def inl(s): return re.sub(r"\*(.+?)\*",r"<em>\1</em>",re.sub(r"\*\*(.+?)\*\*",r"<strong>\1</strong>",html.escape(s,quote=False)))
 for lg in ("fa","en"):
     root=D if lg=="fa" else f"{D}/en"; B=BASE if lg=="fa" else BASE+"/en"; toc2,search,src2={}, [], {}
     for sid in books:
