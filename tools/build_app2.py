@@ -68,12 +68,17 @@ for v in range(1, 11):
         search += [[v, ci, i, flat(s)] for i, (tg, s) in enumerate(b) if tg == "p" and len(s) > 20]
         texts[v, ci] = b
     toc.append(tv); W(vv, vol)
+def term(t, ctx):
+    """واژه همان است که درست پیش از پرانتز انگلیسی آمده؛ سرِ جمله («به این می‌گویند …»، «به آن …») جزو واژه نیست."""
+    t = re.sub(r"^.*(?:می‌گویند|به آن|به این)\s+", "", t)
+    assert re.search(r"(?:^|[\s«])" + re.escape(t) + r"»? ?\(", ctx), (t, ctx)
+    return t
 gloss, lost = [], []
 for g in J(f"{A2}/gloss.json"):
     b = texts[g[3], g[4]]; ctx = flat(g[2])
     hit = next((i for i, x in enumerate(b) if ctx in flat(x[1])), None)
     if hit is None: lost.append(g[0]); continue
-    gloss.append(g[:5] + [hit])
+    gloss.append([term(g[0], ctx)] + g[1:5] + [hit] + g[6:])   # ستون هفتم gloss.json (۱): فقط در جلد خودش خط می‌گیرد («لنگر» جاهای دیگر لنگر کشتی است)
 W("toc", toc); W("gloss", gloss); W("search", search); W("sources", J(f"{A2}/sources.json"))
 for v in range(1, 11): W(f"search-v{v:02d}", [r for r in search if r[0] == v])   # جست‌وجوی سبک: هر جلد یک فایل. search.json برای صفحه‌های قدیمیِ در حافظه می‌ماند
 W("about", dict(about=J(f"{OUT}/data/v01/index.json")["about"]))
