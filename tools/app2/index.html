@@ -346,6 +346,8 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
 .book .front{position:absolute;inset:0;transform-origin:100% 50%;transition:transform .85s cubic-bezier(.6,0,.3,1);border-radius:2px 5px 5px 2px;overflow:hidden;box-shadow:inset -10px 0 14px -6px rgba(0,0,0,.55),0 22px 40px -14px rgba(0,0,0,.85);backface-visibility:hidden}
 .book .front svg{width:100%;height:100%;display:block}
 .cvimg{position:relative;width:100%;height:100%}.cvimg img{width:100%;height:100%;object-fit:cover;display:block}
+/* عکس جلد نیامد (بی‌اینترنت): چرم ساده با نام کتاب، نه نشان عکس شکسته */
+.cvimg.nc img{display:none}.cvimg.nc{background:linear-gradient(rgba(0,0,0,.12),rgba(0,0,0,.4)),var(--acc);outline:1.5px solid #c99a45;outline-offset:-13px}.cvimg.nc::after{content:attr(aria-label);position:absolute;inset:0;display:grid;place-items:center;padding:1.6rem;text-align:center;font:700 1.25rem/2 "Noto Naskh Arabic",Vazirmatn,serif;color:#f0d590;text-shadow:0 1px 2px #000}
 .cvimg span{position:absolute;display:flex;align-items:center;justify-content:center;white-space:nowrap;color:#ecc979;text-shadow:0 1px 0 #5a3a12,0 2px 3px rgba(0,0,0,.7)}
 .ct1{top:8.6%;height:7.4%;left:34%;width:32%;font:700 var(--fs,5.4cqw)/1 "Noto Nastaliq Urdu",serif;padding-top:.55em}
 .ct2{top:79.6%;height:5.8%;left:38%;width:24%;font:700 3.6cqw/1 "Noto Nastaliq Urdu",serif;padding-top:.5em}
@@ -689,7 +691,7 @@ const corner=()=>`<path d="M0 0 H70 Q52 8 46 22 Q34 18 26 26 Q18 34 22 46 Q8 52 
 const flour=()=>`<path d="M0 0 C 14 2 22 10 24 24 M0 0 C 2 14 10 22 24 24"/><path d="M8 4 q10 -2 14 8 M4 8 q-2 10 8 14"/><circle cx="24" cy="24" r="3" fill="currentColor"/><path d="M28 6 q6 4 2 10 M6 28 q4 6 10 2"/>`;
 const rosette=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="9" fill="currentColor" fill-opacity=".2"/>${[0,45,90,135,180,225,270,315].map(a=>`<ellipse cy="-6" rx="2.4" ry="5" transform="rotate(${a})" fill="currentColor" fill-opacity=".55" stroke="none"/>`).join('')}<circle r="2.4" fill="currentColor"/></g>`;
 const four=f=>`<g transform="translate(27 27)">${f()}</g><g transform="translate(273 27) scale(-1 1)">${f()}</g><g transform="translate(27 393) scale(1 -1)">${f()}</g><g transform="translate(273 393) scale(-1 -1)">${f()}</g>`;
-function coverSVG(i){const t=V[i][0];if(i>9)return `<div class="cvimg" role="img" aria-label="${t}"><img src="/app/img/second-${i-9}-fa.webp" alt=""></div>`;return `<div class="cvimg" role="img" aria-label="جلد ${ORD[i]}: ${t}"><img src="/app/img/cvt-${String(i+1).padStart(2,'0')}.webp" alt=""></div>`}
+function coverSVG(i){const t=V[i][0];if(i>9)return `<div class="cvimg" role="img" aria-label="${t}"><img src="/app/img/second-${i-9}-fa.webp" alt="" onerror="this.parentNode.classList.add('nc')"></div>`;return `<div class="cvimg" role="img" aria-label="جلد ${ORD[i]}: ${t}"><img src="/app/img/cvt-${String(i+1).padStart(2,'0')}.webp" alt="" onerror="this.parentNode.classList.add('nc')"></div>`}
 function coverSVG_old(i){const c=LEATHER[i],id='c'+i,st=i%3,t=V[i][0],big=t.length>10;
  let inner='',title='';
  if(st===0){ /* ترنج و لچک */
