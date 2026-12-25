@@ -898,10 +898,12 @@ document.getElementById('askG').onclick=()=>askAI('g');document.getElementById('
 const SP=[],sPart=i=>SP[i]||(SP[i]=fetch('/data/book2/search-'+(i>9?'s'+String(i-9).padStart(2,'0')+'.json?v='+S2VER:'v'+String(i+1).padStart(2,'0')+'.json?v=__VER__')).then(r=>r.ok?r.json():i>9&&r.status===404?[]:Promise.reject(r.status)).then(j=>(Array.isArray(j)?j:[]).map(x=>x.concat([norm(x[3])]))).catch(e=>{SP[i]=null;throw e}));
 let sTok=0,sBg=0;
 function sRest(ids){if(sBg||(navigator.connection&&navigator.connection.saveData))return;sBg=1;ids.reduce((p,i)=>p.then(()=>sPart(i)),Promise.resolve()).catch(()=>{sBg=0})}
-function search(){const q=norm(qIn.value.trim()),tok=++sTok;if(q.length<2){res.innerHTML='';return}
+/* نشانه‌های نگارشیِ سر و ته کلمه‌های پرسش کنار می‌روند (؟ ? ! . ، , ; : « » " ' و مانندشان)؛ متن کتاب دست نمی‌خورد */
+const qWords=q=>q.split(/\s+/).map(w=>w.replace(/^[?!.,;:"'()\[\]\u060C\u061B\u061F\u00AB\u00BB\u2010-\u2026-]+|[?!.,;:"'()\[\]\u060C\u061B\u061F\u00AB\u00BB\u2010-\u2026-]+$/g,'')).filter(Boolean);
+function search(){const q=norm(qIn.value.trim()),words=qWords(q),tok=++sTok;if(words.join(' ').length<2){res.innerHTML='';return}
   res.innerHTML='<p class="small" role="status">در حال گشتن در کتاب‌ها…</p>';const c=res.firstChild;
   getToc().then(async()=>{
-    const words=q.split(/\s+/).filter(Boolean),ids=V.map((_,i)=>i).filter(i=>i<10||TOC[i]);let n=0,bad=false;
+    const ids=V.map((_,i)=>i).filter(i=>i<10||TOC[i]);let n=0,bad=false;
     for(let k=0;k<ids.length&&n<30;k++){
       ids.slice(k+1,k+3).forEach(i=>sPart(i).catch(()=>{}));
       let part;try{part=await sPart(ids[k])}catch(e){bad=true;break}
