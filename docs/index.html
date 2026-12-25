@@ -749,8 +749,8 @@ V.slice(0,10).forEach((v,i)=>{const b=document.createElement('a');b.href='#'+HV(
 
 /* نمایش‌ها */
 const home=document.getElementById('homeView'),bookV=document.getElementById('bookView'),readV=document.getElementById('readView');
-let TOC=null,TOCP=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):TOCP||(TOCP=Promise.all([fetch('/data/book2/toc.json?v=e591d231').then(r=>r.json()),J2('toc2')]).then(([j,s])=>{for(const k in s){const i=+k+9;(j.au=j.au||{})[i]=s[k].audio;j[i]=s[k].toc;V[i][1]=s[k].sub;V[i][3]=s[k].time}return TOC=j}).catch(e=>{TOCP=null;throw e}));
-const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/data/book2/'+(n>10?'s'+String(n-10).padStart(2,'0')+'.json?v='+S2VER:'v'+String(n).padStart(2,'0')+'.json?v=e591d231')).then(r=>r.json()).then(j=>TEXT[n]=j);
+let TOC=null,TOCP=null,TEXT={};const getToc=()=>TOC?Promise.resolve(TOC):TOCP||(TOCP=Promise.all([fetch('/data/book2/toc.json?v=8928b17c').then(r=>r.json()),J2('toc2')]).then(([j,s])=>{for(const k in s){const i=+k+9;(j.au=j.au||{})[i]=s[k].audio;j[i]=s[k].toc;V[i][1]=s[k].sub;V[i][3]=s[k].time}return TOC=j}).catch(e=>{TOCP=null;throw e}));
+const getVol=n=>TEXT[n]?Promise.resolve(TEXT[n]):fetch('/data/book2/'+(n>10?'s'+String(n-10).padStart(2,'0')+'.json?v='+S2VER:'v'+String(n).padStart(2,'0')+'.json?v=8928b17c')).then(r=>r.json()).then(j=>TEXT[n]=j);
 let curV=0;
 /* نمای تازه: صفحه‌خوان و صفحه‌کلید هم به همان نما بروند (بار اول نه) */
 function setView(x){const old=document.body.dataset.view;document.documentElement.classList.remove('deep');home.hidden=x!=='home';bookV.hidden=x!=='book';readV.hidden=x!=='read';document.body.dataset.view=x;scrollTo(0,0);if(old&&old!==x)(x==='home'?home:x==='book'?bookV:readV).focus({preventScroll:true})}
@@ -778,12 +778,12 @@ function openBook(i){curV=i;const v=V[i];setView('book');document.documentElemen
       const no=document.createElement('span');no.className='no';no.textContent=k===0?'آغاز':k===t.length-1?'پایان':fa(k);
       const w=document.createElement('span');w.className='tw';const tt=document.createElement('b');tt.textContent=n;const qq=document.createElement('small');qq.textContent=q;w.append(tt,qq);
       a.append(no,w);ul.appendChild(a)});addSum(ul,i)})}
-const SUMS={};function addSum(ul,i){if(i>9)return;(SUMS[i]?Promise.resolve(SUMS[i]):fetch('/data/book2/sum-v'+String(i+1).padStart(2,'0')+'.json?v=e591d231').then(r=>r.json()).then(j=>SUMS[i]=j)).then(S=>{if(!ul.isConnected)return;
+const SUMS={};function addSum(ul,i){if(i>9)return;(SUMS[i]?Promise.resolve(SUMS[i]):fetch('/data/book2/sum-v'+String(i+1).padStart(2,'0')+'.json?v=8928b17c').then(r=>r.json()).then(j=>SUMS[i]=j)).then(S=>{if(!ul.isConnected)return;
   [...ul.children].forEach((a,k)=>{const r=document.createElement('div');r.className='trw';ul.replaceChild(r,a);r.appendChild(a);if(!S[k])return;
     const b=document.createElement('button');b.type='button';b.className='smb';b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','sm'+k);b.setAttribute('aria-label','خلاصهٔ '+a.querySelector('b').textContent);
     const sm=a.querySelector('small'),q=sm.textContent;sm.id='sm'+k;b.onclick=()=>{const o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(o));sm.textContent=o?S[k]:q};r.appendChild(b)})}).catch(()=>{})}
 const stD=document.getElementById('stD');let STL=null;
-document.querySelectorAll('.stB').forEach(b=>b.onclick=()=>(STL?Promise.resolve(STL):fetch('/data/book2/start.json?v=e591d231').then(r=>r.json()).then(j=>STL=j)).then(L=>{const w=document.getElementById('stL');w.innerHTML='';
+document.querySelectorAll('.stB').forEach(b=>b.onclick=()=>(STL?Promise.resolve(STL):fetch('/data/book2/start.json?v=8928b17c').then(r=>r.json()).then(j=>STL=j)).then(L=>{const w=document.getElementById('stL');w.innerHTML='';
   L.forEach(d=>{const a=document.createElement('a');a.className='hit';a.href='#v'+d[1]+'-r'+d[2];const q=document.createElement('b');q.textContent=d[0];const s=document.createElement('small');s.textContent=V[d[1]-1][0]+' · '+d[3];a.append(q,s,d[4]);a.onclick=()=>stD.close();w.appendChild(a)});stD.showModal()}).catch(()=>{}));
 stD.querySelector('[data-close]').onclick=()=>stD.close();
 document.getElementById('openBk').onclick=()=>{bookV.querySelector('.book').classList.add('open');setTimeout(()=>{let k=0;try{const p=JSON.parse(localStorage.getItem('nafas-pos-'+curV)||'null');if(p)k=p.ch}catch(e){}location.hash=HV(curV)+'-r'+k},850)};
@@ -972,7 +972,7 @@ function askAI(which){const q=qIn.value.trim();if(!q){qIn.focus();return}
   open(which==='c'?'https://claude.ai/new?q='+encodeURIComponent(p):'https://chatgpt.com/?q='+encodeURIComponent(p),'_blank','noopener')}
 document.getElementById('askG').onclick=()=>askAI('g');document.getElementById('askC').onclick=()=>askAI('c');
 /* جست‌وجو: هر جلد یک فایل (search-v01 … search-s06). به ترتیب جلدها می‌آیند و نتیجه‌ها همان ترتیب قدیم را دارند؛ با سی نتیجه، بقیه لازم نیست */
-const SP=[],sPart=i=>SP[i]||(SP[i]=fetch('/data/book2/search-'+(i>9?'s'+String(i-9).padStart(2,'0')+'.json?v='+S2VER:'v'+String(i+1).padStart(2,'0')+'.json?v=e591d231')).then(r=>r.ok?r.json():i>9&&r.status===404?[]:Promise.reject(r.status)).then(j=>(Array.isArray(j)?j:[]).map(x=>x.concat([norm(x[3])]))).catch(e=>{SP[i]=null;throw e}));
+const SP=[],sPart=i=>SP[i]||(SP[i]=fetch('/data/book2/search-'+(i>9?'s'+String(i-9).padStart(2,'0')+'.json?v='+S2VER:'v'+String(i+1).padStart(2,'0')+'.json?v=8928b17c')).then(r=>r.ok?r.json():i>9&&r.status===404?[]:Promise.reject(r.status)).then(j=>(Array.isArray(j)?j:[]).map(x=>x.concat([norm(x[3])]))).catch(e=>{SP[i]=null;throw e}));
 let sTok=0,sBg=0;
 function sRest(ids){if(sBg||(navigator.connection&&navigator.connection.saveData))return;sBg=1;ids.reduce((p,i)=>p.then(()=>sPart(i)),Promise.resolve()).catch(()=>{sBg=0})}
 /* نشانه‌های نگارشیِ سر و ته کلمه‌های پرسش کنار می‌روند (؟ ? ! . ، , ; : « » " ' و مانندشان)؛ متن کتاب دست نمی‌خورد */
@@ -1029,7 +1029,7 @@ let seen=null;try{seen=localStorage.getItem('nafas-tour')}catch(e){}
 if(!seen&&!location.hash)setTimeout(()=>{ti=0;tourShow()},1200);
 /* واژه‌نامه: اصطلاح‌های کتاب با یک لمس */
 let GL=null,GLP=null;/* تا فصلی یا خود واژه‌نامه باز نشده، بار نمی‌شود */
-function getGL(){return GLP||(GLP=fetch('/data/book2/gloss.json?v=e591d231').then(r=>r.json()).then(j=>{GL=j.sort((a,b)=>b[0].length-a[0].length);if(!readV.hidden&&pages.length)glossMark(document.getElementById('pbody'))}).catch(()=>{GLP=null}))}
+function getGL(){return GLP||(GLP=fetch('/data/book2/gloss.json?v=8928b17c').then(r=>r.json()).then(j=>{GL=j.sort((a,b)=>b[0].length-a[0].length);if(!readV.hidden&&pages.length)glossMark(document.getElementById('pbody'))}).catch(()=>{GLP=null}))}
 /* واژه فقط وقتی خط می‌گیرد که خودش باشد، نه تکه‌ای از کلمهٔ دیگر («قیاس» در «مقیاس»، «کارما» در «کارمان»). پسوندهای ساده (ی، ت، ش، م، ست؛ s و es) و پسوند با نیم‌فاصله آزادند */
 const glAt=(t,w)=>{for(let i=t.indexOf(w);i>=0;i=t.indexOf(w,i+1))if(!/[\p{L}\u200c]$/u.test(t.slice(0,i))&&/^(?:\u0633\u062a|\u06cc\u06cc|[\u06cc\u062a\u0634\u0645]|e?s)?(?!\p{L})/u.test(t.slice(i+w.length)))return i;return -1};
 function glossMark(body){if(!GL)return;const seen=new Set();const tw=document.createTreeWalker(body,NodeFilter.SHOW_TEXT);const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
@@ -1052,7 +1052,7 @@ ntD.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const
 ntD.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>ntD.close());
 /* منبع‌های فصل */
 let SRC=null;const srD=document.getElementById('srD');
-document.getElementById('srB').onclick=()=>{if(!VOL)return;(SRC?Promise.resolve(SRC):Promise.all([fetch('/data/book2/sources.json?v=e591d231').then(r=>r.json()),J2('sources2')]).then(([j,s])=>SRC=Object.assign(j,s))).then(S=>{const L=(S[String(curV+1)]||{})[String(ch)]||[];const ul=srD.querySelector('.srl');ul.innerHTML='';
+document.getElementById('srB').onclick=()=>{if(!VOL)return;(SRC?Promise.resolve(SRC):Promise.all([fetch('/data/book2/sources.json?v=8928b17c').then(r=>r.json()),J2('sources2')]).then(([j,s])=>SRC=Object.assign(j,s))).then(S=>{const L=(S[String(curV+1)]||{})[String(ch)]||[];const ul=srD.querySelector('.srl');ul.innerHTML='';
   srD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;
   if(!L.length){const p=document.createElement('p');p.className='small';p.textContent=ch===0||ch===VOL.length-1?'برای آغاز و پایان جلد منبع جدایی نیست.':'منبع‌های این فصل هنوز برای انتشار آماده نشده‌اند.';ul.appendChild(p)}
   L.forEach(([l,u])=>{const a=document.createElement(u?'a':'p');if(u){a.href=u;a.target='_blank';a.rel='noopener'}else a.className='sn';a.textContent=l;ul.appendChild(a)});srD.showModal()})};
@@ -1077,7 +1077,7 @@ const exB=document.getElementById('exB'),exD=document.getElementById('exD'),abD=
 function exUI(){const x=VOL&&VOL[ch].x;exB.hidden=!(x&&x.length)}
 function para(el,txt){txt.split(/\n\s*\n/).forEach(s=>{const p=document.createElement('p');p.textContent=plain(s);el.appendChild(p)})}
 exB.onclick=()=>{const w=exD.querySelector('.exl');w.innerHTML='';exD.querySelector('.ctx').textContent=V[curV][0]+' · '+VOL[ch].t;VOL[ch].x.forEach(x=>{const h=document.createElement('h4');h.textContent=x.k==='mem'?'از خاطرات نویسنده: '+x.t:x.t;w.appendChild(h);para(w,x.x);if(x.s){const s=document.createElement('small');s.textContent='منبع: '+x.s;w.appendChild(s)}});exD.showModal()};
-document.getElementById('abB').onclick=()=>{const w=document.getElementById('abT');if(!w.firstChild)getToc().then(()=>{});fetch('/data/book2/about.json?v=e591d231').then(r=>r.json()).then(j=>{w.innerHTML='';para(w,j.about);abD.showModal()}).catch(()=>{})};
+document.getElementById('abB').onclick=()=>{const w=document.getElementById('abT');if(!w.firstChild)getToc().then(()=>{});fetch('/data/book2/about.json?v=8928b17c').then(r=>r.json()).then(j=>{w.innerHTML='';para(w,j.about);abD.showModal()}).catch(()=>{})};
 [exD,abD].forEach(d=>d.querySelector('[data-close]').onclick=()=>d.close());
 {const P0='می‌خواهم کتاب «نفس عمیق» را با تو بخوانم. لطفاً این راهنما را باز کن و طبق آن میزبان من شو: https://deepbreathbook.com/llms.txt',q=encodeURIComponent(P0);document.getElementById('gpt').href='https://chatgpt.com/?q='+q+'&hints=search';document.getElementById('cld').href='https://claude.ai/new?q='+q}
 /* میز من */
