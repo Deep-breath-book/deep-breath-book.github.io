@@ -410,7 +410,7 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
 .ctl .r1{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.5rem;align-items:center}
 .ctl .r1 button{min-height:46px;padding:0 1rem;border-radius:99px;border:1px solid var(--gold);background:transparent;color:var(--gold2);font-size:.88rem}
 .ctl .r1 #nxt{background:var(--gold);color:var(--bg);font-weight:800}
-#where{display:flex;justify-content:center;text-align:center;font-size:.76rem;color:var(--soft);line-height:1.5;overflow:hidden;white-space:nowrap}#where span{overflow:hidden;text-overflow:ellipsis}#where span+span{flex:none;white-space:pre}
+#where{display:flex;justify-content:center;text-align:center;font-size:.76rem;color:var(--soft);line-height:1.5;overflow:hidden;white-space:nowrap}#where span{overflow:hidden;text-overflow:ellipsis}#where span+span{flex:none;white-space:pre}@media (max-width:360px){#where span{display:none}#where span+span{display:block;flex:0 1 auto;white-space:normal}}
 .ctl .r2{display:flex;gap:.5rem;align-items:center;margin-top:.55rem;padding-bottom:1.2rem;flex-wrap:wrap}
 body[data-view=read] .snd>button{display:none}body[data-view=read] #sndPanel{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:50%;translate:-50% 0}
 .ctl .r2 a,.ctl .r2 button{min-height:42px;padding:0 .9rem;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--gold2);font-size:.85rem;text-decoration:none;display:flex;align-items:center}
