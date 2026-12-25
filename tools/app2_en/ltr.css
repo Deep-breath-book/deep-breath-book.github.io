@@ -44,3 +44,4 @@ dialog h3{font:700 1.6rem/1.2 Cormorant,Georgia,serif}dialog p{line-height:1.5}#
 .stats b,.no,.tn{font-variant-numeric:lining-nums}.sh,h2,h1,#sart,#tocpage h2{font-variant-numeric:lining-nums}
 .seat{width:max-content;max-width:31%;padding:.55rem .95rem}.seat span{-webkit-line-clamp:3}
 #plC{direction:ltr}
+.seat.l2{padding-block:.78rem .82rem}

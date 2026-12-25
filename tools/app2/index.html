@@ -907,7 +907,7 @@ function seatTable(){const [n,q,S]=TOC[tv][tc];seatsEl.innerHTML='';tcardHide();
 const mc=document.createElement('canvas').getContext('2d');
 function pickFit(){[selV,selC].forEach(s=>{const l=s.parentNode,o=s.selectedOptions[0];if(!o||!s.offsetWidth)return;let p=l.querySelector('.pv');if(!p){p=document.createElement('span');p.className='pv';p.setAttribute('aria-hidden','true');p.appendChild(document.createElement('i'));l.appendChild(p)}
   const c=getComputedStyle(s);mc.font=c.fontWeight+' '+c.fontSize+' '+c.fontFamily;p.firstChild.textContent=o.textContent;l.classList.toggle('two',mc.measureText(o.textContent).width>s.clientWidth-parseFloat(c.paddingLeft)-parseFloat(c.paddingRight)-1)})}
-function seatFit(){pickFit();seatsEl.querySelectorAll('.seat').forEach(b=>{b.style.width='';const s=b.firstChild;if(s&&s.scrollHeight>s.clientHeight+1)b.style.width='max-content'})}
+function seatFit(){pickFit();seatsEl.querySelectorAll('.seat').forEach(b=>{b.style.width='';const s=b.firstChild;if(s&&s.scrollHeight>s.clientHeight+1)b.style.width='max-content';b.classList.toggle('l2',!!s&&s.clientHeight>1.6*parseFloat(getComputedStyle(s).lineHeight))})}
 if(window.ResizeObserver)new ResizeObserver(seatFit).observe(seatsEl);if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',seatFit);
 selV.onchange=()=>{tv=+selV.value;tc=1;fillC();seatTable()};selC.onchange=()=>{tc=+selC.value;seatTable()};
 function setTable(v,c){tv=v;tc=c;selV.value=v;fillC();seatTable()}
