@@ -378,7 +378,9 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
 .trw{display:flex;flex-wrap:wrap;align-items:flex-start;border-bottom:1px dashed rgba(154,118,48,.5)}.trw .tr{flex:1 1 0;min-width:0;border-bottom:0}
 .smb{flex:none;position:relative;width:44px;height:44px;margin:.5rem 0 0;margin-inline-end:-.7rem;padding:0;border:0;background:none}
 .smb::before{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-7px 0 0 -5px;border:solid var(--acc);border-width:0 2px 2px 0;transform:rotate(45deg)}.smb[aria-expanded=true]::before{transform:rotate(225deg);margin-top:-2px}
-.stB{position:relative;min-height:44px}#stL .hit b{display:block;color:#f0d08a;font-size:.98rem}
+.stB{position:relative;min-height:44px}#stL .hit b{display:block;color:#f0d08a;font-size:.98rem}#stL .hit small{direction:inherit}
+/* گوشی کوتاه (۳۷۵×۶۶۷): پنجرهٔ راهنما خودش نلغزد، فقط فهرست درونش */
+#stL{max-height:max(9rem,min(60vh,calc(100vh - 19rem)))}
 /* صفحهٔ کتاب */
 .rwrap{padding:.8rem .7rem 0;display:flex;flex-direction:column;align-items:center}
 #sheet:not(.night){background:#dccda9 url(/app/img/page-01.webp) center/100% 100% no-repeat;filter:brightness(.88) saturate(.85)}#sheet:not(.night)::before{display:none}
@@ -386,7 +388,8 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
 #pg{position:absolute;inset:54px 32px 44px}
 #pg.l{animation:pl .45s ease}#pg.r{animation:pr .45s ease}
 @keyframes pl{from{opacity:0;transform:translateX(-26px)}}@keyframes pr{from{opacity:0;transform:translateX(26px)}}
-#run{position:absolute;top:-10px;left:0;right:0;text-align:center;font:600 .72rem "Noto Naskh Arabic",serif;color:#5a4012}
+/* یک سطر: نام بلند کتاب و فصل با «…» کوتاه می‌شود، وگرنه سطر دومش روی متن می‌افتد */
+#run{position:absolute;top:-10px;left:0;right:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center;font:600 .72rem "Noto Naskh Arabic",serif;color:#5a4012}
 #sar{margin:2px 0 14px;position:relative}
 .sarlo{display:block;width:100%;height:auto}
 #sart{position:absolute;inset:0;display:grid;place-items:center;font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;font-weight:700;font-size:clamp(.8rem,3.4vw,1.05rem);line-height:1;color:var(--acc);padding-top:2px}
@@ -1226,7 +1229,7 @@ const s2D=document.getElementById('s2D');
 s2D.querySelector('[data-close]').onclick=()=>s2D.close();
 if(/netlify\.app$/.test(location.hostname))document.body.classList.add('nb');
 route();sndUI();plP.innerHTML=ICO.play;
-if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js',{scope:'/'}).catch(()=>{});navigator.serviceWorker.ready.then(g=>g.active&&g.active.postMessage({keep:['/','/app/img/shelf-06.webp','/app/img/second-fa.webp?v=2','/app/table.webp','/app/img/ai-chatgpt.webp','/app/img/ai-claude.webp','/app/img/pl-gold.webp','/app/img/pl-wood.webp','/app/img/fr-panel.webp','/app/img/page-01.webp','/app/img/fr-gold.webp','/app/img/fr-wood.webp','/app/img/fr-field.webp','/app/fonts/vazirmatn-300.woff2','/app/fonts/vazirmatn-400.woff2','/app/fonts/vazirmatn-700.woff2','/app/fonts/vazirmatn-800.woff2','/app/fonts/naskh-400.woff2','/app/fonts/naskh-600.woff2','/app/fonts/naskh-700.woff2'].concat(performance.getEntriesByType('resource').map(x=>x.name).filter(n=>n.indexOf(location.origin+'/')===0))})).catch(()=>{})});
+if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js',{scope:'/'}).catch(()=>{});navigator.serviceWorker.ready.then(g=>g.active&&g.active.postMessage({keep:['/','/data/book2/start.json?v=8928b17c','/app/img/shelf-06.webp','/app/img/second-fa.webp?v=2','/app/table.webp','/app/img/ai-chatgpt.webp','/app/img/ai-claude.webp','/app/img/pl-gold.webp','/app/img/pl-wood.webp','/app/img/fr-panel.webp','/app/img/page-01.webp','/app/img/fr-gold.webp','/app/img/fr-wood.webp','/app/img/fr-field.webp','/app/fonts/vazirmatn-300.woff2','/app/fonts/vazirmatn-400.woff2','/app/fonts/vazirmatn-700.woff2','/app/fonts/vazirmatn-800.woff2','/app/fonts/naskh-400.woff2','/app/fonts/naskh-600.woff2','/app/fonts/naskh-700.woff2'].concat(performance.getEntriesByType('resource').map(x=>x.name).filter(n=>n.indexOf(location.origin+'/')===0))})).catch(()=>{})});
 
 (()=>{const b=document.getElementById('moreB'),m=document.getElementById('more'),x=document.getElementById('moreX');
 /* منو باز است: بقیهٔ صفحه از دسترس صفحه‌کلید و صفحه‌خوان بیرون می‌رود (جز پنجره‌ها و راهنما) */
