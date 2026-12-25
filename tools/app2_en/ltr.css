@@ -29,7 +29,7 @@ h1,.mintro h1{line-height:1.1;margin:.4rem 0 .5rem;font-family:Cormorant,Georgia
 .pbody h2,#meas h2{font:700 1.35em/1.25 Cormorant,Georgia,serif;margin:.6em 0 .5em}.pbody h3,#meas h3{font:700 1.15em/1.3 Cormorant,Georgia,serif;margin:.6em 0 .3em}
 .pbody b{font-weight:700}
 #sheet.vz .pbody,#sheet.vz #meas{font-family:Inter,sans-serif;font-size:calc(var(--fz,18px)*.92)}
-#run{font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#run{top:-12px;font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .gll small{direction:rtl}
 .rvt,.exl{line-height:1.6}.exl{font-size:1.1rem}.rvt{font-size:1.2rem}
 dialog h3{font:700 1.6rem/1.2 Cormorant,Georgia,serif}dialog p{line-height:1.5}#glD .ctx{font-size:1.12rem;line-height:1.5!important}
