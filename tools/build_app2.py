@@ -82,6 +82,7 @@ for g in J(f"{A2}/gloss.json"):
 W("toc", toc); W("gloss", gloss); W("search", search); W("sources", J(f"{A2}/sources.json"))
 for v in range(1, 11): W(f"search-v{v:02d}", [r for r in search if r[0] == v])   # جست‌وجوی سبک: هر جلد یک فایل. search.json برای صفحه‌های قدیمیِ در حافظه می‌ماند
 W("about", dict(about=J(f"{OUT}/data/v01/index.json")["about"]))
+import summ_data; summ_data.write(A2, W, toc, 0)   # خلاصهٔ فصل‌ها و «از کجا شروع کنم؟»: sum-vNN.json و start.json
 ver = hashlib.sha256(b"".join(open(f"{D}/{f}", "rb").read() for f in sorted(os.listdir(D)))).hexdigest()[:8]
 h = open(f"{A2}/index.html", encoding="utf-8").read().replace("__PLAYER__", open(f"{A2}/player.js", encoding="utf-8").read()).replace("__VER__", ver)
 assert "__" not in re.sub(r"__proto__", "", h) or not re.search(r"__[A-Z]+__", h)

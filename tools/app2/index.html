@@ -278,6 +278,7 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
     <div class="shelfimg"><img src="/app/img/shelf-06.webp" alt="قفسهٔ چوبی منبت «نفس عمیق» با ده کتاب چرمی تذهیب‌شده، پنج در هر طبقه" width="941" height="1672" loading="lazy" fetchpriority="high"><i class="lglow"></i><button class="engr" id="emb" type="button" aria-pressed="false" aria-label="نفس عمیق: لمس کن تا دم و بازدم را با هم برویم"></button><div class="bpill" id="bpill" hidden><b id="embtxt"></b><p class="ehint" id="embhint"></p><div class="bdots" id="bdots"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><label class="hap" aria-hidden="true"><input type="checkbox" id="hap" switch tabindex="-1"></label><div id="shelfHot"></div></div>
     <div class="stats"><span><b>۱۰</b>جلد</span><span><b>۱۲۵</b>فصل</span><span><b>حدود ۶۸</b>ساعت شنیدن</span></div>
     <p class="sub">هر کتاب را لمس کن تا باز شود. نام بالای قفسه را لمس کن تا یک دقیقه با هم نفس بکشیم.</p>
+    <p class="sub"><button type="button" class="lnk stB">از کجا شروع کنم؟</button></p>
     <div class="shelfimg sh2" id="shelf2"><img src="/app/img/second-fa.webp?v=2" alt="قفسهٔ «نفس دوم» با شش کتاب خوابیده روی هم" width="941" height="1448" loading="lazy" fetchpriority="low"></div>
   </section>
   <section class="blk" id="miz">
@@ -299,6 +300,7 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
     <p class="lead">پیش از باور، پیش از انکار، یک نفس عمیق.</p>
     <p class="say">نگرش‌های رقیب دور یک میز می‌نشینند، هر کدام با قوی‌ترین حرفش. یک راوی مدرک‌ها را وسط می‌گذارد. داوری با خود توست.</p>
     <a class="btn" id="goB" href="#v1-r0">شروع کن</a>
+    <p class="small by"><button type="button" class="lnk stB">از کجا شروع کنم؟</button></p>
     <p class="small by">نوشتهٔ <button type="button" id="abB" class="lnk">سیامک (سیا)</button> · رایگان</p>
  </div>
   <section class="blk" id="desk">
@@ -373,6 +375,10 @@ body[data-view=home] .note a{display:flex;align-items:center;min-height:40px;pad
 .tr b{font:700 1.02rem/1.7 "Noto Naskh Arabic",serif;color:var(--acc);color:color-mix(in srgb,var(--acc) 82%,#000)}
 .tr small{font:400 .86rem/1.85 "Noto Naskh Arabic",serif;color:#43331f}
 .wait{color:#5a4012;text-align:center}
+.trw{display:flex;flex-wrap:wrap;align-items:flex-start;border-bottom:1px dashed rgba(154,118,48,.5)}.trw .tr{flex:1 1 0;min-width:0;border-bottom:0}
+.smb{flex:none;position:relative;width:44px;height:44px;margin:.5rem 0 0;margin-inline-end:-.7rem;padding:0;border:0;background:none}
+.smb::before{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-7px 0 0 -5px;border:solid var(--acc);border-width:0 2px 2px 0;transform:rotate(45deg)}.smb[aria-expanded=true]::before{transform:rotate(225deg);margin-top:-2px}
+.stB{position:relative;min-height:44px}#stL .hit b{display:block;color:#f0d08a;font-size:.98rem}
 /* صفحهٔ کتاب */
 .rwrap{padding:.8rem .7rem 0;display:flex;flex-direction:column;align-items:center}
 #sheet:not(.night){background:#dccda9 url(/app/img/page-01.webp) center/100% 100% no-repeat;filter:brightness(.88) saturate(.85)}#sheet:not(.night)::before{display:none}
@@ -605,6 +611,7 @@ dialog h3,#tour h3{text-align:center;color:#f0d08a;font-size:1.15rem}
 <dialog id="exD"><h3>مثال بیشتر</h3><p class="small ctx"></p><div class="exl"></div><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
 <dialog id="s2D"><img alt="" width="760" height="1013"><h3></h3><p class="small">در حال نوشتن است و به‌زودی همین‌جا باز می‌شود.</p><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
 <dialog id="abD"><h3>دربارهٔ نویسنده</h3><div class="exl" id="abT"></div><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
+<dialog id="stD" aria-labelledby="stH"><h3 id="stH">از کجا شروع کنم؟</h3><p class="small">هر در به یک فصل باز می‌شود. لازم نیست از اول کتاب شروع کنی.</p><div class="gll" id="stL"></div><div class="row2"><span></span><button type="button" class="btn" data-close>بستن</button></div></dialog>
 <audio id="au" preload="metadata"></audio>
 <div id="pl" hidden role="region" aria-label="پخش صدای کتاب">
   <div class="p1"><button type="button" id="plT"></button><button type="button" id="plX" aria-label="بستن پخش صدا">×</button></div>
@@ -768,7 +775,15 @@ function openBook(i){curV=i;const v=V[i];setView('book');document.documentElemen
     t.forEach(([n,q],k)=>{const a=document.createElement('a');a.href='#'+HV(i)+'-r'+k;a.className='tr';
       const no=document.createElement('span');no.className='no';no.textContent=k===0?'آغاز':k===t.length-1?'پایان':fa(k);
       const w=document.createElement('span');w.className='tw';const tt=document.createElement('b');tt.textContent=n;const qq=document.createElement('small');qq.textContent=q;w.append(tt,qq);
-      a.append(no,w);ul.appendChild(a)})})}
+      a.append(no,w);ul.appendChild(a)});addSum(ul,i)})}
+const SUMS={};function addSum(ul,i){if(i>9)return;(SUMS[i]?Promise.resolve(SUMS[i]):fetch('/data/book2/sum-v'+String(i+1).padStart(2,'0')+'.json?v=__VER__').then(r=>r.json()).then(j=>SUMS[i]=j)).then(S=>{if(!ul.isConnected)return;
+  [...ul.children].forEach((a,k)=>{const r=document.createElement('div');r.className='trw';ul.replaceChild(r,a);r.appendChild(a);if(!S[k])return;
+    const b=document.createElement('button');b.type='button';b.className='smb';b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','sm'+k);b.setAttribute('aria-label','خلاصهٔ '+a.querySelector('b').textContent);
+    const sm=a.querySelector('small'),q=sm.textContent;sm.id='sm'+k;b.onclick=()=>{const o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(o));sm.textContent=o?S[k]:q};r.appendChild(b)})}).catch(()=>{})}
+const stD=document.getElementById('stD');let STL=null;
+document.querySelectorAll('.stB').forEach(b=>b.onclick=()=>(STL?Promise.resolve(STL):fetch('/data/book2/start.json?v=__VER__').then(r=>r.json()).then(j=>STL=j)).then(L=>{const w=document.getElementById('stL');w.innerHTML='';
+  L.forEach(d=>{const a=document.createElement('a');a.className='hit';a.href='#v'+d[1]+'-r'+d[2];const q=document.createElement('b');q.textContent=d[0];const s=document.createElement('small');s.textContent=V[d[1]-1][0]+' · '+d[3];a.append(q,s,d[4]);a.onclick=()=>stD.close();w.appendChild(a)});stD.showModal()}).catch(()=>{}));
+stD.querySelector('[data-close]').onclick=()=>stD.close();
 document.getElementById('openBk').onclick=()=>{bookV.querySelector('.book').classList.add('open');setTimeout(()=>{let k=0;try{const p=JSON.parse(localStorage.getItem('nafas-pos-'+curV)||'null');if(p)k=p.ch}catch(e){}location.hash=HV(curV)+'-r'+k},850)};
 
 document.getElementById('lsBk').onclick=()=>{const s=LS.get('nafas-aud',null);if(s&&s.v===curV)auLoad(s.v,s.c,s.k,0,s.t);else auLoad(curV,0,0)};
