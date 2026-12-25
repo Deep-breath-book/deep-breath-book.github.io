@@ -3,7 +3,8 @@
 ورودی: src-second/sNN/{fa,en}/*.md و src-second/sNN/sources.json. هر کتاب که پوشه دارد خواندنی می‌شود.
 بعد از هر ساخت کامل (build_all, build_app2, to_github, build_en2) دوباره اجرا شود."""
 import json,os,re,glob,html,hashlib,shutil
-from urllib.parse import urlparse
+from urllib.parse import urlparse,unquote
+import sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),"app2_en")); from en_extra import latin
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); D=f"{R}/docs"; S=f"{R}/src-second"; BASE="https://deepbreathbook.com"
 FA=str.maketrans("0123456789","۰۱۲۳۴۵۶۷۸۹"); fa=lambda n:str(n).translate(FA)
 flat=lambda s:re.sub(r"\s+"," ",s.replace("*","")).strip(); wc=lambda s:len(s.split()); SEP="─"*16
@@ -13,6 +14,19 @@ SUB={"s01":("خدا؛ از نخستین ترس تا «اگر نباشد»","God,
  "s04":("سیاست؛ از صندلی تا سرزمین","Politics, from a chair to a homeland"),
  "s05":("زبان و شعر فارسی","Persian, its language and its poetry")}
 AUDIO={'fa': ('s01', 's02', 's03', 's04', 's05', 's06'), 'en': ('s01', 's02', 's05', 's06')}   # کتاب‌هایی که صدایشان ساخته و در refs/audio کپی شده
+def srclabel(l,u):   # نام منبع انگلیسی: نویسنده و سال اگر در نام فارسی به لاتین هست؛ سوره و آیه، کتاب و باب؛ وگرنه نشانی، بی شمارهٔ خام
+    d=urlparse(u).netloc.replace("www.",""); a=latin(l)
+    if re.fullmatch(r"[A-Z][^\W\d_][^;:“”]*, (?:1[5-9]|20)\d\d",a): return f"{a} · {d}"
+    q=re.search(r"quran\.com/(\d+)[/:](\d[\d-]*)",u)
+    if q: return f"Quran {q[1]}:{q[2]} · {d}"
+    q=re.search(r"biblehub\.com/([a-z]\w*)/(\d+)-(\d+)\.htm",u)
+    if q: return f"{q[1].replace('_',' ').title()} {q[2]}:{q[3]} · {d}"
+    for i,s in enumerate(reversed(urlparse(u).path.strip("/").split("/"))):
+        s=unquote(s); w=re.sub(r"\.(?:html?|pdf|aspx?|php)$","",s)
+        if re.search(r"[\u0600-\u06FF%]",s) or not re.search(r"(?<![A-Za-z])[A-Za-z]{4}",w) or re.fullmatch(r"[0-9A-F]{20,}|\d[\w.()-]*|PMC\d+",w): continue
+        if i and not re.search(r"[A-Za-z]{3,}[-_][A-Za-z]{2,}",w): continue   # پوشه‌های کلی نشانی (news، article) نام منبع نیستند
+        return f"{d} · {s if len(s)<=60 else s[:60].rsplit('-',1)[0]}"
+    return d
 def parse(p):
     raw=open(p,encoding="utf-8").read().replace("\r\n","\n").strip(); L=[l.strip() for l in raw.split("\n") if l.strip()]
     book,lab=L[0][2:].split(" — ",1); t,b=None,[]
@@ -58,7 +72,7 @@ for lg in ("fa","en"):
             vol.append(dict(k=key,t=t,q=q,b=b,a=a)); tv.append([t,q,[]]); words+=wc(full)
             search+=[[n+10,ci,i,flat(s)] for i,(k,s) in enumerate(b) if k=="p" and len(s)>20]
             L=so.get(key,[])
-            if L: src2[str(n+10)][str(ci)]=L if lg=="fa" else [[urlparse(u).netloc.replace("www.","")+(" · "+urlparse(u).path.strip("/").split("/")[-1][:60] if urlparse(u).path.strip("/") else ""),u] for _,u in L if u]
+            if L: src2[str(n+10)][str(ci)]=L if lg=="fa" else [[srclabel(l,u),u] for l,u in L if u]
             e=a+[len(b)]
             W(f"{root}/text/{sid}/{key}.md",f"# {book} — {lab}\n\n# {t}\n\n{full}\n")
             for k in range(len(a)):

@@ -284,3 +284,22 @@
 10.11.2|The path of a warming Earth: UN Emissions Gap Report, 2026
 10.11.5|The Iranian cheetah: Iran's Department of Environment, late 2026
 10.12.0|Voyager, the farthest thing we have made: NASA
+1.6.0|The Literary Digest poll, 1936: ten million ballots, about 2.4 million answers, a win predicted for Landon; Roosevelt won with about 61 percent
+1.7.4|An image from the game Arma 3 passed off as war, even on television news
+2.3.0|Lobotomy: Egas Moniz, Nobel Prize 1949; Walter Freeman, about 2,500 operations in 23 states
+2.3.3|Lawrence Krauss, "A Universe from Nothing", 2012; review by David Albert, New York Times, 2012
+2.3.5|The prayer experiment (STEP), 2006; 1,802 patients
+2.4.5|The PEAR laboratory at Princeton, 1979 to 2007, and three laboratories that failed to repeat it: Jahn et al.
+2.7.1|Sixty and Ptolemy: "partes minutae primae" and "secundae"
+2.9.2|The verification principle, and what Ayer told Magee: "Men of Ideas", 1978, p. 131
+4.2.6|The agnostic and the fox without a tail: Thomas Huxley, "Agnosticism", 1889
+4.7.0|The fourth man on the ice: Ernest Shackleton, "South", 1919
+4.10.2|The fishermen and the magic of the sea: Bronisław Malinowski, "Magic, Science and Religion"
+6.4.1|The 1895 referendum in Massachusetts: Massachusetts Historical Society
+6.4.2|Children and a woman's income: Kleven, Landais and Søgaard, 2019; Claudia Goldin, Nobel Prize 2023
+7.3.1|Haft-sin: Encyclopaedia Iranica, entry "Haft Sin"
+7.6.3|Becoming Muslim, little by little: Richard Bulliet, 1979; Encyclopaedia Iranica, entry "Conversion"
+8.2.2|The candidates in Iran's 2024 election: Iran Primer, 2024
+8.11.3|The 1953 coup in the released documents: National Security Archive
+9.9.6|Protestants and literacy: Becker and Woessmann, 2009; against Max Weber, 1905
+10.2.3|Absolute time: Isaac Newton, "Principia", 1687; relative time: Albert Einstein, 1905
