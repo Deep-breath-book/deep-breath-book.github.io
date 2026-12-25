@@ -17,9 +17,19 @@ LTR = """body{font-family:"EB Garamond",Georgia,serif;font-size:19px;line-height
 .lk{max-width:42rem;margin:.6rem auto 0;padding:0 1.25rem;display:flex;justify-content:space-between;gap:1rem;font-size:.9rem}
 .top a{white-space:nowrap}.lk a{position:relative;display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-weight:700}.lk a[lang=fa]{justify-content:flex-end;font-family:Tahoma,sans-serif}
 """
+FALK = """.lk{max-width:42rem;margin:.6rem auto 0;padding:0 1.25rem;display:flex;justify-content:space-between;gap:1rem;font-size:.9rem}
+.lk a{position:relative;display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-weight:700}.lk a[lang=en]{justify-content:flex-end}.book em{font-style:normal;font-weight:700}
+"""   # صفحهٔ فارسی: همان دو پیوند بالای صفحهٔ انگلیسی
+def fa_links(D, sid, key, i):
+    p = f"{D}/read/{sid}/{key}.html"; t = open(p, encoding="utf-8").read()
+    if '<nav class="lk"' in t: return   # ساخت دوباره روی همان docs
+    if FALK not in t: t = t.replace("</style>\n</head>", FALK + "</style>\n</head>", 1)
+    nav = f'<nav class="lk" aria-label="این فصل در جاهای دیگر"><a href="/#{sid[0]}{int(sid[1:])}-r{i}">در کتاب باز کن</a><a href="/en/read/{sid}/{key}.html" lang="en" hreflang="en">English</a></nav>\n'
+    t, k = re.subn(r"(</header>\n)(<main)", lambda m: m[1] + nav + m[2], t, count=1); assert k == 1 and FALK in t, p
+    open(p, "w", encoding="utf-8").write(t)
 def run(D):
     NAMES = json.loads(re.search(r"^NAMES = (\[.*\])$", open(f"{HERE}/build_en2.py", encoding="utf-8").read(), re.M)[1])
-    css = re.findall(r"<style>(.*?)</style>", open(f"{D}/read/v02/c01.html", encoding="utf-8").read(), re.S)[1]
+    css = re.findall(r"<style>(.*?)</style>", open(f"{D}/read/v02/c01.html", encoding="utf-8").read(), re.S)[1].replace(FALK, "")
     title2 = {r["book"]: r["book_title"] for r in json.load(open(f"{D}/en/catalog.json", encoding="utf-8")) if "book" in r}
     sids = [os.path.basename(p)[:-5] for d in "vs" for p in sorted(glob.glob(f"{D}/en/data/book2/{d}[0-9][0-9].json"))]
     vols = {s: json.load(open(f"{D}/en/data/book2/{s}.json", encoding="utf-8")) for s in sids}
@@ -63,4 +73,5 @@ def run(D):
 </body>
 </html>
 """); n += 1
+            fa_links(D, s, key, i)
     print("en read pages", n)
