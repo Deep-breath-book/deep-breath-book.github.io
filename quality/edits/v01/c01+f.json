@@ -1,0 +1,30 @@
+[
+ {
+  "lang": "fa",
+  "old": "«خوی بد در طبیعتی که نشست، نرود تا به وقت مرگ از دست.»",
+  "new": "«خوی بد در طبیعتی که نشست، ندهد جز به وقت مرگ از دست.»",
+  "why": "بیت با گنجور سنجیده شد: گلستان، باب دوم، حکایت ۴۴؛ «ندهد جز»، نه «نرود تا»",
+  "link": "https://ganjoor.net/saadi/golestan/gbab2/sh44"
+ },
+ {
+  "lang": "fa",
+  "old": "که اخلاق بدم حسن نماید…",
+  "new": "که اخلاق بدم حَسَن نماید…",
+  "why": "اعراب برای گوش و صدا؛ گنجور «حَسَن» دارد (گلستان، باب چهارم، حکایت ۱۲)، نه «حُسن»",
+  "link": "https://ganjoor.net/simi/?a=7&c=1669"
+ },
+ {
+  "lang": "fa",
+  "old": "یعنی حس واقع‌بینی خودش می‌تواند یک خطر باشد.",
+  "new": "یعنی حس واقع‌بینی خودش می‌تواند یک خطر باشد. البته وقتی همین آزمایش را در ژاپن تکرار کردند، همان نتیجه درنیامد.",
+  "why": "پیشنهاد سنددار گزارش (تقریباً): تکرار آزمایش ۲ اولمن و کوهن (۲۰۰۷) در ژاپن اثر معناداری ندید؛ منبع در همین مرور باز شد",
+  "link": "https://core.ac.uk/works/64818351"
+ },
+ {
+  "lang": "en",
+  "old": "In other words, the feeling of being objective can itself be a danger.",
+  "new": "In other words, the feeling of being objective can itself be a danger. Though when the same experiment was repeated in Japan, the result did not show up again.",
+  "why": "همان",
+  "link": "https://core.ac.uk/works/64818351"
+ }
+]
