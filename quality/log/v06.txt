@@ -1,1 +1,1 @@
-v06: ok=68 already=0 miss=0 ambig=0 bad=0
+v06: ok=71 already=0 miss=0 ambig=0 bad=0
