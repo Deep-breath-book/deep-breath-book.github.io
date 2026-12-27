@@ -1,0 +1,23 @@
+[
+ {
+  "lang": "fa",
+  "old": "نزدیک هزار پژوهش را زیر و رو کردند.",
+  "new": "بیش از هزار پژوهش را زیر و رو کردند.",
+  "why": "منبع می‌گوید «بیش از هزار»، نه «نزدیک هزار».",
+  "link": "https://www.psychologicalscience.org/news/releases/emotion-expressions-pspi.html"
+ },
+ {
+  "lang": "en",
+  "old": "went through nearly a thousand studies.",
+  "new": "went through more than a thousand studies.",
+  "why": "همان.",
+  "link": "https://www.psychologicalscience.org/news/releases/emotion-expressions-pspi.html"
+ },
+ {
+  "lang": "en",
+  "old": "One empties something. The other fills it up.",
+  "new": "Emptying one person fills up another.",
+  "why": "فارسی می‌گوید «خالی کردن یکی، پر کردن دیگری است»: خالی شدن این آدم یعنی پر شدن آن آدم. انگلیسی معنا را عوض کرده بود.",
+  "link": ""
+ }
+]
