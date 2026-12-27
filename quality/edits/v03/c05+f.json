@@ -1,0 +1,23 @@
+[
+ {
+  "lang": "fa",
+  "old": "بیش از هفتاد سال پیش استادی چیزی شبیه این را",
+  "new": "در سال ۱۹۴۸ استادی چیزی شبیه این را",
+  "why": "زمان نسبی؛ سال آزمایش کلاسی ۱۹۴۸ است",
+  "link": "https://en.wikipedia.org/wiki/Bertram_Forer"
+ },
+ {
+  "lang": "en",
+  "old": "More than seventy years ago, a professor gave his students",
+  "new": "In 1948, a professor gave his students",
+  "why": "همان",
+  "link": "https://en.wikipedia.org/wiki/Bertram_Forer"
+ },
+ {
+  "lang": "en",
+  "old": "has an example of their own",
+  "new": "has a saying of their own",
+  "why": "فارسی «مثَل» است (ضرب‌المثل)، نه «مثال»",
+  "link": ""
+ }
+]
