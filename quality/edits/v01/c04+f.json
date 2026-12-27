@@ -1,0 +1,16 @@
+[
+ {
+  "lang": "fa",
+  "old": "و هفتصد سال است کسی مثلش را نیاورده.",
+  "new": "و بیش از هفتصد سال است کسی مثلش را نیاورده.",
+  "why": "فارسی و انگلیسی دو چیز می‌گفتند؛ انگلیسی «more than seven hundred years» دارد و گلستان از ۱۲۵۸ میلادی است.",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "by the English philosopher Bertrand Russell",
+  "new": "by the British philosopher Bertrand Russell",
+  "why": "راسل در ترلک مانمث‌شر (ولز) به دنیا آمد؛ منبع‌ها او را British می‌نامند. در فارسی «انگلیسی» به همین معنا رایج است و دست نخورد.",
+  "link": "https://mathshistory.st-andrews.ac.uk/Biographies/Russell/"
+ }
+]
