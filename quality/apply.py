@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Apply report edits to the live text. Usage: python3 quality/apply.py v04
-Base: docs/text/vNN/<name>.md (fa), docs/en/text/vNN/<name>.md (en). Never modified.
+Base: docs/text/vNN/<name>.md (fa), docs/en/text/vNN/<name>.md (en); for sNN: src-second/sNN/fa|en. Never modified.
 Edits: quality/edits/vNN/<name>.json = [{"lang","old","new","why","link"}, ...]
 Output: quality/fa/vNN/<name>.md, quality/en/vNN/<name>.md, quality/log/vNN.txt
 Optional per-edit key "all": true replaces every occurrence."""
@@ -8,6 +8,8 @@ import json, sys, os, glob
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 v = sys.argv[1]
 BASE = {"fa": f"{R}/docs/text/{v}", "en": f"{R}/docs/en/text/{v}"}
+if v.startswith("s"):  # Second Wind volumes s01..s06
+    BASE = {"fa": f"{R}/src-second/{v}/fa", "en": f"{R}/src-second/{v}/en"}
 OUT = {"fa": f"{R}/quality/fa/{v}", "en": f"{R}/quality/en/{v}"}
 log = []; tot = dict(ok=0, already=0, miss=0, ambig=0, bad=0)
 names = sorted({os.path.basename(j)[:-5].split("+")[0] for j in glob.glob(f"{R}/quality/edits/{v}/*.json")})
