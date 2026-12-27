@@ -1,0 +1,16 @@
+[
+ {
+  "lang": "fa",
+  "old": "و این را برای هر اتفاقی، خوب یا بد، بگوید، طوری که هیچ اتفاقی نتواند ردش کند.",
+  "new": "و این را برای هر اتفاقی، خوب یا بد، می‌گوید، طوری که هیچ اتفاقی نتواند ردش کند.",
+  "why": "غلط دستوری: «می‌گوید … و … بگوید». انگلیسی «says … and says it about everything» دارد.",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "The English philosopher Bertrand Russell gave a darker example.",
+  "new": "The British philosopher Bertrand Russell gave a darker example.",
+  "why": "یکدستی با فصل ۴؛ راسل در ولز به دنیا آمد.",
+  "link": "https://mathshistory.st-andrews.ac.uk/Biographies/Russell/"
+ }
+]
