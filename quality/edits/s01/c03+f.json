@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "lang": "fa",
+  "old": "میز، در جعبه‌ای است روی دو چهارپایه",
+  "new": "میز، درِ جعبه‌ای است روی دو چهارپایه",
+  "why": "برای گوش: «در» بی‌کسره «داخلِ» شنیده می‌شود. معنا «درِ جعبه» است (انگلیسی: the lid of a crate).",
+  "link": ""
+ },
+ {
+  "lang": "fa",
+  "old": "کنار گردنش ترکی هست",
+  "new": "کنار گردنش تَرَکی هست",
+  "why": "کلمهٔ دوپهلو اعراب بگیرد (قاعده‌ها، بخش ۵: تَرَک). بی‌اعراب «تُرکی» خوانده می‌شود.",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "\"He is not your God\" was a new sentence. And from \"he is not your God\" to \"you should not exist\" is a very short road.",
+  "new": "\"Your god does not exist\" was a new sentence. And from \"your god does not exist\" to \"you should not exist\" is a very short road.",
+  "why": "انگلیسی معنای فارسی را عوض کرده بود. فارسی: «خدای تو نیست» یعنی خدای تو وجود ندارد (جملهٔ قبل: هیچ‌کدام نگفته بود بقیه دروغ‌اند؛ و قرینهٔ «تو نباید باشی»).",
+  "link": ""
+ }
+]
