@@ -1,0 +1,44 @@
+[
+{
+"lang": "fa",
+"old": "ما نقشهٔ کامل یک کرم را از چهل سال پیش داریم.",
+"new": "ما نقشهٔ کامل یک کرم را از سال ۱۹۸۶ داریم.",
+"why": "زمان نسبی؛ سال چاپ نقشه در منبع دیده شد",
+"link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4360118/"
+},
+{
+"lang": "en",
+"old": "We’ve had the complete map of a worm for forty years.",
+"new": "We’ve had the complete map of a worm since 1986.",
+"why": "زمان نسبی؛ همان",
+"link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4360118/"
+},
+{
+"lang": "fa",
+"old": "این را بیش از صد و شصت سال پیش از مردی فهمیدند",
+"new": "این را در سال ۱۸۶۱ از مردی فهمیدند",
+"why": "زمان نسبی؛ سال در منبع دیده شد",
+"link": "https://www.livescience.com/health/neuroscience/science-history-doctor-autopsies-the-brain-of-a-man-who-couldnt-speak-and-reveals-the-seat-of-spoken-language-april-18-1861"
+},
+{
+"lang": "en",
+"old": "This was learned more than a hundred and sixty years ago from a man",
+"new": "This was learned in 1861 from a man",
+"why": "زمان نسبی؛ همان",
+"link": "https://www.livescience.com/health/neuroscience/science-history-doctor-autopsies-the-brain-of-a-man-who-couldnt-speak-and-reveals-the-seat-of-spoken-language-april-18-1861"
+},
+{
+"lang": "en",
+"old": "take that word out and see",
+"new": "take that sentence out and see",
+"why": "فارسی «آن جمله را بردار» است، نه «آن کلمه»",
+"link": ""
+},
+{
+"lang": "en",
+"old": "The thumb is where the excitement is,",
+"new": "The thumb is where the emotions are,",
+"why": "«هیجان» اینجا یعنی حس و عاطفه (emotion)، نه excitement",
+"link": ""
+}
+]
