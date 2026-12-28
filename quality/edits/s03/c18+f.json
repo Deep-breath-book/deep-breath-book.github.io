@@ -1,1 +1,37 @@
-[]
+[
+ {
+  "lang": "en",
+  "old": "Mrs. Niknejad has come",
+  "new": "Mrs. Nikzad has come",
+  "why": "اسم در فارسی «نیک‌زاد» است (هر پنج بار)؛ «Niknejad» یعنی «نیک‌نژاد». اسم دو زبان باید یکی باشد.",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "It's Mrs. Niknejad who asks",
+  "new": "It's Mrs. Nikzad who asks",
+  "why": "اسم در فارسی «نیک‌زاد» است (هر پنج بار)؛ «Niknejad» یعنی «نیک‌نژاد». اسم دو زبان باید یکی باشد.",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "Mrs. Niknejad's child",
+  "new": "Mrs. Nikzad's child",
+  "why": "اسم در فارسی «نیک‌زاد» است (هر پنج بار)؛ «Niknejad» یعنی «نیک‌نژاد». اسم دو زبان باید یکی باشد.",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "Mrs. Niknejad isn't hiding",
+  "new": "Mrs. Nikzad isn't hiding",
+  "why": "اسم در فارسی «نیک‌زاد» است (هر پنج بار)؛ «Niknejad» یعنی «نیک‌نژاد». اسم دو زبان باید یکی باشد.",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "even Mrs. Niknejad,",
+  "new": "even Mrs. Nikzad,",
+  "why": "اسم در فارسی «نیک‌زاد» است (هر پنج بار)؛ «Niknejad» یعنی «نیک‌نژاد». اسم دو زبان باید یکی باشد.",
+  "link": ""
+ }
+]
