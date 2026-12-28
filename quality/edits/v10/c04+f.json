@@ -1,0 +1,16 @@
+[
+ {
+  "lang": "fa",
+  "old": "دو زلزله آمد، با یک قدرت، شش و شش‌دهم.",
+  "new": "دو زلزله آمد، تقریباً با یک قدرت، نزدیک شش و نیم.",
+  "why": "زلزلهٔ سن‌سیمئون ۶٫۵ بود و بم ۶٫۶؛ «با یک قدرت، شش و شش‌دهم» دقیق نبود",
+  "link": "https://usgs.gov/publications/preliminary-report-22-december-2003-m-65-san-simeon-california-earthquake"
+ },
+ {
+  "lang": "en",
+  "old": "two earthquakes came with the same strength, 6.6.",
+  "new": "two earthquakes came with almost the same strength, about 6.5.",
+  "why": "همان",
+  "link": "https://usgs.gov/publications/preliminary-report-22-december-2003-m-65-san-simeon-california-earthquake"
+ }
+]
