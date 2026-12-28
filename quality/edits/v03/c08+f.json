@@ -1,0 +1,51 @@
+[
+{
+"lang": "fa",
+"old": "تا همین چهل پنجاه سال پیش، نوزادها را",
+"new": "تا همین دههٔ ۱۹۸۰، نوزادها را",
+"why": "زمان نسبی؛ منبع: اواخر دههٔ ۱۹۷۰ و تا دههٔ ۱۹۸۰، مقالهٔ ۱۹۸۷",
+"link": "https://hms.harvard.edu/news/long-life-early-pain"
+},
+{
+"lang": "en",
+"old": "Until just forty or fifty years ago, newborn babies",
+"new": "As late as the 1980s, newborn babies",
+"why": "زمان نسبی؛ همان",
+"link": "https://hms.harvard.edu/news/long-life-early-pain"
+},
+{
+"lang": "fa",
+"old": "چهل سال پیش همین را دربارهٔ نوزاد می‌گفتند.",
+"new": "تا دههٔ ۱۹۸۰ همین را دربارهٔ نوزاد می‌گفتند.",
+"why": "زمان نسبی؛ همان",
+"link": "https://hms.harvard.edu/news/long-life-early-pain"
+},
+{
+"lang": "en",
+"old": "Forty years ago they were saying that about newborns.",
+"new": "As late as the 1980s they were saying that about newborns.",
+"why": "زمان نسبی؛ همان",
+"link": "https://hms.harvard.edu/news/long-life-early-pain"
+},
+{
+"lang": "fa",
+"old": "شصت سال پیش برنامهٔ ساده‌ای نوشتند",
+"new": "در دههٔ ۱۹۶۰ برنامهٔ ساده‌ای نوشتند",
+"why": "زمان نسبی؛ برنامه میان ۱۹۶۴ و ۱۹۶۶ ساخته شد",
+"link": "https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot"
+},
+{
+"lang": "en",
+"old": "Sixty years ago somebody wrote a simple program",
+"new": "In the 1960s somebody wrote a simple program",
+"why": "زمان نسبی؛ همان",
+"link": "https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot"
+},
+{
+"lang": "en",
+"old": "The atoms of your cells,",
+"new": "The atoms of your body,",
+"why": "فارسی «اتم‌های تن تو» است",
+"link": ""
+}
+]
