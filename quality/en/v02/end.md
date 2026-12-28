@@ -32,7 +32,7 @@ Nobody in that hall was ignorant. Each of them had a lens. So where did it go wr
 
 ## The same meeting, one more time
 
-It is the same hall, and the same people. This time, when the noise rises, the young woman who is taking the minutes gets up and goes to the blackboard. She takes a deep breath and writes, “Are we fighting over several things?”
+It is the same hall, and the same people. This time, when the noise rises, the young woman who is taking the minutes gets up and goes to the blackboard. She takes a deep breath and writes, “How many things are we fighting over?”
 
 ### First, cut the question into pieces
 
