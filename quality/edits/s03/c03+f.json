@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "lang": "fa",
+  "old": "چند هفته بعد گفتند زن‌ها می‌توانند رانندگی کنند.",
+  "new": "چند هفته بعد رانندگی زن‌ها آزاد شد.",
+  "why": "فرمان آزادی رانندگی سپتامبر ۲۰۱۷ اعلام شده بود، هشت ماه پیش از بازداشت‌های مه ۲۰۱۸. آنچه چند هفته بعد از بازداشت‌ها شد، اجرای آن بود (۲۴ ژوئن ۲۰۱۸).",
+  "link": "https://www.npr.org/sections/thetwo-way/2018/05/20/612830493/saudi-womens-activists-arrested-ahead-of-driving-ban"
+ },
+ {
+  "lang": "en",
+  "old": "A few weeks later they announced that women may drive.",
+  "new": "A few weeks later the ban on women driving was lifted.",
+  "why": "The royal decree was announced in September 2017, before the May 2018 arrests; what came a few weeks after the arrests was the ban actually ending (24 June 2018). Same fix as the Persian.",
+  "link": "https://www.npr.org/sections/thetwo-way/2018/05/20/612830493/saudi-womens-activists-arrested-ahead-of-driving-ban"
+ }
+]
