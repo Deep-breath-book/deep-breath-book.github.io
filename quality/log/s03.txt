@@ -1,1 +1,1 @@
-s03: ok=10 already=0 miss=0 ambig=0 bad=0
+s03: ok=11 already=0 miss=0 ambig=0 bad=0
