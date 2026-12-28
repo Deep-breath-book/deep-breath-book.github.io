@@ -1,0 +1,107 @@
+[
+ {
+  "lang": "fa",
+  "old": "یک بار غذای ساده، با همان مواد.",
+  "new": "یک بار غذای ساده، و قند و چربی و فیبر روی هر دو سفره را هم یک‌اندازه گرفتند.",
+  "why": "از سند پروژه «متن/V03 c11.md» (دور کیفیت ۲۲ دسامبر، منتظر تأیید سیامک)؛ پیش و پس و منبع در «گزارش/V03 c11.md» و «claude/برای سیامک.md»: غذای کارخانه‌ای",
+  "link": ""
+ },
+ {
+  "lang": "fa",
+  "old": "و تقریباً همهٔ دین‌ها هم، بی آنکه از هم بپرسند، روزهایی برای نخوردن گذاشته‌اند.",
+  "new": "و بیشتر دین‌های بزرگ هم روزهایی برای نخوردن گذاشته‌اند.",
+  "why": "از سند پروژه «متن/V03 c11.md» (دور کیفیت ۲۲ دسامبر، منتظر تأیید سیامک)؛ پیش و پس و منبع در «گزارش/V03 c11.md» و «claude/برای سیامک.md»: روزه",
+  "link": ""
+ },
+ {
+  "lang": "fa",
+  "old": "«کبد هم می‌داند. بیست و چهار ساعته، بی‌مرخصی. برای همین داریمش.»",
+  "new": "«کبد هم می‌داند. بیست و چهار ساعته، بی‌مرخصی. برای همین داریمش. آن گربه را هم اگر چند روز لب به غذا نزد، ببر دامپزشک. همین نخوردن می‌تواند کبدش را از کار بیندازد.»",
+  "why": "از سند پروژه «متن/V03 c11.md» (دور کیفیت ۲۲ دسامبر، منتظر تأیید سیامک)؛ پیش و پس و منبع در «گزارش/V03 c11.md» و «claude/برای سیامک.md»: گربه",
+  "link": ""
+ },
+ {
+  "lang": "fa",
+  "old": "**کسی لو نداد. نوشته بودند دیگر. خودشان، با نمودار. دارویی",
+  "new": "**لازم نبود کسی دزدکی عکس بگیرد. خودشان برای مشتری‌هایشان نوشته بودند، و یک شبکهٔ خبری هم پخشش کرد. دارویی",
+  "why": "از سند پروژه «متن/V03 c11.md» (دور کیفیت ۲۲ دسامبر، منتظر تأیید سیامک)؛ پیش و پس و منبع در «گزارش/V03 c11.md» و «claude/برای سیامک.md»: گزارش بانک",
+  "link": ""
+ },
+ {
+  "lang": "fa",
+  "old": "در تاریخ، آتش و دیگ",
+  "new": "آتش و دیگ",
+  "why": "از سند پروژه «متن/V03 c11.md» (دور کیفیت ۲۲ دسامبر، منتظر تأیید سیامک)؛ پیش و پس و منبع در «گزارش/V03 c11.md» و «claude/برای سیامک.md»: برچسب",
+  "link": ""
+ },
+ {
+  "lang": "fa",
+  "old": "در علم، قحطی هم",
+  "new": "قحطی هم",
+  "why": "از سند پروژه «متن/V03 c11.md» (دور کیفیت ۲۲ دسامبر، منتظر تأیید سیامک)؛ پیش و پس و منبع در «گزارش/V03 c11.md» و «claude/برای سیامک.md»: برچسب",
+  "link": ""
+ },
+ {
+  "lang": "fa",
+  "old": "در دین، شکر پیش از غذا",
+  "new": "شکر پیش از غذا",
+  "why": "از سند پروژه «متن/V03 c11.md» (دور کیفیت ۲۲ دسامبر، منتظر تأیید سیامک)؛ پیش و پس و منبع در «گزارش/V03 c11.md» و «claude/برای سیامک.md»: برچسب",
+  "link": ""
+ },
+ {
+  "lang": "fa",
+  "old": "در سیاست، نان همیشه از شعار مهم‌تر بوده. امپراتوری‌هایی را که دشمن نتوانست بیندازد، قیمت گندم انداخت. و امروز، غذای سالم در خیلی از شهرها گران‌تر از غذای بد است.",
+  "new": "نان همیشه از شعار مهم‌تر بوده. پیش از انقلاب فرانسه، نان آن‌قدر گران شده بود که مردم فقط دنبال اسلحه به باستیل نرفتند، دنبال گندم هم بودند. و امروز، سیر شدن با غذای سالم در خیلی از جاها گران‌تر از سیر شدن با غذای بد است.",
+  "why": "از سند پروژه «متن/V03 c11.md» (دور کیفیت ۲۲ دسامبر، منتظر تأیید سیامک)؛ پیش و پس و منبع در «گزارش/V03 c11.md» و «claude/برای سیامک.md»: برچسب، نان و انقلاب فرانسه، قیمت غذای سالم",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "And nearly all religions, without asking each other, have set aside days for not eating.",
+  "new": "And most of the great religions, too, have set aside days for not eating.",
+  "why": "از سند پروژه «متن/V03 c11.md» (دور کیفیت ۲۲ دسامبر، منتظر تأیید سیامک)؛ پیش و پس و منبع در «گزارش/V03 c11.md» و «claude/برای سیامک.md»: روزه",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "“The liver knows, too. Twenty-four hours a day, no vacations. That’s what we have it for.”",
+  "new": "“The liver knows, too. Twenty-four hours a day, no vacations. That’s what we have it for. And that cat, too: if it goes a few days without touching food, take it to the vet. Not eating can itself shut down its liver.”",
+  "why": "از سند پروژه «متن/V03 c11.md» (دور کیفیت ۲۲ دسامبر، منتظر تأیید سیامک)؛ پیش و پس و منبع در «گزارش/V03 c11.md» و «claude/برای سیامک.md»: گربه",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "**Nobody leaked it. They just wrote it. They themselves, with a chart. A drug",
+  "new": "**Nobody had to sneak a photo of it. They wrote it themselves, for their clients, and a news network reported it. A drug",
+  "why": "از سند پروژه «متن/V03 c11.md» (دور کیفیت ۲۲ دسامبر، منتظر تأیید سیامک)؛ پیش و پس و منبع در «گزارش/V03 c11.md» و «claude/برای سیامک.md»: گزارش بانک",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "In history, maybe it was fire",
+  "new": "Maybe it was fire",
+  "why": "از سند پروژه «متن/V03 c11.md» (دور کیفیت ۲۲ دسامبر، منتظر تأیید سیامک)؛ پیش و پس و منبع در «گزارش/V03 c11.md» و «claude/برای سیامک.md»: برچسب",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "In science, famine has shown",
+  "new": "Famine has shown",
+  "why": "از سند پروژه «متن/V03 c11.md» (دور کیفیت ۲۲ دسامبر، منتظر تأیید سیامک)؛ پیش و پس و منبع در «گزارش/V03 c11.md» و «claude/برای سیامک.md»: برچسب",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "In religion, giving thanks",
+  "new": "Giving thanks",
+  "why": "از سند پروژه «متن/V03 c11.md» (دور کیفیت ۲۲ دسامبر، منتظر تأیید سیامک)؛ پیش و پس و منبع در «گزارش/V03 c11.md» و «claude/برای سیامک.md»: برچسب",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "In politics, bread has always mattered more than slogans. Empires that no enemy could bring down were brought down by the price of wheat. And today, in many cities, healthy food costs more than bad food.",
+  "new": "Bread has always mattered more than slogans. Before the French Revolution, bread had become so expensive that people didn’t go to the Bastille only for weapons. They were after grain, too. And today, in many places, filling up on healthy food costs more than filling up on bad food.",
+  "why": "از سند پروژه «متن/V03 c11.md» (دور کیفیت ۲۲ دسامبر، منتظر تأیید سیامک)؛ پیش و پس و منبع در «گزارش/V03 c11.md» و «claude/برای سیامک.md»: برچسب، نان و انقلاب فرانسه، قیمت غذای سالم",
+  "link": ""
+ }
+]
