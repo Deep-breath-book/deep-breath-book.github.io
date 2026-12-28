@@ -1,0 +1,23 @@
+[
+{
+"lang": "fa",
+"old": "ولی کسی زبان مادرش را از دهانش نشست.",
+"new": "ولی کسی زبان مادرش را از دهانش نَشُست.",
+"why": "«نشست» بی‌اعراب «نِشَست» خوانده می‌شود؛ منظور «نَشُست» است (انگلیسی: washed)",
+"link": ""
+},
+{
+"lang": "fa",
+"old": "دست‌کم هفده درصد اعدام‌های مواد مخدر بلوچ بودند",
+"new": "نزدیک هفده درصد اعدام‌های مواد مخدر بلوچ بودند",
+"why": "منبع می‌گوید ۸۵ نفر از دست‌کم ۵۰۳ نفر، «نزدیک ۱۷ درصد» (۱۶٫۹)؛ «دست‌کم» به شمار کل می‌خورد، نه به درصد",
+"link": "https://iranhr.net/en/print/5/7376/ · https://iranhr.net/en/print/5/7353/"
+},
+{
+"lang": "en",
+"old": "at least seventeen percent of those executed for drug crimes were Baluch",
+"new": "nearly seventeen percent of those executed for drug crimes were Baluch",
+"why": "همان",
+"link": "https://iranhr.net/en/print/5/7376/ · https://iranhr.net/en/print/5/7353/"
+}
+]
