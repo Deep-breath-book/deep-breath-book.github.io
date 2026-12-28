@@ -1,0 +1,16 @@
+[
+ {
+  "lang": "fa",
+  "old": "کاش می‌کند.",
+  "new": "کاش می‌کَند.",
+  "why": "بی‌حرکت، گوش و چشم «می‌کُند» می‌خواند؛ جملهٔ قبل همین فعل را با حرکت دارد (نمی‌کَند).",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "They paraded the heads of that same university around the grounds in dunce caps.",
+  "new": "They paraded the head of that same university around the grounds in a dunce cap.",
+  "why": "فارسی مفرد است: «رئیس همان دانشگاه را با کلاه بوقی دور حیاط گرداندند».",
+  "link": ""
+ }
+]
