@@ -86,7 +86,7 @@ At every table there was somebody missing who should have been there.
 
 The girl from Quchan wasn't there to say what my mother said, the night they gave me away in place of the tax. The Iraqi soldier who was defending his own house wasn't there. The woman who didn't go to the bath for five years, the man who was watching from behind the curtain, the children whose names are in files that still haven't been closed. We guessed what they'd say. Don't take a guess for testimony.
 
-And one person whose name we know. Abbas Amir-Entezam. He was the spokesman of the first government after the revolution. He opposed the assembly that was putting the rule of the cleric into the constitution. In December 1979 they arrested him and said he was a spy. His sentence was death at first, then life. Many years of his life went by in prison, and the sentence was never lifted. Years later, his own interrogator said that the spying couldn't be proven.
+And one person whose name we know. Abbas Amir-Entezam. He was the spokesman of the first government after the revolution. He opposed the assembly that was putting the rule of the jurist into the constitution. In December 1979 they arrested him and said he was a spy. His sentence was death at first, then life. Many years of his life went by in prison, and the sentence was never lifted. Years later, his own interrogator said that the spying couldn't be proven.
 
 When he was old, he was in a hospital for treatment, and he heard that the judge who'd given that sentence was lying in the same hospital, in intensive care. He went to his bedside, and told him, I've forgiven you.
 
