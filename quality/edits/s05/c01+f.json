@@ -1,0 +1,30 @@
+[
+ {
+  "lang": "fa",
+  "old": "خواهرش از ته سالن به آلمانی می‌گوید",
+  "new": "خواهرش از ردیف دوم به آلمانی می‌گوید",
+  "why": "تناقض صحنه: نوا چند بند بالاتر «از ردیف دوم» حرف زده بود؛ «ته سالن» جای پیرمرد است.",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "From the back of the hall his sister calls out in German",
+  "new": "From the second row his sister calls out in German",
+  "why": "Same scene fix as the Persian: Nava sits in the second row.",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "Some thirty letters, and not a single name.",
+  "new": "Thirty letters, and not a single name.",
+  "why": "Persian says exactly thirty letters (سی تا حرف), matching the thirty years; 'Some thirty' made it approximate.",
+  "link": ""
+ },
+ {
+  "lang": "en",
+  "old": "I've read a poem by Hafez every night",
+  "new": "I've read a ghazal every night",
+  "why": "Persian says only «یک غزل»; the English added Hafez, which the Persian does not say.",
+  "link": ""
+ }
+]
