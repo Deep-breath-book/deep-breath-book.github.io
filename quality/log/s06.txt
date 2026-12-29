@@ -1,1 +1,1 @@
-s06: ok=7 already=0 miss=0 ambig=0 bad=0
+s06: ok=8 already=0 miss=0 ambig=0 bad=0
